@@ -1,0 +1,1952 @@
+[
+  {
+    "left": "left",
+    "right": "top",
+    "n": 14242,
+    "r": 0.14076174446586745
+  },
+  {
+    "left": "left",
+    "right": "width",
+    "n": 14242,
+    "r": 0.07501711746004079
+  },
+  {
+    "left": "left",
+    "right": "height",
+    "n": 14242,
+    "r": -0.0666228023259673
+  },
+  {
+    "left": "left",
+    "right": "row_fraction",
+    "n": 14242,
+    "r": 0.16991070770237962
+  },
+  {
+    "left": "left",
+    "right": "row_count",
+    "n": 14242,
+    "r": -0.1546414097469813
+  },
+  {
+    "left": "left",
+    "right": "span_tokens",
+    "n": 14242,
+    "r": 0.1261792516846238
+  },
+  {
+    "left": "left",
+    "right": "character_count",
+    "n": 14242,
+    "r": 0.10567985100307611
+  },
+  {
+    "left": "left",
+    "right": "digit_fraction",
+    "n": 14242,
+    "r": 0.15938899672863344
+  },
+  {
+    "left": "left",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": -0.16625723091869724
+  },
+  {
+    "left": "left",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": 0.13435688619516448
+  },
+  {
+    "left": "left",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.006676613690100715
+  },
+  {
+    "left": "left",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": -0.00011591562335747976
+  },
+  {
+    "left": "left",
+    "right": "label_edits",
+    "n": 12192,
+    "r": 0.00692447464884562
+  },
+  {
+    "left": "left",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.026523355921158936
+  },
+  {
+    "left": "left",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.76262582338248
+  },
+  {
+    "left": "left",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.12905866991069934
+  },
+  {
+    "left": "left",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.7536475906757176
+  },
+  {
+    "left": "left",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.1309976914766171
+  },
+  {
+    "left": "left",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.7645958147221864
+  },
+  {
+    "left": "left",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": -0.13835092404720498
+  },
+  {
+    "left": "left",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": -0.13763900686450273
+  },
+  {
+    "left": "left",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.036948224474870194
+  },
+  {
+    "left": "left",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.029492431610484062
+  },
+  {
+    "left": "left",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.0866987403496072
+  },
+  {
+    "left": "left",
+    "right": "target",
+    "n": 14242,
+    "r": 0.114400567731924
+  },
+  {
+    "left": "top",
+    "right": "width",
+    "n": 14242,
+    "r": 0.08328952022435071
+  },
+  {
+    "left": "top",
+    "right": "height",
+    "n": 14242,
+    "r": 0.0774451430175313
+  },
+  {
+    "left": "top",
+    "right": "row_fraction",
+    "n": 14242,
+    "r": 0.9607247054810025
+  },
+  {
+    "left": "top",
+    "right": "row_count",
+    "n": 14242,
+    "r": 0.1817902408300602
+  },
+  {
+    "left": "top",
+    "right": "span_tokens",
+    "n": 14242,
+    "r": 0.09946382750329202
+  },
+  {
+    "left": "top",
+    "right": "character_count",
+    "n": 14242,
+    "r": 0.0699224218213605
+  },
+  {
+    "left": "top",
+    "right": "digit_fraction",
+    "n": 14242,
+    "r": 0.01645602031593754
+  },
+  {
+    "left": "top",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": -0.024807510249753136
+  },
+  {
+    "left": "top",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": 0.02802323144786417
+  },
+  {
+    "left": "top",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.07632174124810187
+  },
+  {
+    "left": "top",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": 0.06507899542385702
+  },
+  {
+    "left": "top",
+    "right": "label_edits",
+    "n": 12192,
+    "r": 0.00733898949314558
+  },
+  {
+    "left": "top",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.04739141518986456
+  },
+  {
+    "left": "top",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.15718705642752098
+  },
+  {
+    "left": "top",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.6192403762780354
+  },
+  {
+    "left": "top",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.16090482865123445
+  },
+  {
+    "left": "top",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.6167289274326946
+  },
+  {
+    "left": "top",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.1486503399579985
+  },
+  {
+    "left": "top",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": 0.006783327806333528
+  },
+  {
+    "left": "top",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": 0.015741411031201868
+  },
+  {
+    "left": "top",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.03233514739861516
+  },
+  {
+    "left": "top",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.07206606774297805
+  },
+  {
+    "left": "top",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.06627678322062626
+  },
+  {
+    "left": "top",
+    "right": "target",
+    "n": 14242,
+    "r": 0.03344842318136249
+  },
+  {
+    "left": "width",
+    "right": "height",
+    "n": 14242,
+    "r": 0.2306547325992327
+  },
+  {
+    "left": "width",
+    "right": "row_fraction",
+    "n": 14242,
+    "r": 0.06412848404993975
+  },
+  {
+    "left": "width",
+    "right": "row_count",
+    "n": 14242,
+    "r": 0.06807615504973766
+  },
+  {
+    "left": "width",
+    "right": "span_tokens",
+    "n": 14242,
+    "r": 0.8102142136819985
+  },
+  {
+    "left": "width",
+    "right": "character_count",
+    "n": 14242,
+    "r": 0.9546664304591402
+  },
+  {
+    "left": "width",
+    "right": "digit_fraction",
+    "n": 14242,
+    "r": 0.03152312184467802
+  },
+  {
+    "left": "width",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": -0.07873027809157788
+  },
+  {
+    "left": "width",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": 0.03981414390321017
+  },
+  {
+    "left": "width",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.0192489476553357
+  },
+  {
+    "left": "width",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": -0.03855289448971324
+  },
+  {
+    "left": "width",
+    "right": "label_edits",
+    "n": 12192,
+    "r": 0.01036426095267217
+  },
+  {
+    "left": "width",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": -0.01657680286418992
+  },
+  {
+    "left": "width",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.1534332137328678
+  },
+  {
+    "left": "width",
+    "right": "label_dy",
+    "n": 12192,
+    "r": -0.0021018847841605057
+  },
+  {
+    "left": "width",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.10178500400796764
+  },
+  {
+    "left": "width",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": -0.008302766747349612
+  },
+  {
+    "left": "width",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.08104205080196872
+  },
+  {
+    "left": "width",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": 0.06971227553608615
+  },
+  {
+    "left": "width",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": 0.07013578940034486
+  },
+  {
+    "left": "width",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.022214813439178582
+  },
+  {
+    "left": "width",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.031448065065619896
+  },
+  {
+    "left": "width",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.0818044780221836
+  },
+  {
+    "left": "width",
+    "right": "target",
+    "n": 14242,
+    "r": 0.25562003743528516
+  },
+  {
+    "left": "height",
+    "right": "row_fraction",
+    "n": 14242,
+    "r": 0.05271208312056604
+  },
+  {
+    "left": "height",
+    "right": "row_count",
+    "n": 14242,
+    "r": 0.15187446834547108
+  },
+  {
+    "left": "height",
+    "right": "span_tokens",
+    "n": 14242,
+    "r": 0.2324066279206752
+  },
+  {
+    "left": "height",
+    "right": "character_count",
+    "n": 14242,
+    "r": 0.20082694968585393
+  },
+  {
+    "left": "height",
+    "right": "digit_fraction",
+    "n": 14242,
+    "r": -0.21380104718843748
+  },
+  {
+    "left": "height",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": 0.20034189194902322
+  },
+  {
+    "left": "height",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": -0.18766530763716388
+  },
+  {
+    "left": "height",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": -0.2624428533332074
+  },
+  {
+    "left": "height",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": -0.28492066103855146
+  },
+  {
+    "left": "height",
+    "right": "label_edits",
+    "n": 12192,
+    "r": 0.1403875398028688
+  },
+  {
+    "left": "height",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": -0.3875653769687959
+  },
+  {
+    "left": "height",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.00018631132029810988
+  },
+  {
+    "left": "height",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.030037427764688086
+  },
+  {
+    "left": "height",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.009960028260487749
+  },
+  {
+    "left": "height",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.013055530207077667
+  },
+  {
+    "left": "height",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": -0.029043505860771444
+  },
+  {
+    "left": "height",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": 0.31291835392889666
+  },
+  {
+    "left": "height",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": 0.32817941697926273
+  },
+  {
+    "left": "height",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.15739565231275582
+  },
+  {
+    "left": "height",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": -0.2412841907899238
+  },
+  {
+    "left": "height",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.5295184995917611
+  },
+  {
+    "left": "height",
+    "right": "target",
+    "n": 14242,
+    "r": -0.09688830662250879
+  },
+  {
+    "left": "row_fraction",
+    "right": "row_count",
+    "n": 14242,
+    "r": -0.03005635049006944
+  },
+  {
+    "left": "row_fraction",
+    "right": "span_tokens",
+    "n": 14242,
+    "r": 0.10813816049589879
+  },
+  {
+    "left": "row_fraction",
+    "right": "character_count",
+    "n": 14242,
+    "r": 0.07562018487561704
+  },
+  {
+    "left": "row_fraction",
+    "right": "digit_fraction",
+    "n": 14242,
+    "r": 0.03068998034055137
+  },
+  {
+    "left": "row_fraction",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": -0.03926721135178253
+  },
+  {
+    "left": "row_fraction",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": 0.03870360416829543
+  },
+  {
+    "left": "row_fraction",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.02558780180937118
+  },
+  {
+    "left": "row_fraction",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": 0.015194277050457403
+  },
+  {
+    "left": "row_fraction",
+    "right": "label_edits",
+    "n": 12192,
+    "r": -0.0008554962245315856
+  },
+  {
+    "left": "row_fraction",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.015320037822404362
+  },
+  {
+    "left": "row_fraction",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.14948867729495094
+  },
+  {
+    "left": "row_fraction",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.6392975033250962
+  },
+  {
+    "left": "row_fraction",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.14881361504553878
+  },
+  {
+    "left": "row_fraction",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.637714161666618
+  },
+  {
+    "left": "row_fraction",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.14307090421045363
+  },
+  {
+    "left": "row_fraction",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": -0.016713041278313575
+  },
+  {
+    "left": "row_fraction",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": -0.012067364299881454
+  },
+  {
+    "left": "row_fraction",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.029698000746748242
+  },
+  {
+    "left": "row_fraction",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.03353960436747812
+  },
+  {
+    "left": "row_fraction",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.00421529115235486
+  },
+  {
+    "left": "row_fraction",
+    "right": "target",
+    "n": 14242,
+    "r": 0.031212727400988138
+  },
+  {
+    "left": "row_count",
+    "right": "span_tokens",
+    "n": 14242,
+    "r": -0.01085788690715702
+  },
+  {
+    "left": "row_count",
+    "right": "character_count",
+    "n": 14242,
+    "r": -0.011151336798862951
+  },
+  {
+    "left": "row_count",
+    "right": "digit_fraction",
+    "n": 14242,
+    "r": 0.01846335441283371
+  },
+  {
+    "left": "row_count",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": -0.018682055446788276
+  },
+  {
+    "left": "row_count",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": 0.020895741408199487
+  },
+  {
+    "left": "row_count",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.15322251741617762
+  },
+  {
+    "left": "row_count",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": 0.14840017825138963
+  },
+  {
+    "left": "row_count",
+    "right": "label_edits",
+    "n": 12192,
+    "r": 0.021541936640474504
+  },
+  {
+    "left": "row_count",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.10668369901507706
+  },
+  {
+    "left": "row_count",
+    "right": "label_dx",
+    "n": 12192,
+    "r": -0.049735651996627266
+  },
+  {
+    "left": "row_count",
+    "right": "label_dy",
+    "n": 12192,
+    "r": -0.012536576465897904
+  },
+  {
+    "left": "row_count",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": -0.0350163000234499
+  },
+  {
+    "left": "row_count",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": -0.014883254954968688
+  },
+  {
+    "left": "row_count",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": -0.05730391600049561
+  },
+  {
+    "left": "row_count",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": 0.01137551073782986
+  },
+  {
+    "left": "row_count",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": 0.02213629454966962
+  },
+  {
+    "left": "row_count",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.018055989945829173
+  },
+  {
+    "left": "row_count",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.11668767242755389
+  },
+  {
+    "left": "row_count",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.2259332564987654
+  },
+  {
+    "left": "row_count",
+    "right": "target",
+    "n": 14242,
+    "r": 0.03654875218365893
+  },
+  {
+    "left": "span_tokens",
+    "right": "character_count",
+    "n": 14242,
+    "r": 0.8425321203088227
+  },
+  {
+    "left": "span_tokens",
+    "right": "digit_fraction",
+    "n": 14242,
+    "r": -0.198026180588667
+  },
+  {
+    "left": "span_tokens",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": 0.1441762922870798
+  },
+  {
+    "left": "span_tokens",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": -0.18422634126390958
+  },
+  {
+    "left": "span_tokens",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.02321760726339644
+  },
+  {
+    "left": "span_tokens",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": -0.04847815439416222
+  },
+  {
+    "left": "span_tokens",
+    "right": "label_edits",
+    "n": 12192,
+    "r": 0.0016502220664535198
+  },
+  {
+    "left": "span_tokens",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": -0.029058712639191533
+  },
+  {
+    "left": "span_tokens",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.14438074905284332
+  },
+  {
+    "left": "span_tokens",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.019894893944890312
+  },
+  {
+    "left": "span_tokens",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.10860956235684416
+  },
+  {
+    "left": "span_tokens",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.008905351432146708
+  },
+  {
+    "left": "span_tokens",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.07639813320292796
+  },
+  {
+    "left": "span_tokens",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": 0.20913612349007585
+  },
+  {
+    "left": "span_tokens",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": 0.20436929368098844
+  },
+  {
+    "left": "span_tokens",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.08147310612988602
+  },
+  {
+    "left": "span_tokens",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.01471316782614357
+  },
+  {
+    "left": "span_tokens",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.022756573934049396
+  },
+  {
+    "left": "span_tokens",
+    "right": "target",
+    "n": 14242,
+    "r": 0.2172719132930788
+  },
+  {
+    "left": "character_count",
+    "right": "digit_fraction",
+    "n": 14242,
+    "r": 0.015457610037943242
+  },
+  {
+    "left": "character_count",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": -0.06552570563486484
+  },
+  {
+    "left": "character_count",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": 0.03125649170195819
+  },
+  {
+    "left": "character_count",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.05365917987848783
+  },
+  {
+    "left": "character_count",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": -0.006499155800957534
+  },
+  {
+    "left": "character_count",
+    "right": "label_edits",
+    "n": 12192,
+    "r": -0.0011333461476519722
+  },
+  {
+    "left": "character_count",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.024623757244469104
+  },
+  {
+    "left": "character_count",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.1337064421991736
+  },
+  {
+    "left": "character_count",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.019397196785687236
+  },
+  {
+    "left": "character_count",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.08119889429629111
+  },
+  {
+    "left": "character_count",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.011257628819914841
+  },
+  {
+    "left": "character_count",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.061514361490206004
+  },
+  {
+    "left": "character_count",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": 0.05780202825177335
+  },
+  {
+    "left": "character_count",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": 0.05115012225290979
+  },
+  {
+    "left": "character_count",
+    "right": "value_support",
+    "n": 14242,
+    "r": 0.023510448695214257
+  },
+  {
+    "left": "character_count",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.06191967764889069
+  },
+  {
+    "left": "character_count",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.02434774009194424
+  },
+  {
+    "left": "character_count",
+    "right": "target",
+    "n": 14242,
+    "r": 0.2543581210743066
+  },
+  {
+    "left": "digit_fraction",
+    "right": "alpha_fraction",
+    "n": 14242,
+    "r": -0.9956050837179216
+  },
+  {
+    "left": "digit_fraction",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": 0.9078460392795925
+  },
+  {
+    "left": "digit_fraction",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.02386693350909697
+  },
+  {
+    "left": "digit_fraction",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": 0.03841489949203459
+  },
+  {
+    "left": "digit_fraction",
+    "right": "label_edits",
+    "n": 12192,
+    "r": 0.018714278519136082
+  },
+  {
+    "left": "digit_fraction",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.16010488698723355
+  },
+  {
+    "left": "digit_fraction",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.167269449044915
+  },
+  {
+    "left": "digit_fraction",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.08612718388823185
+  },
+  {
+    "left": "digit_fraction",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.15119474435044175
+  },
+  {
+    "left": "digit_fraction",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.09959770928006823
+  },
+  {
+    "left": "digit_fraction",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.18047968302223058
+  },
+  {
+    "left": "digit_fraction",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": -0.7889746198476609
+  },
+  {
+    "left": "digit_fraction",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": -0.7760797117808454
+  },
+  {
+    "left": "digit_fraction",
+    "right": "value_support",
+    "n": 14242,
+    "r": 0.01964283616459048
+  },
+  {
+    "left": "digit_fraction",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.091234601282067
+  },
+  {
+    "left": "digit_fraction",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.07253012432873351
+  },
+  {
+    "left": "digit_fraction",
+    "right": "target",
+    "n": 14242,
+    "r": 0.3733516725007445
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "punctuation_fraction",
+    "n": 14242,
+    "r": -0.9351607797605297
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": -0.024443676947824355
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": -0.0345569911832248
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "label_edits",
+    "n": 12192,
+    "r": -0.02180829268038556
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": -0.1573355690793786
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "label_dx",
+    "n": 12192,
+    "r": -0.17601927149641078
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "label_dy",
+    "n": 12192,
+    "r": -0.08742608212166209
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": -0.15793495140385697
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": -0.10044202859685836
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": -0.18564755574397154
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": 0.781074144156251
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": 0.7680936334485894
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.008511154965782404
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": -0.09287728919576863
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.06988382270517336
+  },
+  {
+    "left": "alpha_fraction",
+    "right": "target",
+    "n": 14242,
+    "r": -0.39273022832165183
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "mean_confidence",
+    "n": 14242,
+    "r": 0.020050588715843084
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": 0.03194895230949693
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "label_edits",
+    "n": 12192,
+    "r": 0.032422367422692666
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.13697515458701498
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.1516308525703737
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.0774840876868713
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.13626167290653415
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.09043185307027295
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.16410942245358592
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": -0.7120287371153976
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": -0.6988884869998365
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.01750230703758696
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.08705870036282093
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.06012353392892543
+  },
+  {
+    "left": "punctuation_fraction",
+    "right": "target",
+    "n": 14242,
+    "r": 0.38361788337223846
+  },
+  {
+    "left": "mean_confidence",
+    "right": "min_confidence",
+    "n": 14242,
+    "r": 0.9885281191606737
+  },
+  {
+    "left": "mean_confidence",
+    "right": "label_edits",
+    "n": 12192,
+    "r": -0.22676399156266946
+  },
+  {
+    "left": "mean_confidence",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.5886214345851564
+  },
+  {
+    "left": "mean_confidence",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.027147406136626143
+  },
+  {
+    "left": "mean_confidence",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.011033334758291742
+  },
+  {
+    "left": "mean_confidence",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.018269777910874297
+  },
+  {
+    "left": "mean_confidence",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.0067090607452170645
+  },
+  {
+    "left": "mean_confidence",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.022703163200276242
+  },
+  {
+    "left": "mean_confidence",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": -0.20596982419731327
+  },
+  {
+    "left": "mean_confidence",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": -0.2174788363394678
+  },
+  {
+    "left": "mean_confidence",
+    "right": "value_support",
+    "n": 14242,
+    "r": 0.05663456002710694
+  },
+  {
+    "left": "mean_confidence",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.9526237872364163
+  },
+  {
+    "left": "mean_confidence",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.40311906856695884
+  },
+  {
+    "left": "mean_confidence",
+    "right": "target",
+    "n": 14242,
+    "r": 0.11183964413359501
+  },
+  {
+    "left": "min_confidence",
+    "right": "label_edits",
+    "n": 12192,
+    "r": -0.2285988275018696
+  },
+  {
+    "left": "min_confidence",
+    "right": "matching_labels",
+    "n": 14242,
+    "r": 0.5897343298899058
+  },
+  {
+    "left": "min_confidence",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.016653059383984415
+  },
+  {
+    "left": "min_confidence",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.010090392171424777
+  },
+  {
+    "left": "min_confidence",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.009688314694446825
+  },
+  {
+    "left": "min_confidence",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.0067388283983810075
+  },
+  {
+    "left": "min_confidence",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.016963232643759207
+  },
+  {
+    "left": "min_confidence",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": -0.22615728354949693
+  },
+  {
+    "left": "min_confidence",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": -0.2378512511311942
+  },
+  {
+    "left": "min_confidence",
+    "right": "value_support",
+    "n": 14242,
+    "r": 0.061018532161451144
+  },
+  {
+    "left": "min_confidence",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.9432299060787729
+  },
+  {
+    "left": "min_confidence",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.4087368828873413
+  },
+  {
+    "left": "min_confidence",
+    "right": "target",
+    "n": 14242,
+    "r": 0.10565641336862976
+  },
+  {
+    "left": "label_edits",
+    "right": "matching_labels",
+    "n": 12192,
+    "r": -0.010939093383936638
+  },
+  {
+    "left": "label_edits",
+    "right": "label_dx",
+    "n": 12192,
+    "r": -0.01472192268527161
+  },
+  {
+    "left": "label_edits",
+    "right": "label_dy",
+    "n": 12192,
+    "r": -0.009060873095566545
+  },
+  {
+    "left": "label_edits",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": -0.005432949768491748
+  },
+  {
+    "left": "label_edits",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": -0.00784051797073877
+  },
+  {
+    "left": "label_edits",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": -0.017777981140973915
+  },
+  {
+    "left": "label_edits",
+    "right": "field_candidate_count",
+    "n": 12192,
+    "r": 0.04028924912640714
+  },
+  {
+    "left": "label_edits",
+    "right": "field_distinct_values",
+    "n": 12192,
+    "r": 0.050979761574100016
+  },
+  {
+    "left": "label_edits",
+    "right": "value_support",
+    "n": 12192,
+    "r": -0.038316126331733584
+  },
+  {
+    "left": "label_edits",
+    "right": "confidence_delta",
+    "n": 12192,
+    "r": -0.14670178268406706
+  },
+  {
+    "left": "label_edits",
+    "right": "typical_glyph_height_fraction",
+    "n": 12192,
+    "r": 0.2389414995742568
+  },
+  {
+    "left": "label_edits",
+    "right": "target",
+    "n": 12192,
+    "r": -0.025751394812636618
+  },
+  {
+    "left": "matching_labels",
+    "right": "label_dx",
+    "n": 12192,
+    "r": 0.007005122295667982
+  },
+  {
+    "left": "matching_labels",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.003977155176346133
+  },
+  {
+    "left": "matching_labels",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": -0.0001820455111200603
+  },
+  {
+    "left": "matching_labels",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.006922349308575971
+  },
+  {
+    "left": "matching_labels",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.01412153407200098
+  },
+  {
+    "left": "matching_labels",
+    "right": "field_candidate_count",
+    "n": 14242,
+    "r": -0.3297155072002231
+  },
+  {
+    "left": "matching_labels",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": -0.34855331882236923
+  },
+  {
+    "left": "matching_labels",
+    "right": "value_support",
+    "n": 14242,
+    "r": 0.15017719651500513
+  },
+  {
+    "left": "matching_labels",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.5040914124773266
+  },
+  {
+    "left": "matching_labels",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.5119816548321948
+  },
+  {
+    "left": "matching_labels",
+    "right": "target",
+    "n": 14242,
+    "r": 0.1706944356635085
+  },
+  {
+    "left": "label_dx",
+    "right": "label_dy",
+    "n": 12192,
+    "r": 0.06250672651515007
+  },
+  {
+    "left": "label_dx",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.996310209862025
+  },
+  {
+    "left": "label_dx",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.0595866069238654
+  },
+  {
+    "left": "label_dx",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.9956357510562145
+  },
+  {
+    "left": "label_dx",
+    "right": "field_candidate_count",
+    "n": 12192,
+    "r": -0.1167507700818003
+  },
+  {
+    "left": "label_dx",
+    "right": "field_distinct_values",
+    "n": 12192,
+    "r": -0.09449249847622944
+  },
+  {
+    "left": "label_dx",
+    "right": "value_support",
+    "n": 12192,
+    "r": -0.10331322313372132
+  },
+  {
+    "left": "label_dx",
+    "right": "confidence_delta",
+    "n": 12192,
+    "r": 0.04219490027646489
+  },
+  {
+    "left": "label_dx",
+    "right": "typical_glyph_height_fraction",
+    "n": 12192,
+    "r": -0.018374934698495826
+  },
+  {
+    "left": "label_dx",
+    "right": "target",
+    "n": 12192,
+    "r": 0.12800949085984725
+  },
+  {
+    "left": "label_dy",
+    "right": "label_right_gap",
+    "n": 12192,
+    "r": 0.05520054831754263
+  },
+  {
+    "left": "label_dy",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.9991640188111665
+  },
+  {
+    "left": "label_dy",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.06985295324373018
+  },
+  {
+    "left": "label_dy",
+    "right": "field_candidate_count",
+    "n": 12192,
+    "r": -0.07762777533513746
+  },
+  {
+    "left": "label_dy",
+    "right": "field_distinct_values",
+    "n": 12192,
+    "r": -0.08216960927373264
+  },
+  {
+    "left": "label_dy",
+    "right": "value_support",
+    "n": 12192,
+    "r": 0.019699755885214065
+  },
+  {
+    "left": "label_dy",
+    "right": "confidence_delta",
+    "n": 12192,
+    "r": 0.011813071572310296
+  },
+  {
+    "left": "label_dy",
+    "right": "typical_glyph_height_fraction",
+    "n": 12192,
+    "r": -0.029486281211020957
+  },
+  {
+    "left": "label_dy",
+    "right": "target",
+    "n": 12192,
+    "r": 0.029074922688159074
+  },
+  {
+    "left": "label_right_gap",
+    "right": "label_below_gap",
+    "n": 12192,
+    "r": 0.05146081908505741
+  },
+  {
+    "left": "label_right_gap",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.9923462973112793
+  },
+  {
+    "left": "label_right_gap",
+    "right": "field_candidate_count",
+    "n": 12192,
+    "r": -0.0977541791345412
+  },
+  {
+    "left": "label_right_gap",
+    "right": "field_distinct_values",
+    "n": 12192,
+    "r": -0.07260908054893378
+  },
+  {
+    "left": "label_right_gap",
+    "right": "value_support",
+    "n": 12192,
+    "r": -0.11274714590086135
+  },
+  {
+    "left": "label_right_gap",
+    "right": "confidence_delta",
+    "n": 12192,
+    "r": 0.033535606074604596
+  },
+  {
+    "left": "label_right_gap",
+    "right": "typical_glyph_height_fraction",
+    "n": 12192,
+    "r": 0.011002931860903955
+  },
+  {
+    "left": "label_right_gap",
+    "right": "target",
+    "n": 12192,
+    "r": 0.10153091881638288
+  },
+  {
+    "left": "label_below_gap",
+    "right": "label_left_offset",
+    "n": 12192,
+    "r": 0.06862626578430103
+  },
+  {
+    "left": "label_below_gap",
+    "right": "field_candidate_count",
+    "n": 12192,
+    "r": -0.09180700719312179
+  },
+  {
+    "left": "label_below_gap",
+    "right": "field_distinct_values",
+    "n": 12192,
+    "r": -0.09671133943416922
+  },
+  {
+    "left": "label_below_gap",
+    "right": "value_support",
+    "n": 12192,
+    "r": 0.023718305021868977
+  },
+  {
+    "left": "label_below_gap",
+    "right": "confidence_delta",
+    "n": 12192,
+    "r": 0.008556287127133803
+  },
+  {
+    "left": "label_below_gap",
+    "right": "typical_glyph_height_fraction",
+    "n": 12192,
+    "r": -0.02635774138299621
+  },
+  {
+    "left": "label_below_gap",
+    "right": "target",
+    "n": 12192,
+    "r": 0.0328776354008608
+  },
+  {
+    "left": "label_left_offset",
+    "right": "field_candidate_count",
+    "n": 12192,
+    "r": -0.1419540064065131
+  },
+  {
+    "left": "label_left_offset",
+    "right": "field_distinct_values",
+    "n": 12192,
+    "r": -0.1213312206463486
+  },
+  {
+    "left": "label_left_offset",
+    "right": "value_support",
+    "n": 12192,
+    "r": -0.09555569529060215
+  },
+  {
+    "left": "label_left_offset",
+    "right": "confidence_delta",
+    "n": 12192,
+    "r": 0.03729867121836337
+  },
+  {
+    "left": "label_left_offset",
+    "right": "typical_glyph_height_fraction",
+    "n": 12192,
+    "r": -0.02997188821297451
+  },
+  {
+    "left": "label_left_offset",
+    "right": "target",
+    "n": 12192,
+    "r": 0.11910272990759455
+  },
+  {
+    "left": "field_candidate_count",
+    "right": "field_distinct_values",
+    "n": 14242,
+    "r": 0.9957780849808778
+  },
+  {
+    "left": "field_candidate_count",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.07508639941899276
+  },
+  {
+    "left": "field_candidate_count",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": -0.28902517329058836
+  },
+  {
+    "left": "field_candidate_count",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.2353109477037576
+  },
+  {
+    "left": "field_candidate_count",
+    "right": "target",
+    "n": 14242,
+    "r": -0.41165760922419714
+  },
+  {
+    "left": "field_distinct_values",
+    "right": "value_support",
+    "n": 14242,
+    "r": -0.11146916102683593
+  },
+  {
+    "left": "field_distinct_values",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": -0.2952287176208308
+  },
+  {
+    "left": "field_distinct_values",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": 0.2594250610320938
+  },
+  {
+    "left": "field_distinct_values",
+    "right": "target",
+    "n": 14242,
+    "r": -0.4056449623578983
+  },
+  {
+    "left": "value_support",
+    "right": "confidence_delta",
+    "n": 14242,
+    "r": 0.0357066222064414
+  },
+  {
+    "left": "value_support",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.1078462583413909
+  },
+  {
+    "left": "value_support",
+    "right": "target",
+    "n": 14242,
+    "r": -0.027672185023682253
+  },
+  {
+    "left": "confidence_delta",
+    "right": "typical_glyph_height_fraction",
+    "n": 14242,
+    "r": -0.3561813576584846
+  },
+  {
+    "left": "confidence_delta",
+    "right": "target",
+    "n": 14242,
+    "r": 0.13442058516856953
+  },
+  {
+    "left": "typical_glyph_height_fraction",
+    "right": "target",
+    "n": 14242,
+    "r": -0.09954435439361148
+  }
+]

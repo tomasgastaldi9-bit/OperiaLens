@@ -1,0 +1,710 @@
+{
+  "source_commit": "5f908f768113c05e5b6919c9588c9bb8345c5b8e",
+  "feature_count": 113,
+  "artifact_hashes": {
+    "train_X.npz": "916c5de6eec31ff1e9135e7a7b8562ed52e608b0384582c7e4c049aa9e54e970",
+    "train_y.npz": "41359893901e44d1d897e39c89622e764332dc1e485ab10e47bce5071ef6821a",
+    "validation_X.npz": "56921f5b53dd81b3d1566b030833b834b8918246410fd81f6c53cb7928a5c6db",
+    "validation_y.npz": "5f2b5a77a5b92525d6bfdc8c5cacd23681cbbd0a0a815bf24d8f06bad76cffd8"
+  },
+  "summary": {
+    "train": {
+      "documents": 400,
+      "counts": {
+        "overall": {
+          "0": 12205,
+          "rule_rejected": 10748,
+          "-1": 206,
+          "1": 2037
+        },
+        "field/supplier": {
+          "0": 5226,
+          "1": 340
+        },
+        "profile/clean": {
+          "0": 2331,
+          "-1": 46,
+          "1": 513
+        },
+        "field/invoice_number": {
+          "0": 4692,
+          "1": 274
+        },
+        "field/subtotal": {
+          "0": 816,
+          "1": 321
+        },
+        "field/tax": {
+          "-1": 67,
+          "0": 779,
+          "1": 291
+        },
+        "field/total": {
+          "-1": 139,
+          "0": 662,
+          "1": 336
+        },
+        "field/date": {
+          "1": 305,
+          "0": 30
+        },
+        "profile/shadow_noise": {
+          "0": 2337,
+          "-1": 47,
+          "1": 510
+        },
+        "profile/rotation": {
+          "0": 2374,
+          "1": 470,
+          "-1": 46
+        },
+        "field/currency": {
+          "1": 170
+        },
+        "profile/perspective": {
+          "0": 2377,
+          "-1": 46,
+          "1": 454
+        },
+        "profile/jpeg_low_resolution": {
+          "0": 2786,
+          "1": 90,
+          "-1": 21
+        }
+      },
+      "numeric": {
+        "left": {
+          "missing": 0,
+          "min": 0.030263157894736843,
+          "q1": 0.06315789473684211,
+          "median": 0.37105263157894736,
+          "q3": 0.5276315789473685,
+          "max": 0.8776315789473684,
+          "iqr_outliers": 0
+        },
+        "top": {
+          "missing": 0,
+          "min": 0.041176470588235294,
+          "q1": 0.22745098039215686,
+          "median": 0.3764705882352941,
+          "q3": 0.5549019607843138,
+          "max": 0.8254901960784313,
+          "iqr_outliers": 0
+        },
+        "width": {
+          "missing": 0,
+          "min": 0.003947368421052632,
+          "q1": 0.06578947368421052,
+          "median": 0.07894736842105263,
+          "q3": 0.09473684210526316,
+          "max": 0.2855263157894737,
+          "iqr_outliers": 1249
+        },
+        "height": {
+          "missing": 0,
+          "min": 0.00196078431372549,
+          "q1": 0.025490196078431372,
+          "median": 0.027450980392156862,
+          "q3": 0.03333333333333333,
+          "max": 0.06862745098039216,
+          "iqr_outliers": 1058
+        },
+        "row_fraction": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.2857142857142857,
+          "median": 0.5714285714285714,
+          "q3": 0.75,
+          "max": 1.0,
+          "iqr_outliers": 0
+        },
+        "row_count": {
+          "missing": 0,
+          "min": 4.0,
+          "q1": 8.0,
+          "median": 8.0,
+          "q3": 9.0,
+          "max": 15.0,
+          "iqr_outliers": 2637
+        },
+        "span_tokens": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 1.0,
+          "median": 1.0,
+          "q3": 1.0,
+          "max": 3.0,
+          "iqr_outliers": 1312
+        },
+        "character_count": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 5.0,
+          "median": 6.0,
+          "q3": 7.0,
+          "max": 20.0,
+          "iqr_outliers": 1283
+        },
+        "digit_fraction": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.8,
+          "max": 1.0,
+          "iqr_outliers": 0
+        },
+        "alpha_fraction": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 1.0,
+          "q3": 1.0,
+          "max": 1.0,
+          "iqr_outliers": 0
+        },
+        "punctuation_fraction": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.14285714285714285,
+          "max": 0.5,
+          "iqr_outliers": 15
+        },
+        "mean_confidence": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.8335247050000001,
+          "median": 0.95104534,
+          "q3": 0.96360306,
+          "max": 0.97007362,
+          "iqr_outliers": 2105
+        },
+        "min_confidence": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.8307647699999999,
+          "median": 0.9500927699999999,
+          "q3": 0.96328175,
+          "max": 0.97007362,
+          "iqr_outliers": 2168
+        },
+        "label_edits": {
+          "missing": 2120,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 1.0,
+          "iqr_outliers": 260
+        },
+        "matching_labels": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 1.0,
+          "median": 1.0,
+          "q3": 1.0,
+          "max": 2.0,
+          "iqr_outliers": 2336
+        },
+        "label_dx": {
+          "missing": 2120,
+          "min": -36.04545454545455,
+          "q1": -1.4285714285714286,
+          "median": 7.423076923076923,
+          "q3": 21.464285714285715,
+          "max": 52.5,
+          "iqr_outliers": 15
+        },
+        "label_dy": {
+          "missing": 2120,
+          "min": -28.285714285714285,
+          "q1": -4.730769230769231,
+          "median": 0.03125,
+          "q3": 3.8076923076923075,
+          "max": 25.208333333333332,
+          "iqr_outliers": 1138
+        },
+        "label_right_gap": {
+          "missing": 2120,
+          "min": -44.0,
+          "q1": -7.384615384615385,
+          "median": 1.5454545454545454,
+          "q3": 15.166666666666666,
+          "max": 44.18181818181818,
+          "iqr_outliers": 39
+        },
+        "label_below_gap": {
+          "missing": 2120,
+          "min": -29.666666666666668,
+          "q1": -6.0,
+          "median": -1.0,
+          "q3": 2.5,
+          "max": 24.166666666666668,
+          "iqr_outliers": 1123
+        },
+        "label_left_offset": {
+          "missing": 2120,
+          "min": -32.18181818181818,
+          "q1": 0.0,
+          "median": 8.142857142857142,
+          "q3": 21.308823529411764,
+          "max": 56.09090909090909,
+          "iqr_outliers": 110
+        },
+        "field_candidate_count": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 4.0,
+          "median": 12.0,
+          "q3": 14.0,
+          "max": 24.0,
+          "iqr_outliers": 0
+        },
+        "field_distinct_values": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 4.0,
+          "median": 11.0,
+          "q3": 14.0,
+          "max": 23.0,
+          "iqr_outliers": 0
+        },
+        "value_support": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 1.0,
+          "median": 1.0,
+          "q3": 1.0,
+          "max": 2.0,
+          "iqr_outliers": 994
+        },
+        "confidence_delta": {
+          "missing": 0,
+          "min": -0.9692318,
+          "q1": -0.08445403999999997,
+          "median": -0.00993285499999999,
+          "q3": -0.0016484800000000632,
+          "max": 0.0,
+          "iqr_outliers": 2404
+        },
+        "typical_glyph_height_fraction": {
+          "missing": 0,
+          "min": 0.021568627450980392,
+          "q1": 0.023529411764705882,
+          "median": 0.025490196078431372,
+          "q3": 0.027450980392156862,
+          "max": 0.056862745098039215,
+          "iqr_outliers": 624
+        }
+      },
+      "categorical": {
+        "field": {
+          "supplier": 5566,
+          "invoice_number": 4966,
+          "subtotal": 1137,
+          "tax": 1137,
+          "total": 1137,
+          "date": 335,
+          "currency": 170
+        },
+        "anchor_label": {
+          "Supplier": 2036,
+          "Invoice Number": 1779,
+          "Subtotal": 511,
+          "<MISSING>": 2120,
+          "Amount Due": 448,
+          "Invoice Date": 131,
+          "Currency": 6,
+          "invoice Date": 2,
+          "Vendor": 2536,
+          "Invoice ID": 2208,
+          "Currency Code": 155,
+          "Net Amount": 537,
+          "VAT Amount": 517,
+          "Grand Total": 481,
+          "Billing Date": 158,
+          "Geand Total": 13,
+          "Billing Dete": 4,
+          "Sales Tax": 463,
+          "Payment Copy": 100,
+          "Het Amount": 4,
+          "‘Amount Due": 9,
+          "‘VAT Amount": 2,
+          "Wet amount": 7,
+          "Grend Total": 9,
+          "‘Sales tax": 5,
+          "Veodor": 15,
+          "Orand Total": 1,
+          "Currency Coda": 7,
+          "Invoice 1D": 66,
+          "vender": 18,
+          "VAT Amoun": 3,
+          "‘Sales Tax": 1,
+          "Paymant Copy": 1,
+          "‘Vendor": 23,
+          "‘Supplier": 19,
+          "Net Amcunt": 4,
+          "Sabtotal": 3,
+          "Wet Amount": 12,
+          "VAT Amount ": 4,
+          "Subtotl": 3,
+          "Amount Duo": 3,
+          "Amount Dua": 1,
+          "Invoices Date": 2,
+          "Sebtotal": 1,
+          "Suppier": 19,
+          "Net Amaunt": 1
+        },
+        "text_format": {
+          "letters": 8440,
+          "decimal_like": 3411,
+          "mixed": 1806,
+          "date_like": 708,
+          "digits": 83
+        }
+      }
+    },
+    "validation": {
+      "documents": 100,
+      "counts": {
+        "overall": {
+          "0": 3068,
+          "rule_rejected": 2655,
+          "1": 514,
+          "-1": 43
+        },
+        "field/supplier": {
+          "0": 1313,
+          "1": 85
+        },
+        "profile/clean": {
+          "0": 588,
+          "1": 127,
+          "-1": 9
+        },
+        "field/invoice_number": {
+          "0": 1170,
+          "1": 74
+        },
+        "field/subtotal": {
+          "0": 212,
+          "1": 74
+        },
+        "field/tax": {
+          "0": 199,
+          "1": 77,
+          "-1": 10
+        },
+        "field/total": {
+          "1": 87,
+          "0": 166,
+          "-1": 33
+        },
+        "field/date": {
+          "1": 74,
+          "0": 8
+        },
+        "profile/shadow_noise": {
+          "0": 590,
+          "1": 126,
+          "-1": 9
+        },
+        "profile/rotation": {
+          "0": 597,
+          "1": 124,
+          "-1": 9
+        },
+        "profile/perspective": {
+          "0": 601,
+          "1": 122,
+          "-1": 10
+        },
+        "profile/jpeg_low_resolution": {
+          "0": 692,
+          "1": 15,
+          "-1": 6
+        },
+        "field/currency": {
+          "1": 43
+        }
+      },
+      "numeric": {
+        "left": {
+          "missing": 0,
+          "min": 0.05,
+          "q1": 0.08289473684210526,
+          "median": 0.4052631578947368,
+          "q3": 0.5223684210526316,
+          "max": 0.8776315789473684,
+          "iqr_outliers": 0
+        },
+        "top": {
+          "missing": 0,
+          "min": 0.043137254901960784,
+          "q1": 0.2196078431372549,
+          "median": 0.37450980392156863,
+          "q3": 0.5450980392156862,
+          "max": 0.8254901960784313,
+          "iqr_outliers": 0
+        },
+        "width": {
+          "missing": 0,
+          "min": 0.003947368421052632,
+          "q1": 0.06447368421052632,
+          "median": 0.07894736842105263,
+          "q3": 0.09473684210526316,
+          "max": 0.28421052631578947,
+          "iqr_outliers": 288
+        },
+        "height": {
+          "missing": 0,
+          "min": 0.00196078431372549,
+          "q1": 0.025490196078431372,
+          "median": 0.027450980392156862,
+          "q3": 0.03137254901960784,
+          "max": 0.07058823529411765,
+          "iqr_outliers": 270
+        },
+        "row_fraction": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.25,
+          "median": 0.5,
+          "q3": 0.75,
+          "max": 1.0,
+          "iqr_outliers": 0
+        },
+        "row_count": {
+          "missing": 0,
+          "min": 5.0,
+          "q1": 8.0,
+          "median": 8.0,
+          "q3": 9.0,
+          "max": 14.0,
+          "iqr_outliers": 512
+        },
+        "span_tokens": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 1.0,
+          "median": 1.0,
+          "q3": 1.0,
+          "max": 3.0,
+          "iqr_outliers": 329
+        },
+        "character_count": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 5.0,
+          "median": 6.0,
+          "q3": 7.0,
+          "max": 20.0,
+          "iqr_outliers": 322
+        },
+        "digit_fraction": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.8,
+          "max": 1.0,
+          "iqr_outliers": 0
+        },
+        "alpha_fraction": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 1.0,
+          "q3": 1.0,
+          "max": 1.0,
+          "iqr_outliers": 0
+        },
+        "punctuation_fraction": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.14285714285714285,
+          "max": 0.5,
+          "iqr_outliers": 6
+        },
+        "mean_confidence": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.86218399,
+          "median": 0.9531697800000001,
+          "q3": 0.9640052,
+          "max": 0.97000465,
+          "iqr_outliers": 619
+        },
+        "min_confidence": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 0.8607764400000001,
+          "median": 0.95256927,
+          "q3": 0.96375076,
+          "max": 0.97000465,
+          "iqr_outliers": 631
+        },
+        "label_edits": {
+          "missing": 532,
+          "min": 0.0,
+          "q1": 0.0,
+          "median": 0.0,
+          "q3": 0.0,
+          "max": 1.0,
+          "iqr_outliers": 75
+        },
+        "matching_labels": {
+          "missing": 0,
+          "min": 0.0,
+          "q1": 1.0,
+          "median": 1.0,
+          "q3": 1.0,
+          "max": 2.0,
+          "iqr_outliers": 596
+        },
+        "label_dx": {
+          "missing": 532,
+          "min": -33.666666666666664,
+          "q1": -1.1923076923076923,
+          "median": 7.3076923076923075,
+          "q3": 21.363636363636363,
+          "max": 44.63636363636363,
+          "iqr_outliers": 0
+        },
+        "label_dy": {
+          "missing": 532,
+          "min": -27.833333333333332,
+          "q1": -6.181818181818182,
+          "median": 0.0,
+          "q3": 3.5,
+          "max": 25.208333333333332,
+          "iqr_outliers": 165
+        },
+        "label_right_gap": {
+          "missing": 532,
+          "min": -40.75,
+          "q1": -6.916666666666667,
+          "median": 1.3636363636363635,
+          "q3": 15.25,
+          "max": 37.90909090909091,
+          "iqr_outliers": 8
+        },
+        "label_below_gap": {
+          "missing": 532,
+          "min": -28.833333333333332,
+          "q1": -7.2727272727272725,
+          "median": -1.0714285714285714,
+          "q3": 2.2857142857142856,
+          "max": 24.166666666666668,
+          "iqr_outliers": 173
+        },
+        "label_left_offset": {
+          "missing": 532,
+          "min": -29.416666666666668,
+          "q1": 0.0,
+          "median": 9.166666666666666,
+          "q3": 21.4375,
+          "max": 49.81818181818182,
+          "iqr_outliers": 0
+        },
+        "field_candidate_count": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 4.0,
+          "median": 12.0,
+          "q3": 14.0,
+          "max": 24.0,
+          "iqr_outliers": 0
+        },
+        "field_distinct_values": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 3.0,
+          "median": 12.0,
+          "q3": 14.0,
+          "max": 24.0,
+          "iqr_outliers": 0
+        },
+        "value_support": {
+          "missing": 0,
+          "min": 1.0,
+          "q1": 1.0,
+          "median": 1.0,
+          "q3": 1.0,
+          "max": 2.0,
+          "iqr_outliers": 262
+        },
+        "confidence_delta": {
+          "missing": 0,
+          "min": -0.96627197,
+          "q1": -0.06037399000000008,
+          "median": -0.008784179999999964,
+          "q3": -0.0014680500000000052,
+          "max": 0.0,
+          "iqr_outliers": 665
+        },
+        "typical_glyph_height_fraction": {
+          "missing": 0,
+          "min": 0.021568627450980392,
+          "q1": 0.023529411764705882,
+          "median": 0.025490196078431372,
+          "q3": 0.027450980392156862,
+          "max": 0.03725490196078431,
+          "iqr_outliers": 41
+        }
+      },
+      "categorical": {
+        "field": {
+          "supplier": 1398,
+          "invoice_number": 1244,
+          "subtotal": 286,
+          "tax": 286,
+          "total": 286,
+          "date": 82,
+          "currency": 43
+        },
+        "anchor_label": {
+          "Supplier": 516,
+          "Invoice Number": 457,
+          "Subtotal": 121,
+          "Sales Tax": 125,
+          "Payment Copy": 33,
+          "Invoice Date": 34,
+          "Amount Due": 111,
+          "Subtotah": 4,
+          "<MISSING>": 532,
+          "Vendor": 658,
+          "Invoice ID": 511,
+          "Net Amount": 128,
+          "VAT Amount": 122,
+          "Grand Total": 106,
+          "Billing Date": 40,
+          "Currency Code": 40,
+          "‘Grand Total": 4,
+          "Invoice 1D": 42,
+          "Met Amount": 7,
+          "VAT Amount ": 7,
+          "‘VAT Amount": 2,
+          "invoice Date": 1,
+          "Wet Amount": 2,
+          "Not Amount": 2,
+          "Grand Totat": 1,
+          "vendor": 15,
+          "Grend Total": 3,
+          "Gilling Date": 1
+        },
+        "text_format": {
+          "letters": 2109,
+          "decimal_like": 858,
+          "date_like": 172,
+          "mixed": 455,
+          "digits": 31
+        }
+      }
+    }
+  }
+}
