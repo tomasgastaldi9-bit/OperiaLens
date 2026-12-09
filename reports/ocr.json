@@ -1,0 +1,75 @@
+{
+  "evaluations": 144,
+  "version": "tesseract 5.5.0",
+  "options": [
+    "-l",
+    "eng",
+    "--oem",
+    "1",
+    "--psm",
+    "3"
+  ],
+  "eng_data": "List of available languages in \"/usr/share/tesseract-ocr/5/tessdata/\" (2):",
+  "means": {
+    "clean/original": {
+      "cer": 0.45387,
+      "wer": 0.50794,
+      "latency_ms": 166.27904
+    },
+    "clean/gray": {
+      "cer": 0.45387,
+      "wer": 0.50794,
+      "latency_ms": 164.64278
+    },
+    "clean/otsu": {
+      "cer": 0.45387,
+      "wer": 0.50794,
+      "latency_ms": 162.69051
+    },
+    "clean/clahe": {
+      "cer": 0.45387,
+      "wer": 0.50794,
+      "latency_ms": 168.60695
+    },
+    "blur/original": {
+      "cer": 0.74549,
+      "wer": 0.9881,
+      "latency_ms": 142.30097
+    },
+    "blur/gray": {
+      "cer": 0.74549,
+      "wer": 0.9881,
+      "latency_ms": 148.00184
+    },
+    "blur/otsu": {
+      "cer": 0.7971,
+      "wer": 1.00794,
+      "latency_ms": 148.15757
+    },
+    "blur/clahe": {
+      "cer": 0.75607,
+      "wer": 0.97619,
+      "latency_ms": 137.59231
+    },
+    "low_contrast/original": {
+      "cer": 0.4571,
+      "wer": 0.51587,
+      "latency_ms": 166.26517
+    },
+    "low_contrast/gray": {
+      "cer": 0.4571,
+      "wer": 0.51587,
+      "latency_ms": 169.01244
+    },
+    "low_contrast/otsu": {
+      "cer": 0.45387,
+      "wer": 0.50794,
+      "latency_ms": 165.66656
+    },
+    "low_contrast/clahe": {
+      "cer": 0.45494,
+      "wer": 0.51587,
+      "latency_ms": 166.43931
+    }
+  }
+}
