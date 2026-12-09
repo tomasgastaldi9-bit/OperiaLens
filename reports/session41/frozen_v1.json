@@ -1,0 +1,436 @@
+{
+  "config": {
+    "psm": 6,
+    "dpi": 300,
+    "scale": 1,
+    "method": "flatten",
+    "deskew": true
+  },
+  "groups": {
+    "overall": {
+      "pages": 500,
+      "counts": {
+        "expected": 3410,
+        "before_filters": 3017,
+        "after_filters": 2858,
+        "selection": 580,
+        "selected_correct": 2278,
+        "unscored_null": 90,
+        "ocr_recognition_or_segmentation": 390,
+        "filtering": 159,
+        "oracle_generation_or_alignment": 3
+      },
+      "before": 0.8847507331378299,
+      "after": 0.8381231671554252,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.018070463442353833,
+          "cer_macro": 0.018099489675458123,
+          "wer_micro": 0.08785714285714286,
+          "wer_macro": 0.08845847917655698,
+          "bag_wer_lower_bound_micro": 0.08776785714285715,
+          "bag_wer_lower_bound_macro": 0.08837152265481785
+        },
+        "row_order": {
+          "cer_micro": 0.018070463442353833,
+          "cer_macro": 0.018099489675458123,
+          "wer_micro": 0.08785714285714286,
+          "wer_macro": 0.08845847917655698,
+          "bag_wer_lower_bound_micro": 0.08776785714285715,
+          "bag_wer_lower_bound_macro": 0.08837152265481785
+        }
+      }
+    },
+    "train": {
+      "pages": 400,
+      "counts": {
+        "expected": 2725,
+        "before_filters": 2421,
+        "after_filters": 2313,
+        "selection": 465,
+        "selected_correct": 1848,
+        "unscored_null": 75,
+        "ocr_recognition_or_segmentation": 301,
+        "filtering": 108,
+        "oracle_generation_or_alignment": 3
+      },
+      "before": 0.8884403669724771,
+      "after": 0.8488073394495412,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.017118469928080297,
+          "cer_macro": 0.01715827937753563,
+          "wer_micro": 0.08239239798770262,
+          "wer_macro": 0.08294624665634391,
+          "bag_wer_lower_bound_micro": 0.08228060368921185,
+          "bag_wer_lower_bound_macro": 0.08283755100417
+        },
+        "row_order": {
+          "cer_micro": 0.017118469928080297,
+          "cer_macro": 0.01715827937753563,
+          "wer_micro": 0.08239239798770262,
+          "wer_macro": 0.08294624665634391,
+          "bag_wer_lower_bound_micro": 0.08228060368921185,
+          "bag_wer_lower_bound_macro": 0.08283755100417
+        }
+      }
+    },
+    "train/clean": {
+      "pages": 80,
+      "counts": {
+        "expected": 545,
+        "before_filters": 530,
+        "after_filters": 530,
+        "selection": 109,
+        "selected_correct": 421,
+        "unscored_null": 15,
+        "ocr_recognition_or_segmentation": 15
+      },
+      "before": 0.9724770642201835,
+      "after": 0.9724770642201835,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.0016596854500908875,
+          "cer_macro": 0.001651486750086598,
+          "wer_micro": 0.014533258803801007,
+          "wer_macro": 0.014850593247332377,
+          "bag_wer_lower_bound_micro": 0.014533258803801007,
+          "bag_wer_lower_bound_macro": 0.014850593247332377
+        },
+        "row_order": {
+          "cer_micro": 0.0016596854500908875,
+          "cer_macro": 0.001651486750086598,
+          "wer_micro": 0.014533258803801007,
+          "wer_macro": 0.014850593247332377,
+          "bag_wer_lower_bound_micro": 0.014533258803801007,
+          "bag_wer_lower_bound_macro": 0.014850593247332377
+        }
+      }
+    },
+    "train/shadow_noise": {
+      "pages": 80,
+      "counts": {
+        "expected": 545,
+        "before_filters": 528,
+        "after_filters": 528,
+        "selection": 109,
+        "selected_correct": 419,
+        "unscored_null": 15,
+        "ocr_recognition_or_segmentation": 17
+      },
+      "before": 0.9688073394495413,
+      "after": 0.9688073394495413,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.0019758160120129614,
+          "cer_macro": 0.001979281258278796,
+          "wer_micro": 0.01621017328116266,
+          "wer_macro": 0.01680018351214003,
+          "bag_wer_lower_bound_micro": 0.01621017328116266,
+          "bag_wer_lower_bound_macro": 0.01680018351214003
+        },
+        "row_order": {
+          "cer_micro": 0.0019758160120129614,
+          "cer_macro": 0.001979281258278796,
+          "wer_micro": 0.01621017328116266,
+          "wer_macro": 0.01680018351214003,
+          "bag_wer_lower_bound_micro": 0.01621017328116266,
+          "bag_wer_lower_bound_macro": 0.01680018351214003
+        }
+      }
+    },
+    "train/rotation": {
+      "pages": 80,
+      "counts": {
+        "expected": 545,
+        "before_filters": 525,
+        "after_filters": 525,
+        "selection": 107,
+        "selected_correct": 418,
+        "unscored_null": 15,
+        "oracle_generation_or_alignment": 3,
+        "ocr_recognition_or_segmentation": 17
+      },
+      "before": 0.963302752293578,
+      "after": 0.963302752293578,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.0022919465739350353,
+          "cer_macro": 0.0022692023095231273,
+          "wer_micro": 0.0184460592509782,
+          "wer_macro": 0.01902578852307113,
+          "bag_wer_lower_bound_micro": 0.0184460592509782,
+          "bag_wer_lower_bound_macro": 0.01902578852307113
+        },
+        "row_order": {
+          "cer_micro": 0.0022919465739350353,
+          "cer_macro": 0.0022692023095231273,
+          "wer_micro": 0.0184460592509782,
+          "wer_macro": 0.01902578852307113,
+          "bag_wer_lower_bound_micro": 0.0184460592509782,
+          "bag_wer_lower_bound_macro": 0.01902578852307113
+        }
+      }
+    },
+    "train/perspective": {
+      "pages": 80,
+      "counts": {
+        "expected": 545,
+        "before_filters": 527,
+        "after_filters": 523,
+        "selection": 105,
+        "selected_correct": 418,
+        "unscored_null": 15,
+        "ocr_recognition_or_segmentation": 18,
+        "filtering": 4
+      },
+      "before": 0.9669724770642202,
+      "after": 0.9596330275229358,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.0037145341025843675,
+          "cer_macro": 0.0037052022693291812,
+          "wer_micro": 0.022358859698155393,
+          "wer_macro": 0.02237899479747306,
+          "bag_wer_lower_bound_micro": 0.022358859698155393,
+          "bag_wer_lower_bound_macro": 0.02237899479747306
+        },
+        "row_order": {
+          "cer_micro": 0.0037145341025843675,
+          "cer_macro": 0.0037052022693291812,
+          "wer_micro": 0.022358859698155393,
+          "wer_macro": 0.02237899479747306,
+          "bag_wer_lower_bound_micro": 0.022358859698155393,
+          "bag_wer_lower_bound_macro": 0.02237899479747306
+        }
+      }
+    },
+    "train/jpeg_low_resolution": {
+      "pages": 80,
+      "counts": {
+        "expected": 545,
+        "before_filters": 311,
+        "after_filters": 207,
+        "ocr_recognition_or_segmentation": 234,
+        "filtering": 104,
+        "unscored_null": 15,
+        "selection": 35,
+        "selected_correct": 172
+      },
+      "before": 0.5706422018348624,
+      "after": 0.3798165137614679,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.07595036750177823,
+          "cer_macro": 0.07618622430046045,
+          "wer_micro": 0.3404136389044159,
+          "wer_macro": 0.34167567320170295,
+          "bag_wer_lower_bound_micro": 0.33985466741196196,
+          "bag_wer_lower_bound_macro": 0.34113219494083336
+        },
+        "row_order": {
+          "cer_micro": 0.07595036750177823,
+          "cer_macro": 0.07618622430046045,
+          "wer_micro": 0.3404136389044159,
+          "wer_macro": 0.34167567320170295,
+          "bag_wer_lower_bound_micro": 0.33985466741196196,
+          "bag_wer_lower_bound_macro": 0.34113219494083336
+        }
+      }
+    },
+    "validation": {
+      "pages": 100,
+      "counts": {
+        "expected": 685,
+        "before_filters": 596,
+        "after_filters": 545,
+        "selection": 115,
+        "selected_correct": 430,
+        "filtering": 51,
+        "ocr_recognition_or_segmentation": 89,
+        "unscored_null": 15
+      },
+      "before": 0.8700729927007299,
+      "after": 0.7956204379562044,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.02185243328100471,
+          "cer_macro": 0.021864330867148094,
+          "wer_micro": 0.10953436807095343,
+          "wer_macro": 0.11050740925740926,
+          "bag_wer_lower_bound_micro": 0.10953436807095343,
+          "bag_wer_lower_bound_macro": 0.11050740925740926
+        },
+        "row_order": {
+          "cer_micro": 0.02185243328100471,
+          "cer_macro": 0.021864330867148094,
+          "wer_micro": 0.10953436807095343,
+          "wer_macro": 0.11050740925740926,
+          "bag_wer_lower_bound_micro": 0.10953436807095343,
+          "bag_wer_lower_bound_macro": 0.11050740925740926
+        }
+      }
+    },
+    "validation/clean": {
+      "pages": 20,
+      "counts": {
+        "expected": 137,
+        "before_filters": 133,
+        "after_filters": 133,
+        "selection": 29,
+        "selected_correct": 104,
+        "ocr_recognition_or_segmentation": 4,
+        "unscored_null": 3
+      },
+      "before": 0.9708029197080292,
+      "after": 0.9708029197080292,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.0012558869701726845,
+          "cer_macro": 0.001258658222837918,
+          "wer_micro": 0.017738359201773836,
+          "wer_macro": 0.018614718614718615,
+          "bag_wer_lower_bound_micro": 0.017738359201773836,
+          "bag_wer_lower_bound_macro": 0.018614718614718615
+        },
+        "row_order": {
+          "cer_micro": 0.0012558869701726845,
+          "cer_macro": 0.001258658222837918,
+          "wer_micro": 0.017738359201773836,
+          "wer_macro": 0.018614718614718615,
+          "bag_wer_lower_bound_micro": 0.017738359201773836,
+          "bag_wer_lower_bound_macro": 0.018614718614718615
+        }
+      }
+    },
+    "validation/shadow_noise": {
+      "pages": 20,
+      "counts": {
+        "expected": 137,
+        "before_filters": 134,
+        "after_filters": 134,
+        "selection": 29,
+        "selected_correct": 105,
+        "ocr_recognition_or_segmentation": 3,
+        "unscored_null": 3
+      },
+      "before": 0.9781021897810219,
+      "after": 0.9781021897810219,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.0015698587127158557,
+          "cer_macro": 0.0016034377701625922,
+          "wer_micro": 0.019955654101995565,
+          "wer_macro": 0.020798042537172972,
+          "bag_wer_lower_bound_micro": 0.019955654101995565,
+          "bag_wer_lower_bound_macro": 0.020798042537172972
+        },
+        "row_order": {
+          "cer_micro": 0.0015698587127158557,
+          "cer_macro": 0.0016034377701625922,
+          "wer_micro": 0.019955654101995565,
+          "wer_macro": 0.020798042537172972,
+          "bag_wer_lower_bound_micro": 0.019955654101995565,
+          "bag_wer_lower_bound_macro": 0.020798042537172972
+        }
+      }
+    },
+    "validation/rotation": {
+      "pages": 20,
+      "counts": {
+        "expected": 137,
+        "before_filters": 130,
+        "after_filters": 130,
+        "selection": 27,
+        "selected_correct": 103,
+        "ocr_recognition_or_segmentation": 7,
+        "unscored_null": 3
+      },
+      "before": 0.948905109489051,
+      "after": 0.948905109489051,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.003453689167974882,
+          "cer_macro": 0.00353190269394966,
+          "wer_micro": 0.03547671840354767,
+          "wer_macro": 0.036920253659384096,
+          "bag_wer_lower_bound_micro": 0.03547671840354767,
+          "bag_wer_lower_bound_macro": 0.036920253659384096
+        },
+        "row_order": {
+          "cer_micro": 0.003453689167974882,
+          "cer_macro": 0.00353190269394966,
+          "wer_micro": 0.03547671840354767,
+          "wer_macro": 0.036920253659384096,
+          "bag_wer_lower_bound_micro": 0.03547671840354767,
+          "bag_wer_lower_bound_macro": 0.036920253659384096
+        }
+      }
+    },
+    "validation/perspective": {
+      "pages": 20,
+      "counts": {
+        "expected": 137,
+        "before_filters": 127,
+        "after_filters": 127,
+        "selection": 27,
+        "selected_correct": 100,
+        "ocr_recognition_or_segmentation": 10,
+        "unscored_null": 3
+      },
+      "before": 0.927007299270073,
+      "after": 0.927007299270073,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.0037676609105180532,
+          "cer_macro": 0.00381856829369022,
+          "wer_micro": 0.03547671840354767,
+          "wer_macro": 0.036655608883869754,
+          "bag_wer_lower_bound_micro": 0.03547671840354767,
+          "bag_wer_lower_bound_macro": 0.036655608883869754
+        },
+        "row_order": {
+          "cer_micro": 0.0037676609105180532,
+          "cer_macro": 0.00381856829369022,
+          "wer_micro": 0.03547671840354767,
+          "wer_macro": 0.036655608883869754,
+          "bag_wer_lower_bound_micro": 0.03547671840354767,
+          "bag_wer_lower_bound_macro": 0.036655608883869754
+        }
+      }
+    },
+    "validation/jpeg_low_resolution": {
+      "pages": 20,
+      "counts": {
+        "expected": 137,
+        "before_filters": 72,
+        "after_filters": 21,
+        "filtering": 51,
+        "ocr_recognition_or_segmentation": 65,
+        "selected_correct": 18,
+        "selection": 3,
+        "unscored_null": 3
+      },
+      "before": 0.5255474452554745,
+      "after": 0.15328467153284672,
+      "ocr": {
+        "native": {
+          "cer_micro": 0.09921507064364207,
+          "cer_macro": 0.09910908735510007,
+          "wer_micro": 0.43902439024390244,
+          "wer_macro": 0.43954842259190086,
+          "bag_wer_lower_bound_micro": 0.43902439024390244,
+          "bag_wer_lower_bound_macro": 0.43954842259190086
+        },
+        "row_order": {
+          "cer_micro": 0.09921507064364207,
+          "cer_macro": 0.09910908735510007,
+          "wer_micro": 0.43902439024390244,
+          "wer_macro": 0.43954842259190086,
+          "bag_wer_lower_bound_micro": 0.43902439024390244,
+          "bag_wer_lower_bound_macro": 0.43954842259190086
+        }
+      }
+    }
+  }
+}

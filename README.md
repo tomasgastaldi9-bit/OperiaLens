@@ -34,3 +34,7 @@ The pilot has 100 originals and five variants per original. It uses 18 training 
 For feature engineering, use OCR confidence, normalized box positions and label distance as inputs. Keep ground truth values, evidence overlap and candidate labels on the evaluation side of the pipeline. Start by inspecting one correctly retained candidate and one lost candidate in each validation degradation. Record a prediction about the cause before inspecting the OCR tokens and rejection logs. Use the reserved families only when a held-out test is approved. The 1,000-original target and model training remain outside this pilot.
 
 The pilot recovered 2,418 of 3,410 scorable fields before filtering (70.91%) and 1,931 after filtering (56.63%). Validation recall was 69.64% before filtering and 50.66% after. The audit sheet was visually reviewed on one sample per active family. It includes examples of transformed boxes, repeated evidence, and ambiguous totals without a positive box. The automated checks covered all 536 PNG hashes. OCR misses were the largest loss category (966 fields), followed by filtering (487), candidate proposals (26), and selection (3). There were no detected generation errors among scorable fields.
+
+## Session 4.1
+
+See the [experimental audit and comparison](reports/session41/README.md) for the frozen replay, version-two dataset, and candidate features.

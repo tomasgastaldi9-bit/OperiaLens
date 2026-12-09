@@ -27,6 +27,19 @@ def historical(file):
     return subprocess.check_output(["git", "show", f"{BASELINE}:reports/{file}"])
 
 
+def frozen_inputs():
+    pilot_manifest = gzip.decompress(historical("pilot_manifest.json.gz"))
+    baseline_manifest = historical("baseline_manifest.json")
+    for root, manifest in ((FROZEN, pilot_manifest), (Path("data/baseline"), baseline_manifest)):
+        if not root.exists():
+            rows = json.loads(manifest)
+            specs = [(r["original"], r["family"], r["split"]) for r in rows if r["profile"] == "clean"]
+            profiles = tuple(dict.fromkeys(r["profile"] for r in rows))
+            generate(root, specs, profiles, pilot=root == FROZEN)
+        load_frozen(root, manifest)
+    return json.loads(pilot_manifest)
+
+
 def compressed(path, content):
     path.write_bytes(gzip.compress(json.dumps(content, ensure_ascii=False, separators=(",", ":")).encode(), mtime=0))
 
@@ -159,7 +172,7 @@ def shadow_control(frozen, config):
 
 def run(retune=False, v2_only=False):
     cv2.setNumThreads(1)
-    frozen = load_frozen(FROZEN, gzip.decompress(historical("pilot_manifest.json.gz")))
+    frozen = frozen_inputs()
     validate(frozen)
     if retune:
         tune(frozen, FROZEN)

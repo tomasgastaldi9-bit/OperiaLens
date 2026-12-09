@@ -1,0 +1,1416 @@
+{
+  "pages": [
+    {
+      "id": "000_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "000_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 76,
+          "chars": 152,
+          "word_edits": 22,
+          "words": 21,
+          "bag_word_errors": 22
+        },
+        "row_order": {
+          "char_edits": 76,
+          "chars": 152,
+          "word_edits": 22,
+          "words": 21,
+          "bag_word_errors": 22
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 87,
+          "chars": 152,
+          "word_edits": 23,
+          "words": 21,
+          "bag_word_errors": 23
+        },
+        "row_order": {
+          "char_edits": 87,
+          "chars": 152,
+          "word_edits": 23,
+          "words": 21,
+          "bag_word_errors": 23
+        }
+      }
+    },
+    {
+      "id": "000_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "001_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 107,
+          "chars": 155,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "001_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 155,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 155,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 96,
+          "chars": 155,
+          "word_edits": 23,
+          "words": 21,
+          "bag_word_errors": 23
+        },
+        "row_order": {
+          "char_edits": 96,
+          "chars": 155,
+          "word_edits": 23,
+          "words": 21,
+          "bag_word_errors": 23
+        }
+      }
+    },
+    {
+      "id": "001_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 107,
+          "chars": 155,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "002_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 103,
+          "chars": 152,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 1,
+          "chars": 152,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 1,
+          "chars": 152,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      }
+    },
+    {
+      "id": "002_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 118,
+          "chars": 152,
+          "word_edits": 20,
+          "words": 21,
+          "bag_word_errors": 18
+        },
+        "row_order": {
+          "char_edits": 86,
+          "chars": 152,
+          "word_edits": 18,
+          "words": 21,
+          "bag_word_errors": 18
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 79,
+          "chars": 152,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 79,
+          "chars": 152,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      }
+    },
+    {
+      "id": "002_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 103,
+          "chars": 152,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 1,
+          "chars": 152,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 1,
+          "chars": 152,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      }
+    },
+    {
+      "id": "003_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "003_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 70,
+          "chars": 155,
+          "word_edits": 22,
+          "words": 21,
+          "bag_word_errors": 22
+        },
+        "row_order": {
+          "char_edits": 70,
+          "chars": 155,
+          "word_edits": 22,
+          "words": 21,
+          "bag_word_errors": 22
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 84,
+          "chars": 155,
+          "word_edits": 22,
+          "words": 21,
+          "bag_word_errors": 22
+        },
+        "row_order": {
+          "char_edits": 84,
+          "chars": 155,
+          "word_edits": 22,
+          "words": 21,
+          "bag_word_errors": 22
+        }
+      }
+    },
+    {
+      "id": "003_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "004_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 101,
+          "chars": 149,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 2,
+          "chars": 149,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 2,
+          "chars": 149,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 2,
+          "chars": 149,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      }
+    },
+    {
+      "id": "004_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 149,
+          "chars": 149,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 149,
+          "chars": 149,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 89,
+          "chars": 149,
+          "word_edits": 23,
+          "words": 21,
+          "bag_word_errors": 23
+        },
+        "row_order": {
+          "char_edits": 89,
+          "chars": 149,
+          "word_edits": 23,
+          "words": 21,
+          "bag_word_errors": 23
+        }
+      }
+    },
+    {
+      "id": "004_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 101,
+          "chars": 149,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 149,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 2,
+          "chars": 149,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 2,
+          "chars": 149,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      }
+    },
+    {
+      "id": "005_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 105,
+          "chars": 155,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "005_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 120,
+          "chars": 155,
+          "word_edits": 20,
+          "words": 21,
+          "bag_word_errors": 18
+        },
+        "row_order": {
+          "char_edits": 93,
+          "chars": 155,
+          "word_edits": 19,
+          "words": 21,
+          "bag_word_errors": 18
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 96,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 96,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      }
+    },
+    {
+      "id": "005_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 105,
+          "chars": 155,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "006_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "006_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 72,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 72,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 86,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 86,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      }
+    },
+    {
+      "id": "006_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "007_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 104,
+          "chars": 152,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "007_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 152,
+          "chars": 152,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 152,
+          "chars": 152,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 89,
+          "chars": 152,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 89,
+          "chars": 152,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      }
+    },
+    {
+      "id": "007_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 104,
+          "chars": 152,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "008_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 104,
+          "chars": 152,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "008_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 115,
+          "chars": 152,
+          "word_edits": 20,
+          "words": 21,
+          "bag_word_errors": 19
+        },
+        "row_order": {
+          "char_edits": 93,
+          "chars": 152,
+          "word_edits": 20,
+          "words": 21,
+          "bag_word_errors": 19
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 92,
+          "chars": 152,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 92,
+          "chars": 152,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      }
+    },
+    {
+      "id": "008_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 104,
+          "chars": 152,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "009_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "009_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 77,
+          "chars": 152,
+          "word_edits": 20,
+          "words": 21,
+          "bag_word_errors": 20
+        },
+        "row_order": {
+          "char_edits": 77,
+          "chars": 152,
+          "word_edits": 20,
+          "words": 21,
+          "bag_word_errors": 20
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 100,
+          "chars": 152,
+          "word_edits": 22,
+          "words": 21,
+          "bag_word_errors": 22
+        },
+        "row_order": {
+          "char_edits": 100,
+          "chars": 152,
+          "word_edits": 22,
+          "words": 21,
+          "bag_word_errors": 22
+        }
+      }
+    },
+    {
+      "id": "009_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 152,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      }
+    },
+    {
+      "id": "010_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 105,
+          "chars": 155,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 2,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 2,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 2,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      }
+    },
+    {
+      "id": "010_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 155,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 155,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 90,
+          "chars": 155,
+          "word_edits": 23,
+          "words": 21,
+          "bag_word_errors": 23
+        },
+        "row_order": {
+          "char_edits": 90,
+          "chars": 155,
+          "word_edits": 23,
+          "words": 21,
+          "bag_word_errors": 23
+        }
+      }
+    },
+    {
+      "id": "010_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 105,
+          "chars": 155,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 2,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 2,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      }
+    },
+    {
+      "id": "011_clean",
+      "profile": "clean",
+      "historical": {
+        "native": {
+          "char_edits": 105,
+          "chars": 155,
+          "word_edits": 16,
+          "words": 21,
+          "bag_word_errors": 0
+        },
+        "row_order": {
+          "char_edits": 0,
+          "chars": 155,
+          "word_edits": 0,
+          "words": 21,
+          "bag_word_errors": 0
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 1,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 1,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      }
+    },
+    {
+      "id": "011_blur",
+      "profile": "blur",
+      "historical": {
+        "native": {
+          "char_edits": 111,
+          "chars": 155,
+          "word_edits": 20,
+          "words": 21,
+          "bag_word_errors": 17
+        },
+        "row_order": {
+          "char_edits": 69,
+          "chars": 155,
+          "word_edits": 17,
+          "words": 21,
+          "bag_word_errors": 17
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 75,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        },
+        "row_order": {
+          "char_edits": 75,
+          "chars": 155,
+          "word_edits": 21,
+          "words": 21,
+          "bag_word_errors": 21
+        }
+      }
+    },
+    {
+      "id": "011_low_contrast",
+      "profile": "low_contrast",
+      "historical": {
+        "native": {
+          "char_edits": 111,
+          "chars": 155,
+          "word_edits": 18,
+          "words": 21,
+          "bag_word_errors": 2
+        },
+        "row_order": {
+          "char_edits": 6,
+          "chars": 155,
+          "word_edits": 2,
+          "words": 21,
+          "bag_word_errors": 2
+        }
+      },
+      "selected": {
+        "native": {
+          "char_edits": 1,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        },
+        "row_order": {
+          "char_edits": 1,
+          "chars": 155,
+          "word_edits": 1,
+          "words": 21,
+          "bag_word_errors": 1
+        }
+      }
+    }
+  ],
+  "groups": {
+    "clean": {
+      "historical": {
+        "native": {
+          "cer_micro": 0.4535073409461664,
+          "cer_macro": 0.4538738021444605,
+          "wer_micro": 0.5079365079365079,
+          "wer_macro": 0.5079365079365079,
+          "bag_wer_lower_bound_micro": 0.007936507936507936,
+          "bag_wer_lower_bound_macro": 0.007936507936507936
+        },
+        "row_order": {
+          "cer_micro": 0.002175095160413268,
+          "cer_macro": 0.0021938370498664934,
+          "wer_micro": 0.007936507936507936,
+          "wer_macro": 0.007936507936507936,
+          "bag_wer_lower_bound_micro": 0.007936507936507936,
+          "bag_wer_lower_bound_macro": 0.007936507936507936
+        }
+      },
+      "selected": {
+        "native": {
+          "cer_micro": 0.0032626427406199023,
+          "cer_macro": 0.003279717072503732,
+          "wer_micro": 0.015873015873015872,
+          "wer_macro": 0.015873015873015872,
+          "bag_wer_lower_bound_micro": 0.015873015873015872,
+          "bag_wer_lower_bound_macro": 0.015873015873015872
+        },
+        "row_order": {
+          "cer_micro": 0.0032626427406199023,
+          "cer_macro": 0.003279717072503732,
+          "wer_micro": 0.015873015873015872,
+          "wer_macro": 0.015873015873015872,
+          "bag_wer_lower_bound_micro": 0.015873015873015872,
+          "bag_wer_lower_bound_macro": 0.015873015873015872
+        }
+      }
+    },
+    "blur": {
+      "historical": {
+        "native": {
+          "cer_micro": 0.7449700924415443,
+          "cer_macro": 0.7454937747594793,
+          "wer_micro": 0.9880952380952381,
+          "wer_macro": 0.9880952380952381,
+          "bag_wer_lower_bound_micro": 0.9563492063492064,
+          "bag_wer_lower_bound_macro": 0.9563492063492064
+        },
+        "row_order": {
+          "cer_micro": 0.6780859162588363,
+          "cer_macro": 0.6787917374080362,
+          "wer_micro": 0.9642857142857143,
+          "wer_macro": 0.9642857142857143,
+          "bag_wer_lower_bound_micro": 0.9563492063492064,
+          "bag_wer_lower_bound_macro": 0.9563492063492064
+        }
+      },
+      "selected": {
+        "native": {
+          "cer_micro": 0.578031538879826,
+          "cer_macro": 0.5781754091604852,
+          "wer_micro": 1.0396825396825398,
+          "wer_macro": 1.0396825396825398,
+          "bag_wer_lower_bound_micro": 1.0396825396825398,
+          "bag_wer_lower_bound_macro": 1.0396825396825398
+        },
+        "row_order": {
+          "cer_micro": 0.578031538879826,
+          "cer_macro": 0.5781754091604852,
+          "wer_micro": 1.0396825396825398,
+          "wer_macro": 1.0396825396825398,
+          "bag_wer_lower_bound_micro": 1.0396825396825398,
+          "bag_wer_lower_bound_macro": 1.0396825396825398
+        }
+      }
+    },
+    "low_contrast": {
+      "historical": {
+        "native": {
+          "cer_micro": 0.4567699836867863,
+          "cer_macro": 0.45709960859607346,
+          "wer_micro": 0.5158730158730159,
+          "wer_macro": 0.5158730158730158,
+          "bag_wer_lower_bound_micro": 0.007936507936507936,
+          "bag_wer_lower_bound_macro": 0.007936507936507936
+        },
+        "row_order": {
+          "cer_micro": 0.0032626427406199023,
+          "cer_macro": 0.0032258064516129032,
+          "wer_micro": 0.007936507936507936,
+          "wer_macro": 0.007936507936507936,
+          "bag_wer_lower_bound_micro": 0.007936507936507936,
+          "bag_wer_lower_bound_macro": 0.007936507936507936
+        }
+      },
+      "selected": {
+        "native": {
+          "cer_micro": 0.0032626427406199023,
+          "cer_macro": 0.003279717072503732,
+          "wer_micro": 0.015873015873015872,
+          "wer_macro": 0.015873015873015872,
+          "bag_wer_lower_bound_micro": 0.015873015873015872,
+          "bag_wer_lower_bound_macro": 0.015873015873015872
+        },
+        "row_order": {
+          "cer_micro": 0.0032626427406199023,
+          "cer_macro": 0.003279717072503732,
+          "wer_micro": 0.015873015873015872,
+          "wer_macro": 0.015873015873015872,
+          "bag_wer_lower_bound_micro": 0.015873015873015872,
+          "bag_wer_lower_bound_macro": 0.015873015873015872
+        }
+      }
+    }
+  }
+}
