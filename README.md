@@ -46,3 +46,7 @@ See the [JPEG study and supervised feature preparation](reports/session05/README
 ## Session 6
 
 See the [first supervised model experiment](reports/session06/README.md) and the [logistic regression notebook](notebooks/06_logistic_regression.ipynb).
+
+## Session 6.1
+
+See the [advanced ranking and hybrid comparison](reports/session06b/README.md) and the [executed ranking notebook](notebooks/06b_advanced_features_and_ranking.ipynb).
