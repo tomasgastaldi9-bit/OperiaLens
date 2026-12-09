@@ -42,3 +42,7 @@ See the [experimental audit and comparison](reports/session41/README.md) for the
 ## Session 5
 
 See the [JPEG study and supervised feature preparation](reports/session05/README.md) and the [executed feature engineering notebook](notebooks/05_feature_engineering.ipynb).
+
+## Session 6
+
+See the [first supervised model experiment](reports/session06/README.md) and the [logistic regression notebook](notebooks/06_logistic_regression.ipynb).
