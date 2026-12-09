@@ -26,7 +26,7 @@ def distance(left, right):
     return row[-1]
 
 
-def recognize(path, method="original"):
+def recognize(path, method="original", *, psm=3, dpi=None):
     start = perf_counter()
     encoded = path.read_bytes()
     if method != "original":
@@ -36,7 +36,10 @@ def recognize(path, method="original"):
         elif method == "clahe":
             gray = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8)).apply(gray)
         encoded = cv2.imencode(".png", gray)[1].tobytes()
-    data = subprocess.run(["tesseract", "stdin", "stdout", *OPTIONS, "tsv"], input=encoded,
+    options = ["-l", "eng", "--oem", "1", "--psm", str(psm)]
+    if dpi is not None:
+        options.extend(["--dpi", str(dpi)])
+    data = subprocess.run(["tesseract", "stdin", "stdout", *options, "tsv"], input=encoded,
                           capture_output=True, check=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
     tokens = []
     lines = defaultdict(list)
