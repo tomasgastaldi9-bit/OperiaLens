@@ -126,14 +126,14 @@ def transform(items, matrix):
     return result
 
 
-def generate(root, specs, profiles, pilot=False):
+def generate(root, specs, profiles, pilot=False, *, renderer=render, degradation=degrade):
     root = Path(root)
     root.mkdir(parents=True, exist_ok=True)
     records = []
     for index, family, split in specs:
-        original, values, tokens, evidence, reference = render(index, family, pilot)
+        original, values, tokens, evidence, reference = renderer(index, family, pilot)
         for profile in profiles:
-            pixels, matrix = degrade(original, profile, index)
+            pixels, matrix = degradation(original, profile, index)
             path = root / f"{index:03d}_{profile}.png"
             if not cv2.imwrite(str(path), pixels):
                 raise OSError(path)
