@@ -38,3 +38,7 @@ The pilot recovered 2,418 of 3,410 scorable fields before filtering (70.91%) and
 ## Session 4.1
 
 See the [experimental audit and comparison](reports/session41/README.md) for the frozen replay, version-two dataset, and candidate features.
+
+## Session 5
+
+See the [JPEG study and supervised feature preparation](reports/session05/README.md) and the [executed feature engineering notebook](notebooks/05_feature_engineering.ipynb).
