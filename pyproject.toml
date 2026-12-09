@@ -7,6 +7,7 @@ dependencies = [
     "opencv-python-headless",
     "pillow",
     "scikit-learn>=1.10.0",
+    "xgboost-cpu>=3.4.1",
 ]
 
 [dependency-groups]
