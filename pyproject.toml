@@ -2,10 +2,20 @@
 name = "operia-lens"
 version = "0.1.0"
 requires-python = ">=3.12,<3.13"
-dependencies = ["numpy", "opencv-python-headless", "pillow"]
+dependencies = [
+    "numpy",
+    "opencv-python-headless",
+    "pillow",
+    "scikit-learn>=1.10.0",
+]
 
 [dependency-groups]
-dev = ["nbconvert", "ipykernel", "pytest"]
+dev = [
+    "nbconvert",
+    "ipykernel",
+    "pytest",
+    "matplotlib>=3.11.2",
+]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

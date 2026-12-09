@@ -1,0 +1,566 @@
+[
+  {
+    "fold": 0,
+    "size": 4,
+    "full": false,
+    "families": [
+      14,
+      10,
+      1,
+      5
+    ],
+    "held": [
+      2,
+      11,
+      13,
+      15
+    ],
+    "images": 90,
+    "held_images": 85,
+    "average_precision": 0.8154706681943773,
+    "macro_value_f1": 0.5494913668017654,
+    "macro_evidence_f1": 0.5494913668017654,
+    "converged": true
+  },
+  {
+    "fold": 0,
+    "size": 8,
+    "full": false,
+    "families": [
+      14,
+      10,
+      1,
+      5,
+      8,
+      3,
+      9,
+      6
+    ],
+    "held": [
+      2,
+      11,
+      13,
+      15
+    ],
+    "images": 180,
+    "held_images": 85,
+    "average_precision": 0.8349353026359821,
+    "macro_value_f1": 0.5596223683602936,
+    "macro_evidence_f1": 0.5596223683602936,
+    "converged": true
+  },
+  {
+    "fold": 0,
+    "size": 12,
+    "full": false,
+    "families": [
+      14,
+      10,
+      1,
+      5,
+      8,
+      3,
+      9,
+      6,
+      16,
+      7,
+      0,
+      12
+    ],
+    "held": [
+      2,
+      11,
+      13,
+      15
+    ],
+    "images": 270,
+    "held_images": 85,
+    "average_precision": 0.8365386201238835,
+    "macro_value_f1": 0.5583546760139914,
+    "macro_evidence_f1": 0.5583546760139914,
+    "converged": true
+  },
+  {
+    "fold": 0,
+    "size": 14,
+    "full": true,
+    "families": [
+      14,
+      10,
+      1,
+      5,
+      8,
+      3,
+      9,
+      6,
+      16,
+      7,
+      0,
+      12,
+      4,
+      17
+    ],
+    "held": [
+      2,
+      11,
+      13,
+      15
+    ],
+    "images": 315,
+    "held_images": 85,
+    "average_precision": 0.83933491842567,
+    "macro_value_f1": 0.5584307981504264,
+    "macro_evidence_f1": 0.5584307981504264,
+    "converged": true
+  },
+  {
+    "fold": 1,
+    "size": 4,
+    "full": false,
+    "families": [
+      2,
+      17,
+      6,
+      15
+    ],
+    "held": [
+      3,
+      7,
+      14,
+      16
+    ],
+    "images": 90,
+    "held_images": 90,
+    "average_precision": 0.8082135580819432,
+    "macro_value_f1": 0.5823113365408679,
+    "macro_evidence_f1": 0.5823113365408679,
+    "converged": true
+  },
+  {
+    "fold": 1,
+    "size": 8,
+    "full": false,
+    "families": [
+      2,
+      17,
+      6,
+      15,
+      8,
+      5,
+      4,
+      9
+    ],
+    "held": [
+      3,
+      7,
+      14,
+      16
+    ],
+    "images": 180,
+    "held_images": 90,
+    "average_precision": 0.8292184656626994,
+    "macro_value_f1": 0.5792803710053326,
+    "macro_evidence_f1": 0.5792803710053326,
+    "converged": true
+  },
+  {
+    "fold": 1,
+    "size": 12,
+    "full": false,
+    "families": [
+      2,
+      17,
+      6,
+      15,
+      8,
+      5,
+      4,
+      9,
+      11,
+      12,
+      13,
+      0
+    ],
+    "held": [
+      3,
+      7,
+      14,
+      16
+    ],
+    "images": 265,
+    "held_images": 90,
+    "average_precision": 0.8321350046514631,
+    "macro_value_f1": 0.575926647436647,
+    "macro_evidence_f1": 0.575926647436647,
+    "converged": true
+  },
+  {
+    "fold": 1,
+    "size": 14,
+    "full": true,
+    "families": [
+      2,
+      17,
+      6,
+      15,
+      8,
+      5,
+      4,
+      9,
+      11,
+      12,
+      13,
+      0,
+      10,
+      1
+    ],
+    "held": [
+      3,
+      7,
+      14,
+      16
+    ],
+    "images": 310,
+    "held_images": 90,
+    "average_precision": 0.8329277164459512,
+    "macro_value_f1": 0.5720099515244261,
+    "macro_evidence_f1": 0.5720099515244261,
+    "converged": true
+  },
+  {
+    "fold": 2,
+    "size": 4,
+    "full": false,
+    "families": [
+      16,
+      12,
+      7,
+      9
+    ],
+    "held": [
+      0,
+      8,
+      10,
+      17
+    ],
+    "images": 85,
+    "held_images": 85,
+    "average_precision": 0.7963176894620406,
+    "macro_value_f1": 0.535664445280749,
+    "macro_evidence_f1": 0.535664445280749,
+    "converged": true
+  },
+  {
+    "fold": 2,
+    "size": 8,
+    "full": false,
+    "families": [
+      16,
+      12,
+      7,
+      9,
+      15,
+      6,
+      13,
+      14
+    ],
+    "held": [
+      0,
+      8,
+      10,
+      17
+    ],
+    "images": 170,
+    "held_images": 85,
+    "average_precision": 0.8162539683359327,
+    "macro_value_f1": 0.5451549282273748,
+    "macro_evidence_f1": 0.5451549282273748,
+    "converged": true
+  },
+  {
+    "fold": 2,
+    "size": 12,
+    "full": false,
+    "families": [
+      16,
+      12,
+      7,
+      9,
+      15,
+      6,
+      13,
+      14,
+      2,
+      3,
+      1,
+      11
+    ],
+    "held": [
+      0,
+      8,
+      10,
+      17
+    ],
+    "images": 265,
+    "held_images": 85,
+    "average_precision": 0.8179150564421915,
+    "macro_value_f1": 0.5384512175103514,
+    "macro_evidence_f1": 0.5384512175103514,
+    "converged": true
+  },
+  {
+    "fold": 2,
+    "size": 14,
+    "full": true,
+    "families": [
+      16,
+      12,
+      7,
+      9,
+      15,
+      6,
+      13,
+      14,
+      2,
+      3,
+      1,
+      11,
+      4,
+      5
+    ],
+    "held": [
+      0,
+      8,
+      10,
+      17
+    ],
+    "images": 315,
+    "held_images": 85,
+    "average_precision": 0.8218169442603827,
+    "macro_value_f1": 0.5470245757091047,
+    "macro_evidence_f1": 0.5470245757091047,
+    "converged": true
+  },
+  {
+    "fold": 3,
+    "size": 4,
+    "full": false,
+    "families": [
+      15,
+      10,
+      16,
+      17
+    ],
+    "held": [
+      1,
+      5,
+      6
+    ],
+    "images": 80,
+    "held_images": 75,
+    "average_precision": 0.8064072664350914,
+    "macro_value_f1": 0.5949372088883734,
+    "macro_evidence_f1": 0.5949372088883734,
+    "converged": true
+  },
+  {
+    "fold": 3,
+    "size": 8,
+    "full": false,
+    "families": [
+      15,
+      10,
+      16,
+      17,
+      12,
+      13,
+      8,
+      3
+    ],
+    "held": [
+      1,
+      5,
+      6
+    ],
+    "images": 165,
+    "held_images": 75,
+    "average_precision": 0.831182710727139,
+    "macro_value_f1": 0.5990995977182679,
+    "macro_evidence_f1": 0.5990995977182679,
+    "converged": true
+  },
+  {
+    "fold": 3,
+    "size": 12,
+    "full": false,
+    "families": [
+      15,
+      10,
+      16,
+      17,
+      12,
+      13,
+      8,
+      3,
+      14,
+      0,
+      11,
+      4
+    ],
+    "held": [
+      1,
+      5,
+      6
+    ],
+    "images": 255,
+    "held_images": 75,
+    "average_precision": 0.8329556667443199,
+    "macro_value_f1": 0.6001199484740981,
+    "macro_evidence_f1": 0.6001199484740981,
+    "converged": true
+  },
+  {
+    "fold": 3,
+    "size": 15,
+    "full": true,
+    "families": [
+      15,
+      10,
+      16,
+      17,
+      12,
+      13,
+      8,
+      3,
+      14,
+      0,
+      11,
+      4,
+      2,
+      9,
+      7
+    ],
+    "held": [
+      1,
+      5,
+      6
+    ],
+    "images": 325,
+    "held_images": 75,
+    "average_precision": 0.8324788127396437,
+    "macro_value_f1": 0.6044709566932867,
+    "macro_evidence_f1": 0.6044709566932867,
+    "converged": true
+  },
+  {
+    "fold": 4,
+    "size": 4,
+    "full": false,
+    "families": [
+      10,
+      6,
+      8,
+      2
+    ],
+    "held": [
+      4,
+      9,
+      12
+    ],
+    "images": 90,
+    "held_images": 65,
+    "average_precision": 0.689843798464784,
+    "macro_value_f1": 0.4727818973585235,
+    "macro_evidence_f1": 0.4727818973585235,
+    "converged": true
+  },
+  {
+    "fold": 4,
+    "size": 8,
+    "full": false,
+    "families": [
+      10,
+      6,
+      8,
+      2,
+      0,
+      5,
+      1,
+      7
+    ],
+    "held": [
+      4,
+      9,
+      12
+    ],
+    "images": 190,
+    "held_images": 65,
+    "average_precision": 0.8208052681144422,
+    "macro_value_f1": 0.5407069049356034,
+    "macro_evidence_f1": 0.5407069049356034,
+    "converged": true
+  },
+  {
+    "fold": 4,
+    "size": 12,
+    "full": false,
+    "families": [
+      10,
+      6,
+      8,
+      2,
+      0,
+      5,
+      1,
+      7,
+      16,
+      15,
+      3,
+      17
+    ],
+    "held": [
+      4,
+      9,
+      12
+    ],
+    "images": 275,
+    "held_images": 65,
+    "average_precision": 0.8268393310317013,
+    "macro_value_f1": 0.5451855710568915,
+    "macro_evidence_f1": 0.5451855710568915,
+    "converged": true
+  },
+  {
+    "fold": 4,
+    "size": 15,
+    "full": true,
+    "families": [
+      10,
+      6,
+      8,
+      2,
+      0,
+      5,
+      1,
+      7,
+      16,
+      15,
+      3,
+      17,
+      13,
+      11,
+      14
+    ],
+    "held": [
+      4,
+      9,
+      12
+    ],
+    "images": 335,
+    "held_images": 65,
+    "average_precision": 0.8271417537452052,
+    "macro_value_f1": 0.5460806580324656,
+    "macro_evidence_f1": 0.5460806580324656,
+    "converged": true
+  }
+]
