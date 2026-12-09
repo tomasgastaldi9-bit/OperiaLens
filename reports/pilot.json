@@ -1,0 +1,150 @@
+{
+  "overall": {
+    "expected": 3410,
+    "before_filters": 2418,
+    "after_filters": 1931,
+    "selected_correct": 1928,
+    "unscored_missing_or_ambiguous": 90,
+    "ocr_error": 966,
+    "false_values_on_null_fields": 5,
+    "filtering_error": 487,
+    "proposal_error": 26,
+    "selection_error": 3,
+    "recall_before_filters": 0.7090909090909091,
+    "recall_after_filters": 0.5662756598240469
+  },
+  "train": {
+    "expected": 2725,
+    "before_filters": 1941,
+    "after_filters": 1584,
+    "selected_correct": 1581,
+    "unscored_missing_or_ambiguous": 75,
+    "ocr_error": 758,
+    "false_values_on_null_fields": 4,
+    "filtering_error": 357,
+    "proposal_error": 26,
+    "selection_error": 3,
+    "recall_before_filters": 0.7122935779816514,
+    "recall_after_filters": 0.5812844036697248
+  },
+  "train/clean": {
+    "expected": 545,
+    "before_filters": 539,
+    "after_filters": 539,
+    "selected_correct": 539,
+    "unscored_missing_or_ambiguous": 15,
+    "ocr_error": 6,
+    "recall_before_filters": 0.9889908256880734,
+    "recall_after_filters": 0.9889908256880734
+  },
+  "train/shadow_noise": {
+    "expected": 545,
+    "before_filters": 1,
+    "after_filters": 0,
+    "ocr_error": 544,
+    "unscored_missing_or_ambiguous": 15,
+    "filtering_error": 1,
+    "recall_before_filters": 0.001834862385321101,
+    "recall_after_filters": 0.0
+  },
+  "train/rotation": {
+    "expected": 545,
+    "before_filters": 453,
+    "after_filters": 165,
+    "selected_correct": 165,
+    "unscored_missing_or_ambiguous": 15,
+    "false_values_on_null_fields": 2,
+    "filtering_error": 288,
+    "ocr_error": 66,
+    "proposal_error": 26,
+    "recall_before_filters": 0.8311926605504587,
+    "recall_after_filters": 0.30275229357798167
+  },
+  "train/perspective": {
+    "expected": 545,
+    "before_filters": 532,
+    "after_filters": 532,
+    "selected_correct": 532,
+    "unscored_missing_or_ambiguous": 15,
+    "ocr_error": 13,
+    "recall_before_filters": 0.9761467889908257,
+    "recall_after_filters": 0.9761467889908257
+  },
+  "train/jpeg_low_resolution": {
+    "expected": 545,
+    "before_filters": 416,
+    "after_filters": 348,
+    "selected_correct": 345,
+    "ocr_error": 129,
+    "unscored_missing_or_ambiguous": 15,
+    "filtering_error": 68,
+    "selection_error": 3,
+    "false_values_on_null_fields": 2,
+    "recall_before_filters": 0.763302752293578,
+    "recall_after_filters": 0.6385321100917432
+  },
+  "validation": {
+    "expected": 685,
+    "before_filters": 477,
+    "after_filters": 347,
+    "selected_correct": 347,
+    "ocr_error": 208,
+    "filtering_error": 130,
+    "unscored_missing_or_ambiguous": 15,
+    "false_values_on_null_fields": 1,
+    "recall_before_filters": 0.6963503649635037,
+    "recall_after_filters": 0.5065693430656935
+  },
+  "validation/clean": {
+    "expected": 137,
+    "before_filters": 134,
+    "after_filters": 134,
+    "selected_correct": 134,
+    "ocr_error": 3,
+    "unscored_missing_or_ambiguous": 3,
+    "recall_before_filters": 0.9781021897810219,
+    "recall_after_filters": 0.9781021897810219
+  },
+  "validation/shadow_noise": {
+    "expected": 137,
+    "before_filters": 0,
+    "after_filters": 0,
+    "ocr_error": 137,
+    "unscored_missing_or_ambiguous": 3,
+    "recall_before_filters": 0.0,
+    "recall_after_filters": 0.0
+  },
+  "validation/rotation": {
+    "expected": 137,
+    "before_filters": 112,
+    "after_filters": 9,
+    "filtering_error": 103,
+    "ocr_error": 25,
+    "selected_correct": 9,
+    "unscored_missing_or_ambiguous": 3,
+    "recall_before_filters": 0.8175182481751825,
+    "recall_after_filters": 0.06569343065693431
+  },
+  "validation/perspective": {
+    "expected": 137,
+    "before_filters": 131,
+    "after_filters": 131,
+    "selected_correct": 131,
+    "ocr_error": 6,
+    "unscored_missing_or_ambiguous": 3,
+    "recall_before_filters": 0.9562043795620438,
+    "recall_after_filters": 0.9562043795620438
+  },
+  "validation/jpeg_low_resolution": {
+    "expected": 137,
+    "before_filters": 100,
+    "after_filters": 73,
+    "filtering_error": 27,
+    "ocr_error": 37,
+    "selected_correct": 73,
+    "unscored_missing_or_ambiguous": 3,
+    "false_values_on_null_fields": 1,
+    "recall_before_filters": 0.7299270072992701,
+    "recall_after_filters": 0.5328467153284672
+  }
+}

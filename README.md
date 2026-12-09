@@ -1,0 +1,36 @@
+# Operia Lens
+
+Operia Lens is a CPU-only research project for extracting seven normalized fields from synthetic English invoices.
+
+## Reproduce the reconstruction
+
+Use Python 3.12, uv, Tesseract with the English language data, and DejaVu Core fonts. The reference environment used Python 3.12.14 and Tesseract 5.5.0. On Debian-compatible systems the OS dependencies are provided by `tesseract-ocr`, `tesseract-ocr-eng`, and `fonts-dejavu-core`. See the [font license](reports/font-license.txt) and [runtime checksums](reports/runtime-sha256.txt). The font path in `operia/dataset.py` matches this configuration.
+
+Run from the repository root:
+
+```sh
+uv sync --locked
+uv run --locked pytest -q
+uv run --locked python -m operia.notebooks
+```
+
+The command executes the four notebooks in order and writes the executed copies under `notebooks/`. PNGs and their generated manifests go under `data/`. Published benchmark outputs and candidate labels are under `reports/`. CPU timings vary by host and concurrency. The source images are grayscale, so original and grayscale preprocessing have equivalent input pixels.
+
+| Session | Notebook | Results and evidence |
+| --- | --- | --- |
+| 1 | [Invoice EDA](notebooks/01_invoice_eda.ipynb) | [Quality measures](reports/image_quality.json), [baseline manifest](reports/baseline_manifest.json) |
+| 2 | [OCR baseline](notebooks/02_ocr_baseline.ipynb) | [Summary](reports/ocr.json), [144 OCR runs](reports/ocr_runs.json) |
+| 3 | [Field extraction](notebooks/03_field_extraction.ipynb) | [Metrics](reports/extraction.json), [candidate decisions](reports/extraction_runs.json) |
+| 4 | [Dataset engineering](notebooks/04_dataset_engineering.ipynb) | [Family registry](reports/families.json), [recall and error counts](reports/pilot.json), [audit sheet](reports/pilot_audit.png), compressed manifest and candidate export |
+
+The OCR uses the original image for the extraction baseline. CER and WER collapse whitespace and preserve OCR reading order, so reversed column order contributes to the edit distances. With blurred invoices the measured CER was 74.55% with the original image and 79.71% after Otsu. The reconstructed OCR extraction F1 was 36.36% for text and 79.14% with geometry. Both reference-input F1 scores were 100%. The historical extraction F1 values of 99.60% and 99.00%, and the five historical spatial abstentions, refer to earlier runs.
+
+## Pilot and supervised learning handoff
+
+The pilot has 100 originals and five variants per original. It uses 18 training families and six validation families. Six test families are reserved. The four degraded profiles are shadow plus noise, rotation, perspective, and blur plus downsampling and JPEG compression. Images are stored as PNG, including the result of the JPEG round trip. Ground truth comes from the renderer, with boxes mapped through the same geometric transforms as the image.
+
+`reports/pilot_candidates.json.gz` contains one record per image, with OCR tokens, labeled candidates and deterministic extraction decisions. Join it to `reports/pilot_manifest.json.gz` by image ID. A candidate is positive if its field and normalized value match a reference and its box has at least 0.35 intersection over union with a valid reference region. A field can have multiple positives. Null references are excluded from recall and counted separately. The filtering stage applies extraction validity and label priority, while competing values can survive filtering and cause selection to abstain. An oracle run on rendered tokens distinguishes upstream OCR misses from proposal failures. Image hashes, family membership and invoice IDs are checked across splits.
+
+For feature engineering, use OCR confidence, normalized box positions and label distance as inputs. Keep ground truth values, evidence overlap and candidate labels on the evaluation side of the pipeline. Start by inspecting one correctly retained candidate and one lost candidate in each validation degradation. Record a prediction about the cause before inspecting the OCR tokens and rejection logs. Use the reserved families only when a held-out test is approved. The 1,000-original target and model training remain outside this pilot.
+
+The pilot recovered 2,418 of 3,410 scorable fields before filtering (70.91%) and 1,931 after filtering (56.63%). Validation recall was 69.64% before filtering and 50.66% after. The audit sheet was visually reviewed on one sample per active family. It includes examples of transformed boxes, repeated evidence, and ambiguous totals without a positive box. The automated checks covered all 536 PNG hashes. OCR misses were the largest loss category (966 fields), followed by filtering (487), candidate proposals (26), and selection (3). There were no detected generation errors among scorable fields.

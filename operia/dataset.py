@@ -105,6 +105,7 @@ def degrade(image, profile, seed):
         src = np.float32([[0, 0], [width, 0], [width, height], [0, height]])
         matrix = cv2.getPerspectiveTransform(src, np.float32([[18, 24], [width-31, 5], [width-8, height-17], [25, height-9]]))
     elif profile == "jpeg_low_resolution":
+        image = cv2.GaussianBlur(image, (5, 5), .9)
         small = cv2.resize(image, (width//2, height//2), interpolation=cv2.INTER_AREA)
         ok, encoded = cv2.imencode(".jpg", small, [cv2.IMWRITE_JPEG_QUALITY, 27])
         if not ok:

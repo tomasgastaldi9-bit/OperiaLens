@@ -6,3 +6,6 @@ dependencies = ["numpy", "opencv-python-headless", "pillow"]
 
 [dependency-groups]
 dev = ["nbconvert", "ipykernel", "pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,321 @@
+{
+  "splits": {
+    "train": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "validation": [
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "test": [
+      24,
+      25,
+      26,
+      27,
+      28,
+      29
+    ]
+  },
+  "pilot_originals": {
+    "train": 80,
+    "validation": 20,
+    "test": 0
+  },
+  "final_target": {
+    "originals": 1000,
+    "images": 5000
+  },
+  "families": [
+    {
+      "id": 0,
+      "layout_seed": 0,
+      "alternate_labels": false,
+      "font_design": 0,
+      "label_origin": 42,
+      "value_alignment": 0,
+      "offset_column": false
+    },
+    {
+      "id": 1,
+      "layout_seed": 1,
+      "alternate_labels": true,
+      "font_design": 1,
+      "label_origin": 47,
+      "value_alignment": 1,
+      "offset_column": true
+    },
+    {
+      "id": 2,
+      "layout_seed": 2,
+      "alternate_labels": false,
+      "font_design": 2,
+      "label_origin": 52,
+      "value_alignment": 2,
+      "offset_column": false
+    },
+    {
+      "id": 3,
+      "layout_seed": 3,
+      "alternate_labels": true,
+      "font_design": 0,
+      "label_origin": 57,
+      "value_alignment": 0,
+      "offset_column": false
+    },
+    {
+      "id": 4,
+      "layout_seed": 4,
+      "alternate_labels": false,
+      "font_design": 1,
+      "label_origin": 62,
+      "value_alignment": 1,
+      "offset_column": false
+    },
+    {
+      "id": 5,
+      "layout_seed": 5,
+      "alternate_labels": true,
+      "font_design": 2,
+      "label_origin": 42,
+      "value_alignment": 2,
+      "offset_column": true
+    },
+    {
+      "id": 6,
+      "layout_seed": 6,
+      "alternate_labels": false,
+      "font_design": 0,
+      "label_origin": 47,
+      "value_alignment": 0,
+      "offset_column": false
+    },
+    {
+      "id": 7,
+      "layout_seed": 7,
+      "alternate_labels": true,
+      "font_design": 1,
+      "label_origin": 52,
+      "value_alignment": 1,
+      "offset_column": false
+    },
+    {
+      "id": 8,
+      "layout_seed": 8,
+      "alternate_labels": false,
+      "font_design": 2,
+      "label_origin": 57,
+      "value_alignment": 2,
+      "offset_column": false
+    },
+    {
+      "id": 9,
+      "layout_seed": 9,
+      "alternate_labels": true,
+      "font_design": 0,
+      "label_origin": 62,
+      "value_alignment": 0,
+      "offset_column": true
+    },
+    {
+      "id": 10,
+      "layout_seed": 10,
+      "alternate_labels": false,
+      "font_design": 1,
+      "label_origin": 42,
+      "value_alignment": 1,
+      "offset_column": false
+    },
+    {
+      "id": 11,
+      "layout_seed": 11,
+      "alternate_labels": true,
+      "font_design": 2,
+      "label_origin": 47,
+      "value_alignment": 2,
+      "offset_column": false
+    },
+    {
+      "id": 12,
+      "layout_seed": 12,
+      "alternate_labels": false,
+      "font_design": 0,
+      "label_origin": 52,
+      "value_alignment": 0,
+      "offset_column": false
+    },
+    {
+      "id": 13,
+      "layout_seed": 13,
+      "alternate_labels": true,
+      "font_design": 1,
+      "label_origin": 57,
+      "value_alignment": 1,
+      "offset_column": true
+    },
+    {
+      "id": 14,
+      "layout_seed": 14,
+      "alternate_labels": false,
+      "font_design": 2,
+      "label_origin": 62,
+      "value_alignment": 2,
+      "offset_column": false
+    },
+    {
+      "id": 15,
+      "layout_seed": 15,
+      "alternate_labels": true,
+      "font_design": 0,
+      "label_origin": 42,
+      "value_alignment": 0,
+      "offset_column": false
+    },
+    {
+      "id": 16,
+      "layout_seed": 16,
+      "alternate_labels": false,
+      "font_design": 1,
+      "label_origin": 47,
+      "value_alignment": 1,
+      "offset_column": false
+    },
+    {
+      "id": 17,
+      "layout_seed": 17,
+      "alternate_labels": true,
+      "font_design": 2,
+      "label_origin": 52,
+      "value_alignment": 2,
+      "offset_column": true
+    },
+    {
+      "id": 18,
+      "layout_seed": 18,
+      "alternate_labels": false,
+      "font_design": 0,
+      "label_origin": 57,
+      "value_alignment": 0,
+      "offset_column": false
+    },
+    {
+      "id": 19,
+      "layout_seed": 19,
+      "alternate_labels": true,
+      "font_design": 1,
+      "label_origin": 62,
+      "value_alignment": 1,
+      "offset_column": false
+    },
+    {
+      "id": 20,
+      "layout_seed": 20,
+      "alternate_labels": false,
+      "font_design": 2,
+      "label_origin": 42,
+      "value_alignment": 2,
+      "offset_column": false
+    },
+    {
+      "id": 21,
+      "layout_seed": 21,
+      "alternate_labels": true,
+      "font_design": 0,
+      "label_origin": 47,
+      "value_alignment": 0,
+      "offset_column": true
+    },
+    {
+      "id": 22,
+      "layout_seed": 22,
+      "alternate_labels": false,
+      "font_design": 1,
+      "label_origin": 52,
+      "value_alignment": 1,
+      "offset_column": false
+    },
+    {
+      "id": 23,
+      "layout_seed": 23,
+      "alternate_labels": true,
+      "font_design": 2,
+      "label_origin": 57,
+      "value_alignment": 2,
+      "offset_column": false
+    },
+    {
+      "id": 24,
+      "layout_seed": 24,
+      "alternate_labels": false,
+      "font_design": 0,
+      "label_origin": 62,
+      "value_alignment": 0,
+      "offset_column": false
+    },
+    {
+      "id": 25,
+      "layout_seed": 25,
+      "alternate_labels": true,
+      "font_design": 1,
+      "label_origin": 42,
+      "value_alignment": 1,
+      "offset_column": true
+    },
+    {
+      "id": 26,
+      "layout_seed": 26,
+      "alternate_labels": false,
+      "font_design": 2,
+      "label_origin": 47,
+      "value_alignment": 2,
+      "offset_column": false
+    },
+    {
+      "id": 27,
+      "layout_seed": 27,
+      "alternate_labels": true,
+      "font_design": 0,
+      "label_origin": 52,
+      "value_alignment": 0,
+      "offset_column": false
+    },
+    {
+      "id": 28,
+      "layout_seed": 28,
+      "alternate_labels": false,
+      "font_design": 1,
+      "label_origin": 57,
+      "value_alignment": 1,
+      "offset_column": false
+    },
+    {
+      "id": 29,
+      "layout_seed": 29,
+      "alternate_labels": true,
+      "font_design": 2,
+      "label_origin": 62,
+      "value_alignment": 2,
+      "offset_column": true
+    }
+  ]
+}
