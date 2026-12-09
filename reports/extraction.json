@@ -1,0 +1,74 @@
+{
+  "reference_text": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "field_accuracy": {
+      "supplier": 1,
+      "invoice_number": 1,
+      "date": 1,
+      "currency": 1,
+      "subtotal": 1,
+      "tax": 1,
+      "total": 1
+    },
+    "exact_invoices": 36,
+    "invoices": 36
+  },
+  "reference_spatial": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "coverage": 1.0,
+    "abstentions": 0,
+    "field_accuracy": {
+      "supplier": 1,
+      "invoice_number": 1,
+      "date": 1,
+      "currency": 1,
+      "subtotal": 1,
+      "tax": 1,
+      "total": 1
+    },
+    "exact_invoices": 36,
+    "invoices": 36
+  },
+  "ocr_text": {
+    "precision": 1.0,
+    "recall": 0.2222222222222222,
+    "f1": 0.36363636363636365,
+    "coverage": 0.2222222222222222,
+    "abstentions": 196,
+    "field_accuracy": {
+      "supplier": 0.2222222222222222,
+      "invoice_number": 0.2222222222222222,
+      "date": 0.2222222222222222,
+      "currency": 0.2222222222222222,
+      "subtotal": 0.2222222222222222,
+      "tax": 0.2222222222222222,
+      "total": 0.2222222222222222
+    },
+    "exact_invoices": 8,
+    "invoices": 36
+  },
+  "ocr_spatial": {
+    "precision": 1.0,
+    "recall": 0.6547619047619048,
+    "f1": 0.7913669064748201,
+    "coverage": 0.6547619047619048,
+    "abstentions": 87,
+    "field_accuracy": {
+      "supplier": 0.6666666666666666,
+      "invoice_number": 0.6666666666666666,
+      "date": 0.6666666666666666,
+      "currency": 0.6111111111111112,
+      "subtotal": 0.6666666666666666,
+      "tax": 0.6666666666666666,
+      "total": 0.6388888888888888
+    },
+    "exact_invoices": 21,
+    "invoices": 36
+  }
+}
