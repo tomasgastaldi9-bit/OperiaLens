@@ -1,0 +1,17 @@
+{
+  "clean": {
+    "contrast": 230,
+    "std": 25.604,
+    "laplacian_variance": 1787.298
+  },
+  "blur": {
+    "contrast": 120.667,
+    "std": 14.133,
+    "laplacian_variance": 2.043
+  },
+  "low_contrast": {
+    "contrast": 71,
+    "std": 7.917,
+    "laplacian_variance": 171.139
+  }
+}
