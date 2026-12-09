@@ -216,6 +216,11 @@ def diagnostic(tables, advanced, runs):
         score_name = "hybrid_fallback" if name == "hybrid" else name
         ref_scores = np.asarray(old_predictions["scores"][score_name])
         results[name]["candidate_by_slice"] = candidate_slices(val, ref_scores)
+    locate = {(r["image_id"], r["field"], r["candidate_index"]): i for i, r in enumerate(val["metadata"])}
+    hybrid_selected = {(r["image_id"], r["field"]): [(r["score"], locate[
+        (r["image_id"], r["field"], r["candidate_index"])], r["value"])]
+        for r in predictions["hybrid"] if r["candidate_index"] is not None}
+    results["hybrid"]["ranking"] = ranking_metrics(val, hybrid_selected)
     evaluator = DocumentEvaluation(val)
     for name in best:
         ranking = group_candidates(val["metadata"], scores[name])
