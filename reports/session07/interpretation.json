@@ -1,0 +1,954 @@
+{
+  "validation": "diagnostic; no selection",
+  "permutation_model": "xgboost_original",
+  "permutation": {
+    "metrics": [
+      "average_precision",
+      "conditional_top1"
+    ],
+    "baseline": [
+      0.9927984117227311,
+      0.9979879275653923
+    ],
+    "groups": {
+      "field_indicators": {
+        "columns": [
+          "field=currency",
+          "field=date",
+          "field=invoice_number",
+          "field=subtotal",
+          "field=supplier",
+          "field=tax",
+          "field=total",
+          "field=<MISSING>",
+          "field=<UNKNOWN>"
+        ],
+        "drops": [
+          [
+            0.0017522565413088387,
+            0.0
+          ],
+          [
+            0.001740766744020128,
+            0.0
+          ],
+          [
+            0.004057066710130286,
+            0.0
+          ],
+          [
+            0.001523988688525435,
+            0.0
+          ],
+          [
+            0.0018414786297507035,
+            0.0
+          ]
+        ],
+        "mean_drop": [
+          0.0021831114627470782,
+          0.0
+        ],
+        "sd": [
+          0.0010540598781363182,
+          0.0
+        ]
+      },
+      "ocr_confidence": {
+        "columns": [
+          "mean_confidence",
+          "min_confidence",
+          "confidence_delta",
+          "mean_confidence__missing",
+          "min_confidence__missing",
+          "confidence_delta__missing"
+        ],
+        "drops": [
+          [
+            0.008824035902866179,
+            0.002012072434607659
+          ],
+          [
+            0.004550825747362541,
+            -0.002012072434607659
+          ],
+          [
+            0.00750415821691508,
+            0.0
+          ],
+          [
+            0.005749498938032005,
+            0.002012072434607659
+          ],
+          [
+            0.007495477733314715,
+            0.002012072434607659
+          ]
+        ],
+        "mean_drop": [
+          0.006824799307698104,
+          0.0008048289738430636
+        ],
+        "sd": [
+          0.0016759707395781508,
+          0.0017996522957744905
+        ]
+      },
+      "old_anchor": {
+        "columns": [
+          "label_edits",
+          "matching_labels",
+          "label_dx",
+          "label_dy",
+          "label_right_gap",
+          "label_below_gap",
+          "label_left_offset",
+          "label_edits__missing",
+          "matching_labels__missing",
+          "label_dx__missing",
+          "label_dy__missing",
+          "label_right_gap__missing",
+          "label_below_gap__missing",
+          "label_left_offset__missing",
+          "anchor_label=Amount Dua",
+          "anchor_label=Amount Due",
+          "anchor_label=Amount Duo",
+          "anchor_label=Billing Date",
+          "anchor_label=Billing Dete",
+          "anchor_label=Currency",
+          "anchor_label=Currency Coda",
+          "anchor_label=Currency Code",
+          "anchor_label=Geand Total",
+          "anchor_label=Grand Total",
+          "anchor_label=Grend Total",
+          "anchor_label=Het Amount",
+          "anchor_label=Invoice 1D",
+          "anchor_label=Invoice Date",
+          "anchor_label=Invoice ID",
+          "anchor_label=Invoice Number",
+          "anchor_label=Invoices Date",
+          "anchor_label=Net Amaunt",
+          "anchor_label=Net Amcunt",
+          "anchor_label=Net Amount",
+          "anchor_label=Orand Total",
+          "anchor_label=Paymant Copy",
+          "anchor_label=Payment Copy",
+          "anchor_label=Sabtotal",
+          "anchor_label=Sales Tax",
+          "anchor_label=Sebtotal",
+          "anchor_label=Subtotal",
+          "anchor_label=Subtotl",
+          "anchor_label=Suppier",
+          "anchor_label=Supplier",
+          "anchor_label=VAT Amoun",
+          "anchor_label=VAT Amount",
+          "anchor_label=VAT Amount ",
+          "anchor_label=Vendor",
+          "anchor_label=Veodor",
+          "anchor_label=Wet Amount",
+          "anchor_label=Wet amount",
+          "anchor_label=invoice Date",
+          "anchor_label=vender",
+          "anchor_label=‘Amount Due",
+          "anchor_label=‘Sales Tax",
+          "anchor_label=‘Sales tax",
+          "anchor_label=‘Supplier",
+          "anchor_label=‘VAT Amount",
+          "anchor_label=‘Vendor",
+          "anchor_label=<MISSING>",
+          "anchor_label=<UNKNOWN>"
+        ],
+        "drops": [
+          [
+            0.3578258737176707,
+            0.3561368209255533
+          ],
+          [
+            0.3688058361087192,
+            0.352112676056338
+          ],
+          [
+            0.35599361375927074,
+            0.352112676056338
+          ],
+          [
+            0.357077108130035,
+            0.358148893360161
+          ],
+          [
+            0.35306055070372633,
+            0.3340040241448692
+          ]
+        ],
+        "mean_drop": [
+          0.3585525964838844,
+          0.3505030181086519
+        ],
+        "sd": [
+          0.0060113449847306235,
+          0.00958642193124476
+        ]
+      },
+      "text_shape": {
+        "columns": [
+          "span_tokens",
+          "character_count",
+          "digit_fraction",
+          "alpha_fraction",
+          "punctuation_fraction",
+          "span_tokens__missing",
+          "character_count__missing",
+          "digit_fraction__missing",
+          "alpha_fraction__missing",
+          "punctuation_fraction__missing",
+          "text_format=date_like",
+          "text_format=decimal_like",
+          "text_format=digits",
+          "text_format=letters",
+          "text_format=mixed",
+          "text_format=<MISSING>",
+          "text_format=<UNKNOWN>"
+        ],
+        "drops": [
+          [
+            0.22242789176389088,
+            0.2676056338028169
+          ],
+          [
+            0.230885572210616,
+            0.2676056338028169
+          ],
+          [
+            0.2279973410739995,
+            0.2575452716297787
+          ],
+          [
+            0.21101003279509145,
+            0.25553319919517103
+          ],
+          [
+            0.21693121115009983,
+            0.2515090543259557
+          ]
+        ],
+        "mean_drop": [
+          0.22185040979873955,
+          0.2599597585513078
+        ],
+        "sd": [
+          0.008084935037738869,
+          0.007310222182931559
+        ]
+      }
+    }
+  },
+  "shap_model": "xgboost_geometry",
+  "shap_units": "raw logit (TreeSHAP native predictor)",
+  "shap_examples": [
+    {
+      "index": 35,
+      "baseline_logit": -1.8801918029785156,
+      "logit": 5.656003475189209,
+      "contributions": {
+        "left": 0.0016093365848064423,
+        "top": -0.030270464718341827,
+        "width": 0.061796557158231735,
+        "height": 0.11733859777450562,
+        "row_fraction": -0.04389170557260513,
+        "row_count": 0.18188512325286865,
+        "span_tokens": -0.0010245603043586016,
+        "character_count": -0.09243808686733246,
+        "digit_fraction": 0.1041959673166275,
+        "alpha_fraction": 1.1363658905029297,
+        "punctuation_fraction": 0.3461511433124542,
+        "mean_confidence": 0.3227996826171875,
+        "min_confidence": 0.6560655236244202,
+        "label_edits": 0.022893261164426804,
+        "matching_labels": -0.02777121588587761,
+        "label_dx": -0.03998579829931259,
+        "label_dy": 0.016337119042873383,
+        "label_right_gap": 0.03320050239562988,
+        "label_below_gap": -0.07190921902656555,
+        "label_left_offset": -0.06684460490942001,
+        "field_candidate_count": -0.07813982665538788,
+        "field_distinct_values": 0.048873934894800186,
+        "value_support": 0.0,
+        "confidence_delta": 0.18691323697566986,
+        "typical_glyph_height_fraction": 0.2693072259426117,
+        "left__missing": 0.0,
+        "top__missing": 0.0,
+        "width__missing": 0.0,
+        "height__missing": 0.0,
+        "row_fraction__missing": 0.0,
+        "row_count__missing": 0.0,
+        "span_tokens__missing": 0.0,
+        "character_count__missing": 0.0,
+        "digit_fraction__missing": 0.0,
+        "alpha_fraction__missing": 0.0,
+        "punctuation_fraction__missing": 0.0,
+        "mean_confidence__missing": 0.0,
+        "min_confidence__missing": 0.0,
+        "label_edits__missing": -0.011775463819503784,
+        "matching_labels__missing": 0.0,
+        "label_dx__missing": -0.004099872894585133,
+        "label_dy__missing": 0.0,
+        "label_right_gap__missing": 0.0,
+        "label_below_gap__missing": 0.0,
+        "label_left_offset__missing": 0.0,
+        "field_candidate_count__missing": 0.0,
+        "field_distinct_values__missing": 0.0,
+        "value_support__missing": 0.0,
+        "confidence_delta__missing": 0.0,
+        "typical_glyph_height_fraction__missing": 0.0,
+        "field=currency": 0.0,
+        "field=date": -0.0015823007561266422,
+        "field=invoice_number": 0.0,
+        "field=subtotal": 0.0,
+        "field=supplier": 0.0,
+        "field=tax": -0.005045756697654724,
+        "field=total": 0.0,
+        "field=<MISSING>": 0.0,
+        "field=<UNKNOWN>": 0.0,
+        "anchor_label=Amount Dua": 0.0,
+        "anchor_label=Amount Due": 0.006757135968655348,
+        "anchor_label=Amount Duo": 0.0,
+        "anchor_label=Billing Date": 0.0,
+        "anchor_label=Billing Dete": 0.0,
+        "anchor_label=Currency": 0.0,
+        "anchor_label=Currency Coda": 0.0,
+        "anchor_label=Currency Code": 0.0,
+        "anchor_label=Geand Total": 0.0,
+        "anchor_label=Grand Total": 0.0,
+        "anchor_label=Grend Total": 0.0,
+        "anchor_label=Het Amount": 0.0,
+        "anchor_label=Invoice 1D": 0.0,
+        "anchor_label=Invoice Date": 0.0,
+        "anchor_label=Invoice ID": -0.0020055766217410564,
+        "anchor_label=Invoice Number": 0.0,
+        "anchor_label=Invoices Date": 0.0,
+        "anchor_label=Net Amaunt": 0.0,
+        "anchor_label=Net Amcunt": 0.0,
+        "anchor_label=Net Amount": 0.0,
+        "anchor_label=Orand Total": 0.0,
+        "anchor_label=Paymant Copy": 0.0,
+        "anchor_label=Payment Copy": 0.0,
+        "anchor_label=Sabtotal": 0.0,
+        "anchor_label=Sales Tax": 0.0,
+        "anchor_label=Sebtotal": 0.0,
+        "anchor_label=Subtotal": 0.0,
+        "anchor_label=Subtotl": 0.0,
+        "anchor_label=Suppier": 0.0,
+        "anchor_label=Supplier": 0.0,
+        "anchor_label=VAT Amoun": 0.0,
+        "anchor_label=VAT Amount": -0.0011087445309385657,
+        "anchor_label=VAT Amount ": 0.0,
+        "anchor_label=Vendor": 0.0,
+        "anchor_label=Veodor": 0.0,
+        "anchor_label=Wet Amount": 0.0,
+        "anchor_label=Wet amount": 0.0,
+        "anchor_label=invoice Date": 0.0,
+        "anchor_label=vender": 0.0,
+        "anchor_label=‘Amount Due": 0.0,
+        "anchor_label=‘Sales Tax": 0.0,
+        "anchor_label=‘Sales tax": 0.0,
+        "anchor_label=‘Supplier": 0.0,
+        "anchor_label=‘VAT Amount": 0.0,
+        "anchor_label=‘Vendor": 0.0,
+        "anchor_label=<MISSING>": 0.0,
+        "anchor_label=<UNKNOWN>": 0.0,
+        "text_format=date_like": 0.009602370671927929,
+        "text_format=decimal_like": -0.0034577222540974617,
+        "text_format=digits": 0.0,
+        "text_format=letters": 0.0,
+        "text_format=mixed": -0.03625524416565895,
+        "text_format=<MISSING>": 0.0,
+        "text_format=<UNKNOWN>": 0.0,
+        "anchor_cost": 0.6753568649291992,
+        "anchor_dx": -0.011344651691615582,
+        "anchor_dy": 0.006100259721279144,
+        "horizontal_overlap": 0.0,
+        "vertical_overlap": 0.0,
+        "row_offset": 0.09419407695531845,
+        "column_offset": 0.13014928996562958,
+        "competing_cost": 0.1503816694021225,
+        "own_minus_other": 1.1280003786087036,
+        "own_nearer": 0.0,
+        "relative_rank": 0.32301586866378784,
+        "gap_to_best": 1.6938995122909546,
+        "gap_to_other_candidate": 0.2680129110813141,
+        "confidence_rank": 0.035493794828653336,
+        "neighbor_count": 0.07266221940517426,
+        "anchor_cost__missing": 0.0,
+        "anchor_dx__missing": 0.0,
+        "anchor_dy__missing": 0.0,
+        "horizontal_overlap__missing": 0.0,
+        "vertical_overlap__missing": 0.0,
+        "row_offset__missing": 0.0,
+        "column_offset__missing": 0.0,
+        "competing_cost__missing": 0.0,
+        "own_minus_other__missing": -0.021435614675283432,
+        "own_nearer__missing": -0.005192002281546593,
+        "relative_rank__missing": 0.0,
+        "gap_to_best__missing": 0.0,
+        "gap_to_other_candidate__missing": -0.007587091065943241,
+        "confidence_rank__missing": 0.0,
+        "neighbor_count__missing": 0.0
+      },
+      "strongest": [
+        {
+          "feature": "gap_to_best",
+          "contribution": 1.6938995122909546,
+          "value": -0.8772296076073477
+        },
+        {
+          "feature": "alpha_fraction",
+          "contribution": 1.1363658905029297,
+          "value": -1.5289288759231567
+        },
+        {
+          "feature": "own_minus_other",
+          "contribution": 1.1280003786087036,
+          "value": -0.7795114395142573
+        },
+        {
+          "feature": "anchor_cost",
+          "contribution": 0.6753568649291992,
+          "value": -0.9075239192641974
+        },
+        {
+          "feature": "min_confidence",
+          "contribution": 0.6560655236244202,
+          "value": 0.4483509361743927
+        },
+        {
+          "feature": "punctuation_fraction",
+          "contribution": 0.3461511433124542,
+          "value": 1.1252743005752563
+        },
+        {
+          "feature": "relative_rank",
+          "contribution": 0.32301586866378784,
+          "value": -1.4704409118046078
+        },
+        {
+          "feature": "mean_confidence",
+          "contribution": 0.3227996826171875,
+          "value": 0.44023236632347107
+        }
+      ],
+      "metadata": {
+        "image_id": "080_clean",
+        "original": 80,
+        "family": 18,
+        "profile": "clean",
+        "candidate_index": 35,
+        "field": "subtotal",
+        "value": "1774.06",
+        "raw": "1774.06",
+        "box": [
+          397,
+          376,
+          464,
+          388
+        ],
+        "rule_rejection": null
+      },
+      "score": 0.9965157508850098,
+      "supervised_label": 1
+    },
+    {
+      "index": 111,
+      "baseline_logit": -1.8801918029785156,
+      "logit": 3.1406776905059814,
+      "contributions": {
+        "left": 0.012047170661389828,
+        "top": -0.04667406529188156,
+        "width": 0.07582688331604004,
+        "height": 0.08299356698989868,
+        "row_fraction": -0.06834357231855392,
+        "row_count": 0.19697105884552002,
+        "span_tokens": -0.0010245603043586016,
+        "character_count": -0.08023478835821152,
+        "digit_fraction": 0.09558829665184021,
+        "alpha_fraction": 0.9977008104324341,
+        "punctuation_fraction": 0.3448534309864044,
+        "mean_confidence": -0.26820987462997437,
+        "min_confidence": -0.503639280796051,
+        "label_edits": 0.019266560673713684,
+        "matching_labels": -0.02777121588587761,
+        "label_dx": -0.026042919605970383,
+        "label_dy": 0.03830897808074951,
+        "label_right_gap": 0.009131152182817459,
+        "label_below_gap": -0.07265957444906235,
+        "label_left_offset": -0.06684460490942001,
+        "field_candidate_count": -0.07813982665538788,
+        "field_distinct_values": 0.046902719885110855,
+        "value_support": 0.0,
+        "confidence_delta": 0.02598528377711773,
+        "typical_glyph_height_fraction": 0.31914615631103516,
+        "left__missing": 0.0,
+        "top__missing": 0.0,
+        "width__missing": 0.0,
+        "height__missing": 0.0,
+        "row_fraction__missing": 0.0,
+        "row_count__missing": 0.0,
+        "span_tokens__missing": 0.0,
+        "character_count__missing": 0.0,
+        "digit_fraction__missing": 0.0,
+        "alpha_fraction__missing": 0.0,
+        "punctuation_fraction__missing": 0.0,
+        "mean_confidence__missing": 0.0,
+        "min_confidence__missing": 0.0,
+        "label_edits__missing": -0.011612543836236,
+        "matching_labels__missing": 0.0,
+        "label_dx__missing": -0.0039362856186926365,
+        "label_dy__missing": 0.0,
+        "label_right_gap__missing": 0.0,
+        "label_below_gap__missing": 0.0,
+        "label_left_offset__missing": 0.0,
+        "field_candidate_count__missing": 0.0,
+        "field_distinct_values__missing": 0.0,
+        "value_support__missing": 0.0,
+        "confidence_delta__missing": 0.0,
+        "typical_glyph_height_fraction__missing": 0.0,
+        "field=currency": 0.0,
+        "field=date": -0.0015823007561266422,
+        "field=invoice_number": 0.0,
+        "field=subtotal": 0.0,
+        "field=supplier": 0.0,
+        "field=tax": -0.005045756697654724,
+        "field=total": 0.0,
+        "field=<MISSING>": 0.0,
+        "field=<UNKNOWN>": 0.0,
+        "anchor_label=Amount Dua": 0.0,
+        "anchor_label=Amount Due": 0.006757135968655348,
+        "anchor_label=Amount Duo": 0.0,
+        "anchor_label=Billing Date": 0.0,
+        "anchor_label=Billing Dete": 0.0,
+        "anchor_label=Currency": 0.0,
+        "anchor_label=Currency Coda": 0.0,
+        "anchor_label=Currency Code": 0.0,
+        "anchor_label=Geand Total": 0.0,
+        "anchor_label=Grand Total": 0.0,
+        "anchor_label=Grend Total": 0.0,
+        "anchor_label=Het Amount": 0.0,
+        "anchor_label=Invoice 1D": 0.0,
+        "anchor_label=Invoice Date": 0.0,
+        "anchor_label=Invoice ID": -0.0020055766217410564,
+        "anchor_label=Invoice Number": 0.0,
+        "anchor_label=Invoices Date": 0.0,
+        "anchor_label=Net Amaunt": 0.0,
+        "anchor_label=Net Amcunt": 0.0,
+        "anchor_label=Net Amount": 0.0,
+        "anchor_label=Orand Total": 0.0,
+        "anchor_label=Paymant Copy": 0.0,
+        "anchor_label=Payment Copy": 0.0,
+        "anchor_label=Sabtotal": 0.0,
+        "anchor_label=Sales Tax": 0.0,
+        "anchor_label=Sebtotal": 0.0,
+        "anchor_label=Subtotal": 0.0,
+        "anchor_label=Subtotl": 0.0,
+        "anchor_label=Suppier": 0.0,
+        "anchor_label=Supplier": 0.0,
+        "anchor_label=VAT Amoun": 0.0,
+        "anchor_label=VAT Amount": -0.0027629025280475616,
+        "anchor_label=VAT Amount ": 0.0,
+        "anchor_label=Vendor": 0.0,
+        "anchor_label=Veodor": 0.0,
+        "anchor_label=Wet Amount": 0.0,
+        "anchor_label=Wet amount": 0.0,
+        "anchor_label=invoice Date": 0.0,
+        "anchor_label=vender": 0.0,
+        "anchor_label=‘Amount Due": 0.0,
+        "anchor_label=‘Sales Tax": 0.0,
+        "anchor_label=‘Sales tax": 0.0,
+        "anchor_label=‘Supplier": 0.0,
+        "anchor_label=‘VAT Amount": 0.0,
+        "anchor_label=‘Vendor": 0.0,
+        "anchor_label=<MISSING>": 0.0,
+        "anchor_label=<UNKNOWN>": 0.0,
+        "text_format=date_like": 0.009602370671927929,
+        "text_format=decimal_like": -0.0014907700242474675,
+        "text_format=digits": 0.0,
+        "text_format=letters": 0.0,
+        "text_format=mixed": -0.03832869231700897,
+        "text_format=<MISSING>": 0.0,
+        "text_format=<UNKNOWN>": 0.0,
+        "anchor_cost": 0.5721816420555115,
+        "anchor_dx": -0.019709667190909386,
+        "anchor_dy": 0.006100259721279144,
+        "horizontal_overlap": 0.0,
+        "vertical_overlap": 0.0,
+        "row_offset": 0.11911634355783463,
+        "column_offset": 0.0749189704656601,
+        "competing_cost": 0.12355837225914001,
+        "own_minus_other": 0.9450293183326721,
+        "own_nearer": 0.0,
+        "relative_rank": 0.31919652223587036,
+        "gap_to_best": 1.6600253582000732,
+        "gap_to_other_candidate": 0.24356380105018616,
+        "confidence_rank": -0.027466274797916412,
+        "neighbor_count": 0.06383756548166275,
+        "anchor_cost__missing": 0.0,
+        "anchor_dx__missing": 0.0,
+        "anchor_dy__missing": 0.0,
+        "horizontal_overlap__missing": 0.0,
+        "vertical_overlap__missing": 0.0,
+        "row_offset__missing": 0.0,
+        "column_offset__missing": 0.0,
+        "competing_cost__missing": 0.0,
+        "own_minus_other__missing": -0.021435614675283432,
+        "own_nearer__missing": -0.005192002281546593,
+        "relative_rank__missing": 0.0,
+        "gap_to_best__missing": 0.0,
+        "gap_to_other_candidate__missing": -0.007587091065943241,
+        "confidence_rank__missing": 0.0,
+        "neighbor_count__missing": 0.0
+      },
+      "strongest": [
+        {
+          "feature": "gap_to_best",
+          "contribution": 1.6600253582000732,
+          "value": -0.8772296076073477
+        },
+        {
+          "feature": "alpha_fraction",
+          "contribution": 0.9977008104324341,
+          "value": -1.5289288759231567
+        },
+        {
+          "feature": "own_minus_other",
+          "contribution": 0.9450293183326721,
+          "value": -0.7727163496867245
+        },
+        {
+          "feature": "anchor_cost",
+          "contribution": 0.5721816420555115,
+          "value": -0.9088778136177001
+        },
+        {
+          "feature": "min_confidence",
+          "contribution": -0.503639280796051,
+          "value": -0.22711914777755737
+        },
+        {
+          "feature": "punctuation_fraction",
+          "contribution": 0.3448534309864044,
+          "value": 1.1252743005752563
+        },
+        {
+          "feature": "relative_rank",
+          "contribution": 0.31919652223587036,
+          "value": -1.4704409118046078
+        },
+        {
+          "feature": "typical_glyph_height_fraction",
+          "contribution": 0.31914615631103516,
+          "value": -0.4822804629802704
+        }
+      ],
+      "metadata": {
+        "image_id": "080_rotation",
+        "original": 80,
+        "family": 18,
+        "profile": "rotation",
+        "candidate_index": 35,
+        "field": "subtotal",
+        "value": "1774.08",
+        "raw": "1774.08",
+        "box": [
+          407,
+          368,
+          476,
+          387
+        ],
+        "rule_rejection": null
+      },
+      "score": 0.9585398435592651,
+      "supervised_label": 0
+    },
+    {
+      "index": 394,
+      "baseline_logit": -1.8801918029785156,
+      "logit": -0.3345479965209961,
+      "contributions": {
+        "left": -0.06464928388595581,
+        "top": 0.11100059002637863,
+        "width": -0.26980459690093994,
+        "height": -0.23573610186576843,
+        "row_fraction": -0.010816900059580803,
+        "row_count": -0.22234337031841278,
+        "span_tokens": -0.0010935332393273711,
+        "character_count": -0.17747485637664795,
+        "digit_fraction": 0.061399511992931366,
+        "alpha_fraction": 0.811768651008606,
+        "punctuation_fraction": 0.3174503743648529,
+        "mean_confidence": -0.4056805670261383,
+        "min_confidence": -0.45188015699386597,
+        "label_edits": 0.011110803112387657,
+        "matching_labels": -0.01696990430355072,
+        "label_dx": -0.03430834412574768,
+        "label_dy": 0.0009247278794646263,
+        "label_right_gap": 0.009158207103610039,
+        "label_below_gap": 0.018920086324214935,
+        "label_left_offset": 0.12236792594194412,
+        "field_candidate_count": -0.16651612520217896,
+        "field_distinct_values": -0.09841904044151306,
+        "value_support": 0.0,
+        "confidence_delta": -0.5389487743377686,
+        "typical_glyph_height_fraction": 0.06753594428300858,
+        "left__missing": 0.0,
+        "top__missing": 0.0,
+        "width__missing": 0.0,
+        "height__missing": 0.0,
+        "row_fraction__missing": 0.0,
+        "row_count__missing": 0.0,
+        "span_tokens__missing": 0.0,
+        "character_count__missing": 0.0,
+        "digit_fraction__missing": 0.0,
+        "alpha_fraction__missing": 0.0,
+        "punctuation_fraction__missing": 0.0,
+        "mean_confidence__missing": 0.0,
+        "min_confidence__missing": 0.0,
+        "label_edits__missing": -0.008608091622591019,
+        "matching_labels__missing": 0.0,
+        "label_dx__missing": -0.0039362856186926365,
+        "label_dy__missing": 0.0,
+        "label_right_gap__missing": 0.0,
+        "label_below_gap__missing": 0.0,
+        "label_left_offset__missing": 0.0,
+        "field_candidate_count__missing": 0.0,
+        "field_distinct_values__missing": 0.0,
+        "value_support__missing": 0.0,
+        "confidence_delta__missing": 0.0,
+        "typical_glyph_height_fraction__missing": 0.0,
+        "field=currency": 0.0,
+        "field=date": -0.0014803481753915548,
+        "field=invoice_number": 0.0,
+        "field=subtotal": 0.0,
+        "field=supplier": 0.0,
+        "field=tax": -0.005032074637711048,
+        "field=total": 0.0,
+        "field=<MISSING>": 0.0,
+        "field=<UNKNOWN>": 0.0,
+        "anchor_label=Amount Dua": 0.0,
+        "anchor_label=Amount Due": 0.004325085785239935,
+        "anchor_label=Amount Duo": 0.0,
+        "anchor_label=Billing Date": 0.0,
+        "anchor_label=Billing Dete": 0.0,
+        "anchor_label=Currency": 0.0,
+        "anchor_label=Currency Coda": 0.0,
+        "anchor_label=Currency Code": 0.0,
+        "anchor_label=Geand Total": 0.0,
+        "anchor_label=Grand Total": 0.0,
+        "anchor_label=Grend Total": 0.0,
+        "anchor_label=Het Amount": 0.0,
+        "anchor_label=Invoice 1D": 0.0,
+        "anchor_label=Invoice Date": 0.0,
+        "anchor_label=Invoice ID": -0.013159291818737984,
+        "anchor_label=Invoice Number": 0.0,
+        "anchor_label=Invoices Date": 0.0,
+        "anchor_label=Net Amaunt": 0.0,
+        "anchor_label=Net Amcunt": 0.0,
+        "anchor_label=Net Amount": 0.0,
+        "anchor_label=Orand Total": 0.0,
+        "anchor_label=Paymant Copy": 0.0,
+        "anchor_label=Payment Copy": 0.0,
+        "anchor_label=Sabtotal": 0.0,
+        "anchor_label=Sales Tax": 0.0,
+        "anchor_label=Sebtotal": 0.0,
+        "anchor_label=Subtotal": 0.0,
+        "anchor_label=Subtotl": 0.0,
+        "anchor_label=Suppier": 0.0,
+        "anchor_label=Supplier": 0.0,
+        "anchor_label=VAT Amoun": 0.0,
+        "anchor_label=VAT Amount": -0.0027629025280475616,
+        "anchor_label=VAT Amount ": 0.0,
+        "anchor_label=Vendor": 0.0,
+        "anchor_label=Veodor": 0.0,
+        "anchor_label=Wet Amount": 0.0,
+        "anchor_label=Wet amount": 0.0,
+        "anchor_label=invoice Date": 0.0,
+        "anchor_label=vender": 0.0,
+        "anchor_label=‘Amount Due": 0.0,
+        "anchor_label=‘Sales Tax": 0.0,
+        "anchor_label=‘Sales tax": 0.0,
+        "anchor_label=‘Supplier": 0.0,
+        "anchor_label=‘VAT Amount": 0.0,
+        "anchor_label=‘Vendor": 0.0,
+        "anchor_label=<MISSING>": 0.0,
+        "anchor_label=<UNKNOWN>": 0.0,
+        "text_format=date_like": 0.0016191385220736265,
+        "text_format=decimal_like": 0.0023473287001252174,
+        "text_format=digits": 0.0,
+        "text_format=letters": 0.0,
+        "text_format=mixed": 0.07278180867433548,
+        "text_format=<MISSING>": 0.0,
+        "text_format=<UNKNOWN>": 0.0,
+        "anchor_cost": 0.3480902314186096,
+        "anchor_dx": -0.027141522616147995,
+        "anchor_dy": 0.006100259721279144,
+        "horizontal_overlap": 0.0,
+        "vertical_overlap": 0.0,
+        "row_offset": -0.024240534752607346,
+        "column_offset": -0.11808629333972931,
+        "competing_cost": 0.04032224044203758,
+        "own_minus_other": 0.7826864123344421,
+        "own_nearer": 0.0,
+        "relative_rank": 0.33167192339897156,
+        "gap_to_best": 1.2423508167266846,
+        "gap_to_other_candidate": 0.261968731880188,
+        "confidence_rank": 0.0110617745667696,
+        "neighbor_count": -0.18150530755519867,
+        "anchor_cost__missing": 0.0,
+        "anchor_dx__missing": 0.0,
+        "anchor_dy__missing": 0.0,
+        "horizontal_overlap__missing": 0.0,
+        "vertical_overlap__missing": 0.0,
+        "row_offset__missing": 0.0,
+        "column_offset__missing": 0.0,
+        "competing_cost__missing": 0.0,
+        "own_minus_other__missing": -0.006822681985795498,
+        "own_nearer__missing": -0.00076660281047225,
+        "relative_rank__missing": 0.0,
+        "gap_to_best__missing": 0.0,
+        "gap_to_other_candidate__missing": -0.0031352187506854534,
+        "confidence_rank__missing": 0.0,
+        "neighbor_count__missing": 0.0
+      },
+      "strongest": [
+        {
+          "feature": "gap_to_best",
+          "contribution": 1.2423508167266846,
+          "value": -0.8772296076073477
+        },
+        {
+          "feature": "alpha_fraction",
+          "contribution": 0.811768651008606,
+          "value": -1.1582578420639038
+        },
+        {
+          "feature": "own_minus_other",
+          "contribution": 0.7826864123344421,
+          "value": -1.5193900219749528
+        },
+        {
+          "feature": "confidence_delta",
+          "contribution": -0.5389487743377686,
+          "value": -1.3713089227676392
+        },
+        {
+          "feature": "min_confidence",
+          "contribution": -0.45188015699386597,
+          "value": -1.0095874071121216
+        },
+        {
+          "feature": "mean_confidence",
+          "contribution": -0.4056805670261383,
+          "value": -1.069345235824585
+        },
+        {
+          "feature": "anchor_cost",
+          "contribution": 0.3480902314186096,
+          "value": -0.9292998424324244
+        },
+        {
+          "feature": "relative_rank",
+          "contribution": 0.33167192339897156,
+          "value": -1.4704409118046078
+        }
+      ],
+      "metadata": {
+        "image_id": "082_clean",
+        "original": 82,
+        "family": 20,
+        "profile": "clean",
+        "candidate_index": 14,
+        "field": "invoice_number",
+        "value": "P-1082",
+        "raw": "P-1082",
+        "box": [
+          192,
+          142,
+          244,
+          153
+        ],
+        "rule_rejection": null
+      },
+      "score": 0.4171344041824341,
+      "supervised_label": 1
+    }
+  ],
+  "selected_examples": [
+    {
+      "image_id": "080_clean",
+      "profile": "clean",
+      "field": "subtotal",
+      "expected": "1774.06",
+      "value": "1774.06",
+      "value_correct": true,
+      "evidence_correct": true,
+      "score": 0.9965157508850098,
+      "candidate_index": 35,
+      "box": [
+        397,
+        376,
+        464,
+        388
+      ],
+      "candidate_rejected": false,
+      "evidence_reachable": true
+    },
+    {
+      "image_id": "080_rotation",
+      "profile": "rotation",
+      "field": "subtotal",
+      "expected": "1774.06",
+      "value": "1774.08",
+      "value_correct": false,
+      "evidence_correct": false,
+      "score": 0.9585398435592651,
+      "candidate_index": 35,
+      "box": [
+        407,
+        368,
+        476,
+        387
+      ],
+      "candidate_rejected": false,
+      "evidence_reachable": false
+    },
+    {
+      "image_id": "082_clean",
+      "profile": "clean",
+      "field": "invoice_number",
+      "expected": "P-1082",
+      "value": null,
+      "value_correct": false,
+      "evidence_correct": false,
+      "score": null,
+      "candidate_index": null,
+      "box": null,
+      "candidate_rejected": false,
+      "evidence_reachable": true
+    }
+  ],
+  "reference_resources": {
+    "geometry": {
+      "fit_seconds": 0.20763823700053763,
+      "batch_rows": 3625,
+      "median_inference_ms": 0.11180799992871471,
+      "json_estimator_bytes": 2446
+    },
+    "interactions_no_arithmetic": {
+      "fit_seconds": 1.057968222999989,
+      "batch_rows": 3625,
+      "median_inference_ms": 0.17907900019054068,
+      "json_estimator_bytes": 5024
+    },
+    "rules": {
+      "fit_seconds": 0.0,
+      "selection_ms": 1.9417759995121742
+    }
+  }
+}

@@ -50,3 +50,7 @@ See the [first supervised model experiment](reports/session06/README.md) and the
 ## Session 6.1
 
 See the [advanced ranking and hybrid comparison](reports/session06b/README.md) and the [executed ranking notebook](notebooks/06b_advanced_features_and_ranking.ipynb).
+
+## Session 7
+
+See the [CPU tree experiment and PyTorch handoff](reports/session07/README.md) and the [executed tree notebook](notebooks/07_tree_based_models.ipynb).
