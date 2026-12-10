@@ -1,7 +1,7 @@
 {
   "checkpoint": "microsoft/layoutlm-base-uncased",
-  "status": "weights_download_blocked",
-  "checkpoint_obtained": false,
+  "status": "smoke_passed",
+  "checkpoint_obtained": true,
   "revision_verified": true,
   "revision": "30e3cdd39c11f09757b0fcf7598533d05052acef",
   "weight": "model.safetensors",
@@ -11,9 +11,8 @@
   "tokenizer_files_downloaded_and_hashed": true,
   "pretraining_data_terms_verified": false,
   "pretraining_dataset_reported_by_microsoft": "IIT-CDIP Test Collection 1.0",
-  "failed_host": "us.aws.cdn.hf.co",
-  "network_error": "Cloud proxy returned HTTP 403 on the official weight CDN redirect",
-  "official_smoke_test_performed": false,
+  "official_smoke_test_performed": true,
   "pilot_embeddings_generated": false,
-  "heads_trained": false
+  "heads_trained": false,
+  "observed_weight_sha256": "12dc61379140da492da29b38b533cf1fd79e20adff5065a20651b4f7499cd922"
 }
