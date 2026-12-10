@@ -62,3 +62,7 @@ See the [CPU deep learning experiment and Transformer handoff](reports/session08
 ## Session 9
 
 See the [LayoutLM provenance, embedding protocol and status](reports/session09/README.md) and the [executed Transformer notebook](notebooks/09_transformers_document_intelligence.ipynb).
+
+## Session 9.1
+
+See the [matched manual control and CPU adaptation study](reports/session09b/README.md) and the [fine-tuning and PEFT notebook](notebooks/09b_fine_tuning_and_peft.ipynb).
