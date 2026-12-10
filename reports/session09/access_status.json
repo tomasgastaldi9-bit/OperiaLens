@@ -1,0 +1,15 @@
+{
+  "checkpoint": "microsoft/layoutlm-base-uncased",
+  "status": "blocked",
+  "checkpoint_obtained": false,
+  "revision_verified": false,
+  "license_verified_for_exact_artifacts": false,
+  "source_endpoint": "https://huggingface.co/api/models/microsoft/layoutlm-base-uncased",
+  "network_error": "Cloud proxy denied the HTTPS tunnel with HTTP 403. The environment change was rejected by its published configuration.",
+  "verified_upstream_source": {
+    "repository": "https://github.com/microsoft/unilm",
+    "revision": "31c5b904ca1bf2afb4c234a6675c683a4e5fc7cd",
+    "code_license": "MIT",
+    "documented_pretraining_dataset": "IIT-CDIP Test Collection 1.0"
+  }
+}

@@ -8,6 +8,7 @@ dependencies = [
     "pillow",
     "scikit-learn>=1.10.0",
     "torch>=2.15.0",
+    "transformers>=4.57,<5",
     "xgboost-cpu>=3.4.1",
 ]
 
