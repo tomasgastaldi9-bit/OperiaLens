@@ -1,0 +1,55 @@
+{
+  "source": "3a5dccaf51f0701769ff64beb751a582e20f9f7d",
+  "revision": "30e3cdd39c11f09757b0fcf7598533d05052acef",
+  "mode": "frozen",
+  "params": {
+    "total": 112629514,
+    "trained": 1546,
+    "encoder_trained": 0
+  },
+  "pre_training_peak_mib": 589.40234375,
+  "peak_rss_mib": 936.50390625,
+  "fit": {
+    "seconds": 0.33736030500222114,
+    "records": [
+      {
+        "id": "020_perspective",
+        "family": 2,
+        "known": 34,
+        "loss": 0.6909042596817017,
+        "step_ms": 149.01802899839822
+      },
+      {
+        "id": "055_jpeg_low_resolution",
+        "family": 1,
+        "known": 38,
+        "loss": 0.6025948524475098,
+        "step_ms": 95.28848100308096
+      },
+      {
+        "id": "000_clean",
+        "family": 0,
+        "known": 25,
+        "loss": 0.5453009605407715,
+        "step_ms": 92.96821700263536
+      }
+    ],
+    "gradients": [
+      {
+        "head": 5.36375622823643
+      },
+      {
+        "head": 3.6420550873398683
+      },
+      {
+        "head": 3.1230111117101553
+      }
+    ],
+    "median_step_ms": 95.28848100308096
+  },
+  "inference": {
+    "pages": 3,
+    "median_ms": 110.13204200207838,
+    "p95_ms": 134.45330809699954
+  }
+}
