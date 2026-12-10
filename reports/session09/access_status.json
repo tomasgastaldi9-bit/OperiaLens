@@ -1,6 +1,6 @@
 {
   "checkpoint": "microsoft/layoutlm-base-uncased",
-  "status": "pilot_encoded",
+  "status": "completed",
   "checkpoint_obtained": true,
   "revision_verified": true,
   "revision": "30e3cdd39c11f09757b0fcf7598533d05052acef",
@@ -13,6 +13,6 @@
   "pretraining_dataset_reported_by_microsoft": "IIT-CDIP Test Collection 1.0",
   "official_smoke_test_performed": true,
   "pilot_embeddings_generated": true,
-  "heads_trained": false,
+  "heads_trained": true,
   "observed_weight_sha256": "12dc61379140da492da29b38b533cf1fd79e20adff5065a20651b4f7499cd922"
 }

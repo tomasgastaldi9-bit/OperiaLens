@@ -50,10 +50,26 @@ for name,row in ref['methods'].items():
     print(name, 'macro F1:', round(row['document']['macro_value_f1'],4),
           'evidence-correct fields:', m['evidence_tp'])
 if good.exists():
+    import gzip
+    import matplotlib.pyplot as plt
+
     results = json.loads(good.read_text())['methods']
     for name in ('neutral','layout','combined','layoutlm_hybrid'):
         row = results[name]['document']
         print(name,'macro F1:',round(row['macro_value_f1'],4),'evidence TP:',row['overall']['evidence_tp'])
+    with gzip.open(root/'diagnostic_curves.json.gz','rt') as stream:
+        curves = json.load(stream)
+    fig, ax = plt.subplots(figsize=(8, 4.5))
+    for name, curve in curves.items():
+        points = [point for point in curve if point['accepted']]
+        ax.plot([p['coverage'] for p in points], [p['risk'] for p in points], label=name)
+    rules = results['rules']['document']['overall']
+    ax.scatter(rules['coverage'], 1-rules['evidence']['precision'], color='black', label='rules')
+    ax.set(xlabel='Coverage', ylabel='Evidence risk', xlim=(.25,1), ylim=(0,.5))
+    ax.legend()
+    fig.tight_layout()
+    fig.savefig(root/'risk_coverage.png', dpi=150)
+    plt.show()
 else:
     print('Pretrained results unavailable. The reference table above is archived classical and MLP evidence.')"""),
         md(r"""## Practice and interview questions
