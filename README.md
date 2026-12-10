@@ -54,3 +54,7 @@ See the [advanced ranking and hybrid comparison](reports/session06b/README.md) a
 ## Session 7
 
 See the [CPU tree experiment and PyTorch handoff](reports/session07/README.md) and the [executed tree notebook](notebooks/07_tree_based_models.ipynb).
+
+## Session 8
+
+See the [CPU deep learning experiment and Transformer handoff](reports/session08/README.md) and the [executed PyTorch notebook](notebooks/08_deep_learning_pytorch.ipynb).
