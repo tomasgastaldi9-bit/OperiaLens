@@ -58,3 +58,7 @@ See the [CPU tree experiment and PyTorch handoff](reports/session07/README.md) a
 ## Session 8
 
 See the [CPU deep learning experiment and Transformer handoff](reports/session08/README.md) and the [executed PyTorch notebook](notebooks/08_deep_learning_pytorch.ipynb).
+
+## Session 9
+
+See the [LayoutLM provenance, embedding protocol and status](reports/session09/README.md) and the [executed Transformer notebook](notebooks/09_transformers_document_intelligence.ipynb).
