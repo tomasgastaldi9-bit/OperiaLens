@@ -70,14 +70,17 @@ def pin(revision="main"):
         if name == weight and not object_sha:
             raise ValueError("The Model Hub did not provide an upstream SHA-256 for the weight file")
         dest = MODEL_DIR / sha / name
-        acquired = download(url, dest, object_sha)
-        lock["files"][name] = dict(url=url, sha256=acquired, bytes=dest.stat().st_size,
-                                   upstream_lfs_sha256=object_sha)
+        if name == weight:
+            acquired, size = object_sha, entry["size"]
+        else:
+            acquired = download(url, dest, object_sha)
+            size = dest.stat().st_size
+        lock["files"][name] = dict(url=url, sha256=acquired, bytes=size, upstream_lfs_sha256=object_sha)
     write_json(PIN, lock)
     return lock
 
 
-def restore():
+def restore(*, include_weights=True):
     if not PIN.is_file():
         raise FileNotFoundError("Checkpoint is unpinned. Run python -m operia.layoutlm_checkpoint pin first.")
     locked = json.loads(PIN.read_text())
@@ -87,7 +90,11 @@ def restore():
     if locked["weight"] not in WEIGHTS:
         raise ValueError("Unsupported weight type")
     directory = MODEL_DIR / revision
+    if not {"config.json", "vocab.txt", locked["weight"]} <= locked["files"].keys():
+        raise ValueError("Incomplete checkpoint pin")
     for name, entry in locked["files"].items():
+        if name == locked["weight"] and not include_weights:
+            continue
         if name not in (*WEIGHTS, "config.json", "vocab.txt", *OPTIONAL):
             raise ValueError("Unexpected checkpoint artifact")
         expected_url = f"{ORIGIN}/{REPO}/resolve/{revision}/{name}"

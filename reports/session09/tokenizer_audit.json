@@ -1,0 +1,125 @@
+{
+  "revision": "30e3cdd39c11f09757b0fcf7598533d05052acef",
+  "counts": {
+    "overall": {
+      "pages": 500,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 18073,
+      "word_aligned": 18059,
+      "span_subwords": 18059,
+      "label_subwords": 15413
+    },
+    "train": {
+      "pages": 400,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 14448,
+      "word_aligned": 14440,
+      "span_subwords": 14440,
+      "label_subwords": 12325
+    },
+    "train/clean": {
+      "pages": 80,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 2890,
+      "word_aligned": 2890,
+      "span_subwords": 2890,
+      "label_subwords": 2875
+    },
+    "train/shadow_noise": {
+      "pages": 80,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 2894,
+      "word_aligned": 2894,
+      "span_subwords": 2894,
+      "label_subwords": 2878
+    },
+    "train/rotation": {
+      "pages": 80,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 2890,
+      "word_aligned": 2890,
+      "span_subwords": 2890,
+      "label_subwords": 2875
+    },
+    "train/perspective": {
+      "pages": 80,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 2877,
+      "word_aligned": 2877,
+      "span_subwords": 2877,
+      "label_subwords": 2813
+    },
+    "train/jpeg_low_resolution": {
+      "pages": 80,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 2897,
+      "word_aligned": 2889,
+      "span_subwords": 2889,
+      "label_subwords": 884
+    },
+    "validation": {
+      "pages": 100,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 3625,
+      "word_aligned": 3619,
+      "span_subwords": 3619,
+      "label_subwords": 3088
+    },
+    "validation/clean": {
+      "pages": 20,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 724,
+      "word_aligned": 724,
+      "span_subwords": 724,
+      "label_subwords": 722
+    },
+    "validation/shadow_noise": {
+      "pages": 20,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 725,
+      "word_aligned": 725,
+      "span_subwords": 725,
+      "label_subwords": 723
+    },
+    "validation/rotation": {
+      "pages": 20,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 730,
+      "word_aligned": 730,
+      "span_subwords": 730,
+      "label_subwords": 725
+    },
+    "validation/perspective": {
+      "pages": 20,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 733,
+      "word_aligned": 733,
+      "span_subwords": 733,
+      "label_subwords": 731
+    },
+    "validation/jpeg_low_resolution": {
+      "pages": 20,
+      "empty_pages": 0,
+      "truncated_pages": 0,
+      "candidates": 713,
+      "word_aligned": 707,
+      "span_subwords": 707,
+      "label_subwords": 187
+    }
+  },
+  "median_tokenization_and_alignment_ms": 2.0977649992346414,
+  "p95_ms": 4.920990850223461,
+  "measured": "official tokenizer and span alignment only; no encoder loaded"
+}

@@ -34,10 +34,17 @@ def harden(model):
     return model
 
 
+def load_tokenizer(directory):
+    tokenizer_json = directory/"tokenizer.json"
+    return BertTokenizerFast(vocab_file=str(directory/"vocab.txt"),
+                                  tokenizer_file=str(tokenizer_json) if tokenizer_json.exists() else None,
+                                  do_lower_case=True, model_max_length=MAX_TOKENS)
+
+
 def from_checkpoint():
     lock, directory = restore()
     config = LayoutLMConfig.from_pretrained(directory, local_files_only=True)
-    tokenizer = BertTokenizerFast(vocab_file=str(directory/"vocab.txt"), do_lower_case=True, model_max_length=MAX_TOKENS)
+    tokenizer = load_tokenizer(directory)
     model, loading = LayoutLMModel.from_pretrained(directory, config=config, local_files_only=True,
                 use_safetensors=lock["weight"].endswith(".safetensors"), weights_only=True,
                 output_loading_info=True)
@@ -211,9 +218,40 @@ def run(smoke, threads=2):
     write_json(OUT/"embeddings.json", metrics)
 
 
+def audit_tokenizer():
+    checkpoint, directory = restore(include_weights=False)
+    tokenizer = load_tokenizer(directory)
+    counts = defaultdict(lambda: defaultdict(int))
+    elapsed = []
+    for page in corpus():
+        started = perf_counter()
+        plan = plan_page(page["tokens"],page["candidates"],tokenizer)
+        elapsed.append((perf_counter()-started)*1000)
+        stop = len(plan["ids"])-1
+        candidates = plan["spans"]
+        stats = dict(pages=1, empty_pages=plan["words"] == 0, truncated_pages=plan["truncated"],
+                     candidates=len(candidates), word_aligned=sum(bool(span) for span,_,_ in candidates),
+                     span_subwords=sum(bool(complete_subwords(span,plan["all_positions"],stop))
+                                       for span,_,_ in candidates),
+                     label_subwords=sum(bool(complete_subwords(label,plan["all_positions"],stop))
+                                        for _,label,_ in candidates))
+        for key in ("overall",page["split"],f'{page["split"]}/{page["profile"]}'):
+            for name,value in stats.items():
+                counts[key][name] += value
+    assert counts["overall"]["pages"] == 500 and counts["overall"]["candidates"] == 18073
+    write_json(OUT/"tokenizer_audit.json",dict(revision=checkpoint["revision"],counts=counts,
+        median_tokenization_and_alignment_ms=median(elapsed),p95_ms=float(np.quantile(elapsed,.95)),
+        measured="official tokenizer and span alignment only; no encoder loaded"))
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("--smoke", action="store_true")
+    commands = parser.add_mutually_exclusive_group()
+    commands.add_argument("--smoke", action="store_true")
+    commands.add_argument("--audit-tokenizer", action="store_true")
     parser.add_argument("--threads", type=int, default=2)
     args = parser.parse_args()
-    run(args.smoke, args.threads)
+    if args.audit_tokenizer:
+        audit_tokenizer()
+    else:
+        run(args.smoke, args.threads)

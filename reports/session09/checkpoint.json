@@ -1,0 +1,51 @@
+{
+  "repository": "microsoft/layoutlm-base-uncased",
+  "revision": "30e3cdd39c11f09757b0fcf7598533d05052acef",
+  "weight": "model.safetensors",
+  "card_license": "mit",
+  "card_datasets": null,
+  "files": {
+    "model.safetensors": {
+      "url": "https://huggingface.co/microsoft/layoutlm-base-uncased/resolve/30e3cdd39c11f09757b0fcf7598533d05052acef/model.safetensors",
+      "sha256": "12dc61379140da492da29b38b533cf1fd79e20adff5065a20651b4f7499cd922",
+      "bytes": 450536528,
+      "upstream_lfs_sha256": "12dc61379140da492da29b38b533cf1fd79e20adff5065a20651b4f7499cd922"
+    },
+    "config.json": {
+      "url": "https://huggingface.co/microsoft/layoutlm-base-uncased/resolve/30e3cdd39c11f09757b0fcf7598533d05052acef/config.json",
+      "sha256": "1695f8096347352167c18ae138557af5b8ec61927850fe54fc0da25c5e51c89d",
+      "bytes": 606,
+      "upstream_lfs_sha256": null
+    },
+    "vocab.txt": {
+      "url": "https://huggingface.co/microsoft/layoutlm-base-uncased/resolve/30e3cdd39c11f09757b0fcf7598533d05052acef/vocab.txt",
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "bytes": 231508,
+      "upstream_lfs_sha256": null
+    },
+    "README.md": {
+      "url": "https://huggingface.co/microsoft/layoutlm-base-uncased/resolve/30e3cdd39c11f09757b0fcf7598533d05052acef/README.md",
+      "sha256": "153113f8175845034a8c630de567fed7144d7617eeb916eee00bef7121dea322",
+      "bytes": 1536,
+      "upstream_lfs_sha256": null
+    },
+    "tokenizer_config.json": {
+      "url": "https://huggingface.co/microsoft/layoutlm-base-uncased/resolve/30e3cdd39c11f09757b0fcf7598533d05052acef/tokenizer_config.json",
+      "sha256": "08b41811e08f0a108b77cf917abaad7d8fd1237090d997c58dbf0c075e516138",
+      "bytes": 170,
+      "upstream_lfs_sha256": null
+    },
+    "special_tokens_map.json": {
+      "url": "https://huggingface.co/microsoft/layoutlm-base-uncased/resolve/30e3cdd39c11f09757b0fcf7598533d05052acef/special_tokens_map.json",
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "bytes": 112,
+      "upstream_lfs_sha256": null
+    },
+    "tokenizer.json": {
+      "url": "https://huggingface.co/microsoft/layoutlm-base-uncased/resolve/30e3cdd39c11f09757b0fcf7598533d05052acef/tokenizer.json",
+      "sha256": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+      "bytes": 466062,
+      "upstream_lfs_sha256": null
+    }
+  }
+}

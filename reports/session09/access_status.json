@@ -1,15 +1,19 @@
 {
   "checkpoint": "microsoft/layoutlm-base-uncased",
-  "status": "blocked",
+  "status": "weights_download_blocked",
   "checkpoint_obtained": false,
-  "revision_verified": false,
-  "license_verified_for_exact_artifacts": false,
-  "source_endpoint": "https://huggingface.co/api/models/microsoft/layoutlm-base-uncased",
-  "network_error": "Cloud proxy denied the HTTPS tunnel with HTTP 403. The environment change was rejected by its published configuration.",
-  "verified_upstream_source": {
-    "repository": "https://github.com/microsoft/unilm",
-    "revision": "31c5b904ca1bf2afb4c234a6675c683a4e5fc7cd",
-    "code_license": "MIT",
-    "documented_pretraining_dataset": "IIT-CDIP Test Collection 1.0"
-  }
+  "revision_verified": true,
+  "revision": "30e3cdd39c11f09757b0fcf7598533d05052acef",
+  "weight": "model.safetensors",
+  "expected_weight_sha256_from_hub_lfs_metadata": "12dc61379140da492da29b38b533cf1fd79e20adff5065a20651b4f7499cd922",
+  "expected_weight_bytes": 450536528,
+  "model_card_declared_license": "mit",
+  "tokenizer_files_downloaded_and_hashed": true,
+  "pretraining_data_terms_verified": false,
+  "pretraining_dataset_reported_by_microsoft": "IIT-CDIP Test Collection 1.0",
+  "failed_host": "us.aws.cdn.hf.co",
+  "network_error": "Cloud proxy returned HTTP 403 on the official weight CDN redirect",
+  "official_smoke_test_performed": false,
+  "pilot_embeddings_generated": false,
+  "heads_trained": false
 }
