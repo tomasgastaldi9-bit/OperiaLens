@@ -1,5 +1,6 @@
 import asyncio
 import importlib.util
+import json
 import os
 import signal
 from io import BytesIO
@@ -8,6 +9,8 @@ import pytest
 from fastapi.testclient import TestClient
 from PIL import Image
 
+from operia.invoice_io import pdf_page
+from operia.serving import registry
 from operia.serving.api import LIMIT, create_app
 from operia.serving.process import Slot
 from operia.serving.registry import release
@@ -73,6 +76,27 @@ def test_scanned_and_native_routes(client, monkeypatch):
     raster = scanned(doc)
     assert client.post("/v1/extract?route=native", content=raster, headers=HEADERS).status_code == 422
     assert client.post("/v1/extract?shadow=true", content=raster, headers=HEADERS).json()["engine"] == "tesseract"
+
+
+def test_png_uses_the_real_pipeline(client):
+    image = BytesIO()
+    with pdf_page(digital()) as (page, _, _):
+        page.save(image, "PNG")
+    response = client.post("/v1/extract", content=image.getvalue(),
+                           headers={**HEADERS, "Content-Type": "image/png"})
+    assert response.status_code == 200
+    assert response.json()["document_kind"] == "image"
+    assert response.json()["fields"]["total"]["value"] == "27.00"
+
+
+def test_registry_rejects_artifact_mismatch(tmp_path, monkeypatch):
+    model = release()
+    version = model["version"]
+    model["sha256"][registry.ARTIFACTS[0]] = "0" * 64
+    (tmp_path / f"{version}.json").write_text(json.dumps(model))
+    monkeypatch.setattr(registry, "REGISTRY", tmp_path)
+    with pytest.raises(ValueError, match="integrity check failed"):
+        release(version)
 
 
 def test_invalid_inputs_and_limits(client):

@@ -32,7 +32,7 @@ def execute(role, mode, data, version):
             return {"status": "ok", "count": len(items)}
         result = inference(data, model="logistic", mode=mode, inspect_text=mode == "native")
     except DocumentError:
-        return {"status": "invalid"}
+        return {"status": "unavailable" if role == "shadow" else "invalid"}
     if result["route"] is None:
         return {"status": "native_unavailable"}
     return {
@@ -49,7 +49,8 @@ def execute(role, mode, data, version):
 def child(role, mode, data, version, directory):
     try:
         resource.setrlimit(resource.RLIMIT_CPU, (20, 22))
-        resource.setrlimit(resource.RLIMIT_AS, (1536 * 1024**2,) * 2)
+        address_space_mib = 4096 if role == "shadow" else 1536
+        resource.setrlimit(resource.RLIMIT_AS, (address_space_mib * 1024**2,) * 2)
         resource.setrlimit(resource.RLIMIT_FSIZE, (32 * 1024**2,) * 2)
         resource.setrlimit(resource.RLIMIT_NOFILE, (96, 96))
         resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
