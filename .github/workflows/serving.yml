@@ -20,8 +20,9 @@ jobs:
           apt-get update -qq
           apt-get install -y --no-install-recommends git tesseract-ocr=5.5.0-1+b1 tesseract-ocr-eng=1:4.1.0-2
           python -m pip install uv==0.13.9
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - run: |
+          cp reports/session13/runtime-requirements.txt /tmp/operia-runtime-expected.txt
           uv export --locked --no-default-groups --group serving --no-emit-project --format requirements-txt -o reports/session13/runtime-requirements.txt
-          git diff --exit-code -- reports/session13/runtime-requirements.txt
+          cmp /tmp/operia-runtime-expected.txt reports/session13/runtime-requirements.txt
           OPERIA_VERIFY_LEAN=1 uv run --locked --no-default-groups --group serving --group serving-test pytest -q tests/test_serving.py tests/test_real_invoice.py
