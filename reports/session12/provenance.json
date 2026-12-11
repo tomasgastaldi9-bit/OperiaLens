@@ -1,0 +1,12 @@
+{
+  "target": {"originals_min": 60, "originals_max": 100, "language": "en", "page_count": 1, "currencies": ["USD", "EUR"]},
+  "admitted_authorized_real_invoices": 0,
+  "sources": [
+    {"name": "DocILE", "source": "https://github.com/rossumai/docile", "disposition": "Not admitted", "reason": "The code license is MIT. Dataset download requires a separate token and dataset terms were not verified."},
+    {"name": "SROIE", "source": "https://github.com/zzzDavid/ICDAR-2019-SROIE", "disposition": "Out of scope", "reason": "Scanned receipts, rather than invoices."},
+    {"name": "RVL-CDIP invoice subset", "source": "https://huggingface.co/datasets/chainyo/rvl-cdip-invoice", "revision": "fad615c9ceaecb4476b0a01f29c0a15b276b3a2b", "disposition": "Not admitted", "reason": "Card points to the upstream tobacco document archive for separate copyright terms. Per-document permission, provenance and privacy eligibility were not established."},
+    {"name": "Katanaml invoice examples", "source": "https://huggingface.co/datasets/katanaml-org/invoices-donut-data-v1", "revision": "d2cde298e79c94fb05bc320999deb4b7889b0464", "disposition": "Not admitted", "reason": "MIT tag present. Real transaction origin and document-level permission were not verified."},
+    {"name": "useKled business invoices", "source": "https://huggingface.co/datasets/useKled/business-invoices", "revision": "fc64eb080b195e114011da6cbf29c11c062eb2de", "disposition": "Not admitted", "reason": "The model hub returned HTTP 401 for the card. Scope and use terms were unverified."},
+    {"name": "User authorized invoices", "disposition": "Unavailable", "reason": "The workspace had no supplied real invoice cohort."}
+  ]
+}
