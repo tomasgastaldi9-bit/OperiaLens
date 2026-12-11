@@ -1,0 +1,20 @@
+{
+  "source": "1d39eac9f67cf2e7d6685b9a51d2b2358ca0cff1",
+  "tesseract": "tesseract 5.5.0",
+  "files": {
+    "uv.lock": "7f324d52d279762ae6ee2601988587a0d6e43ec8b525e403106180ac17ec1453",
+    "runtimes/paddle/uv.lock": "f79027f0fa3ff7fbf4ab68acc5dd88266dacb7994da6f5c27bbe9a1e48adac78",
+    "reports/session06b/models.json": "1292acaedff6647a3e6b77f3747e08f331d4e87c124f0563a7176df7d91923f8",
+    "reports/session06b/training_grid.json": "220b08adc351975e7e3f802982e5043eb89dbf7efdfc20dce7bc5b1ab36b264e",
+    "reports/session07/training_grid.json": "9d6dd440c5a5403ed0d53cd6362380e381475783b464163d8ef8b1819da9719b",
+    "reports/session41/training_grid.json": "569556e01268f9602b7102e56635247a45a7d90f7ca4db281957bec80f7ce6ea",
+    "reports/session10/det_checkpoint.json": "d657834b98f7b3cc18bb81e771e81699c834d8f9de3cbf498f7f9b04d1508238",
+    "reports/session10/rec_checkpoint.json": "98c52a85161fe7fd5e4589ec0440bf3e957ddcabd873be85066182250b94d24e",
+    "operia/audit_ocr.py": "3f5e165ef7d3188a04db38d70622a41e965767f7830641785116ec2a1edee31c",
+    "operia/audit_candidates.py": "79191782ef65347159d8b2e4b9f9cce5052a32c52c3f986573856cddb2318677",
+    "operia/advanced_features.py": "51361c88a9fe79092ed2ba584602c841fbf6c44dff6d009915469353d53cccd5",
+    "operia/recovery_experiment.py": "37960701f7a2420b62b8b8ecf7ae5ea6c37f79ef1dd700c40671eade240f1ca0",
+    "operia/recovery_latency.py": "4a1c287c1e9299aeb2136ffd68f13fda2cde39fa2396f92a59f1c93aeb4411b1",
+    "runtimes/paddle/ocr_runner.py": "28861ccb9387193ce076e21e688546d5993837669ce365c849a9d6aaf4e8ff1f"
+  }
+}
