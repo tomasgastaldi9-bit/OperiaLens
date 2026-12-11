@@ -1,0 +1,42 @@
+{
+  "selected": "off",
+  "trials": {
+    "agreement": {
+      "answers": 1,
+      "correct": 1,
+      "errors": 0,
+      "null_predictions": 0,
+      "precision": 1.0,
+      "families": 1
+    },
+    "exact": {
+      "answers": 42,
+      "correct": 31,
+      "errors": 11,
+      "null_predictions": 1,
+      "precision": 0.7380952380952381,
+      "families": 16
+    },
+    "deterministic": {
+      "answers": 48,
+      "correct": 35,
+      "errors": 13,
+      "null_predictions": 1,
+      "precision": 0.7291666666666666,
+      "families": 17
+    }
+  },
+  "criterion": {
+    "min_additions": 12,
+    "min_families": 4,
+    "precision": 0.95
+  },
+  "quality_training_medians": {
+    "clean": 2115.591081011352,
+    "jpeg_low_resolution": 25.07542311661507,
+    "perspective": 966.807242002064,
+    "rotation": 969.8800103199175,
+    "shadow_noise": 1590.574969664951
+  },
+  "primary": "retrained logistic OOF for policy qualification"
+}
