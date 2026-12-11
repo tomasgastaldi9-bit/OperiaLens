@@ -3,288 +3,336 @@
     "id": "000_clean",
     "profile": "clean",
     "split": "train",
-    "path": "data/pilot_v2/000_clean.png"
+    "path": "data/pilot_v2/000_clean.png",
+    "sha256": "9e3eb8f3b21ae62177360e1c146fd8e847d24fe2e331e4cb8fc13bc5e6fe3ff8"
   },
   {
     "id": "000_shadow_noise",
     "profile": "shadow_noise",
     "split": "train",
-    "path": "data/pilot_v2/000_shadow_noise.png"
+    "path": "data/pilot_v2/000_shadow_noise.png",
+    "sha256": "70d684aafdf06a222e2cc846be135b5e6ca4481d2d2bc78d062c47b2cbc8fc33"
   },
   {
     "id": "000_rotation",
     "profile": "rotation",
     "split": "train",
-    "path": "data/pilot_v2/000_rotation.png"
+    "path": "data/pilot_v2/000_rotation.png",
+    "sha256": "24da36313adf3527d3c6bc5a210d9a93b56512f0768cea0a472a320f6626fed8"
   },
   {
     "id": "000_perspective",
     "profile": "perspective",
     "split": "train",
-    "path": "data/pilot_v2/000_perspective.png"
+    "path": "data/pilot_v2/000_perspective.png",
+    "sha256": "1abb83a63ae51eb6e3d87ccc97aaa0635284e81d04ab7ce27ff7f521f01ad87d"
   },
   {
     "id": "000_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/000_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/000_jpeg_low_resolution.png",
+    "sha256": "cda48dc61ef726669caa6f88e4ff34f8d7fcf35da71e16c4dd960f3ac34e3e87"
   },
   {
     "id": "002_clean",
     "profile": "clean",
     "split": "train",
-    "path": "data/pilot_v2/002_clean.png"
+    "path": "data/pilot_v2/002_clean.png",
+    "sha256": "69b6108a839eee807d8f54c9ef5f388d4175b867e1e29488560fff84ae651313"
   },
   {
     "id": "002_shadow_noise",
     "profile": "shadow_noise",
     "split": "train",
-    "path": "data/pilot_v2/002_shadow_noise.png"
+    "path": "data/pilot_v2/002_shadow_noise.png",
+    "sha256": "e8c34a395190ed6c7993a7739674951aac78ba9a40a16a88fb4a9d81cc1df2fd"
   },
   {
     "id": "002_rotation",
     "profile": "rotation",
     "split": "train",
-    "path": "data/pilot_v2/002_rotation.png"
+    "path": "data/pilot_v2/002_rotation.png",
+    "sha256": "3f3426faf92a84aad0cacddd4c5bc3ecb162dc5374de74c16bc2d25d59a5e00c"
   },
   {
     "id": "002_perspective",
     "profile": "perspective",
     "split": "train",
-    "path": "data/pilot_v2/002_perspective.png"
+    "path": "data/pilot_v2/002_perspective.png",
+    "sha256": "7e065dc60a76cd416d6a6902d1396a5d219c1f3229172e6328b74eb12b37666d"
   },
   {
     "id": "002_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/002_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/002_jpeg_low_resolution.png",
+    "sha256": "72fedb9b253320993fb0bcd18005c76b27e81d44df64cfd92e14851fee0f3ac7"
   },
   {
     "id": "004_clean",
     "profile": "clean",
     "split": "train",
-    "path": "data/pilot_v2/004_clean.png"
+    "path": "data/pilot_v2/004_clean.png",
+    "sha256": "0330b64efd888a9a9c03d97e3884209d772ff41265db9f1fb9aefbf8f9af2a90"
   },
   {
     "id": "004_shadow_noise",
     "profile": "shadow_noise",
     "split": "train",
-    "path": "data/pilot_v2/004_shadow_noise.png"
+    "path": "data/pilot_v2/004_shadow_noise.png",
+    "sha256": "2944f50f7f137aa142fdef67716d34b7c5e8a23095def2409b34254410b29dec"
   },
   {
     "id": "004_rotation",
     "profile": "rotation",
     "split": "train",
-    "path": "data/pilot_v2/004_rotation.png"
+    "path": "data/pilot_v2/004_rotation.png",
+    "sha256": "2e4b3fc5d450cfab4e0bc5721231e98ac71fe20cd1e4a4b7786db22970ce76a0"
   },
   {
     "id": "004_perspective",
     "profile": "perspective",
     "split": "train",
-    "path": "data/pilot_v2/004_perspective.png"
+    "path": "data/pilot_v2/004_perspective.png",
+    "sha256": "c8597141ffd3107622f400b62dad99289c97e691c890beb1afb85f025be6b778"
   },
   {
     "id": "004_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/004_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/004_jpeg_low_resolution.png",
+    "sha256": "69d097bcf61b114d34939d7ccbb3afb5647c2fff34a86670b8f4fc3fcadfdedc"
   },
   {
     "id": "005_clean",
     "profile": "clean",
     "split": "train",
-    "path": "data/pilot_v2/005_clean.png"
+    "path": "data/pilot_v2/005_clean.png",
+    "sha256": "2f2a078a72f8c2529a52a7b18ebc9ca3c20cd3c0c4ea6df0bcc9f7514f017658"
   },
   {
     "id": "005_shadow_noise",
     "profile": "shadow_noise",
     "split": "train",
-    "path": "data/pilot_v2/005_shadow_noise.png"
+    "path": "data/pilot_v2/005_shadow_noise.png",
+    "sha256": "a07d0475b00a59cf56d130b015b91f98222da13c35b4cbb0ed31bf32a981a03e"
   },
   {
     "id": "005_rotation",
     "profile": "rotation",
     "split": "train",
-    "path": "data/pilot_v2/005_rotation.png"
+    "path": "data/pilot_v2/005_rotation.png",
+    "sha256": "4afb33c663d4da40af23ffd4709313a6faa4213e4fa56ae69809ab30bf802f01"
   },
   {
     "id": "005_perspective",
     "profile": "perspective",
     "split": "train",
-    "path": "data/pilot_v2/005_perspective.png"
+    "path": "data/pilot_v2/005_perspective.png",
+    "sha256": "36e724ce303c8c80bb8462959e501b7b867174e868799e0410a2b50753751e30"
   },
   {
     "id": "005_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/005_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/005_jpeg_low_resolution.png",
+    "sha256": "cfcfe24f5e55ae3c15eac01aecd7f4fe9b2de87ce71caea826f906e8f9460fe9"
   },
   {
     "id": "008_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/008_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/008_jpeg_low_resolution.png",
+    "sha256": "5b441ff441ce1046e6cf7b74300cee2b17decae2e572c1005759e3937d0127f1"
   },
   {
     "id": "009_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/009_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/009_jpeg_low_resolution.png",
+    "sha256": "80e477ed759773377e3b30b3123673345c396969684b990f1f3d00e49076fc8a"
   },
   {
     "id": "010_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/010_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/010_jpeg_low_resolution.png",
+    "sha256": "2ccdbe630a1d248ce5443e374a389b1b01b21a0c673fd67d17a5ffbd06bee095"
   },
   {
     "id": "011_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/011_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/011_jpeg_low_resolution.png",
+    "sha256": "22c60fd95d4ce56615964110231f338889405499c6748921f145692904806742"
   },
   {
     "id": "080_clean",
     "profile": "clean",
     "split": "validation",
-    "path": "data/pilot_v2/080_clean.png"
+    "path": "data/pilot_v2/080_clean.png",
+    "sha256": "5596d5ee0f0814b026098381b32cd0e437761ca0dbf4619753f1bb6e456a42a9"
   },
   {
     "id": "080_shadow_noise",
     "profile": "shadow_noise",
     "split": "validation",
-    "path": "data/pilot_v2/080_shadow_noise.png"
+    "path": "data/pilot_v2/080_shadow_noise.png",
+    "sha256": "f316e98c8f5b1ac2f34caf8aad5ee39d7b27395dc85ab64de4a5015dbbe2300b"
   },
   {
     "id": "080_rotation",
     "profile": "rotation",
     "split": "validation",
-    "path": "data/pilot_v2/080_rotation.png"
+    "path": "data/pilot_v2/080_rotation.png",
+    "sha256": "b772d42d9c7f0c29a58bb94c4c0f7c61e3349bbddc53f7d4f01d70c0c2d7bc16"
   },
   {
     "id": "080_perspective",
     "profile": "perspective",
     "split": "validation",
-    "path": "data/pilot_v2/080_perspective.png"
+    "path": "data/pilot_v2/080_perspective.png",
+    "sha256": "28b6218d6a88a6f55fdd338965af43e793e8b68cc1e40ce077acabd08c895af2"
   },
   {
     "id": "080_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "validation",
-    "path": "data/pilot_v2/080_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/080_jpeg_low_resolution.png",
+    "sha256": "4b3c4bf8cbaf93ed96e66660ada5e38a693893c5b85b13a870993aca6aa25040"
   },
   {
     "id": "081_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "validation",
-    "path": "data/pilot_v2/081_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/081_jpeg_low_resolution.png",
+    "sha256": "8eedbff64ada1d2644f3cefbb862adcb9f07d567930c5302b5440d33d6b20acc"
   },
   {
     "id": "082_clean",
     "profile": "clean",
     "split": "validation",
-    "path": "data/pilot_v2/082_clean.png"
+    "path": "data/pilot_v2/082_clean.png",
+    "sha256": "3f8b327d700a7e30e6c1c376b1b7fc531439701306c2f693095920d33194fc9c"
   },
   {
     "id": "082_shadow_noise",
     "profile": "shadow_noise",
     "split": "validation",
-    "path": "data/pilot_v2/082_shadow_noise.png"
+    "path": "data/pilot_v2/082_shadow_noise.png",
+    "sha256": "34963a750a32722f2ee5b470012ba1f45df4e81c9b1e55af3089a49deab501f3"
   },
   {
     "id": "082_rotation",
     "profile": "rotation",
     "split": "validation",
-    "path": "data/pilot_v2/082_rotation.png"
+    "path": "data/pilot_v2/082_rotation.png",
+    "sha256": "8145e5cf912edfcde2239acafea808274cddeaf1b04146835662c3cb75dcadcf"
   },
   {
     "id": "082_perspective",
     "profile": "perspective",
     "split": "validation",
-    "path": "data/pilot_v2/082_perspective.png"
+    "path": "data/pilot_v2/082_perspective.png",
+    "sha256": "4d9ed9bc1c884f3c6b1fd32f2f77e538b1fe07ba0abfbb2b6a8ca29e1625bfb5"
   },
   {
     "id": "082_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "validation",
-    "path": "data/pilot_v2/082_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/082_jpeg_low_resolution.png",
+    "sha256": "fc11eb68553b1f6b2daf08cc0d9269579c7b238c594b0aa499f37b1f0046d793"
   },
   {
     "id": "083_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "validation",
-    "path": "data/pilot_v2/083_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/083_jpeg_low_resolution.png",
+    "sha256": "35a6c49d027f358901d3b2c26d397c23f8a36f6797612da2035f593ceee6f05b"
   },
   {
     "id": "084_clean",
     "profile": "clean",
     "split": "validation",
-    "path": "data/pilot_v2/084_clean.png"
+    "path": "data/pilot_v2/084_clean.png",
+    "sha256": "f1386387860d9bced2383669a54a5a64edc35494884ba31fa1392445f995edc5"
   },
   {
     "id": "084_shadow_noise",
     "profile": "shadow_noise",
     "split": "validation",
-    "path": "data/pilot_v2/084_shadow_noise.png"
+    "path": "data/pilot_v2/084_shadow_noise.png",
+    "sha256": "81811acf8f2371dfe00d14df29c2e8f569251ad373b970a0d3f5d231eeec5a46"
   },
   {
     "id": "084_rotation",
     "profile": "rotation",
     "split": "validation",
-    "path": "data/pilot_v2/084_rotation.png"
+    "path": "data/pilot_v2/084_rotation.png",
+    "sha256": "f6c18d41f6b896299cfde6b3db15b9e971a9c43bb09f5dd3121379fc3b7420c4"
   },
   {
     "id": "084_perspective",
     "profile": "perspective",
     "split": "validation",
-    "path": "data/pilot_v2/084_perspective.png"
+    "path": "data/pilot_v2/084_perspective.png",
+    "sha256": "2900287a1c4553a3f79b9bf2e5cbc11c7a6e9d310fa704ec1a40448444671b9d"
   },
   {
     "id": "084_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "validation",
-    "path": "data/pilot_v2/084_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/084_jpeg_low_resolution.png",
+    "sha256": "820b8bffad610d04d9e3a6674ae5f50800c678a602719557cf09c0e5908b51ec"
   },
   {
     "id": "085_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "validation",
-    "path": "data/pilot_v2/085_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/085_jpeg_low_resolution.png",
+    "sha256": "a2f600622e9d1ba61728f676087cf34267eff0ecda81cd2936b39c1df4fb3a56"
   },
   {
     "id": "086_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "validation",
-    "path": "data/pilot_v2/086_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/086_jpeg_low_resolution.png",
+    "sha256": "2d3a57ddcac896d3a1d4c74b463d6e5119ea7502fdb3d32bb36a4cc689fbbee3"
   },
   {
     "id": "087_clean",
     "profile": "clean",
     "split": "validation",
-    "path": "data/pilot_v2/087_clean.png"
+    "path": "data/pilot_v2/087_clean.png",
+    "sha256": "905041a0357be7d8544d58dfdf2bfd0c0e32a8a5ef14ab1b5814d2eb07fc9e4d"
   },
   {
     "id": "087_shadow_noise",
     "profile": "shadow_noise",
     "split": "validation",
-    "path": "data/pilot_v2/087_shadow_noise.png"
+    "path": "data/pilot_v2/087_shadow_noise.png",
+    "sha256": "1037116c94e0892ede87089543d00c8ea3ed0eb3ecf1206ecb860b70cb937643"
   },
   {
     "id": "087_rotation",
     "profile": "rotation",
     "split": "validation",
-    "path": "data/pilot_v2/087_rotation.png"
+    "path": "data/pilot_v2/087_rotation.png",
+    "sha256": "36c7c6aee1b7f50e1a9903ea9713ac5067d3677f69fdbd4d1f274cc93f7ddb0c"
   },
   {
     "id": "087_perspective",
     "profile": "perspective",
     "split": "validation",
-    "path": "data/pilot_v2/087_perspective.png"
+    "path": "data/pilot_v2/087_perspective.png",
+    "sha256": "65470cb4a49ccaf133a4d586a075831ac312aa322466007e4259edcc7db6c9c2"
   },
   {
     "id": "087_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "validation",
-    "path": "data/pilot_v2/087_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/087_jpeg_low_resolution.png",
+    "sha256": "0cd4d6b508219932ef956318ed85339c17ff66474e3e9d2bf3e9c25f4b3559c9"
   }
 ]

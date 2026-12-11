@@ -3,12 +3,14 @@
     "id": "000_clean",
     "profile": "clean",
     "split": "train",
-    "path": "data/pilot_v2/000_clean.png"
+    "path": "data/pilot_v2/000_clean.png",
+    "sha256": "9e3eb8f3b21ae62177360e1c146fd8e847d24fe2e331e4cb8fc13bc5e6fe3ff8"
   },
   {
     "id": "004_jpeg_low_resolution",
     "profile": "jpeg_low_resolution",
     "split": "train",
-    "path": "data/pilot_v2/004_jpeg_low_resolution.png"
+    "path": "data/pilot_v2/004_jpeg_low_resolution.png",
+    "sha256": "69d097bcf61b114d34939d7ccbb3afb5647c2fff34a86670b8f4fc3fcadfdedc"
   }
 ]

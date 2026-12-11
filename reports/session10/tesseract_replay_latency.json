@@ -1,0 +1,344 @@
+{
+  "rows": [
+    {
+      "id": "000_clean",
+      "split": "train",
+      "profile": "clean",
+      "full_ms": 946.8641640000897,
+      "archived_value_match": true
+    },
+    {
+      "id": "000_shadow_noise",
+      "split": "train",
+      "profile": "shadow_noise",
+      "full_ms": 675.1467260000936,
+      "archived_value_match": true
+    },
+    {
+      "id": "000_rotation",
+      "split": "train",
+      "profile": "rotation",
+      "full_ms": 591.1280760001318,
+      "archived_value_match": true
+    },
+    {
+      "id": "000_perspective",
+      "split": "train",
+      "profile": "perspective",
+      "full_ms": 512.1026950000669,
+      "archived_value_match": true
+    },
+    {
+      "id": "000_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 415.2188110001589,
+      "archived_value_match": true
+    },
+    {
+      "id": "002_clean",
+      "split": "train",
+      "profile": "clean",
+      "full_ms": 486.80177100004585,
+      "archived_value_match": true
+    },
+    {
+      "id": "002_shadow_noise",
+      "split": "train",
+      "profile": "shadow_noise",
+      "full_ms": 309.7485369999049,
+      "archived_value_match": true
+    },
+    {
+      "id": "002_rotation",
+      "split": "train",
+      "profile": "rotation",
+      "full_ms": 472.8837699999531,
+      "archived_value_match": true
+    },
+    {
+      "id": "002_perspective",
+      "split": "train",
+      "profile": "perspective",
+      "full_ms": 484.60629200008043,
+      "archived_value_match": true
+    },
+    {
+      "id": "002_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 599.0398720000485,
+      "archived_value_match": true
+    },
+    {
+      "id": "004_clean",
+      "split": "train",
+      "profile": "clean",
+      "full_ms": 451.6456780002045,
+      "archived_value_match": true
+    },
+    {
+      "id": "004_shadow_noise",
+      "split": "train",
+      "profile": "shadow_noise",
+      "full_ms": 493.53700300025594,
+      "archived_value_match": true
+    },
+    {
+      "id": "004_rotation",
+      "split": "train",
+      "profile": "rotation",
+      "full_ms": 506.86000100040474,
+      "archived_value_match": true
+    },
+    {
+      "id": "004_perspective",
+      "split": "train",
+      "profile": "perspective",
+      "full_ms": 561.4910200001759,
+      "archived_value_match": true
+    },
+    {
+      "id": "004_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 597.5747339998634,
+      "archived_value_match": true
+    },
+    {
+      "id": "005_clean",
+      "split": "train",
+      "profile": "clean",
+      "full_ms": 687.6187980001305,
+      "archived_value_match": true
+    },
+    {
+      "id": "005_shadow_noise",
+      "split": "train",
+      "profile": "shadow_noise",
+      "full_ms": 594.368053999915,
+      "archived_value_match": true
+    },
+    {
+      "id": "005_rotation",
+      "split": "train",
+      "profile": "rotation",
+      "full_ms": 647.5009340001634,
+      "archived_value_match": true
+    },
+    {
+      "id": "005_perspective",
+      "split": "train",
+      "profile": "perspective",
+      "full_ms": 674.3469959997128,
+      "archived_value_match": true
+    },
+    {
+      "id": "005_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 507.2277330000361,
+      "archived_value_match": true
+    },
+    {
+      "id": "008_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 497.85771400001977,
+      "archived_value_match": true
+    },
+    {
+      "id": "009_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 527.5314860000435,
+      "archived_value_match": true
+    },
+    {
+      "id": "010_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 368.57647499982704,
+      "archived_value_match": true
+    },
+    {
+      "id": "011_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 493.31791400027214,
+      "archived_value_match": true
+    },
+    {
+      "id": "080_clean",
+      "split": "validation",
+      "profile": "clean",
+      "full_ms": 617.7053500000511,
+      "archived_value_match": true
+    },
+    {
+      "id": "080_shadow_noise",
+      "split": "validation",
+      "profile": "shadow_noise",
+      "full_ms": 522.1287959998335,
+      "archived_value_match": true
+    },
+    {
+      "id": "080_rotation",
+      "split": "validation",
+      "profile": "rotation",
+      "full_ms": 586.9641990002492,
+      "archived_value_match": true
+    },
+    {
+      "id": "080_perspective",
+      "split": "validation",
+      "profile": "perspective",
+      "full_ms": 661.436760000015,
+      "archived_value_match": true
+    },
+    {
+      "id": "080_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 448.7104410000029,
+      "archived_value_match": true
+    },
+    {
+      "id": "081_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 384.9819160000152,
+      "archived_value_match": true
+    },
+    {
+      "id": "082_clean",
+      "split": "validation",
+      "profile": "clean",
+      "full_ms": 601.8127360002836,
+      "archived_value_match": true
+    },
+    {
+      "id": "082_shadow_noise",
+      "split": "validation",
+      "profile": "shadow_noise",
+      "full_ms": 613.3932869997807,
+      "archived_value_match": true
+    },
+    {
+      "id": "082_rotation",
+      "split": "validation",
+      "profile": "rotation",
+      "full_ms": 682.0557659998485,
+      "archived_value_match": true
+    },
+    {
+      "id": "082_perspective",
+      "split": "validation",
+      "profile": "perspective",
+      "full_ms": 387.6362739997603,
+      "archived_value_match": true
+    },
+    {
+      "id": "082_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 620.332764000068,
+      "archived_value_match": true
+    },
+    {
+      "id": "083_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 449.44698999961474,
+      "archived_value_match": true
+    },
+    {
+      "id": "084_clean",
+      "split": "validation",
+      "profile": "clean",
+      "full_ms": 659.0034679998098,
+      "archived_value_match": true
+    },
+    {
+      "id": "084_shadow_noise",
+      "split": "validation",
+      "profile": "shadow_noise",
+      "full_ms": 549.543088000064,
+      "archived_value_match": true
+    },
+    {
+      "id": "084_rotation",
+      "split": "validation",
+      "profile": "rotation",
+      "full_ms": 534.8510179996993,
+      "archived_value_match": true
+    },
+    {
+      "id": "084_perspective",
+      "split": "validation",
+      "profile": "perspective",
+      "full_ms": 560.3757209996729,
+      "archived_value_match": true
+    },
+    {
+      "id": "084_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 249.13538000009794,
+      "archived_value_match": true
+    },
+    {
+      "id": "085_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 346.45992100013245,
+      "archived_value_match": true
+    },
+    {
+      "id": "086_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 332.97323799979495,
+      "archived_value_match": true
+    },
+    {
+      "id": "087_clean",
+      "split": "validation",
+      "profile": "clean",
+      "full_ms": 288.42557099960686,
+      "archived_value_match": true
+    },
+    {
+      "id": "087_shadow_noise",
+      "split": "validation",
+      "profile": "shadow_noise",
+      "full_ms": 318.07261299991296,
+      "archived_value_match": true
+    },
+    {
+      "id": "087_rotation",
+      "split": "validation",
+      "profile": "rotation",
+      "full_ms": 277.7836830000524,
+      "archived_value_match": true
+    },
+    {
+      "id": "087_perspective",
+      "split": "validation",
+      "profile": "perspective",
+      "full_ms": 310.4060969999409,
+      "archived_value_match": true
+    },
+    {
+      "id": "087_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "full_ms": 283.262564999859,
+      "archived_value_match": true
+    }
+  ],
+  "median_ms": 509.6652140000515,
+  "p95_ms": 679.6376019999343,
+  "peak_rss_mib": 249.375,
+  "identical": 48
+}

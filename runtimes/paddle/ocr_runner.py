@@ -1,5 +1,6 @@
 """Isolated CPU PaddleOCR worker with explicitly local model assets."""
 import argparse
+import hashlib
 import json
 import os
 import resource
@@ -46,6 +47,9 @@ def main():
     load=perf_counter()-start
     rows=[]
     for item in json.loads(args.manifest.read_text()):
+        with Path(item["path"]).open("rb") as stream:
+            if hashlib.file_digest(stream,"sha256").hexdigest() != item["sha256"]:
+                raise ValueError(f'Frozen image changed: {item["path"]}')
         start=perf_counter()
         data=next(iter(ocr.predict(item["path"]))).json["res"]
         tokens=[]
