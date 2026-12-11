@@ -1,0 +1,93 @@
+{
+  "scope": "Synthetic Session 12 original, digital and scanned PDF, CPU",
+  "baseline": "logistic-v3.1",
+  "warmup_requests": 2,
+  "runs": [
+    {
+      "clients": 1,
+      "requests": 12,
+      "statuses": {
+        "200": 12
+      },
+      "elapsed_s": 6.315,
+      "accepted_per_second": 1.9,
+      "successful_client_ms": {
+        "p50": 516.16,
+        "p95": 620.4,
+        "p99": 620.4
+      }
+    },
+    {
+      "clients": 2,
+      "requests": 12,
+      "statuses": {
+        "200": 12
+      },
+      "elapsed_s": 3.584,
+      "accepted_per_second": 3.348,
+      "successful_client_ms": {
+        "p50": 573.23,
+        "p95": 687.19,
+        "p99": 687.19
+      }
+    },
+    {
+      "clients": 4,
+      "requests": 12,
+      "statuses": {
+        "200": 2,
+        "503": 10
+      },
+      "elapsed_s": 0.542,
+      "accepted_per_second": 3.688,
+      "successful_client_ms": {
+        "p50": 534.49,
+        "p95": 539.13,
+        "p99": 539.13
+      }
+    }
+  ],
+  "server_metrics": {
+    "requests": {
+      "200": 28,
+      "503": 10
+    },
+    "latency": {
+      "request_ms": {
+        "p50": 515.306,
+        "p95": 685.65,
+        "p99": 840.07
+      },
+      "ocr_ms": {
+        "p50": 491.114,
+        "p95": 610.014,
+        "p99": 730.432
+      },
+      "inference_ms": {
+        "p50": 18.246,
+        "p95": 35.843,
+        "p99": 39.455
+      }
+    },
+    "field_counts": {
+      "abstentions": 28,
+      "covered": 168
+    },
+    "score_bins": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "peak_worker_rss_kib": 111568,
+    "active": 0,
+    "peak_active": 2,
+    "shadow": {}
+  }
+}
