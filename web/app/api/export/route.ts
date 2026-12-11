@@ -1,4 +1,4 @@
-import { authorized, denyAccess } from '../../../lib/auth';
+import { guard } from '../../../lib/auth';
 import { timingSafeEqual } from 'node:crypto';
 import { FIELDS, exportRequest } from '../../../lib/contract';
 import { boundedBody, error, RequestError, sign } from '../../../lib/backend';
@@ -11,7 +11,8 @@ function quote(value: string | null) {
 }
 
 export async function POST(request: Request) {
-  if (!authorized(request)) return denyAccess();
+  const rejected = guard(request);
+  if (rejected) return rejected;
   if (request.headers.get('content-type')?.split(';')[0] !== 'application/json') return error(415, 'JSON required');
   try {
     const body = await boundedBody(request, 96 * 1024, 5000);

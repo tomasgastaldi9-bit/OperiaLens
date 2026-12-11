@@ -15,3 +15,16 @@ export function denyAccess() {
     'WWW-Authenticate': 'Basic realm="Operia Lens", charset="UTF-8"', 'Cache-Control': 'no-store',
   }});
 }
+
+export function guard(request: Request) {
+  if (!authorized(request)) return denyAccess();
+  if (request.method !== 'POST') return null;
+  const origin = request.headers.get('origin');
+  const host = request.headers.get('host');
+  const allowed = [process.env.OPERIA_WEB_ORIGIN, 'http://' + host, 'https://' + host];
+  if (['same-site', 'cross-site'].includes(request.headers.get('sec-fetch-site') ?? '') ||
+      (origin && !allowed.includes(origin))) {
+    return Response.json({detail: 'Invalid request origin'}, {status: 400, headers: {'Cache-Control': 'no-store'}});
+  }
+  return null;
+}

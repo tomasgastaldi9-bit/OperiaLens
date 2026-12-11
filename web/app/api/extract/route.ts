@@ -1,7 +1,8 @@
-import { authorized, denyAccess } from '../../../lib/auth';
+import { guard } from '../../../lib/auth';
 import { documentRequest } from '../../../lib/backend';
 
 export function POST(request: Request) {
-  if (!authorized(request)) return denyAccess();
+  const rejected = guard(request);
+  if (rejected) return rejected;
   return documentRequest(request, 'extract');
 }

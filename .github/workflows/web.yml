@@ -1,0 +1,36 @@
+name: Web product checks
+on:
+  push:
+    branches: [main]
+    paths: [web/**, operia/serving/**, compose.yaml, .github/workflows/web.yml]
+  pull_request:
+    paths: [web/**, operia/serving/**, compose.yaml, .github/workflows/web.yml]
+permissions:
+  contents: read
+concurrency:
+  group: web-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    container: node:24.22.3-trixie
+    timeout-minutes: 10
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      PLAYWRIGHT_CHROMIUM_EXECUTABLE: /usr/bin/chromium
+    steps:
+      - run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git ca-certificates python3-venv chromium tesseract-ocr=5.5.0-1+b1 tesseract-ocr-eng=1:4.1.0-2
+          python3 -m venv /tmp/uv-bootstrap
+          /tmp/uv-bootstrap/bin/pip install uv==0.13.9
+          echo /tmp/uv-bootstrap/bin >> "$GITHUB_PATH"
+      - uses: actions/checkout@v5
+      - run: uv sync --locked --no-default-groups --group serving
+      - working-directory: web
+        run: |
+          npm ci --no-audit --no-fund
+          npm run lint
+          npm run typecheck
+          npm run build
+          npm run test:e2e

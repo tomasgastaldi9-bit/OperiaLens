@@ -18,3 +18,22 @@ services:
     mem_limit: 2g
     pids_limit: 96
     init: true
+  web:
+    build: ./web
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      OPERIA_API_URL: http://api:3000
+      OPERIA_API_TOKEN: ${OPERIA_API_TOKEN:?Set OPERIA_API_TOKEN}
+      OPERIA_WEB_USER: ${OPERIA_WEB_USER:-reviewer}
+      OPERIA_WEB_PASSWORD: ${OPERIA_WEB_PASSWORD:?Set OPERIA_WEB_PASSWORD}
+      OPERIA_WEB_ORIGIN: ${OPERIA_WEB_ORIGIN:-}
+    ports:
+      - "127.0.0.1:${OPERIA_WEB_PORT:-3001}:3001"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=64m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    init: true
