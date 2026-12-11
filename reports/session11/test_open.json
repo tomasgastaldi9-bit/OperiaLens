@@ -1,0 +1,14 @@
+{
+  "verified_seal": "28e90285d0c6f217c3f94dab332076cf4984639d",
+  "family_ids": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "originals": 200,
+  "images": 1000,
+  "test_policy": "frozen before generation"
+}

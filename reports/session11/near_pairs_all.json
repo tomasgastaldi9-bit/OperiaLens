@@ -1,0 +1,72 @@
+[
+  {
+    "split": "validation",
+    "distance": 8,
+    "train": "v3_10408_clean",
+    "other": "v3_20126_clean",
+    "matching_fields": []
+  },
+  {
+    "split": "validation",
+    "distance": 9,
+    "train": "v3_10066_clean",
+    "other": "v3_20066_clean",
+    "matching_fields": [
+      "currency"
+    ]
+  },
+  {
+    "split": "validation",
+    "distance": 9,
+    "train": "v3_10066_clean",
+    "other": "v3_20078_clean",
+    "matching_fields": [
+      "currency"
+    ]
+  },
+  {
+    "split": "validation",
+    "distance": 9,
+    "train": "v3_10066_clean",
+    "other": "v3_20126_clean",
+    "matching_fields": [
+      "currency"
+    ]
+  },
+  {
+    "split": "test",
+    "distance": 16,
+    "train": "v3_10018_clean",
+    "other": "v3_30126_clean",
+    "matching_fields": [
+      "currency"
+    ]
+  },
+  {
+    "split": "test",
+    "distance": 16,
+    "train": "v3_10018_clean",
+    "other": "v3_30168_clean",
+    "matching_fields": [
+      "currency"
+    ]
+  },
+  {
+    "split": "test",
+    "distance": 16,
+    "train": "v3_10234_clean",
+    "other": "v3_30054_clean",
+    "matching_fields": [
+      "currency"
+    ]
+  },
+  {
+    "split": "test",
+    "distance": 16,
+    "train": "v3_10594_clean",
+    "other": "v3_30054_clean",
+    "matching_fields": [
+      "currency"
+    ]
+  }
+]
