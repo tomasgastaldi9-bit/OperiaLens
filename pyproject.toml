@@ -6,6 +6,7 @@ dependencies = [
     "numpy",
     "opencv-python-headless",
     "pillow",
+    "pypdfium2>=5.15.2",
     "scikit-learn>=1.10.0",
     "torch>=2.15.0",
     "transformers>=4.57,<5",
@@ -18,6 +19,7 @@ dev = [
     "ipykernel",
     "pytest",
     "matplotlib>=3.11.2",
+    "reportlab>=5.1.3",
 ]
 
 [tool.pytest.ini_options]

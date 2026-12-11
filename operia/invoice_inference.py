@@ -1,0 +1,127 @@
+"""Notebook-independent, review-only invoice inference and evidence contract."""
+import json
+import subprocess
+import tempfile
+from functools import lru_cache
+from pathlib import Path
+from time import perf_counter
+
+import joblib
+import numpy as np
+from threadpoolctl import threadpool_limits
+
+from operia.advanced_features import COLUMNS,derive
+from operia.audit_candidates import candidates
+from operia.dataset import FIELDS,SIZE
+from operia.features import feature_rows
+from operia.invoice_io import DocumentError,canonical,route
+from operia.logistic_metrics import choose,group_candidates
+from operia.logistic_numpy import sigmoid
+from operia.ranking_experiment import rule_choices
+
+from operia.recovery_experiment import deduplicate,paddle_candidates,proposal
+from operia.scale_models import restore
+
+SOURCE="fb81718d2a892ae0f41986bc934781972b29a2ca"
+MODELS=Path(__file__).resolve().parents[1]/"reports/session11/frozen_models"
+REPO=Path(__file__).resolve().parents[1]
+MODELS_ALLOWED=("historic_hybrid","logistic","xgboost")
+
+
+@lru_cache(maxsize=3)
+def artifacts(method):
+    if method=="historic_hybrid":
+        prior=json.loads((REPO/"reports/session06b/models.json").read_text())
+        picked=json.loads((REPO/"reports/session06b/training_grid.json").read_text())["hybrid"]
+        h=prior["fits"][picked["name"]]
+        return dict(legacy=prior["legacy_transformer"],mask=prior["legacy_mask"],geometry=h["numeric"]),picked["policy"],h
+    params=json.loads((MODELS/f"{method}_transform.json").read_text())
+    policy=json.loads((MODELS/"policies.json").read_text())[method]["policy"]
+    return params,policy,joblib.load(MODELS/f"{method}.joblib")
+
+
+def ranked(tokens,proposed,method):
+    transform,policy,head=artifacts(method)
+    if not proposed:
+        return {},{},policy
+    raw=list(feature_rows(dict(ocr=dict(tokens=tokens),candidates=proposed)))
+    meta=[dict(image_id="invoice",field=p["field"],value=p["value"],rule_rejection=p["rule_rejection"])
+          for p in proposed]
+    extracted=[dict(field=p["field"],value=p["value"],corrected_box=p["corrected_box"],
+                    confidence=p["features"]["mean_confidence"]) for p in proposed]
+    geometry=np.asarray([[np.nan if row[k] is None else row[k] for k in COLUMNS] for row in derive(tokens,extracted)])
+    table=dict(raw=raw,metadata=meta)
+    with threadpool_limits(limits=1):
+        x=restore(table,geometry,transform)
+        y=(sigmoid(x@np.asarray(head["coefficients"])+head["intercept"]) if method=="historic_hybrid"
+           else head.predict_proba(x)[:,1])
+    return group_candidates(meta,y),rule_choices(table) if method!="xgboost" else {},policy
+
+
+def shadow(raster):
+    with tempfile.TemporaryDirectory() as tmp:
+        folder=Path(tmp)
+        image=folder/"page.png"
+        image.save(image)
+        from operia.dataset import digest
+        request=folder/"request.json"
+        output=folder/"ocr.json"
+        request.write_text(json.dumps([dict(id="invoice",profile="real",split="shadow",path=str(image),sha256=digest(image))]))
+        try:
+            subprocess.run([str(REPO/"runtimes/paddle/.venv/bin/python"),str(REPO/"runtimes/paddle/ocr_runner.py"),
+                            str(request),str(output)],cwd=REPO,timeout=90,check=True,capture_output=True)
+        except (OSError,subprocess.SubprocessError) as exc:
+            raise DocumentError("Shadow OCR worker failed") from exc
+        p=json.loads(output.read_text())["rows"][0]
+        p["tokens"]=canonical(p["tokens"],*raster.size)
+        return paddle_candidates(p)
+
+
+def inference(content,*,model="logistic",mode="auto",paddle=False):
+    if model not in MODELS_ALLOWED:
+        raise ValueError("Unknown frozen model")
+    start=perf_counter()
+    doc=route(content,mode)
+    tokens=doc["tokens"]
+    proposed=candidates(tokens)
+    ranking,rules,policy=ranked(tokens,proposed,model)
+    fields={}
+    for field in FIELDS:
+        key=("invoice",field)
+        ordered=ranking.get(key)
+        selected=rules.get(key)
+        rule=selected is not None
+        if not rule:
+            selected=choose(ordered,policy["threshold"],policy["margin"])
+        reason=None
+        if selected is None:
+            if not doc["engine"]:
+                reason=doc["reason"]
+            elif not ordered:
+                reason="no_candidate"
+            elif ordered[0][0]<policy["threshold"]:
+                reason="score_below_threshold"
+            else:
+                reason="competing_values"
+        fields[field]=dict(value=selected[2] if selected else None,
+            evidence_box=proposed[selected[1]]["box"] if selected else None,
+            engine=doc["engine"],model=model,model_version=SOURCE,
+            confidence=None if rule or selected is None else selected[0],
+            confidence_kind="uncalibrated_model_score" if selected and not rule else None,
+            decision_source="rule" if rule else "model" if selected else None,
+            state="review_required" if selected else "abstained",abstention_reason=reason)
+    main_ms=(perf_counter()-start)*1000
+    pool=[proposal(p,doc["engine"]) for p in proposed]
+    shadow_result=None
+    if paddle:
+        began=perf_counter()
+        try:
+            alternate=shadow(doc["raster"])
+            shadow_result=dict(status="ok",candidates=alternate,union=deduplicate([*pool,*alternate]))
+        except DocumentError:
+            shadow_result=dict(status="unavailable",candidates=[],union=deduplicate(pool))
+        shadow_result["latency_ms"]=(perf_counter()-began)*1000
+    return dict(contract_version=1,document_kind=doc["kind"],route=doc["engine"],route_reason=doc["reason"],
+        coordinates=dict(origin="top_left",width=SIZE[0],height=SIZE[1]),fields=fields,candidates=pool,
+        review_required=True,model_version=SOURCE,latency_ms=(perf_counter()-start)*1000,
+        primary_latency_ms=main_ms,shadow=shadow_result,ocr_text=doc["text"])
