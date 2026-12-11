@@ -9,7 +9,6 @@ from statistics import median
 import numpy as np
 
 from operia.dataset import SIZE, write_json
-from operia.jpeg_study import BASE, OUT, historical
 
 NUMERIC = (
     "left", "top", "width", "height", "row_fraction", "row_count", "span_tokens",
@@ -69,6 +68,8 @@ def feature_rows(page):
 
 
 def load_tables():
+    from operia.jpeg_study import historical
+
     source = json.loads(gzip.decompress(historical("pilot_v2_pages.json.gz")))
     manifest = json.loads(gzip.decompress(historical("v2_manifest.json.gz")))
     references = {r["id"]: r for r in manifest}
@@ -203,6 +204,8 @@ def packed_json(path, content):
 
 
 def export():
+    from operia.jpeg_study import BASE, OUT
+
     OUT.mkdir(parents=True, exist_ok=True)
     tables = load_tables()
     pipeline = Transformer.fit(tables["train"])

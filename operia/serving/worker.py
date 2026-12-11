@@ -1,0 +1,102 @@
+"""Linux worker supervisor. Only job children parse untrusted documents."""
+import hashlib
+import json
+import os
+import resource
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+
+def send(value):
+    print(json.dumps(value, allow_nan=False), flush=True)
+
+
+def rss():
+    return max(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+               resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+
+
+def execute(role, mode, data, version):
+    from operia.invoice_io import DocumentError
+    from operia.invoice_inference import inference, shadow
+    try:
+        if role == "shadow":
+            from operia.invoice_io import image_page, pdf_page
+            if data.startswith(b"%PDF-"):
+                with pdf_page(data, inspect_text=False) as (raster, _, _):
+                    items, _ = shadow(raster)
+            else:
+                items, _ = shadow(image_page(data))
+            return {"status": "ok", "count": len(items)}
+        result = inference(data, model="logistic", mode=mode, inspect_text=mode == "native")
+    except DocumentError:
+        return {"status": "invalid"}
+    if result["route"] is None:
+        return {"status": "native_unavailable"}
+    return {
+        "status": "ok",
+        "result": {key: result[key] for key in ("document_kind", "coordinates", "review_required", "fields")},
+        "engine": result["route"],
+        "version": version,
+        "ocr_ms": result["ocr_ms"],
+        "inference_ms": max(0, result["primary_latency_ms"] - result["route_ms"]),
+        "rss_kib": rss(),
+    }
+
+
+def child(role, mode, data, version, directory):
+    try:
+        resource.setrlimit(resource.RLIMIT_CPU, (20, 22))
+        resource.setrlimit(resource.RLIMIT_AS, (1536 * 1024**2,) * 2)
+        resource.setrlimit(resource.RLIMIT_FSIZE, (32 * 1024**2,) * 2)
+        resource.setrlimit(resource.RLIMIT_NOFILE, (96, 96))
+        resource.setrlimit(resource.RLIMIT_CORE, (0, 0))
+        tempfile.tempdir = directory
+        # The OCR subprocess resolves its own temporary directory.
+        os.environ["TMPDIR"] = directory
+        send(execute(role, mode, data, version))
+    except Exception:
+        os._exit(1)
+    os._exit(0)
+
+
+def main(role, version):
+    from operia.invoice_io import MAX_BYTES
+    from operia.serving.registry import release
+    manifest = release(version)
+    if role == "primary":
+        from operia.invoice_inference import artifacts
+        engine = subprocess.check_output(["tesseract", "--version"], text=True).splitlines()[0]
+        languages = subprocess.check_output(["tesseract", "--list-langs"], text=True).splitlines()
+        if engine.split() != ["tesseract", manifest["tesseract_version"]] or "eng" not in languages:
+            raise RuntimeError("Unexpected OCR runtime")
+        tessdata = Path(languages[0].split('"')[1])
+        eng_hash = hashlib.sha256((tessdata / "eng.traineddata").read_bytes()).hexdigest()
+        if eng_hash != manifest["tesseract_eng_sha256"]:
+            raise RuntimeError("English OCR weights failed integrity check")
+        artifacts(manifest["artifact_model"])
+    send({"status": "ready"})
+    stream = sys.stdin.buffer
+    while header := stream.readline(80):
+        mode, size = header.split()
+        size = int(size)
+        if mode not in (b"ocr", b"native") or not 0 < size <= MAX_BYTES:
+            return
+        data = stream.read(size)
+        if len(data) != size:
+            return
+        with tempfile.TemporaryDirectory() as directory:
+            pid = os.fork()
+            if pid == 0:
+                child(role, mode.decode("ascii"), data, version, directory)
+            _, status = os.waitpid(pid, 0)
+            if status:
+                # Restart the entire process group so orphaned OCR helpers are killed.
+                return
+        del data
+
+
+if __name__ == "__main__":
+    main(*sys.argv[1:])

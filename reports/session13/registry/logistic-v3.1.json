@@ -30,5 +30,6 @@
     "reports/session11/frozen_models/logistic_transform.json": "e5cb13ceafcc27252abf653b1d9bd9c42ac253dc6b56d26e669570768d79e82a",
     "reports/session11/frozen_models/policies.json": "fa467550a6c89656b645e9281a572a548a21169332aa7551d224c0c11a6b7f13",
     "reports/session13/ocr.json": "b257d4beb59015608c11f7d021dc0afefe2a8073ac58d1470b54114dcaafda57"
-  }
+  },
+  "tesseract_eng_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
 }

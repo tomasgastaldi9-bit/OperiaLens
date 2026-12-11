@@ -12,7 +12,8 @@ import numpy as np
 from operia.audit_candidates import center, label_relation, label_spans
 from operia.audit_ocr import rows
 from operia.dataset import FIELDS, SIZE
-from operia.ranking_audit import MONEY, frozen
+
+MONEY = ("subtotal", "tax", "total")
 
 GEOMETRY = (
     "anchor_cost", "anchor_dx", "anchor_dy", "horizontal_overlap", "vertical_overlap",
@@ -143,6 +144,8 @@ def derive(tokens, candidates):
 
 
 def load_advanced(tables):
+    from operia.ranking_audit import frozen
+
     source = json.loads(gzip.decompress(frozen("reports/session41/pilot_v2_pages.json.gz")))
     output = defaultdict(list)
     for page in source:
