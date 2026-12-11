@@ -1,0 +1,389 @@
+{
+  "source": "4e20dbb01440376f3338b9c499c47ce6578c6d49",
+  "counts": {
+    "train": {
+      "reachable": 1984,
+      "normalization_witness": 117,
+      "recognition_or_region_mismatch": 561,
+      "no_aligned_ocr_token": 48,
+      "segmentation_witness": 15
+    },
+    "train/clean": {
+      "reachable": 499,
+      "normalization_witness": 27,
+      "recognition_or_region_mismatch": 16,
+      "segmentation_witness": 3
+    },
+    "train/field/supplier": {
+      "reachable": 340,
+      "recognition_or_region_mismatch": 60
+    },
+    "train/field/invoice_number": {
+      "reachable": 274,
+      "recognition_or_region_mismatch": 116,
+      "no_aligned_ocr_token": 4,
+      "segmentation_witness": 6
+    },
+    "train/field/date": {
+      "reachable": 305,
+      "recognition_or_region_mismatch": 87,
+      "no_aligned_ocr_token": 7,
+      "segmentation_witness": 1
+    },
+    "train/field/currency": {
+      "normalization_witness": 117,
+      "reachable": 170,
+      "no_aligned_ocr_token": 18,
+      "recognition_or_region_mismatch": 95
+    },
+    "train/field/subtotal": {
+      "reachable": 321,
+      "recognition_or_region_mismatch": 61,
+      "no_aligned_ocr_token": 12,
+      "segmentation_witness": 6
+    },
+    "train/shadow_noise": {
+      "reachable": 496,
+      "normalization_witness": 26,
+      "recognition_or_region_mismatch": 21,
+      "segmentation_witness": 2
+    },
+    "train/rotation": {
+      "reachable": 457,
+      "recognition_or_region_mismatch": 60,
+      "normalization_witness": 22,
+      "segmentation_witness": 6
+    },
+    "train/perspective": {
+      "reachable": 442,
+      "normalization_witness": 30,
+      "recognition_or_region_mismatch": 72,
+      "no_aligned_ocr_token": 1
+    },
+    "train/jpeg_low_resolution": {
+      "recognition_or_region_mismatch": 392,
+      "no_aligned_ocr_token": 47,
+      "normalization_witness": 12,
+      "reachable": 90,
+      "segmentation_witness": 4
+    },
+    "train/field/tax": {
+      "reachable": 291,
+      "recognition_or_region_mismatch": 71,
+      "no_aligned_ocr_token": 3
+    },
+    "train/field/total": {
+      "reachable": 283,
+      "recognition_or_region_mismatch": 71,
+      "segmentation_witness": 2,
+      "no_aligned_ocr_token": 4
+    },
+    "validation": {
+      "reachable": 497,
+      "normalization_witness": 25,
+      "recognition_or_region_mismatch": 138,
+      "no_aligned_ocr_token": 18,
+      "segmentation_witness": 7
+    },
+    "validation/clean": {
+      "reachable": 123,
+      "normalization_witness": 7,
+      "recognition_or_region_mismatch": 5,
+      "segmentation_witness": 2
+    },
+    "validation/field/supplier": {
+      "reachable": 85,
+      "recognition_or_region_mismatch": 15
+    },
+    "validation/field/invoice_number": {
+      "reachable": 74,
+      "recognition_or_region_mismatch": 21,
+      "segmentation_witness": 2,
+      "no_aligned_ocr_token": 3
+    },
+    "validation/field/date": {
+      "reachable": 74,
+      "recognition_or_region_mismatch": 19,
+      "no_aligned_ocr_token": 6,
+      "segmentation_witness": 1
+    },
+    "validation/field/currency": {
+      "normalization_witness": 25,
+      "no_aligned_ocr_token": 6,
+      "reachable": 43,
+      "recognition_or_region_mismatch": 26
+    },
+    "validation/field/subtotal": {
+      "reachable": 74,
+      "recognition_or_region_mismatch": 22,
+      "segmentation_witness": 3,
+      "no_aligned_ocr_token": 1
+    },
+    "validation/field/tax": {
+      "reachable": 77,
+      "no_aligned_ocr_token": 1,
+      "recognition_or_region_mismatch": 17
+    },
+    "validation/field/total": {
+      "reachable": 70,
+      "recognition_or_region_mismatch": 18,
+      "segmentation_witness": 1,
+      "no_aligned_ocr_token": 1
+    },
+    "validation/shadow_noise": {
+      "reachable": 122,
+      "normalization_witness": 7,
+      "recognition_or_region_mismatch": 7,
+      "segmentation_witness": 1
+    },
+    "validation/rotation": {
+      "reachable": 120,
+      "normalization_witness": 3,
+      "recognition_or_region_mismatch": 13,
+      "segmentation_witness": 1
+    },
+    "validation/perspective": {
+      "reachable": 118,
+      "normalization_witness": 3,
+      "recognition_or_region_mismatch": 14,
+      "segmentation_witness": 2
+    },
+    "validation/jpeg_low_resolution": {
+      "recognition_or_region_mismatch": 99,
+      "no_aligned_ocr_token": 18,
+      "normalization_witness": 5,
+      "reachable": 14,
+      "segmentation_witness": 1
+    }
+  },
+  "visual_sample": [
+    {
+      "id": "000_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "supplier",
+      "expected": "Cedar Office Supply",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "Cedar Office Suppty"
+      ],
+      "boxes": [
+        [
+          380,
+          191,
+          548,
+          208
+        ]
+      ]
+    },
+    {
+      "id": "001_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "supplier",
+      "expected": "Birch Office Supply",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "Perch Ofike Sapply"
+      ],
+      "boxes": [
+        [
+          405,
+          126,
+          583,
+          144
+        ]
+      ]
+    },
+    {
+      "id": "002_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "supplier",
+      "expected": "Maple Office Supply",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "Wapte Sttice Supply"
+      ],
+      "boxes": [
+        [
+          528,
+          73,
+          699,
+          87
+        ]
+      ]
+    },
+    {
+      "id": "003_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "invoice_number",
+      "expected": "P-1003",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "M1003"
+      ],
+      "boxes": [
+        [
+          460,
+          325,
+          519,
+          337
+        ]
+      ]
+    },
+    {
+      "id": "004_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "supplier",
+      "expected": "Birch Office Supply",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "Burch Office Supply"
+      ],
+      "boxes": [
+        [
+          380,
+          283,
+          558,
+          301
+        ]
+      ]
+    },
+    {
+      "id": "005_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "invoice_number",
+      "expected": "P-1005",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "F-10605"
+      ],
+      "boxes": [
+        [
+          280,
+          421,
+          349,
+          435
+        ]
+      ]
+    },
+    {
+      "id": "006_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "supplier",
+      "expected": "Cedar Office Supply",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "Cadet Ofice tupply"
+      ],
+      "boxes": [
+        [
+          33,
+          99,
+          201,
+          116
+        ]
+      ]
+    },
+    {
+      "id": "007_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "supplier",
+      "expected": "Birch Office Supply",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "Bireh Office Supply"
+      ],
+      "boxes": [
+        [
+          405,
+          273,
+          583,
+          291
+        ]
+      ]
+    },
+    {
+      "id": "008_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "supplier",
+      "expected": "Cedar Office Supply",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "Cater Ottice Supply"
+      ],
+      "boxes": [
+        [
+          533,
+          142,
+          704,
+          156
+        ]
+      ]
+    },
+    {
+      "id": "009_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "invoice_number",
+      "expected": "P-1009",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "1008"
+      ],
+      "boxes": [
+        [
+          289,
+          112,
+          348,
+          124
+        ]
+      ]
+    },
+    {
+      "id": "010_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "invoice_number",
+      "expected": "P-1010",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "F1010"
+      ],
+      "boxes": [
+        [
+          385,
+          100,
+          448,
+          113
+        ]
+      ]
+    },
+    {
+      "id": "011_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "field": "invoice_number",
+      "expected": "P-1011",
+      "cause": "recognition_or_region_mismatch",
+      "ocr_region": [
+        "P- 1911"
+      ],
+      "boxes": [
+        [
+          289,
+          176,
+          358,
+          190
+        ]
+      ]
+    }
+  ]
+}
