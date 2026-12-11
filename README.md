@@ -70,3 +70,7 @@ See the [matched manual control and CPU adaptation study](reports/session09b/REA
 ## Session 10
 
 See the [multimodal candidate recovery report](reports/session10/README.md) and the [executed extraction notebook](notebooks/10_multimodal_document_extraction.ipynb).
+
+## Session 11
+
+See the [V3 and independent evaluation report](reports/session11/README.md) and the [executed generalization notebook](notebooks/11_dataset_scaling_and_generalization.ipynb).
