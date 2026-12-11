@@ -1,0 +1,3765 @@
+{
+  "scope": "programmatically authored synthetic format fixtures",
+  "routes": {
+    "historic_hybrid/digital_native": {
+      "route": "pdf_native",
+      "route_reason": null,
+      "predictions": {
+        "supplier": "Alder Office Supply",
+        "invoice_number": null,
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": "25.00",
+        "tax": "2.00",
+        "total": "27.00"
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "route/pdf_native": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {
+          "invoice_number": {
+            "selection_or_abstention": 1
+          }
+        },
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 0.8571428571428571,
+          "evidence": 0.8571428571428571
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.6096657120978477,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 25.679857997602085
+      },
+      "shadow_status": null
+    },
+    "historic_hybrid/digital_ocr": {
+      "route": "tesseract",
+      "route_reason": null,
+      "predictions": {
+        "supplier": "Alder Office Supply",
+        "invoice_number": "INV-1001",
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": "25.00",
+        "tax": "2.00",
+        "total": "27.00"
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "route/tesseract": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {},
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 1.0,
+          "evidence": 1.0
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.6456695649333253,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 591.9737200019881
+      },
+      "shadow_status": null
+    },
+    "historic_hybrid/scan_auto": {
+      "route": "tesseract",
+      "route_reason": "missing_text_layer",
+      "predictions": {
+        "supplier": "Alder Office Supply",
+        "invoice_number": "INV-1001",
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": "25.00",
+        "tax": "2.00",
+        "total": "27.00"
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "route/tesseract": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 1,
+            "exact_evidence": 1,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 7,
+            "reachable": 7,
+            "value_correct": 7,
+            "evidence_correct": 7,
+            "value_tp": 7,
+            "evidence_tp": 7,
+            "accepted_answers": 7,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {},
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 1.0,
+          "evidence": 1.0
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.6456695649333253,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 524.4444310010294
+      },
+      "shadow_status": null
+    },
+    "logistic/digital_native": {
+      "route": "pdf_native",
+      "route_reason": null,
+      "predictions": {
+        "supplier": null,
+        "invoice_number": null,
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": "25.00",
+        "tax": "2.00",
+        "total": "27.00"
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 5,
+            "reachable": 7,
+            "value_correct": 5,
+            "evidence_correct": 5,
+            "value_tp": 5,
+            "evidence_tp": 5,
+            "accepted_answers": 5,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.7142857142857143,
+            "evidence_accuracy": 0.7142857142857143,
+            "coverage": 0.7142857142857143,
+            "abstentions": 2
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 5,
+            "reachable": 7,
+            "value_correct": 5,
+            "evidence_correct": 5,
+            "value_tp": 5,
+            "evidence_tp": 5,
+            "accepted_answers": 5,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.7142857142857143,
+            "evidence_accuracy": 0.7142857142857143,
+            "coverage": 0.7142857142857143,
+            "abstentions": 2
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 5,
+            "reachable": 7,
+            "value_correct": 5,
+            "evidence_correct": 5,
+            "value_tp": 5,
+            "evidence_tp": 5,
+            "accepted_answers": 5,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.7142857142857143,
+            "evidence_accuracy": 0.7142857142857143,
+            "coverage": 0.7142857142857143,
+            "abstentions": 2
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 5,
+            "reachable": 7,
+            "value_correct": 5,
+            "evidence_correct": 5,
+            "value_tp": 5,
+            "evidence_tp": 5,
+            "accepted_answers": 5,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.7142857142857143,
+            "evidence_accuracy": 0.7142857142857143,
+            "coverage": 0.7142857142857143,
+            "abstentions": 2
+          },
+          "route/pdf_native": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 5,
+            "reachable": 7,
+            "value_correct": 5,
+            "evidence_correct": 5,
+            "value_tp": 5,
+            "evidence_tp": 5,
+            "accepted_answers": 5,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.7142857142857143,
+            "evidence_accuracy": 0.7142857142857143,
+            "coverage": 0.7142857142857143,
+            "abstentions": 2
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 5,
+            "reachable": 7,
+            "value_correct": 5,
+            "evidence_correct": 5,
+            "value_tp": 5,
+            "evidence_tp": 5,
+            "accepted_answers": 5,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.7142857142857143,
+              "f1": 0.8333333333333334
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.7142857142857143,
+            "evidence_accuracy": 0.7142857142857143,
+            "coverage": 0.7142857142857143,
+            "abstentions": 2
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {
+          "supplier": {
+            "selection_or_abstention": 1
+          },
+          "invoice_number": {
+            "selection_or_abstention": 1
+          }
+        },
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 0.7142857142857143,
+          "evidence": 0.7142857142857143
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.5655175352168389,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 23.669176000112202
+      },
+      "shadow_status": null
+    },
+    "logistic/digital_ocr": {
+      "route": "tesseract",
+      "route_reason": null,
+      "predictions": {
+        "supplier": null,
+        "invoice_number": "INV-1001",
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": "25.00",
+        "tax": "2.00",
+        "total": "27.00"
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "route/tesseract": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {
+          "supplier": {
+            "selection_or_abstention": 1
+          }
+        },
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 0.8571428571428571,
+          "evidence": 0.8571428571428571
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.6096657120978477,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 551.4205340004992
+      },
+      "shadow_status": null
+    },
+    "logistic/scan_auto": {
+      "route": "tesseract",
+      "route_reason": "missing_text_layer",
+      "predictions": {
+        "supplier": null,
+        "invoice_number": "INV-1001",
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": "25.00",
+        "tax": "2.00",
+        "total": "27.00"
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "route/tesseract": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {
+          "supplier": {
+            "selection_or_abstention": 1
+          }
+        },
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 0.8571428571428571,
+          "evidence": 0.8571428571428571
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.6096657120978477,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 8777.157649998117
+      },
+      "shadow_status": "ok"
+    },
+    "xgboost/digital_native": {
+      "route": "pdf_native",
+      "route_reason": null,
+      "predictions": {
+        "supplier": null,
+        "invoice_number": null,
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": null,
+        "tax": null,
+        "total": null
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 2,
+            "reachable": 7,
+            "value_correct": 2,
+            "evidence_correct": 2,
+            "value_tp": 2,
+            "evidence_tp": 2,
+            "accepted_answers": 2,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.2857142857142857,
+            "evidence_accuracy": 0.2857142857142857,
+            "coverage": 0.2857142857142857,
+            "abstentions": 5
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 2,
+            "reachable": 7,
+            "value_correct": 2,
+            "evidence_correct": 2,
+            "value_tp": 2,
+            "evidence_tp": 2,
+            "accepted_answers": 2,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.2857142857142857,
+            "evidence_accuracy": 0.2857142857142857,
+            "coverage": 0.2857142857142857,
+            "abstentions": 5
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 2,
+            "reachable": 7,
+            "value_correct": 2,
+            "evidence_correct": 2,
+            "value_tp": 2,
+            "evidence_tp": 2,
+            "accepted_answers": 2,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.2857142857142857,
+            "evidence_accuracy": 0.2857142857142857,
+            "coverage": 0.2857142857142857,
+            "abstentions": 5
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 2,
+            "reachable": 7,
+            "value_correct": 2,
+            "evidence_correct": 2,
+            "value_tp": 2,
+            "evidence_tp": 2,
+            "accepted_answers": 2,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.2857142857142857,
+            "evidence_accuracy": 0.2857142857142857,
+            "coverage": 0.2857142857142857,
+            "abstentions": 5
+          },
+          "route/pdf_native": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 2,
+            "reachable": 7,
+            "value_correct": 2,
+            "evidence_correct": 2,
+            "value_tp": 2,
+            "evidence_tp": 2,
+            "accepted_answers": 2,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.2857142857142857,
+            "evidence_accuracy": 0.2857142857142857,
+            "coverage": 0.2857142857142857,
+            "abstentions": 5
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 2,
+            "reachable": 7,
+            "value_correct": 2,
+            "evidence_correct": 2,
+            "value_tp": 2,
+            "evidence_tp": 2,
+            "accepted_answers": 2,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.2857142857142857,
+              "f1": 0.4444444444444444
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.2857142857142857,
+            "evidence_accuracy": 0.2857142857142857,
+            "coverage": 0.2857142857142857,
+            "abstentions": 5
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {
+          "supplier": {
+            "selection_or_abstention": 1
+          },
+          "invoice_number": {
+            "selection_or_abstention": 1
+          },
+          "subtotal": {
+            "selection_or_abstention": 1
+          },
+          "tax": {
+            "selection_or_abstention": 1
+          },
+          "total": {
+            "selection_or_abstention": 1
+          }
+        },
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 0.2857142857142857,
+          "evidence": 0.2857142857142857
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.34238022750666547,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 24.250565002148505
+      },
+      "shadow_status": null
+    },
+    "xgboost/digital_ocr": {
+      "route": "tesseract",
+      "route_reason": null,
+      "predictions": {
+        "supplier": null,
+        "invoice_number": "INV-1001",
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": "25.00",
+        "tax": "2.00",
+        "total": "27.00"
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "route/tesseract": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {
+          "supplier": {
+            "selection_or_abstention": 1
+          }
+        },
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 0.8571428571428571,
+          "evidence": 0.8571428571428571
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.6096657120978477,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 500.48633700134815
+      },
+      "shadow_status": null
+    },
+    "xgboost/scan_auto": {
+      "route": "tesseract",
+      "route_reason": "missing_text_layer",
+      "predictions": {
+        "supplier": null,
+        "invoice_number": "INV-1001",
+        "date": "2026-01-01",
+        "currency": "USD",
+        "subtotal": "25.00",
+        "tax": "2.00",
+        "total": "27.00"
+      },
+      "metrics": {
+        "slices": {
+          "overall": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "supplier/synthetic": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "family/fixture": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "kind/pdf": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "route/tesseract": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "pages": 1,
+            "exact_eligible": 1,
+            "exact_value": 0,
+            "exact_evidence": 0,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/supplier": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": false,
+            "reachable": true,
+            "value_correct": false,
+            "evidence_correct": false,
+            "value_tp": false,
+            "evidence_tp": false,
+            "accepted_answers": false,
+            "value": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "evidence": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.0,
+            "evidence_accuracy": 0.0,
+            "coverage": 0.0,
+            "abstentions": 1
+          },
+          "legibility/clear": {
+            "slots": 7,
+            "scored": 7,
+            "expected": 7,
+            "answered": 6,
+            "reachable": 7,
+            "value_correct": 6,
+            "evidence_correct": 6,
+            "value_tp": 6,
+            "evidence_tp": 6,
+            "accepted_answers": 6,
+            "value": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 0.8571428571428571,
+              "f1": 0.9230769230769231
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 0.8571428571428571,
+            "evidence_accuracy": 0.8571428571428571,
+            "coverage": 0.8571428571428571,
+            "abstentions": 1
+          },
+          "field/invoice_number": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/date": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/currency": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/subtotal": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/tax": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          },
+          "field/total": {
+            "slots": 1,
+            "scored": 1,
+            "expected": 1,
+            "answered": true,
+            "reachable": true,
+            "value_correct": true,
+            "evidence_correct": true,
+            "value_tp": true,
+            "evidence_tp": true,
+            "accepted_answers": true,
+            "value": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "evidence": {
+              "precision": 1.0,
+              "recall": 1.0,
+              "f1": 1.0
+            },
+            "candidate_recall": 1.0,
+            "value_accuracy": 1.0,
+            "evidence_accuracy": 1.0,
+            "coverage": 1.0,
+            "abstentions": 0
+          }
+        },
+        "head_threshold": null,
+        "error_witnesses": {
+          "supplier": {
+            "selection_or_abstention": 1
+          }
+        },
+        "support": {
+          "suppliers": 1,
+          "families": 1
+        },
+        "macro_f1": {
+          "value": 0.8571428571428571,
+          "evidence": 0.8571428571428571
+        },
+        "guardrail": {
+          "support": false,
+          "evidence_precision_wilson": [
+            0.6096657120978477,
+            1.0
+          ],
+          "null_error_wilson": [
+            0.0,
+            1.0
+          ],
+          "targets_demonstrated": false
+        },
+        "ocr": null,
+        "full_latency_ms": 479.0968180022901
+      },
+      "shadow_status": null
+    }
+  }
+}

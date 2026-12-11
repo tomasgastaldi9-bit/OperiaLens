@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["id","relative_path","sha256","supplier_group","family_group","original_group","duplicate_group","split","language","currency","permission","perceptual_hash","fields"],
+  "properties": {
+    "id": {"type":"string","minLength":1},
+    "relative_path": {"type":"string","minLength":1},
+    "sha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+    "supplier_group": {"type":"string","minLength":1},
+    "family_group": {"type":"string","minLength":1},
+    "original_group": {"type":"string","minLength":1},
+    "duplicate_group": {"type":"string","minLength":1},
+    "perceptual_hash": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+    "split": {"enum":["development","test","ood"]},
+    "language": {"type":"string"},
+    "currency": {"type":"string"},
+    "permission": {"type":"object","required":["status","basis","source"],"properties":{"status":{"const":"verified"},"basis":{"type":"string","minLength":1},"source":{"type":"string","minLength":1}}},
+    "transcript": {"type":["string","null"]},
+    "fields": {
+      "type":"object",
+      "required":["supplier","invoice_number","date","currency","subtotal","tax","total"],
+      "additionalProperties": false,
+      "properties": {
+        "supplier":{"$ref":"#/$defs/field"},
+        "invoice_number":{"$ref":"#/$defs/field"},
+        "date":{"$ref":"#/$defs/field"},
+        "currency":{"$ref":"#/$defs/field"},
+        "subtotal":{"$ref":"#/$defs/field"},
+        "tax":{"$ref":"#/$defs/field"},
+        "total":{"$ref":"#/$defs/field"}
+      }
+    }
+  },
+  "$defs": {
+    "field": {
+      "type":"object","required":["status","value","evidence","legibility"],
+      "properties":{
+        "status":{"enum":["present","absent","ambiguous","illegible"]},
+        "value":{"type":["string","null"]},
+        "evidence":{"type":"array","items":{"type":"array","items":{"type":"number","minimum":0},"minItems":4,"maxItems":4}},
+        "legibility":{"enum":["clear","difficult","unreadable","not_applicable"]}
+      },
+      "if":{"properties":{"status":{"const":"present"}}},
+      "then":{"properties":{"value":{"type":"string","minLength":1},"evidence":{"minItems":1}}},
+      "else":{"properties":{"value":{"type":"null"}}}
+    }
+  }
+}

@@ -62,7 +62,7 @@ def shadow(raster):
     with tempfile.TemporaryDirectory() as tmp:
         folder=Path(tmp)
         image=folder/"page.png"
-        image.save(image)
+        raster.save(image)
         from operia.dataset import digest
         request=folder/"request.json"
         output=folder/"ocr.json"
@@ -74,7 +74,7 @@ def shadow(raster):
             raise DocumentError("Shadow OCR worker failed") from exc
         p=json.loads(output.read_text())["rows"][0]
         p["tokens"]=canonical(p["tokens"],*raster.size)
-        return paddle_candidates(p)
+        return paddle_candidates(p),p["text"]
 
 
 def inference(content,*,model="logistic",mode="auto",paddle=False):
@@ -116,8 +116,8 @@ def inference(content,*,model="logistic",mode="auto",paddle=False):
     if paddle:
         began=perf_counter()
         try:
-            alternate=shadow(doc["raster"])
-            shadow_result=dict(status="ok",candidates=alternate,union=deduplicate([*pool,*alternate]))
+            alternate,shadow_text=shadow(doc["raster"])
+            shadow_result=dict(status="ok",text=shadow_text,candidates=alternate,union=deduplicate([*pool,*alternate]))
         except DocumentError:
             shadow_result=dict(status="unavailable",candidates=[],union=deduplicate(pool))
         shadow_result["latency_ms"]=(perf_counter()-began)*1000
