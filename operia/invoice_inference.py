@@ -17,10 +17,7 @@ from operia.features import feature_rows
 from operia.invoice_io import DocumentError,canonical,route
 from operia.logistic_metrics import choose,group_candidates
 from operia.logistic_numpy import sigmoid
-from operia.ranking_experiment import rule_choices
-
-from operia.recovery_experiment import deduplicate,paddle_candidates,proposal
-from operia.scale_models import restore
+from operia.inference_features import proposal, restore, rule_choices
 
 SOURCE="fb81718d2a892ae0f41986bc934781972b29a2ca"
 MODELS=Path(__file__).resolve().parents[1]/"reports/session11/frozen_models"
@@ -59,6 +56,8 @@ def ranked(tokens,proposed,method):
 
 
 def shadow(raster):
+    from operia.recovery_experiment import paddle_candidates
+
     with tempfile.TemporaryDirectory() as tmp:
         folder=Path(tmp)
         image=folder/"page.png"
@@ -77,11 +76,12 @@ def shadow(raster):
         return paddle_candidates(p),p["text"]
 
 
-def inference(content,*,model="logistic",mode="auto",paddle=False):
+def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
-    doc=route(content,mode)
+    doc=route(content,mode,inspect_text=inspect_text)
+    route_ms=(perf_counter()-start)*1000
     tokens=doc["tokens"]
     proposed=candidates(tokens)
     ranking,rules,policy=ranked(tokens,proposed,model)
@@ -114,6 +114,8 @@ def inference(content,*,model="logistic",mode="auto",paddle=False):
     pool=[proposal(p,doc["engine"]) for p in proposed]
     shadow_result=None
     if paddle:
+        from operia.recovery_experiment import deduplicate
+
         began=perf_counter()
         try:
             alternate,shadow_text=shadow(doc["raster"])
@@ -124,4 +126,4 @@ def inference(content,*,model="logistic",mode="auto",paddle=False):
     return dict(contract_version=1,document_kind=doc["kind"],route=doc["engine"],route_reason=doc["reason"],
         coordinates=dict(origin="top_left",width=SIZE[0],height=SIZE[1]),fields=fields,candidates=pool,
         review_required=True,model_version=SOURCE,latency_ms=(perf_counter()-start)*1000,
-        primary_latency_ms=main_ms,shadow=shadow_result,ocr_text=doc["text"])
+        primary_latency_ms=main_ms,route_ms=route_ms,ocr_ms=doc.get("ocr_ms"),shadow=shadow_result,ocr_text=doc["text"])

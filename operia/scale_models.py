@@ -8,6 +8,7 @@ import joblib
 import numpy as np
 from threadpoolctl import threadpool_limits
 
+from operia.inference_features import restore
 from operia.advanced_features import COLUMNS,derive,transform_numeric
 from operia.dataset import FIELDS,write_json
 from operia.features import Transformer,feature_rows,packed_json
@@ -64,15 +65,6 @@ def matrix(method,fit,held,gf,gh):
         return manual_matrices(fit,held,gf,gh)
     transformer,names,mask,xf,xh=prepare(fit,held,False)
     return xf,xh,dict(legacy=asdict(transformer),mask=mask.tolist(),legacy_columns=names)
-
-
-def restore(table,geom,params):
-    base=Transformer(**params["legacy"]).transform(table["raw"])[:,params["mask"]].astype(np.float64)
-    if "geometry" not in params:
-        return base
-    g=params["geometry"]
-    cols=[COLUMNS.index(key) for key in g["columns"]]
-    return np.column_stack((base,transform_numeric(geom[:,cols],tuple(np.asarray(g[k]) for k in ("medians","means","scales")))))
 
 
 def fit_method(method,xf,labels):

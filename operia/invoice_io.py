@@ -8,6 +8,7 @@ import unicodedata
 from contextlib import contextmanager
 from io import BytesIO
 from pathlib import Path
+from time import perf_counter
 
 import pypdfium2 as pdf
 from pypdfium2 import raw
@@ -15,7 +16,6 @@ from PIL import Image, ImageOps, UnidentifiedImageError
 
 from operia.dataset import SIZE
 from operia.extraction import ALIASES
-from operia.recovery_audit import archive
 
 MAX_BYTES=15*1024*1024
 MAX_SOURCE_PIXELS=20_000_000
@@ -127,7 +127,7 @@ def extract_words(textpage,position,width,height):
 
 
 @contextmanager
-def pdf_page(data):
+def pdf_page(data, *, inspect_text=True):
     try:
         doc=pdf.PdfDocument(data)
     except (pdf.PdfiumError,ValueError) as exc:
@@ -141,6 +141,9 @@ def pdf_page(data):
             raise DocumentError("PDF page dimensions exceed limits")
         bmp=page.render(scale=min(2.5,MAX_SIDE/max(w,h)))
         raster=bmp.to_pil().convert("L").copy()
+        if not inspect_text:
+            yield raster, [], None
+            return
         # A hidden OCR overlay can be useful for search but is not verified against visible evidence.
         hidden=any(raw.FPDFTextObj_GetTextRenderMode(obj) in (3,7)
                    for obj in page.get_objects(filter=[raw.FPDF_PAGEOBJ_TEXT]))
@@ -182,31 +185,34 @@ def raster_ocr(raster):
         return json.loads(output.stdout)
 
 
-def route(content,mode="auto",ocr=raster_ocr):
+def route(content,mode="auto",ocr=raster_ocr,*,inspect_text=True):
     if mode not in ("auto","ocr","native"):
         raise ValueError("Unknown document route")
     data=bounded_bytes(content)
     is_pdf=data.startswith(b"%PDF-")
     if is_pdf:
-        with pdf_page(data) as (raster,tokens,reason):
+        with pdf_page(data,inspect_text=inspect_text) as (raster,tokens,reason):
             if reason is None and mode!="ocr":
                 return dict(kind="pdf",engine="pdf_native",reason=None,raster=raster,
                             tokens=canonical(tokens,*raster.size),
                             text=" ".join(t["text"] for t in tokens))
             if mode=="native":
                 return dict(kind="pdf",engine=None,reason=reason,raster=raster,tokens=[],text="")
+            began=perf_counter()
             result=ocr(raster)
             return dict(kind="pdf",engine="tesseract",reason=reason,raster=raster,
-                        tokens=canonical(result["tokens"],*raster.size),text=result["text"])
+                        tokens=canonical(result["tokens"],*raster.size),text=result["text"],ocr_ms=(perf_counter()-began)*1000)
     if mode=="native":
         raise DocumentError("Native extraction requires PDF")
     raster=image_page(data)
+    began=perf_counter()
     result=ocr(raster)
     return dict(kind="image",engine="tesseract",reason=None,raster=raster,
-                tokens=canonical(result["tokens"],*raster.size),text=result["text"])
+                tokens=canonical(result["tokens"],*raster.size),text=result["text"],ocr_ms=(perf_counter()-began)*1000)
 
 
 if __name__=="__main__" and sys.argv[1:2]==["--ocr-worker"]:
     from operia.audit_ocr import Configuration,read
-    config=Configuration(**archive("session41/training_grid.json")["winner"])
+    config_path=Path(__file__).resolve().parents[1]/"reports/session13/ocr.json"
+    config=Configuration(**json.loads(config_path.read_text()))
     print(json.dumps(read(Path(sys.argv[2]),config)))

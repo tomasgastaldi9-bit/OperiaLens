@@ -1,0 +1,34 @@
+{
+  "id": "logistic-hybrid",
+  "version": "logistic-v3.1",
+  "artifact_model": "logistic",
+  "contract_version": 1,
+  "training_commit": "28e90285d0c6f217c3f94dab332076cf4984639d",
+  "dataset": "V3 synthetic, Session 11",
+  "historical_metrics": {
+    "scope": "Independent synthetic evaluation, Session 11",
+    "evidence_f1_micro": 0.7658,
+    "evidence_precision": 0.901,
+    "evidence_recall": 0.6659
+  },
+  "real_validation": "pending",
+  "review_required": true,
+  "engine": "tesseract",
+  "tesseract_version": "5.5.0",
+  "abstention": {
+    "score_threshold": 0.65,
+    "distinct_value_margin": 0.15,
+    "rule_preserving": true
+  },
+  "limitations": [
+    "English single-page USD or EUR invoices",
+    "Uncalibrated scores",
+    "Real-invoice validation pending"
+  ],
+  "sha256": {
+    "reports/session11/frozen_models/logistic.joblib": "a32f145ae772bd6c99e170f88473dc3b1fb600db47ffa4f5aab9887c9d9a91c7",
+    "reports/session11/frozen_models/logistic_transform.json": "e5cb13ceafcc27252abf653b1d9bd9c42ac253dc6b56d26e669570768d79e82a",
+    "reports/session11/frozen_models/policies.json": "fa467550a6c89656b645e9281a572a548a21169332aa7551d224c0c11a6b7f13",
+    "reports/session13/ocr.json": "b257d4beb59015608c11f7d021dc0afefe2a8073ac58d1470b54114dcaafda57"
+  }
+}

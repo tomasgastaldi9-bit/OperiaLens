@@ -8,6 +8,7 @@ from dataclasses import asdict
 import numpy as np
 from threadpoolctl import threadpool_limits
 
+from operia.inference_features import rule_choices
 from operia.advanced_features import COLUMNS, GROUPS, fit_numeric, load_advanced, transform_numeric
 from operia.dataset import FIELDS, write_json
 from operia.features import load_tables, packed_json
@@ -40,12 +41,6 @@ def design(groups, xf, xh, advanced_fit, advanced_held, yfit):
 
 def key_truth(table):
     return {(d["id"], field): d["values"][field] for d in table["documents"] for field in FIELDS}
-
-
-def rule_choices(table):
-    confidence = [r["mean_confidence"] for r in table["raw"]]
-    ranking = group_candidates(table["metadata"], confidence, deterministic=True)
-    return {key: options[0] for key, options in ranking.items() if len(options) == 1}
 
 
 def policy_table(ranking, table, rules=None):

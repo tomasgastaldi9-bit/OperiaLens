@@ -8,6 +8,7 @@ from time import perf_counter
 
 import numpy as np
 
+from operia.inference_features import proposal
 from operia.audit_candidates import candidates
 from operia.audit_ocr import aggregate, measure
 from operia.dataset import FIELDS, write_json
@@ -35,12 +36,6 @@ def paddle_candidates(result):
             group[-1]["text"]+=":"
     proposed=candidates([token for group in groups.values() for token in group])
     return [proposal(c,"paddle") for c in proposed]
-
-
-def proposal(c, engine):
-    return dict(field=c["field"],value=c["value"],box=c["box"],engine=engine,
-                rule_rejection=c["rule_rejection"],label_edits=c["features"]["label_edits"],
-                confidence=c["features"]["mean_confidence"])
 
 
 def same_evidence(a,b):
