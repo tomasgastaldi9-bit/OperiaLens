@@ -1,0 +1,55 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.6",
+  "cpu_threads": 2,
+  "load_seconds": 0.6790330909998374,
+  "peak_rss_mib": 2198.2109375,
+  "prompt": "Read this invoice image. Return one JSON object only with exactly these keys: supplier, invoice_number, date, currency, subtotal, tax, total. Use strings for visible values, ISO YYYY-MM-DD for dates, USD or EUR for currency, and amounts with two decimals. Use null if a value is missing, ambiguous or illegible. Copy what is shown. Do not calculate or guess any missing values.",
+  "rows": [
+    {
+      "id": "000_clean",
+      "split": "train",
+      "profile": "clean",
+      "latency_ms": 44510.95804599981,
+      "generated_tokens": 160,
+      "raw": "{\n    \"supplier\": {\n        \"subtotal_price\": \"2186,31\",\n        \"tax_price\": \"2187.31\",\n        \"subtotal_number\": \"2024,36\",\n        \"subtotal_price\": \"USD\"\n    },\n    \"invoice_date\": {\n        \"subtotal_date\": \"2025-01-01\",\n        \"invoice_number\": \"P-1000\",\n        \"tax_price\": \"2024,36\",\n        \"subtotal_price\": \"USD\"\n    },\n    \"subtotal_price\": {\n        \"subtotal_price_price\": \"2186,31",
+      "values": {
+        "supplier": null,
+        "invoice_number": null,
+        "date": null,
+        "currency": null,
+        "subtotal": null,
+        "tax": null,
+        "total": null
+      },
+      "json_valid": false,
+      "schema_valid": false,
+      "invalid_fields": [],
+      "arithmetic_consistent": null,
+      "unsupported_fields": []
+    },
+    {
+      "id": "004_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "latency_ms": 37008.1341199998,
+      "generated_tokens": 160,
+      "raw": "{\n    \"subtotal\": {\n        \"currency\": \"CURRENCY\",\n        \"amount\": \"801,04\"\n    },\n    \"subtotal_price\": {\n        \"subtotal_price_number\": \"P-1004\",\n        \"subtotal_price_date\": \"2025-05-05\",\n        \"subtotal_price_amount\": \"801,04\"\n    },\n    \"tax\": {\n        \"tax_price\": \"801,04\",\n        \"tax_price_number\": \"P-1004\",\n        \"tax_price_date\": \"2025-05-05\",\n        \"tax_price_amount\": \"",
+      "values": {
+        "supplier": null,
+        "invoice_number": null,
+        "date": null,
+        "currency": null,
+        "subtotal": null,
+        "tax": null,
+        "total": null
+      },
+      "json_valid": false,
+      "schema_valid": false,
+      "invalid_fields": [],
+      "arithmetic_consistent": null,
+      "unsupported_fields": []
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "model": "HuggingFaceTB/SmolVLM-256M-Instruct",
+  "torch": "2.15.0+cpu",
+  "transformers": "4.57.6",
+  "cpu_threads": 2,
+  "load_seconds": 1.4065398480001932,
+  "peak_rss_mib": 2237.734375,
+  "prompt": "Extract the printed invoice values. Reply with exactly this JSON structure, replacing each null only if the value is unambiguous and readable. Date format YYYY-MM-DD, currency USD or EUR, amounts as strings with two decimals. Never calculate missing values. {\"supplier\":null,\"invoice_number\":null,\"date\":null,\"currency\":null,\"subtotal\":null,\"tax\":null,\"total\":null}",
+  "rows": [
+    {
+      "id": "000_clean",
+      "split": "train",
+      "profile": "clean",
+      "latency_ms": 76287.88668900006,
+      "generated_tokens": 112,
+      "raw": "{\n    \"supplier\":{\n        \"subtotal\":{\n            \"currency\": \"USD\",\n            \"subtotal_number\": \"2186,31\",\n            \"amount\": \"2186,31\"\n        },\n        \"invoice_number\": \"2024,36\",\n        \"subtotal_number\": \"2024,36\"\n    },\n    \"invoice_date\":{\n        \"subtotal_date\": \"2025-01-01\",",
+      "values": {
+        "supplier": null,
+        "invoice_number": null,
+        "date": null,
+        "currency": null,
+        "subtotal": null,
+        "tax": null,
+        "total": null
+      },
+      "json_valid": false,
+      "schema_valid": false,
+      "invalid_fields": [],
+      "arithmetic_consistent": null,
+      "unsupported_fields": []
+    },
+    {
+      "id": "004_jpeg_low_resolution",
+      "split": "train",
+      "profile": "jpeg_low_resolution",
+      "latency_ms": 91157.19207399979,
+      "generated_tokens": 112,
+      "raw": "{\n    \"subtotal\": {\n        \"currency\": \"CURRENCY\",\n        \"amount\": \"801,04\"\n    },\n    \"tax\": {\n        \"amount\": \"801,04\",\n        \"service\": \"59,34\"\n    },\n    \"subtotal_price\": {\n        \"service_price\": \"59,34\",\n        \"service_price_incl\": \"59,34\"\n    },\n    \"tax_price\": {\n        \"service_price",
+      "values": {
+        "supplier": null,
+        "invoice_number": null,
+        "date": null,
+        "currency": null,
+        "subtotal": null,
+        "tax": null,
+        "total": null
+      },
+      "json_valid": false,
+      "schema_valid": false,
+      "invalid_fields": [],
+      "arithmetic_consistent": null,
+      "unsupported_fields": []
+    },
+    {
+      "id": "080_clean",
+      "split": "validation",
+      "profile": "clean",
+      "latency_ms": 49581.683419,
+      "generated_tokens": 92,
+      "raw": "{\n    \"supplier\": {\n        \"currency\": \"USD\",\n        \"subtotal\": \"1915.98\",\n        \"tax\": \"141.92\"\n    },\n    \"invoice_number\": \"P-1080\",\n    \"date\": \"2025-03-22\",\n    \"invoice_number\": \"1915.98\"\n}",
+      "values": {
+        "supplier": null,
+        "invoice_number": null,
+        "date": null,
+        "currency": null,
+        "subtotal": null,
+        "tax": null,
+        "total": null
+      },
+      "json_valid": false,
+      "schema_valid": false,
+      "invalid_fields": [],
+      "arithmetic_consistent": null,
+      "unsupported_fields": []
+    },
+    {
+      "id": "084_jpeg_low_resolution",
+      "split": "validation",
+      "profile": "jpeg_low_resolution",
+      "latency_ms": 30081.320156999936,
+      "generated_tokens": 59,
+      "raw": "{\n    \"invoice_number\": \"P-1084\",\n    \"subtotal\": \"224.79\",\n    \"date\": \"2025-03-26\",\n    \"supplier\": \"Cedar Office Supply\"\n}",
+      "values": {
+        "supplier": null,
+        "invoice_number": null,
+        "date": null,
+        "currency": null,
+        "subtotal": null,
+        "tax": null,
+        "total": null
+      },
+      "json_valid": true,
+      "schema_valid": false,
+      "invalid_fields": [],
+      "arithmetic_consistent": null,
+      "unsupported_fields": []
+    }
+  ]
+}
