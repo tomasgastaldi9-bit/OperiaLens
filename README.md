@@ -66,3 +66,7 @@ See the [LayoutLM provenance, embedding protocol and status](reports/session09/R
 ## Session 9.1
 
 See the [matched manual control and CPU adaptation study](reports/session09b/README.md) and the [fine-tuning and PEFT notebook](notebooks/09b_fine_tuning_and_peft.ipynb).
+
+## Session 10
+
+See the [multimodal candidate recovery report](reports/session10/README.md) and the [executed extraction notebook](notebooks/10_multimodal_document_extraction.ipynb).
