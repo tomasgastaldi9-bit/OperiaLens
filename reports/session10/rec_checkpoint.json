@@ -1,0 +1,24 @@
+{
+  "repo": "PaddlePaddle/en_PP-OCRv5_mobile_rec",
+  "revision": "267c36e24c331595590fe7bd72bde2436fd286f2",
+  "card_license": "apache-2.0",
+  "datasets": [],
+  "files": {
+    "README.md": {
+      "bytes": 6908,
+      "sha256": "4c1cfd6e103b0966fe97505b5254cfa35a931d47d7effca97a9db47fb57dd699"
+    },
+    "inference.json": {
+      "bytes": 217712,
+      "sha256": "fd1b6ec722ea841a72d3ba43e527df1d1066d5d7808e0503ee3eec7265188753"
+    },
+    "inference.pdiparams": {
+      "bytes": 7772315,
+      "sha256": "3ec8a97ed6cefe8568d3e2ee90bb193299b566a7661aa4fd52d224b96b59f66b"
+    },
+    "inference.yml": {
+      "bytes": 3964,
+      "sha256": "27e91d0582f40168aa218303c76e184bc78fa7a5d105aad0cfbad8458b441067"
+    }
+  }
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "000_clean",
+    "profile": "clean",
+    "split": "train",
+    "path": "data/pilot_v2/000_clean.png"
+  },
+  {
+    "id": "000_shadow_noise",
+    "profile": "shadow_noise",
+    "split": "train",
+    "path": "data/pilot_v2/000_shadow_noise.png"
+  },
+  {
+    "id": "000_rotation",
+    "profile": "rotation",
+    "split": "train",
+    "path": "data/pilot_v2/000_rotation.png"
+  },
+  {
+    "id": "000_perspective",
+    "profile": "perspective",
+    "split": "train",
+    "path": "data/pilot_v2/000_perspective.png"
+  },
+  {
+    "id": "000_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "train",
+    "path": "data/pilot_v2/000_jpeg_low_resolution.png"
+  },
+  {
+    "id": "002_clean",
+    "profile": "clean",
+    "split": "train",
+    "path": "data/pilot_v2/002_clean.png"
+  },
+  {
+    "id": "002_shadow_noise",
+    "profile": "shadow_noise",
+    "split": "train",
+    "path": "data/pilot_v2/002_shadow_noise.png"
+  },
+  {
+    "id": "002_rotation",
+    "profile": "rotation",
+    "split": "train",
+    "path": "data/pilot_v2/002_rotation.png"
+  },
+  {
+    "id": "002_perspective",
+    "profile": "perspective",
+    "split": "train",
+    "path": "data/pilot_v2/002_perspective.png"
+  },
+  {
+    "id": "002_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "train",
+    "path": "data/pilot_v2/002_jpeg_low_resolution.png"
+  },
+  {
+    "id": "004_clean",
+    "profile": "clean",
+    "split": "train",
+    "path": "data/pilot_v2/004_clean.png"
+  },
+  {
+    "id": "004_shadow_noise",
+    "profile": "shadow_noise",
+    "split": "train",
+    "path": "data/pilot_v2/004_shadow_noise.png"
+  },
+  {
+    "id": "004_rotation",
+    "profile": "rotation",
+    "split": "train",
+    "path": "data/pilot_v2/004_rotation.png"
+  },
+  {
+    "id": "004_perspective",
+    "profile": "perspective",
+    "split": "train",
+    "path": "data/pilot_v2/004_perspective.png"
+  },
+  {
+    "id": "004_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "train",
+    "path": "data/pilot_v2/004_jpeg_low_resolution.png"
+  },
+  {
+    "id": "005_clean",
+    "profile": "clean",
+    "split": "train",
+    "path": "data/pilot_v2/005_clean.png"
+  },
+  {
+    "id": "005_shadow_noise",
+    "profile": "shadow_noise",
+    "split": "train",
+    "path": "data/pilot_v2/005_shadow_noise.png"
+  },
+  {
+    "id": "005_rotation",
+    "profile": "rotation",
+    "split": "train",
+    "path": "data/pilot_v2/005_rotation.png"
+  },
+  {
+    "id": "005_perspective",
+    "profile": "perspective",
+    "split": "train",
+    "path": "data/pilot_v2/005_perspective.png"
+  },
+  {
+    "id": "005_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "train",
+    "path": "data/pilot_v2/005_jpeg_low_resolution.png"
+  },
+  {
+    "id": "008_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "train",
+    "path": "data/pilot_v2/008_jpeg_low_resolution.png"
+  },
+  {
+    "id": "009_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "train",
+    "path": "data/pilot_v2/009_jpeg_low_resolution.png"
+  },
+  {
+    "id": "010_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "train",
+    "path": "data/pilot_v2/010_jpeg_low_resolution.png"
+  },
+  {
+    "id": "011_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "train",
+    "path": "data/pilot_v2/011_jpeg_low_resolution.png"
+  },
+  {
+    "id": "080_clean",
+    "profile": "clean",
+    "split": "validation",
+    "path": "data/pilot_v2/080_clean.png"
+  },
+  {
+    "id": "080_shadow_noise",
+    "profile": "shadow_noise",
+    "split": "validation",
+    "path": "data/pilot_v2/080_shadow_noise.png"
+  },
+  {
+    "id": "080_rotation",
+    "profile": "rotation",
+    "split": "validation",
+    "path": "data/pilot_v2/080_rotation.png"
+  },
+  {
+    "id": "080_perspective",
+    "profile": "perspective",
+    "split": "validation",
+    "path": "data/pilot_v2/080_perspective.png"
+  },
+  {
+    "id": "080_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "validation",
+    "path": "data/pilot_v2/080_jpeg_low_resolution.png"
+  },
+  {
+    "id": "081_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "validation",
+    "path": "data/pilot_v2/081_jpeg_low_resolution.png"
+  },
+  {
+    "id": "082_clean",
+    "profile": "clean",
+    "split": "validation",
+    "path": "data/pilot_v2/082_clean.png"
+  },
+  {
+    "id": "082_shadow_noise",
+    "profile": "shadow_noise",
+    "split": "validation",
+    "path": "data/pilot_v2/082_shadow_noise.png"
+  },
+  {
+    "id": "082_rotation",
+    "profile": "rotation",
+    "split": "validation",
+    "path": "data/pilot_v2/082_rotation.png"
+  },
+  {
+    "id": "082_perspective",
+    "profile": "perspective",
+    "split": "validation",
+    "path": "data/pilot_v2/082_perspective.png"
+  },
+  {
+    "id": "082_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "validation",
+    "path": "data/pilot_v2/082_jpeg_low_resolution.png"
+  },
+  {
+    "id": "083_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "validation",
+    "path": "data/pilot_v2/083_jpeg_low_resolution.png"
+  },
+  {
+    "id": "084_clean",
+    "profile": "clean",
+    "split": "validation",
+    "path": "data/pilot_v2/084_clean.png"
+  },
+  {
+    "id": "084_shadow_noise",
+    "profile": "shadow_noise",
+    "split": "validation",
+    "path": "data/pilot_v2/084_shadow_noise.png"
+  },
+  {
+    "id": "084_rotation",
+    "profile": "rotation",
+    "split": "validation",
+    "path": "data/pilot_v2/084_rotation.png"
+  },
+  {
+    "id": "084_perspective",
+    "profile": "perspective",
+    "split": "validation",
+    "path": "data/pilot_v2/084_perspective.png"
+  },
+  {
+    "id": "084_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "validation",
+    "path": "data/pilot_v2/084_jpeg_low_resolution.png"
+  },
+  {
+    "id": "085_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "validation",
+    "path": "data/pilot_v2/085_jpeg_low_resolution.png"
+  },
+  {
+    "id": "086_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "validation",
+    "path": "data/pilot_v2/086_jpeg_low_resolution.png"
+  },
+  {
+    "id": "087_clean",
+    "profile": "clean",
+    "split": "validation",
+    "path": "data/pilot_v2/087_clean.png"
+  },
+  {
+    "id": "087_shadow_noise",
+    "profile": "shadow_noise",
+    "split": "validation",
+    "path": "data/pilot_v2/087_shadow_noise.png"
+  },
+  {
+    "id": "087_rotation",
+    "profile": "rotation",
+    "split": "validation",
+    "path": "data/pilot_v2/087_rotation.png"
+  },
+  {
+    "id": "087_perspective",
+    "profile": "perspective",
+    "split": "validation",
+    "path": "data/pilot_v2/087_perspective.png"
+  },
+  {
+    "id": "087_jpeg_low_resolution",
+    "profile": "jpeg_low_resolution",
+    "split": "validation",
+    "path": "data/pilot_v2/087_jpeg_low_resolution.png"
+  }
+]
