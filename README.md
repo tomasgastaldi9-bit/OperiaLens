@@ -1,6 +1,51 @@
 # Operia Lens
 
-Operia Lens is a CPU-only research project for extracting seven normalized fields from synthetic English invoices.
+Operia Lens is a CPU-only invoice review application by **Operia Dev**. It extracts seven fields from single-page documents and shows the location of each answer so a reviewer can verify it before export. The demonstrable release accepts PDF, PNG, JPEG and TIFF and includes two synthetic PDF examples.
+
+![Operia Lens review of a synthetic invoice, with the total highlighted and supplier abstention visible](reports/session14/screenshots/review.png)
+
+## Run the demo
+
+Create a root `.env` from [the Compose example](.env.example). Generate a server token with at least 24 ASCII characters and a separate web password with at least 16 characters. The example below keeps the defaults for both ports.
+
+```sh
+docker compose up --build --wait
+```
+
+Open `http://127.0.0.1:3001` and sign in as `reviewer` with the web password. Choose **Digital PDF**, then **Extract fields**. Select **Total** to inspect its evidence, verify all seven fields including the blank supplier, confirm the review, and export JSON or CSV. FastAPI listens separately on port 3000. For a host-only setup or to reproduce browser validation, follow the [session 14 runbook](reports/session14/README.md).
+
+## Architecture
+
+```mermaid
+flowchart LR
+    Browser["Next.js review workspace"] --> Route["Authenticated Route Handlers"]
+    Route --> API["FastAPI · bounded workers"]
+    API --> OCR["Tesseract and frozen logistic hybrid"]
+    API --> Raster["Shared evidence raster"]
+    Raster --> Browser
+    OCR --> Browser
+    Browser --> Export["Server-validated review export"]
+```
+
+The extract route always requests OCR. The preview and extraction workers use the same PDF rendering or oriented image frame. The raster is shown with its true aspect ratio and evidence is expressed in normalized 760 × 510 coordinates. A corrected value retains the original answer in a separate record and has no inherited evidence. A reviewer explicitly verifies every field before the server can return an export.
+
+## Evidence behind the design
+
+Session 11 generated **5,000 synthetic images** from 1,000 originals. Tesseract processed a preregistered **570-image cohort** across training, validation and test. Its family-separated independent test contained 120 synthetic pages. The retrained hybrid achieved **76.58% micro evidence F1**, **90.10% evidence precision** and **66.59% evidence recall**, with **31 of 120** invoices exact. The original hybrid achieved 74.26% micro evidence F1. XGBoost improved precision to 91.55% while reducing evidence recall to 63.41%. [Independent assessment](reports/session11/README.md)
+
+The project progressed from deterministic extraction to supervised candidate ranking, tree ensembles, neural rankers, LayoutLM embeddings and fine-tuning, and multimodal recovery. The logistic hybrid preserves the explicit rules and abstains on uncertain candidates. It fit the CPU serving budget and was the strongest micro evidence F1 option in the frozen independent comparison. Models that rank OCR candidates still depend on OCR finding the evidence. [Technical case study](reports/session14/CASE_STUDY.md)
+
+In a separate local synthetic API load test with two concurrent clients, throughput was **3.35 completed extractions/s** and successful-request p95 was **687 ms**. At four clients, ten of twelve requests received HTTP 503 under the two-worker limit. These measurements describe a bounded synthetic CPU run. [Session 13 benchmark](reports/session13/README.md)
+
+## Privacy and limitations
+
+The application holds the selected document and working review in memory. It does not keep document uploads, and the downloadable files are created only after an explicit review. The service token stays server-side and the browser routes do not expose metrics. Use local credentials and loopback for this demo. A shared deployment would need TLS and deployment authentication. The application does not make financial decisions.
+
+**Evaluation on authorized real invoices is pending.** The independent figures above apply to synthetic documents. Low-quality images and novel layouts can cause recognition failures or incorrect evidence and the interface always requires human review. [Model card](reports/session13/MODEL_CARD.md) · [Real-invoice protocol](reports/session12/PROTOCOL.md)
+
+[Desktop review](reports/session14/screenshots/review.png) · [Mobile review](reports/session14/screenshots/mobile.png) · [Notebooks](notebooks/) · [Session 14 acceptance](reports/session14/README.md) · [Demo script and interview prompts](reports/session14/CASE_STUDY.md#demonstration)
+
+## Research archive
 
 ## Reproduce the reconstruction
 
