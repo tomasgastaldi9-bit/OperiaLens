@@ -74,3 +74,5 @@ See the [multimodal candidate recovery report](reports/session10/README.md) and 
 ## Session 11
 
 See the [V3 and independent evaluation report](reports/session11/README.md) and the [executed generalization notebook](notebooks/11_dataset_scaling_and_generalization.ipynb).
+
+- [Session 12 — Real invoices, PDF and domain shift](reports/session12/README.md)
