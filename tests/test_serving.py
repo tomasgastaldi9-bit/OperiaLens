@@ -138,3 +138,16 @@ def test_worker_deadline_and_restart():
 def test_lean_environment_if_requested():
     if os.getenv("OPERIA_VERIFY_LEAN") == "1":
         assert all(importlib.util.find_spec(name) is None for name in ("torch", "transformers", "paddleocr"))
+
+
+def test_preview_uses_oriented_single_page_raster(client):
+    image = Image.new("RGB", (160, 80), "white")
+    exif = image.getexif()
+    exif[274] = 6
+    encoded = BytesIO()
+    image.save(encoded, "JPEG", exif=exif)
+    response = client.post("/v1/preview", content=encoded.getvalue(), headers=HEADERS)
+    assert response.status_code == 200
+    assert response.headers["cache-control"] == "no-store"
+    assert Image.open(BytesIO(response.content)).size == (80, 160)
+    assert client.post("/v1/preview", content=digital(second=True), headers=HEADERS).status_code == 422

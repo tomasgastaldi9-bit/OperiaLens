@@ -1,5 +1,6 @@
 """Authenticated local invoice extraction API."""
 import asyncio
+import base64
 import json
 import logging
 import os
@@ -12,7 +13,7 @@ from uuid import uuid4
 from fastapi import Depends, FastAPI, HTTPException, Query, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, Response
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import ValidationError
 from starlette.requests import ClientDisconnect
@@ -165,6 +166,35 @@ def create_app():
         except (WorkerError, TimeoutError, OSError, ValueError):
             metrics.shadow["unavailable"] += 1
             await shadow.close()
+
+    @app.post("/v1/preview", response_class=Response, dependencies=[Depends(authenticate)])
+    async def preview(request: Request):
+        try:
+            slot = available.get_nowait()
+        except asyncio.QueueEmpty as exc:
+            raise HTTPException(503, "No preview slot available", headers={"Retry-After": "1"}) from exc
+        replace = False
+        try:
+            content = await upload(request)
+            event = await slot.call("preview", content, 12)
+            if event["status"] != "ok":
+                raise HTTPException(422, "Document is invalid or unsupported")
+            return Response(base64.b64decode(event["preview"], validate=True), media_type="image/jpeg",
+                            headers={"Cache-Control": "no-store"})
+        except TimeoutError as exc:
+            replace = True
+            raise HTTPException(504, "Preview deadline exceeded") from exc
+        except (WorkerError, OSError, ValueError, KeyError) as exc:
+            replace = True
+            raise HTTPException(503, "Preview temporarily unavailable") from exc
+        except asyncio.CancelledError:
+            replace = True
+            raise
+        finally:
+            if replace:
+                schedule(recover(slot))
+            else:
+                available.put_nowait(slot)
 
     @app.post("/v1/extract", response_model=Extraction, dependencies=[Depends(authenticate)], openapi_extra={
         "requestBody": {"required": True, "content": {

@@ -1,4 +1,5 @@
 """Linux worker supervisor. Only job children parse untrusted documents."""
+import base64
 import hashlib
 import json
 import os
@@ -6,6 +7,7 @@ import resource
 import subprocess
 import sys
 import tempfile
+from io import BytesIO
 from pathlib import Path
 
 
@@ -22,6 +24,16 @@ def execute(role, mode, data, version):
     from operia.invoice_io import DocumentError
     from operia.invoice_inference import inference, shadow
     try:
+        if mode == "preview":
+            from operia.invoice_io import image_page, pdf_page
+            if data.startswith(b"%PDF-"):
+                with pdf_page(data, inspect_text=False) as (raster, _, _):
+                    image = raster
+            else:
+                image = image_page(data)
+            output = BytesIO()
+            image.save(output, format="JPEG", quality=82)
+            return {"status": "ok", "preview": base64.b64encode(output.getvalue()).decode("ascii")}
         if role == "shadow":
             from operia.invoice_io import image_page, pdf_page
             if data.startswith(b"%PDF-"):
@@ -83,7 +95,7 @@ def main(role, version):
     while header := stream.readline(80):
         mode, size = header.split()
         size = int(size)
-        if mode not in (b"ocr", b"native") or not 0 < size <= MAX_BYTES:
+        if mode not in (b"ocr", b"native", b"preview") or not 0 < size <= MAX_BYTES:
             return
         data = stream.read(size)
         if len(data) != size:

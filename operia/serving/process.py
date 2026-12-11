@@ -34,7 +34,7 @@ class Slot:
                 sys.executable, "-m", "operia.serving.worker", self.role, self.version,
                 cwd=ROOT, env=env, start_new_session=True, stdin=asyncio.subprocess.PIPE,
                 stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.DEVNULL,
-                limit=64 * 1024,
+                limit=6 * 1024 * 1024,
             )
             async with asyncio.timeout(20):
                 if await self.receive() != {"status": "ready"}:
