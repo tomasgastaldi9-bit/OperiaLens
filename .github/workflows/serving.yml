@@ -1,0 +1,27 @@
+name: Serving smoke tests
+on:
+  push:
+    branches: [main]
+    paths: [operia/**, tests/test_serving.py, tests/test_real_invoice.py, reports/session13/registry/**, reports/session13/ocr.json, reports/session13/runtime-requirements.txt, Dockerfile, compose.yaml, uv.lock, pyproject.toml, .github/workflows/serving.yml]
+  pull_request:
+    paths: [operia/**, tests/test_serving.py, tests/test_real_invoice.py, reports/session13/registry/**, reports/session13/ocr.json, reports/session13/runtime-requirements.txt, Dockerfile, compose.yaml, uv.lock, pyproject.toml, .github/workflows/serving.yml]
+permissions:
+  contents: read
+concurrency:
+  group: serving-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    container: python:3.12-slim-trixie@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+    timeout-minutes: 8
+    steps:
+      - run: |
+          apt-get update -qq
+          apt-get install -y --no-install-recommends git tesseract-ocr=5.5.0-1+b1 tesseract-ocr-eng=1:4.1.0-2
+          python -m pip install uv==0.13.9
+      - uses: actions/checkout@v4
+      - run: |
+          uv export --locked --no-default-groups --group serving --no-emit-project --format requirements-txt -o reports/session13/runtime-requirements.txt
+          git diff --exit-code -- reports/session13/runtime-requirements.txt
+          OPERIA_VERIFY_LEAN=1 uv run --locked --no-default-groups --group serving --group serving-test pytest -q tests/test_serving.py tests/test_real_invoice.py

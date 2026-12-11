@@ -1,0 +1,20 @@
+services:
+  api:
+    build: .
+    environment:
+      OPERIA_API_TOKEN: ${OPERIA_API_TOKEN:?Set OPERIA_API_TOKEN}
+      OPERIA_WORKERS: ${OPERIA_WORKERS:-2}
+      OPERIA_MODEL_VERSION: ${OPERIA_MODEL_VERSION:-logistic-v3.1}
+      OPERIA_CORS_ORIGINS: ${OPERIA_CORS_ORIGINS:-}
+      OPERIA_EXPERIMENTAL_NATIVE: ${OPERIA_EXPERIMENTAL_NATIVE:-0}
+    ports:
+      - "127.0.0.1:${OPERIA_PORT:-3000}:3000"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=192m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    cpus: 2
+    mem_limit: 2g
+    pids_limit: 96
+    init: true
