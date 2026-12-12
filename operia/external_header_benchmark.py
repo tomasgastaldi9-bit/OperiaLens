@@ -15,6 +15,7 @@ from urllib.request import urlopen
 from PIL import Image
 
 from operia.extraction import normalize
+from operia.header_policy_experiment import supplemental_headers
 from operia.invoice_inference import inference
 from operia.invoice_io import canonical_box, route
 from operia.issue_date_benchmark import ISSUE, date_roles, select_issue_date
@@ -24,6 +25,8 @@ REPO = "https://huggingface.co/datasets/mathieu1256/FATURA2-invoices"
 REVISION = "bcbb2fbb3c4701b87f5659ecbfbc55ad695aac21"
 SHA256 = "eb94671386e613fb812ef7e146b8eec0cef7ea3e14c1b2d041f84d59f30a4954"
 URL = f"{REPO}/resolve/{REVISION}/data/test-00000-of-00001.parquet"
+TRAIN_SHA256 = "26672c2216cbb9821b391798301bceeeaa3cc570d5ebb1f195f98e602647cd83"
+TRAIN_URL = f"{REPO}/resolve/{REVISION}/data/train-00000-of-00001.parquet"
 TEMPLATE = re.compile(r"(Template[0-9]+)_Instance[0-9]+\.jpg")
 LABELS = {
     "invoice_number": (12, re.compile(r"(?:invoice (?:id|#|number))\s+([^\s]+)", re.I)),
@@ -33,16 +36,17 @@ LABELS = {
 FIELDS = ("invoice_number", "date")
 
 
-def source_file(directory):
-    file = directory / "test.parquet"
+def source_file(directory, partition="test"):
+    file = directory / f"{partition}.parquet"
+    url, checksum = (URL, SHA256) if partition == "test" else (TRAIN_URL, TRAIN_SHA256)
     if not file.exists():
-        with TemporaryDirectory(dir=directory) as temp, urlopen(URL, timeout=90) as response:
+        with TemporaryDirectory(dir=directory) as temp, urlopen(url, timeout=90) as response:
             pending = Path(temp) / file.name
             pending.write_bytes(response.read())
-            if hashlib.sha256(pending.read_bytes()).hexdigest() != SHA256:
+            if hashlib.sha256(pending.read_bytes()).hexdigest() != checksum:
                 raise ValueError("FATURA2 download hash mismatch")
             pending.replace(file)
-    if hashlib.sha256(file.read_bytes()).hexdigest() != SHA256:
+    if hashlib.sha256(file.read_bytes()).hexdigest() != checksum:
         raise ValueError("FATURA2 cache hash mismatch")
     return file
 
@@ -58,6 +62,22 @@ def sample(paths):
         raise ValueError("Unexpected FATURA2 partition structure")
     return [name for _, names in sorted(groups.items())
             for name in sorted(names, key=lambda s: hashlib.sha256(s.encode()).digest())[:6]]
+
+
+def held_out_sample(paths, development):
+    development_templates = {TEMPLATE.fullmatch(name)[1] for name in development}
+    groups = defaultdict(list)
+    for name in paths:
+        match = TEMPLATE.fullmatch(name)
+        if match is None:
+            raise ValueError(f"Unexpected FATURA2 path: {name}")
+        if match[1] not in development_templates:
+            groups[match[1]].append(name)
+    if len(set(paths)) != len(paths) or len(groups) != 43 or any(len(names) != 200 for names in groups.values()):
+        raise ValueError("Unexpected template composition in FATURA2 train partition")
+    selected = sorted(groups, key=lambda s: hashlib.sha256(s.encode()).digest())[:8]
+    return [name for key in selected
+            for name in sorted(groups[key], key=lambda s: hashlib.sha256(s.encode()).digest())[:6]]
 
 
 def references(tokens, tags, boxes, width, height):
@@ -104,6 +124,16 @@ def reference_observed(field, expected, region, tokens):
     return any(pattern.search(line) for line, _ in located_rows(regional))
 
 
+def compare_headers(output, tokens):
+    baselines = {f: (output["fields"][f]["value"], output["fields"][f]["evidence_box"]) for f in FIELDS}
+    number_policy = baselines["invoice_number"]
+    if number_policy[0] is None:
+        number_policy = header_evidence(tokens).get("invoice_number", number_policy)
+    roles = list(date_roles(tokens))
+    revised = dict(invoice_number=number_policy, date=select_issue_date(baselines["date"], roles))
+    return baselines, revised, supplemental_headers(tokens, baselines)
+
+
 def evaluate(row):
     name, image, tokens, tags, boxes = row
     with Image.open(BytesIO(image)) as bitmap:
@@ -113,17 +143,13 @@ def evaluate(row):
     doc = route(image, **options)
     if output["route"] != doc["engine"] or output["route"] != "tesseract":
         raise RuntimeError(f"Unexpected OCR route for {name}")
-    baselines = {f: (output["fields"][f]["value"], output["fields"][f]["evidence_box"]) for f in FIELDS}
-    number_policy = baselines["invoice_number"]
-    if number_policy[0] is None:
-        number_policy = header_evidence(doc["tokens"]).get("invoice_number", number_policy)
+    baselines, revised, adapted = compare_headers(output, doc["tokens"])
     roles = list(date_roles(doc["tokens"]))
-    revised = dict(invoice_number=number_policy, date=select_issue_date(baselines["date"], roles))
     return dict(name=name, template=TEMPLATE.fullmatch(name)[1], sha256=hashlib.sha256(image).hexdigest(),
                 has_due_date=ref["due_date"][0] is not None,
                 explicit_issue_rows=sum(r["label"] in ISSUE for r in roles),
                 fields={field: dict(
-                    expected=ref[field], base=baselines[field], policy=revised[field],
+                    expected=ref[field], base=baselines[field], policy=revised[field], adapted=adapted[field],
                     reference_observed=reference_observed(field, *ref[field], doc["tokens"]),
                     reference_candidate=ref[field][0] is not None and any(
                         c["field"] == field and c["value"] == ref[field][0]
@@ -137,22 +163,26 @@ def summarize(results):
     for row in results:
         for field, item in row["fields"].items():
             expected, region = item["expected"]
-            base, policy = item["base"], item["policy"]
+            base = item["base"]
             scores = output[field]
             scores["annotated"] += expected is not None
             scores["reference_observed"] += item.get("reference_observed", False)
             scores["reference_candidate"] += item.get("reference_candidate", False)
-            scores["changed"] += base != policy
-            scores["correct_gained"] += expected is not None and base[0] != expected == policy[0]
-            scores["correct_lost"] += expected is not None and base[0] == expected != policy[0]
-            scores["new_wrong"] += expected is not None and base[0] != policy[0] and policy[0] is not None and policy[0] != expected
-            for name, (value, box) in (("base", base), ("policy", policy)):
+            names = ("base", "policy", "adapted") if "adapted" in item else ("base", "policy")
+            for name in names:
+                value, box = item[name]
                 correct = expected is not None and value == expected
                 scores[f"{name}_correct"] += correct
                 scores[f"{name}_localized"] += correct and inside_region(box, region)
                 scores[f"{name}_wrong"] += expected is not None and value is not None and value != expected
                 scores[f"{name}_abstentions"] += expected is not None and value is None
                 scores[f"{name}_unannotated_predictions"] += expected is None and value is not None
+                if name != "base":
+                    prefix = "adapted_" if name == "adapted" else ""
+                    scores[prefix + "changed"] += base != item[name]
+                    scores[prefix + "correct_gained"] += correct and base[0] != expected
+                    scores[prefix + "correct_lost"] += expected is not None and base[0] == expected and not correct
+                    scores[prefix + "new_wrong"] += expected is not None and base[0] != value and value is not None and not correct
     return output
 
 
@@ -162,11 +192,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", type=Path, default=Path("private/fatura2"))
     parser.add_argument("--jobs", type=int, default=4)
+    parser.add_argument("--partition", choices=("test", "train"), default="test")
     args = parser.parse_args()
     args.directory.mkdir(parents=True, exist_ok=True)
     with duckdb.connect() as db:
-        file = str(source_file(args.directory))
-        names = sample([row[0] for row in db.execute("SELECT image.path FROM read_parquet(?)", [file]).fetchall()])
+        development = str(source_file(args.directory))
+        names = sample([row[0] for row in db.execute("SELECT image.path FROM read_parquet(?)", [development]).fetchall()])
+        file = str(source_file(args.directory, args.partition))
+        if args.partition == "train":
+            available = [row[0] for row in db.execute("SELECT image.path FROM read_parquet(?)", [file]).fetchall()]
+            names = held_out_sample(available, names)
         rows = db.execute(
             "SELECT image.path, image.bytes, tokens, ner_tags, bboxes "
             "FROM read_parquet(?) WHERE image.path IN (SELECT unnest(?)) ORDER BY image.path",
@@ -174,15 +209,18 @@ def main():
         ).fetchall()
     with ProcessPoolExecutor(max_workers=args.jobs) as pool:
         results = list(pool.map(evaluate, rows))
-    report = dict(revision=REVISION, parquet_sha256=SHA256, model="logistic", documents=len(results),
+    report = dict(revision=REVISION, partition=args.partition,
+                  parquet_sha256=SHA256 if args.partition == "test" else TRAIN_SHA256,
+                  model="logistic", documents=len(results),
                   tesseract=subprocess.check_output(["tesseract", "--version"], text=True).splitlines()[0],
                   duckdb=duckdb.__version__, documents_with_due_date=sum(r["has_due_date"] for r in results),
                   overall=summarize(results),
                   by_template={key: summarize([r for r in results if r["template"] == key])
                                for key in sorted({r["template"] for r in results})},
                   sample=[{k: r[k] for k in ("name", "sha256", "has_due_date", "explicit_issue_rows")} for r in results])
-    (args.directory / "metrics.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
-    (args.directory / "predictions.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
+    suffix = "" if args.partition == "test" else "-held-out"
+    (args.directory / f"metrics{suffix}.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    (args.directory / f"predictions{suffix}.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
