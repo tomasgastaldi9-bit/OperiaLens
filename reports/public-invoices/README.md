@@ -50,3 +50,5 @@ En documentos de desarrollo, Tesseract leyó `Invoice no:` y `Date of issue:` se
 Los resultados de las dos variantes anteriores coincidieron con el informe inicial. En evaluación, la ampliación de cabecera recuperó 42 valores adicionales, mantuvo los 77 aciertos de importes y se abstuvo en las 10 fechas excluidas por ambigüedad, según el CSV. El 100 % corresponde a los campos puntuables en esta muestra. Las 26 facturas reservadas se reutilizaron del experimento anterior y comparten el formato de cabecera observado en desarrollo. Antes de incorporar esta variante al motor de producción falta medirla con otras plantillas y formatos de fecha.
 
 La comparación se ejecutó con [93d6d75](https://github.com/tomasgastaldi9-bit/OperiaLens/commit/93d6d7521be48a9193a69248ef99099e4ca98213) y `OMP_THREAD_LIMIT=1` delante del comando de reproducción. Pasaron 19 pruebas del benchmark, inferencia y servicio. [Resultados completos](header_metrics.json)
+
+La comparación posterior con el modelo de producción y ocho diseños sintéticos se documentó en [Validación de recuperación en otros diseños](../invoice-layouts/README.md).

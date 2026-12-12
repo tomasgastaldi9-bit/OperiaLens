@@ -1,0 +1,583 @@
+{
+  "engine_base": "42ac50aa96fe914daac4e594254d34c8ba3dc5f6",
+  "model": "logistic",
+  "tesseract": "tesseract 5.5.0",
+  "documents": 32,
+  "executions": 64,
+  "overall": {
+    "invoice_number": {
+      "expected": 64,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "with_fallback_correct": 56,
+      "with_fallback_wrong": 0,
+      "with_fallback_grounded": 56,
+      "added": 56
+    },
+    "date": {
+      "expected": 56,
+      "baseline_correct": 8,
+      "baseline_wrong": 8,
+      "baseline_grounded": 8,
+      "with_fallback_correct": 40,
+      "with_fallback_wrong": 8,
+      "with_fallback_grounded": 40,
+      "added": 32
+    },
+    "subtotal": {
+      "expected": 64,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "with_fallback_correct": 32,
+      "with_fallback_wrong": 8,
+      "with_fallback_grounded": 32,
+      "added": 40
+    },
+    "tax": {
+      "expected": 64,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "with_fallback_correct": 32,
+      "with_fallback_wrong": 8,
+      "with_fallback_grounded": 32,
+      "added": 40
+    },
+    "total": {
+      "expected": 64,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "with_fallback_correct": 40,
+      "with_fallback_wrong": 0,
+      "with_fallback_grounded": 40,
+      "added": 40
+    }
+  },
+  "by_layout": {
+    "split_header": {
+      "invoice_number": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "date": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "subtotal": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "tax": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "total": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      }
+    },
+    "iso_and_due_date": {
+      "invoice_number": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "date": {
+        "expected": 8,
+        "baseline_correct": 8,
+        "baseline_wrong": 0,
+        "baseline_grounded": 8,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 0
+      },
+      "subtotal": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "tax": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "total": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      }
+    },
+    "ambiguous_date": {
+      "invoice_number": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "date": {
+        "expected": 0,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "subtotal": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "tax": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "total": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      }
+    },
+    "unsupported_labels": {
+      "invoice_number": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "date": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "subtotal": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "tax": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "total": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      }
+    },
+    "tax_before_subtotal": {
+      "invoice_number": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "date": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "subtotal": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 8,
+        "with_fallback_grounded": 0,
+        "added": 8
+      },
+      "tax": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 8,
+        "with_fallback_grounded": 0,
+        "added": 8
+      },
+      "total": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      }
+    },
+    "total_first": {
+      "invoice_number": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "date": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "subtotal": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "tax": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "total": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      }
+    },
+    "discount": {
+      "invoice_number": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "date": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 4,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 4,
+        "with_fallback_wrong": 4,
+        "with_fallback_grounded": 4,
+        "added": 4
+      },
+      "subtotal": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "tax": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "total": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      }
+    },
+    "retention": {
+      "invoice_number": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 8,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 8,
+        "added": 8
+      },
+      "date": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 4,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 4,
+        "with_fallback_wrong": 4,
+        "with_fallback_grounded": 4,
+        "added": 4
+      },
+      "subtotal": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "tax": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      },
+      "total": {
+        "expected": 8,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 0,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 0,
+        "added": 0
+      }
+    }
+  },
+  "by_engine": {
+    "pdf_native": {
+      "invoice_number": {
+        "expected": 32,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 28,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 28,
+        "added": 28
+      },
+      "date": {
+        "expected": 28,
+        "baseline_correct": 4,
+        "baseline_wrong": 0,
+        "baseline_grounded": 4,
+        "with_fallback_correct": 24,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 24,
+        "added": 20
+      },
+      "subtotal": {
+        "expected": 32,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 16,
+        "with_fallback_wrong": 4,
+        "with_fallback_grounded": 16,
+        "added": 20
+      },
+      "tax": {
+        "expected": 32,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 16,
+        "with_fallback_wrong": 4,
+        "with_fallback_grounded": 16,
+        "added": 20
+      },
+      "total": {
+        "expected": 32,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 20,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 20,
+        "added": 20
+      }
+    },
+    "tesseract": {
+      "invoice_number": {
+        "expected": 32,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 28,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 28,
+        "added": 28
+      },
+      "date": {
+        "expected": 28,
+        "baseline_correct": 4,
+        "baseline_wrong": 8,
+        "baseline_grounded": 4,
+        "with_fallback_correct": 16,
+        "with_fallback_wrong": 8,
+        "with_fallback_grounded": 16,
+        "added": 12
+      },
+      "subtotal": {
+        "expected": 32,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 16,
+        "with_fallback_wrong": 4,
+        "with_fallback_grounded": 16,
+        "added": 20
+      },
+      "tax": {
+        "expected": 32,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 16,
+        "with_fallback_wrong": 4,
+        "with_fallback_grounded": 16,
+        "added": 20
+      },
+      "total": {
+        "expected": 32,
+        "baseline_correct": 0,
+        "baseline_wrong": 0,
+        "baseline_grounded": 0,
+        "with_fallback_correct": 20,
+        "with_fallback_wrong": 0,
+        "with_fallback_grounded": 20,
+        "added": 20
+      }
+    }
+  }
+}
