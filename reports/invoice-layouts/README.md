@@ -18,7 +18,7 @@ Los diseños cubren etiquetas alternativas, fecha ISO y vencimiento coexistentes
 | Impuesto | 64 | 0 | 32 | 8 | Exigir relación con el encabezado de la columna. |
 | Total | 64 | 0 | 40 | 0 | Exigir evidencia de qué columna representa el total y contemplar ajustes. |
 
-Los 200 aciertos nuevos tuvieron evidencia localizada. Ocho fechas incorrectas que ya devolvía el extractor se mantuvieron en ambas variantes. En las rutas OCR de descuento y retención, el extractor seleccionó el vencimiento del 17 de mayo en lugar de la fecha de emisión del 17 de abril. Eso requiere evaluar la evidencia de la fecha aunque el extractor haya devuelto un valor.
+Los 192 aciertos nuevos tuvieron evidencia localizada. Ocho fechas incorrectas que ya devolvía el extractor se mantuvieron en ambas variantes. En las rutas OCR de descuento y retención, el extractor seleccionó el vencimiento del 17 de mayo en lugar de la fecha de emisión del 17 de abril. Eso requiere evaluar la evidencia de la fecha aunque el extractor haya devuelto un valor.
 
 Intercambiar subtotal e impuesto conserva su suma y provocó 16 valores incorrectos entre ambos campos. El respaldo se abstuvo en los importes con total en primera posición, descuento o retención en esta muestra. La siguiente versión de importes requiere asociar valores con encabezados y representar los ajustes explícitamente. Se mantuvo la variante en evaluación. Los resultados sintéticos orientan qué probar en el flujo de revisión, y la precisión en diseños externos sigue pendiente. [Métricas agregadas](metrics.json)
 
