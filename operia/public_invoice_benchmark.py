@@ -16,7 +16,7 @@ from urllib.request import urlopen
 
 from importlib.metadata import version
 
-from operia.audit_candidates import candidates
+from operia.audit_candidates import candidates, union
 from operia.audit_ocr import rows
 from operia.dataset import FIELDS
 from operia.extraction import normalize
@@ -77,24 +77,46 @@ def references(parsed):
     return output
 
 
-def reconciled_amounts(tokens):
-    hypotheses = set()
+def located_rows(tokens):
     for group in rows(tokens):
-        line = " ".join(" ".join(t["text"] for t in group).split())
+        pieces = [" ".join(t["text"].split()) for t in group]
+        start = 0
+        spans = []
+        for token, piece in zip(group, pieces, strict=True):
+            spans.append((start, start + len(piece), token))
+            start += len(piece) + 1
+        yield " ".join(pieces), spans
+
+
+def evidence(spans, start, end):
+    return union([token for left, right, token in spans if left < end and start < right], "image_box")
+
+
+def amount_evidence(tokens):
+    hypotheses = {}
+    for line, spans in located_rows(tokens):
         match = TOTAL_ROW.fullmatch(line)
         if match:
             values = tuple(money(value) for value in match.groups())
             net, tax, gross = map(Decimal, values)
             if net + tax == gross:
-                hypotheses.add(values)
-    return hypotheses.pop() if len(hypotheses) == 1 else None
+                boxes = [evidence(spans, *match.span(i)) for i in range(1, 4)]
+                hypotheses.setdefault(values, boxes)
+    if len(hypotheses) != 1:
+        return {}
+    values, boxes = next(iter(hypotheses.items()))
+    return dict(zip(FIELDS[4:], zip(values, boxes, strict=True), strict=True))
 
 
-def header_values(tokens):
+def reconciled_amounts(tokens):
+    matches = amount_evidence(tokens)
+    return tuple(matches[field][0] for field in FIELDS[4:]) if matches else None
+
+
+def header_evidence(tokens):
     """Recover unambiguous values from explicitly labeled, single-value rows."""
-    proposals = {field: set() for field in ("invoice_number", "date")}
-    for group in rows(tokens):
-        text = " ".join(" ".join(token["text"] for token in group).split())
+    proposals = {field: {} for field in ("invoice_number", "date")}
+    for text, spans in located_rows(tokens):
         label, _, raw = text.partition(":")
         field = HEADER_LABELS.get(label.strip().casefold())
         if field is None:
@@ -104,12 +126,17 @@ def header_values(tokens):
             value = reference_date(raw)
         else:
             value = normalize(field, raw) if re.search(r"[0-9]", raw) else None
-        proposals[field].add(value)
+        box = evidence(spans, len(text) - len(raw), len(text)) if value is not None else None
+        proposals[field].setdefault(value, box)
     return {
-        field: next(iter(values))
+        field: next(iter(values.items()))
         for field, values in proposals.items()
         if len(values) == 1 and None not in values
     }
+
+
+def header_values(tokens):
+    return {field: value for field, (value, _) in header_evidence(tokens).items()}
 
 
 def load_source(folder, split):
