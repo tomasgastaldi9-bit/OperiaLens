@@ -41,10 +41,8 @@
 .sums div {padding:.48em .55em}
 .sums div:last-child {border-top:1px solid #d6dfeb;font-size:1.25em;font-weight:650;margin-top:.6em;padding-top:.85em}
 .barcode {height:3.5em;width:13em;margin-top:-3.5em;background:repeating-linear-gradient(90deg,#4e5866 0 .2em,white .2em .4em,#4e5866 .4em .5em,white .5em .85em,#4e5866 .85em 1.3em,white 1.3em 1.5em)}
-.laser {position:absolute;left:12%;width:80%;top:51%;height:2px;background:linear-gradient(90deg,transparent,#287cff 12%,#0c43ff,#287cff 88%,transparent);filter:drop-shadow(0 0 4px #147aff);animation:scan 6s ease-in-out infinite alternate}
+.laser {position:absolute;left:12%;width:80%;top:51%;height:2px;background:linear-gradient(90deg,transparent,#287cff 12%,#0c43ff,#287cff 88%,transparent);filter:drop-shadow(0 0 4px #147aff)}
 .laser:before {content:'';position:absolute;inset:-8em 0 0;background:linear-gradient(transparent,#268aff42);mask-image:linear-gradient(90deg,transparent,#000 20% 80%,transparent)}
-@keyframes scan {0%,20%{top:51%}60%{top:65%}100%{top:40%}}
-@media(prefers-reduced-motion:reduce){.laser{animation:none}}
 .tag {position:absolute;display:flex;align-items:center;gap:1.6em;border:1px solid #dde7fb;background:white;box-shadow:0 1em 3.6em #17428021,0 .2em .7em #1742800a;padding:1.9em 2.1em;border-radius:2em}
 .tag span {font-size:1.95em;color:#5b687c}
 .tag strong {display:block;font-size:1.32em;letter-spacing:-.025em;color:var(--ink);font-weight:620}
@@ -111,4 +109,65 @@
 .choices {grid-template-columns:1fr 1fr}
 .choices button {display:block;font-size:12px;padding:5px}
 .choices strong {display:block}
+}
+
+.scanToggle {display:none}
+@media (prefers-reduced-motion:no-preference) {
+  .scanToggle {
+    position:absolute; bottom:1%; left:2%; z-index:2;
+    display:grid; place-items:center; width:36px; height:36px;
+    color:#385078; border-radius:50%; border:1px solid #cadbf6; background:#ffffffbf;
+  }
+  .scanToggle:hover {background:white; color:var(--blue)}
+  .art {--cycle:8s; --state:running}
+  .scene[data-paused=true] .art, .site:has(dialog[open]) .art {--state:paused}
+  .art .laser {top:0; animation:sweep var(--cycle) infinite var(--state)}
+  .laser::after {
+    content:''; position:absolute; inset:-1px 0; border-radius:50%;
+    background:linear-gradient(90deg,transparent,white,transparent) no-repeat;
+    background-size:24% 100%;
+    animation:glint 2s ease-in-out infinite alternate var(--state);
+  }
+  /* The beam reaches the date, invoice number and total at 15%, 26% and 63%. */
+  .art [data-field="2"], .tag1 {--hit:calc(var(--cycle) * .15)}
+  .art [data-field="1"], .tag0 {--hit:calc(var(--cycle) * .26)}
+  .art [data-field="6"], .tag2 {--hit:calc(var(--cycle) * .63)}
+  .art mark[data-lit=true] {animation:focusField var(--cycle) var(--hit) infinite var(--state)}
+  .tag {animation:liftCard var(--cycle) calc(var(--hit) + .14s) infinite var(--state)}
+  .tag::after {animation:signal var(--cycle) var(--hit) infinite var(--state)}
+  .tag svg:last-child {animation:confirmField var(--cycle) var(--hit) infinite var(--state)}
+  .tag strong {animation:readValue var(--cycle) var(--hit) infinite var(--state)}
+}
+@keyframes sweep {
+  0%,100% {transform:translateY(5cqw);opacity:0}
+  6% {opacity:1}
+  15% {transform:translateY(24cqw)}
+  26% {transform:translateY(29cqw)}
+  63% {transform:translateY(68cqw);opacity:1}
+  78%,99% {transform:translateY(84cqw);opacity:0}
+}
+@keyframes glint {from {background-position:8%} to {background-position:92%}}
+@keyframes focusField {
+  0%,19% {background:#e1edff;color:#164bdd;box-shadow:0 0 0 transparent}
+  5% {background:#245bff;color:white;box-shadow:0 0 0 .23em #245bff,0 0 1.2em #388aff99}
+}
+@keyframes signal {
+  0% {box-shadow:0 0 0 0 #245bffab}
+  11% {box-shadow:0 0 0 2em #245bff00}
+  12% {box-shadow:0 0 0 0 #245bff00}
+  18%,100% {box-shadow:0 0 0 .5em #246aff29}
+}
+@keyframes liftCard {
+  0%,20% {transform:none;border-color:#dde7fb;box-shadow:0 1em 3.6em #17428021,0 .2em .7em #1742800a}
+  6% {transform:translateY(-.8em) scale(1.045);border-color:#88afff;box-shadow:0 1.4em 4em #245bff36}
+}
+@keyframes readValue {
+  0%,18% {color:var(--ink);clip-path:inset(0)}
+  2% {clip-path:inset(0 100% 0 0)}
+  8% {clip-path:inset(0);color:#245bff}
+}
+@keyframes confirmField {
+  0%,15% {transform:none}
+  3%,8% {transform:scale(0)}
+  12% {transform:scale(1.25)}
 }

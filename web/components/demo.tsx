@@ -8,7 +8,7 @@ const names = ['Proveedor', 'Nº de factura', 'Fecha', 'Moneda', 'Subtotal', 'Im
 
 function Invoice({active}: {active?: number}) {
   function field(i:number) {
-    return <mark data-lit={active === undefined ? [1,2,6].includes(i) : active === i}>{values[i]}</mark>;
+    return <mark data-field={i} data-lit={active === undefined ? [1,2,6].includes(i) : active === i}>{values[i]}</mark>;
   }
   return <div className="bill" lang="en">
     <div className="billHead"><strong><i/>{field(0)}</strong> INVOICE</div>
@@ -25,13 +25,15 @@ function Invoice({active}: {active?: number}) {
 }
 
 export function Demo({children}: {children: React.ReactNode}) {
+  const [paused, setPaused] = useState(false);
   const dialog = useRef<HTMLDialogElement>(null);
   const [active,setActive] = useState(6);
   return <>
     <div className="pitch">{children}<div className="actions">
     <button className="try" onClick={()=>dialog.current?.showModal()}>Probar demo <Icon name="arrow"/></button>
       <a href="#proceso" className="how"><Icon name="play"/>Cómo funciona</a></div></div>
-    <div className="scene" aria-hidden="true"><div className="art">
+    <div className="scene" data-paused={paused}>
+    <div className="art" aria-hidden="true">
       <Invoice/>
       <div className="laser"/>
       {[1,2,6].map((n,i)=><div key={n} className={'tag tag'+i}>
@@ -39,7 +41,14 @@ export function Demo({children}: {children: React.ReactNode}) {
         <span>{names[n]}<strong>{n===6?'$ ':''}{values[n]}</strong></span>
         <Icon name="check"/>
       </div>)}
-    </div></div>
+    </div>
+    <button className="scanToggle" aria-label={paused ? 'Reanudar escaneo' : 'Pausar escaneo'}
+      onClick={() => setPaused(!paused)}>
+      <svg aria-hidden="true" width="14" height="14" viewBox="0 0 16 16" fill="currentColor">
+        <path d={paused ? 'M4 2L14 8L4 14Z' : 'M3 2h3v12H3zM10 2h3v12h-3z'}/>
+      </svg>
+    </button>
+    </div>
     <dialog ref={dialog} aria-labelledby="demoTitle">
       <button aria-label="Cerrar" onClick={()=>dialog.current?.close()}>×</button>
       <h2 id="demoTitle">Verificá cada dato</h2>
