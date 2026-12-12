@@ -1,0 +1,754 @@
+{
+  "tesseract": "tesseract 5.5.0",
+  "model": "logistic",
+  "summaries": {
+    "original_errors": {
+      "executions": 8,
+      "expected": 8,
+      "corrected": 8,
+      "lost": 0,
+      "recognized_issue": 8,
+      "reachable_issue": 0,
+      "baseline_correct": 0,
+      "baseline_wrong": 8,
+      "baseline_grounded": 0,
+      "baseline_abstained": 0,
+      "explicit_correct": 8,
+      "explicit_wrong": 0,
+      "explicit_grounded": 8,
+      "explicit_abstained": 0
+    },
+    "reserved": {
+      "executions": 32,
+      "expected": 20,
+      "corrected": 12,
+      "lost": 0,
+      "recognized_issue": 12,
+      "reachable_issue": 12,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 32,
+      "explicit_correct": 12,
+      "explicit_wrong": 0,
+      "explicit_grounded": 12,
+      "explicit_abstained": 20
+    }
+  },
+  "reserved_by_layout": {
+    "due_above": {
+      "executions": 4,
+      "expected": 4,
+      "corrected": 4,
+      "lost": 0,
+      "recognized_issue": 4,
+      "reachable_issue": 0,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 4,
+      "explicit_correct": 4,
+      "explicit_wrong": 0,
+      "explicit_grounded": 4,
+      "explicit_abstained": 0
+    },
+    "same_row": {
+      "executions": 4,
+      "expected": 4,
+      "corrected": 4,
+      "lost": 0,
+      "recognized_issue": 4,
+      "reachable_issue": 0,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 4,
+      "explicit_correct": 4,
+      "explicit_wrong": 0,
+      "explicit_grounded": 4,
+      "explicit_abstained": 0
+    },
+    "iso_and_delivery": {
+      "executions": 4,
+      "expected": 4,
+      "corrected": 4,
+      "lost": 0,
+      "recognized_issue": 4,
+      "reachable_issue": 4,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 4,
+      "explicit_correct": 4,
+      "explicit_wrong": 0,
+      "explicit_grounded": 4,
+      "explicit_abstained": 0
+    },
+    "ambiguous_issue": {
+      "executions": 4,
+      "expected": 0,
+      "corrected": 0,
+      "lost": 0,
+      "recognized_issue": 0,
+      "reachable_issue": 0,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 4,
+      "explicit_correct": 0,
+      "explicit_wrong": 0,
+      "explicit_grounded": 0,
+      "explicit_abstained": 4
+    },
+    "conflicting_issue": {
+      "executions": 4,
+      "expected": 0,
+      "corrected": 0,
+      "lost": 0,
+      "recognized_issue": 0,
+      "reachable_issue": 0,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 4,
+      "explicit_correct": 0,
+      "explicit_wrong": 0,
+      "explicit_grounded": 0,
+      "explicit_abstained": 4
+    },
+    "due_only": {
+      "executions": 4,
+      "expected": 0,
+      "corrected": 0,
+      "lost": 0,
+      "recognized_issue": 0,
+      "reachable_issue": 0,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 4,
+      "explicit_correct": 0,
+      "explicit_wrong": 0,
+      "explicit_grounded": 0,
+      "explicit_abstained": 4
+    },
+    "unknown_issue_label": {
+      "executions": 4,
+      "expected": 4,
+      "corrected": 0,
+      "lost": 0,
+      "recognized_issue": 0,
+      "reachable_issue": 4,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 4,
+      "explicit_correct": 0,
+      "explicit_wrong": 0,
+      "explicit_grounded": 0,
+      "explicit_abstained": 4
+    },
+    "existing_date_label": {
+      "executions": 4,
+      "expected": 4,
+      "corrected": 0,
+      "lost": 0,
+      "recognized_issue": 0,
+      "reachable_issue": 4,
+      "baseline_correct": 0,
+      "baseline_wrong": 0,
+      "baseline_grounded": 0,
+      "baseline_abstained": 4,
+      "explicit_correct": 0,
+      "explicit_wrong": 0,
+      "explicit_grounded": 0,
+      "explicit_abstained": 4
+    }
+  },
+  "original_error_traces": [
+    {
+      "cohort": "original_errors",
+      "layout": "discount",
+      "index": 0,
+      "route": "tesseract",
+      "truth": "2026-04-17",
+      "truth_box": [
+        171.2871111111111,
+        170.94444444444446,
+        255.79911111111113,
+        187.0
+      ],
+      "baseline": [
+        "2026-05-17",
+        [
+          141.44444444444446,
+          211.55555555555554,
+          227.15555555555557,
+          222.51111111111112
+        ]
+      ],
+      "explicit": [
+        "2026-04-17",
+        [
+          173.11111111111111,
+          171.88888888888889,
+          255.0222222222222,
+          183.6
+        ]
+      ],
+      "recognized_issue": true,
+      "proposal_reachable": false,
+      "roles": [
+        {
+          "label": "date of issue",
+          "raw": "17/04/2026",
+          "value": "2026-04-17",
+          "box": [
+            173.11111111111111,
+            171.88888888888889,
+            255.0222222222222,
+            183.6
+          ]
+        },
+        {
+          "label": "due date",
+          "raw": "2026-05-17",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "field": "date",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ],
+          "engine": "tesseract",
+          "rule_rejection": "missing_label",
+          "label_edits": null,
+          "confidence": 96.446243
+        }
+      ]
+    },
+    {
+      "cohort": "original_errors",
+      "layout": "discount",
+      "index": 1,
+      "route": "tesseract",
+      "truth": "2026-04-17",
+      "truth_box": [
+        171.2871111111111,
+        170.94444444444446,
+        255.79911111111113,
+        187.0
+      ],
+      "baseline": [
+        "2026-05-17",
+        [
+          141.44444444444446,
+          211.55555555555554,
+          227.15555555555557,
+          222.51111111111112
+        ]
+      ],
+      "explicit": [
+        "2026-04-17",
+        [
+          173.11111111111111,
+          171.88888888888889,
+          255.0222222222222,
+          183.6
+        ]
+      ],
+      "recognized_issue": true,
+      "proposal_reachable": false,
+      "roles": [
+        {
+          "label": "date of issue",
+          "raw": "17/04/2026",
+          "value": "2026-04-17",
+          "box": [
+            173.11111111111111,
+            171.88888888888889,
+            255.0222222222222,
+            183.6
+          ]
+        },
+        {
+          "label": "due date",
+          "raw": "2026-05-17",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "field": "date",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ],
+          "engine": "tesseract",
+          "rule_rejection": "missing_label",
+          "label_edits": null,
+          "confidence": 96.446243
+        }
+      ]
+    },
+    {
+      "cohort": "original_errors",
+      "layout": "discount",
+      "index": 2,
+      "route": "tesseract",
+      "truth": "2026-04-17",
+      "truth_box": [
+        171.2871111111111,
+        170.94444444444446,
+        255.79911111111113,
+        187.0
+      ],
+      "baseline": [
+        "2026-05-17",
+        [
+          141.44444444444446,
+          211.55555555555554,
+          227.15555555555557,
+          222.51111111111112
+        ]
+      ],
+      "explicit": [
+        "2026-04-17",
+        [
+          173.11111111111111,
+          171.88888888888889,
+          255.0222222222222,
+          183.6
+        ]
+      ],
+      "recognized_issue": true,
+      "proposal_reachable": false,
+      "roles": [
+        {
+          "label": "date of issue",
+          "raw": "17/04/2026",
+          "value": "2026-04-17",
+          "box": [
+            173.11111111111111,
+            171.88888888888889,
+            255.0222222222222,
+            183.6
+          ]
+        },
+        {
+          "label": "due date",
+          "raw": "2026-05-17",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "field": "date",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ],
+          "engine": "tesseract",
+          "rule_rejection": "missing_label",
+          "label_edits": null,
+          "confidence": 96.446243
+        }
+      ]
+    },
+    {
+      "cohort": "original_errors",
+      "layout": "discount",
+      "index": 3,
+      "route": "tesseract",
+      "truth": "2026-04-17",
+      "truth_box": [
+        171.2871111111111,
+        170.94444444444446,
+        255.79911111111113,
+        187.0
+      ],
+      "baseline": [
+        "2026-05-17",
+        [
+          141.44444444444446,
+          211.55555555555554,
+          227.15555555555557,
+          222.51111111111112
+        ]
+      ],
+      "explicit": [
+        "2026-04-17",
+        [
+          173.11111111111111,
+          171.88888888888889,
+          255.0222222222222,
+          183.6
+        ]
+      ],
+      "recognized_issue": true,
+      "proposal_reachable": false,
+      "roles": [
+        {
+          "label": "date of issue",
+          "raw": "17/04/2026",
+          "value": "2026-04-17",
+          "box": [
+            173.11111111111111,
+            171.88888888888889,
+            255.0222222222222,
+            183.6
+          ]
+        },
+        {
+          "label": "due date",
+          "raw": "2026-05-17",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "field": "date",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ],
+          "engine": "tesseract",
+          "rule_rejection": "missing_label",
+          "label_edits": null,
+          "confidence": 96.446243
+        }
+      ]
+    },
+    {
+      "cohort": "original_errors",
+      "layout": "retention",
+      "index": 0,
+      "route": "tesseract",
+      "truth": "2026-04-17",
+      "truth_box": [
+        482.676,
+        170.94444444444446,
+        567.188,
+        187.0
+      ],
+      "baseline": [
+        "2026-05-17",
+        [
+          141.44444444444446,
+          211.55555555555554,
+          227.15555555555557,
+          222.51111111111112
+        ]
+      ],
+      "explicit": [
+        "2026-04-17",
+        [
+          484.2888888888889,
+          171.88888888888889,
+          566.6222222222223,
+          183.6
+        ]
+      ],
+      "recognized_issue": true,
+      "proposal_reachable": false,
+      "roles": [
+        {
+          "label": "date of issue",
+          "raw": "17/04/2026",
+          "value": "2026-04-17",
+          "box": [
+            484.2888888888889,
+            171.88888888888889,
+            566.6222222222223,
+            183.6
+          ]
+        },
+        {
+          "label": "due date",
+          "raw": "2026-05-17",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "field": "date",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ],
+          "engine": "tesseract",
+          "rule_rejection": "missing_label",
+          "label_edits": null,
+          "confidence": 96.446243
+        }
+      ]
+    },
+    {
+      "cohort": "original_errors",
+      "layout": "retention",
+      "index": 1,
+      "route": "tesseract",
+      "truth": "2026-04-17",
+      "truth_box": [
+        482.676,
+        170.94444444444446,
+        567.188,
+        187.0
+      ],
+      "baseline": [
+        "2026-05-17",
+        [
+          141.44444444444446,
+          211.55555555555554,
+          227.15555555555557,
+          222.51111111111112
+        ]
+      ],
+      "explicit": [
+        "2026-04-17",
+        [
+          484.2888888888889,
+          171.88888888888889,
+          566.6222222222223,
+          183.6
+        ]
+      ],
+      "recognized_issue": true,
+      "proposal_reachable": false,
+      "roles": [
+        {
+          "label": "date of issue",
+          "raw": "17/04/2026",
+          "value": "2026-04-17",
+          "box": [
+            484.2888888888889,
+            171.88888888888889,
+            566.6222222222223,
+            183.6
+          ]
+        },
+        {
+          "label": "due date",
+          "raw": "2026-05-17",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "field": "date",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ],
+          "engine": "tesseract",
+          "rule_rejection": "missing_label",
+          "label_edits": null,
+          "confidence": 96.422722
+        }
+      ]
+    },
+    {
+      "cohort": "original_errors",
+      "layout": "retention",
+      "index": 2,
+      "route": "tesseract",
+      "truth": "2026-04-17",
+      "truth_box": [
+        482.676,
+        170.94444444444446,
+        567.188,
+        187.0
+      ],
+      "baseline": [
+        "2026-05-17",
+        [
+          141.44444444444446,
+          211.55555555555554,
+          227.15555555555557,
+          222.51111111111112
+        ]
+      ],
+      "explicit": [
+        "2026-04-17",
+        [
+          484.2888888888889,
+          171.88888888888889,
+          566.6222222222223,
+          183.6
+        ]
+      ],
+      "recognized_issue": true,
+      "proposal_reachable": false,
+      "roles": [
+        {
+          "label": "date of issue",
+          "raw": "17/04/2026",
+          "value": "2026-04-17",
+          "box": [
+            484.2888888888889,
+            171.88888888888889,
+            566.6222222222223,
+            183.6
+          ]
+        },
+        {
+          "label": "due date",
+          "raw": "2026-05-17",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "field": "date",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ],
+          "engine": "tesseract",
+          "rule_rejection": "missing_label",
+          "label_edits": null,
+          "confidence": 96.422722
+        }
+      ]
+    },
+    {
+      "cohort": "original_errors",
+      "layout": "retention",
+      "index": 3,
+      "route": "tesseract",
+      "truth": "2026-04-17",
+      "truth_box": [
+        482.676,
+        170.94444444444446,
+        567.188,
+        187.0
+      ],
+      "baseline": [
+        "2026-05-17",
+        [
+          141.44444444444446,
+          211.55555555555554,
+          227.15555555555557,
+          222.51111111111112
+        ]
+      ],
+      "explicit": [
+        "2026-04-17",
+        [
+          484.2888888888889,
+          171.88888888888889,
+          566.6222222222223,
+          183.6
+        ]
+      ],
+      "recognized_issue": true,
+      "proposal_reachable": false,
+      "roles": [
+        {
+          "label": "date of issue",
+          "raw": "17/04/2026",
+          "value": "2026-04-17",
+          "box": [
+            484.2888888888889,
+            171.88888888888889,
+            566.6222222222223,
+            183.6
+          ]
+        },
+        {
+          "label": "due date",
+          "raw": "2026-05-17",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ]
+        }
+      ],
+      "candidates": [
+        {
+          "field": "date",
+          "value": "2026-05-17",
+          "box": [
+            141.44444444444446,
+            211.55555555555554,
+            227.15555555555557,
+            222.51111111111112
+          ],
+          "engine": "tesseract",
+          "rule_rejection": "missing_label",
+          "label_edits": null,
+          "confidence": 96.446243
+        }
+      ]
+    }
+  ]
+}
