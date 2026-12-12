@@ -4,6 +4,12 @@ Operia Lens is a CPU-only invoice review application by **Operia Dev**. It extra
 
 ![Operia Lens review of a synthetic invoice, with the total highlighted and supplier abstention visible](reports/session14/screenshots/review.png)
 
+## Public landing page
+
+The Spanish landing page at `/` uses a fictional invoice, with no OCR requests or uploads. The review workspace at `/review` and the API require authentication. See the [brand guide](BRAND.md).
+
+The canonical URL is `https://lens.operia.website`. When deploying behind HTTPS, set `OPERIA_WEB_ORIGIN=https://lens.operia.website`, forward the web service only, and keep the backend private.
+
 ## Run the demo
 
 Create a root `.env` from [the Compose example](.env.example). Generate a server token with at least 24 ASCII characters and a separate web password with at least 16 characters. The example below keeps the defaults for both ports.
@@ -12,7 +18,7 @@ Create a root `.env` from [the Compose example](.env.example). Generate a server
 docker compose up --build --wait
 ```
 
-Open `http://127.0.0.1:3001` and sign in as `reviewer` with the web password. Choose **Digital PDF**, then **Extract fields**. Select **Total** to inspect its evidence, verify all seven fields including the blank supplier, confirm the review, and export JSON or CSV. FastAPI listens separately on port 3000. For a host-only setup or to reproduce browser validation, follow the [session 14 runbook](reports/session14/README.md).
+Open `http://127.0.0.1:3001/review` and sign in as `reviewer` with the web password. Choose **Digital PDF**, then **Extract fields**. Select **Total** to inspect its evidence, verify all seven fields including the blank supplier, confirm the review, and export JSON or CSV. FastAPI listens separately on port 3000. For a host-only setup or to reproduce browser validation, follow the [session 14 runbook](reports/session14/README.md).
 
 ## Architecture
 

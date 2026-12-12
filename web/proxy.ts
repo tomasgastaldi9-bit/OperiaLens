@@ -2,8 +2,8 @@ import { guard } from './lib/auth';
 import { NextRequest, NextResponse } from 'next/server';
 
 export function proxy(request: NextRequest) {
-  const publicIcon = request.nextUrl.pathname === "/icon.svg" && ["GET", "HEAD"].includes(request.method);
-  const rejected = publicIcon ? null : guard(request);
+  const publicPage = ["/", "/icon.svg"].includes(request.nextUrl.pathname) && ["GET", "HEAD"].includes(request.method);
+  const rejected = publicPage ? null : guard(request);
   if (rejected) return rejected;
   const response = NextResponse.next();
   response.headers.set('Cache-Control', 'no-store');

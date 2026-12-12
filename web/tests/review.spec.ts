@@ -33,7 +33,7 @@ async function checkGeometry(page: Page) {
 }
 
 test('real digital PDF review and guarded JSON/CSV export', async ({page}) => {
-  await page.goto('/');
+  await page.goto('/review');
   await expect(page.getByText('Service ready')).toBeVisible();
   await expect(page.getByRole('button', {name: 'Extract fields'})).toBeDisabled();
   await screenshot(page, 'workspace');
@@ -88,7 +88,7 @@ test('real digital PDF review and guarded JSON/CSV export', async ({page}) => {
 
 test('scanned PDF OCR and responsive evidence at two zoom levels', async ({page}) => {
   await page.setViewportSize({width: 390, height: 844});
-  await page.goto('/');
+  await page.goto('/review');
   await choose(page, scanned);
   await page.getByRole('button', {name: 'Extract fields'}).click();
   await expect(page.getByRole('textbox', {name: 'Total value', exact: true})).toHaveValue('27.00');
@@ -101,7 +101,7 @@ test('scanned PDF OCR and responsive evidence at two zoom levels', async ({page}
 
 test('auth, invalid media, invalid document and upload limits', async ({page}) => {
   expect((await fetch('http://127.0.0.1:3101/api/ready')).status).toBe(401);
-  await page.goto('/');
+  await page.goto('/review');
   expect((await page.request.get('/api/metrics')).status()).toBe(404);
   expect((await page.request.post('/api/preview', {data: Buffer.from('bad'),
     headers: {'content-type': 'text/plain'}})).status()).toBe(415);
@@ -126,11 +126,11 @@ test('auth, invalid media, invalid document and upload limits', async ({page}) =
 });
 
 test('service unavailable and actual worker saturation with manual retry', async ({page}) => {
-  await page.goto('http://127.0.0.1:3102/');
+  await page.goto('http://127.0.0.1:3102/review');
   await expect(page.getByText('Service unavailable')).toBeVisible();
   await page.getByLabel('Invoice file').setInputFiles(digital);
   await expect(page.getByRole('region', {name: 'Document'}).getByRole('alert')).toContainText('service is unavailable');
-  await page.goto('/');
+  await page.goto('/review');
   await choose(page, digital);
   const blocker = httpRequest('http://127.0.0.1:3100/v1/extract', {
     method: 'POST', headers: {Authorization: 'Bearer ' + process.env.OPERIA_API_TOKEN,
@@ -158,7 +158,7 @@ test('service unavailable and actual worker saturation with manual retry', async
 });
 
 test('rotation, EXIF orientation and TIFF use the server raster', async ({page}) => {
-  await page.goto('/');
+  await page.goto('/review');
   for (const [file, portrait] of [
     ['rotated.pdf', true], ['oriented.jpg', true], ['single-page.tiff', false],
   ] as const) {
@@ -171,7 +171,7 @@ test('rotation, EXIF orientation and TIFF use the server raster', async ({page})
 });
 
 test('a delayed real OCR response cannot mutate a replacement document', async ({page}) => {
-  await page.goto('/');
+  await page.goto('/review');
   await choose(page, digital);
   let release!: () => void;
   let received!: () => void;
