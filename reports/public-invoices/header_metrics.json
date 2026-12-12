@@ -1,0 +1,489 @@
+{
+  "dataset_revision": "d2cde298e79c94fb05bc320999deb4b7889b0464",
+  "parquet_sha256": {
+    "validation": "dcc1d76abc7a779c0a6724359ccabd4e384162a7d6ef3d73ed473b4eb4ee76b4",
+    "test": "712a9a65000d6a2cf04d41bc794843ca30452bb87473951b1adafd3610eab08b"
+  },
+  "engine_base": "42ac50aa96fe914daac4e594254d34c8ba3dc5f6",
+  "python": "3.12.14",
+  "duckdb": "1.4.3",
+  "tesseract": "tesseract 5.5.0",
+  "distinct_supplier_tax_ids": 73,
+  "excluded": {
+    "validation": 2
+  },
+  "splits": {
+    "validation": {
+      "documents": 48,
+      "rule_diagnostics": {
+        "unscored": 118,
+        "rule_filtering": 149,
+        "no_exact_candidate": 69
+      },
+      "rules": {
+        "micro": {
+          "scorable": 218,
+          "predicted": 0,
+          "correct": 0,
+          "coverage": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "fields": {
+          "supplier": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "invoice_number": {
+            "scorable": 48,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "date": {
+            "scorable": 26,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "currency": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "subtotal": {
+            "scorable": 48,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "tax": {
+            "scorable": 48,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "total": {
+            "scorable": 48,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "row": {
+        "micro": {
+          "scorable": 218,
+          "predicted": 144,
+          "correct": 144,
+          "coverage": 0.6605504587155964,
+          "precision": 1.0,
+          "recall": 0.6605504587155964,
+          "f1": 0.7955801104972375
+        },
+        "fields": {
+          "supplier": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "invoice_number": {
+            "scorable": 48,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "date": {
+            "scorable": 26,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "currency": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "subtotal": {
+            "scorable": 48,
+            "predicted": 48,
+            "correct": 48,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "tax": {
+            "scorable": 48,
+            "predicted": 48,
+            "correct": 48,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "total": {
+            "scorable": 48,
+            "predicted": 48,
+            "correct": 48,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "row_and_header": {
+        "micro": {
+          "scorable": 218,
+          "predicted": 218,
+          "correct": 218,
+          "coverage": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "fields": {
+          "supplier": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "invoice_number": {
+            "scorable": 48,
+            "predicted": 48,
+            "correct": 48,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "date": {
+            "scorable": 26,
+            "predicted": 26,
+            "correct": 26,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "currency": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "subtotal": {
+            "scorable": 48,
+            "predicted": 48,
+            "correct": 48,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "tax": {
+            "scorable": 48,
+            "predicted": 48,
+            "correct": 48,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "total": {
+            "scorable": 48,
+            "predicted": 48,
+            "correct": 48,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      }
+    },
+    "test": {
+      "documents": 26,
+      "rule_diagnostics": {
+        "unscored": 63,
+        "rule_filtering": 72,
+        "no_exact_candidate": 47
+      },
+      "rules": {
+        "micro": {
+          "scorable": 119,
+          "predicted": 0,
+          "correct": 0,
+          "coverage": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "fields": {
+          "supplier": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "invoice_number": {
+            "scorable": 26,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "date": {
+            "scorable": 16,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "currency": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "subtotal": {
+            "scorable": 26,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "tax": {
+            "scorable": 26,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "total": {
+            "scorable": 25,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        }
+      },
+      "row": {
+        "micro": {
+          "scorable": 119,
+          "predicted": 77,
+          "correct": 77,
+          "coverage": 0.6470588235294118,
+          "precision": 1.0,
+          "recall": 0.6470588235294118,
+          "f1": 0.7857142857142857
+        },
+        "fields": {
+          "supplier": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "invoice_number": {
+            "scorable": 26,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "date": {
+            "scorable": 16,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": 0.0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "currency": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "subtotal": {
+            "scorable": 26,
+            "predicted": 26,
+            "correct": 26,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "tax": {
+            "scorable": 26,
+            "predicted": 26,
+            "correct": 26,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "total": {
+            "scorable": 25,
+            "predicted": 25,
+            "correct": 25,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      },
+      "row_and_header": {
+        "micro": {
+          "scorable": 119,
+          "predicted": 119,
+          "correct": 119,
+          "coverage": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "fields": {
+          "supplier": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "invoice_number": {
+            "scorable": 26,
+            "predicted": 26,
+            "correct": 26,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "date": {
+            "scorable": 16,
+            "predicted": 16,
+            "correct": 16,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "currency": {
+            "scorable": 0,
+            "predicted": 0,
+            "correct": 0,
+            "coverage": null,
+            "precision": 0.0,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "subtotal": {
+            "scorable": 26,
+            "predicted": 26,
+            "correct": 26,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "tax": {
+            "scorable": 26,
+            "predicted": 26,
+            "correct": 26,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "total": {
+            "scorable": 25,
+            "predicted": 25,
+            "correct": 25,
+            "coverage": 1.0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0
+          }
+        }
+      }
+    }
+  }
+}
