@@ -48,6 +48,11 @@ export function sign(original: Extraction) {
 }
 
 export async function readiness() {
+  if (process.env.OPERIA_OCR === 'embedded') {
+    const {access} = await import('node:fs/promises');
+    return access(process.cwd() + '/node_modules/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz')
+      .then(()=>true,()=>false);
+  }
   try {
     const url = process.env.OPERIA_API_URL ?? 'http://127.0.0.1:3000';
     const response = await fetch(new URL('/ready', url), {cache: 'no-store', signal: AbortSignal.timeout(2000)});
@@ -66,6 +71,18 @@ export async function documentRequest(request: Request, operation: 'extract' | '
   active++;
   try {
     const body = await boundedBody(request, LIMIT, 8000);
+    if (process.env.OPERIA_OCR === 'embedded') {
+      const {embedded} = await import('./embedded');
+      const result = await embedded(body,operation);
+      if (!result) return error(422,'Invalid single-page document');
+      const headers = new Headers({'Cache-Control':'no-store'});
+      if (Buffer.isBuffer(result)) {
+        headers.set('Content-Type','image/jpeg');
+        return new Response(new Uint8Array(result),{headers});
+      }
+      headers.set('X-Request-ID',result.request_id);
+      return Response.json({original:result,signature:sign(result)},{headers});
+    }
     const url = process.env.OPERIA_API_URL ?? 'http://127.0.0.1:3000';
     const signal = AbortSignal.any([request.signal, AbortSignal.timeout(operation === 'extract' ? 36000 : 23000)]);
     let response: Response;

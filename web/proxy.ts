@@ -1,9 +1,9 @@
 import { guard } from './lib/auth';
 import { NextRequest, NextResponse } from 'next/server';
 
-export function proxy(request: NextRequest) {
+export async function proxy(request: NextRequest) {
   const publicPage = ["/", "/icon.svg"].includes(request.nextUrl.pathname) && ["GET", "HEAD"].includes(request.method);
-  const rejected = publicPage ? null : guard(request);
+  const rejected = publicPage ? null : await guard(request);
   if (rejected) return rejected;
   const response = NextResponse.next();
   response.headers.set('Cache-Control', 'no-store');

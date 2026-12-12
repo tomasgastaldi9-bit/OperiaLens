@@ -2,7 +2,7 @@
 
 import { Brand } from "./brand";
 import { useEffect, useRef, useState } from 'react';
-import { FIELDS, LABELS, LIMIT, fileMime, valueSchemas, type Extraction, type Field } from '../lib/contract';
+import { FIELDS, LABELS, LIMIT, UPLOAD_MIB, fileMime, valueSchemas, type Extraction, type Field } from '../lib/contract';
 import { DocumentView } from './document-view';
 import { Icon } from './icon';
 
@@ -15,7 +15,7 @@ const messages: Record<number, string> = {
   400: 'The upload could not be read. Choose the document again.',
   401: 'Authentication failed. Check access before trying again.',
   408: 'The upload timed out. Try again when your connection is stable.',
-  413: 'This document exceeds the 15 MiB limit.',
+  413: 'This document exceeds the size limit.',
   415: 'Choose a PDF, PNG, JPEG or TIFF document.',
   422: 'The service could not read this file. Check that it is a supported single-page document.',
   503: 'The service is busy. Try again when a worker is available.',
@@ -219,7 +219,7 @@ export function Workspace() {
               <h2>{busy === 'preview' ? 'Preparing document…' : 'Upload an invoice'}</h2>
               <p>Drag and drop a single-page document here.</p>
               <button className="primary" onClick={() => input.current?.click()}>Choose file</button>
-              <span className="formats">PDF, PNG, JPEG or TIFF · Up to 15 MiB</span>
+              <span className="formats">PDF, PNG, JPEG or TIFF · Up to {UPLOAD_MIB} MiB</span>
             </div>}
           {problem && <div className="problem" role="alert">
             <Icon name="info" size={18}/><div><strong>{problem.message}</strong>

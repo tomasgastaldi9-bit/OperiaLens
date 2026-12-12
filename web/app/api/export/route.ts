@@ -11,7 +11,7 @@ function quote(value: string | null) {
 }
 
 export async function POST(request: Request) {
-  const rejected = guard(request);
+  const rejected = await guard(request);
   if (rejected) return rejected;
   if (request.headers.get('content-type')?.split(';')[0] !== 'application/json') return error(415, 'JSON required');
   try {

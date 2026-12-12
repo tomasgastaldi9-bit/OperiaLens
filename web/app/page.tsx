@@ -1,3 +1,4 @@
+import { UPLOAD_MIB } from '../lib/contract';
 import { Brand } from '../components/brand';
 import { Icon } from '../components/icon';
 import { Demo } from '../components/demo';
@@ -14,7 +15,7 @@ const steps = [
   ['download', 'Exportá el resultado', 'Confirmá la revisión y descargá un CSV para tu planilla o un JSON para tu sistema.'],
 ];
 const questions = [
-  ['¿Qué documentos puedo usar?', 'Podés subir facturas de una página en PDF, PNG, JPEG o TIFF de hasta 15 MB. Esta versión se evaluó con facturas sintéticas en inglés y admite USD y EUR.'],
+  ['¿Qué documentos puedo usar?', 'Podés subir facturas de una página en PDF, PNG, JPEG o TIFF de hasta ' + UPLOAD_MIB + ' MiB. Esta versión se evaluó con facturas sintéticas en inglés y admite USD y EUR.'],
   ['¿Qué pasa si Lens no reconoce un dato?', 'El campo puede quedar vacío. Podés leer el original y completarlo antes de confirmar la revisión.'],
   ['¿Dónde se procesa la factura?', 'El servidor de Operia Lens procesa el documento con OCR y un modelo local. La aplicación no guarda tus facturas.'],
   ['¿Necesito una cuenta?', 'La demo usa una factura ficticia y está abierta a todos. Para procesar documentos propios necesitás las credenciales de tu instalación.'],

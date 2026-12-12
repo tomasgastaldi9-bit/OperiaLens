@@ -1,6 +1,7 @@
 import { z } from 'zod';
 
-export const LIMIT = 15 * 1024 * 1024;
+export const UPLOAD_MIB = process.env.NEXT_PUBLIC_UPLOAD_MIB === '4' ? 4 : 15;
+export const LIMIT = UPLOAD_MIB * 1024 * 1024;
 export const FIELDS = ['supplier', 'invoice_number', 'date', 'currency', 'subtotal', 'tax', 'total'] as const;
 export type Field = typeof FIELDS[number];
 export const LABELS: Record<Field, string> = {

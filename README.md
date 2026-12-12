@@ -129,3 +129,23 @@ See the [V3 and independent evaluation report](reports/session11/README.md) and 
 - [Session 12 — Real invoices, PDF and domain shift](reports/session12/README.md)
 
 - [Session 13 — API, Docker and MLOps](reports/session13/README.md)
+
+## Vercel + Supabase production mode
+
+The web deployment uses `OPERIA_OCR=embedded` and build-time `NEXT_PUBLIC_UPLOAD_MIB=4`.
+PDFium and Sharp render a single page. Tesseract.js uses packaged English weights and
+a separate labeled-line parser (`tesseract-en-rules-v1`). This mode does not run
+the Python logistic model or inherit its evaluation scores. Verify every value.
+Documents stay in the request processing path. Supabase receives only an HMAC proof
+and operation name, and tracks last access and request counts.
+
+Apply the migration in `supabase/migrations`. Set server-only `SUPABASE_URL`,
+`SUPABASE_PUBLISHABLE_KEY` and a random secret `OPERIA_API_TOKEN` in production.
+Each reviewer uses HTTP Basic over HTTPS with username `reviewer` and a separate
+random 32-byte base64url password without padding. The private registry stores
+SHA-256 of the lowercase hex HMAC-SHA256 of `lens-access:` plus that password,
+keyed by the UTF-8 API token. Disable a reviewer by setting their enabled flag to false.
+Rotating the API token requires reprovisioning access and invalidates outstanding exports.
+
+From web, run `npm ci && NEXT_PUBLIC_UPLOAD_MIB=4 npm run build && node tests/embedded.mjs`
+to check the standalone deployment with synthetic invoices and a local RPC double.
