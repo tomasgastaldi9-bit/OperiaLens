@@ -33,6 +33,14 @@ SOURCES = {
 AMOUNT_KEYS = ("total_net_worth", "total_vat", "total_gross_worth")
 MONEY = r"\$?\s*(?:[0-9]{1,3}(?: [0-9]{3})+|[0-9]+),[0-9]{2}"
 TOTAL_ROW = re.compile(rf"Total\s+({MONEY})\s+({MONEY})\s+({MONEY})", re.I)
+HEADER_LABELS = {
+    "invoice no": "invoice_number",
+    "invoice no.": "invoice_number",
+    "invoice number": "invoice_number",
+    "date of issue": "date",
+    "invoice date": "date",
+}
+METHODS = ("rules", "row", "row_and_header")
 
 
 def money(text):
@@ -43,6 +51,9 @@ def money(text):
 
 
 def reference_date(value):
+    iso = normalize("date", value)
+    if iso is not None:
+        return iso
     # Only independently unambiguous dates are scored.
     interpretations = set()
     for pattern in ("%m/%d/%Y", "%d/%m/%Y"):
@@ -77,6 +88,28 @@ def reconciled_amounts(tokens):
             if net + tax == gross:
                 hypotheses.add(values)
     return hypotheses.pop() if len(hypotheses) == 1 else None
+
+
+def header_values(tokens):
+    """Recover unambiguous values from explicitly labeled, single-value rows."""
+    proposals = {field: set() for field in ("invoice_number", "date")}
+    for group in rows(tokens):
+        text = " ".join(" ".join(token["text"] for token in group).split())
+        label, _, raw = text.partition(":")
+        field = HEADER_LABELS.get(label.strip().casefold())
+        if field is None:
+            continue
+        raw = raw.strip()
+        if field == "date":
+            value = reference_date(raw)
+        else:
+            value = normalize(field, raw) if re.search(r"[0-9]", raw) else None
+        proposals[field].add(value)
+    return {
+        field: next(iter(values))
+        for field, values in proposals.items()
+        if len(values) == 1 and None not in values
+    }
 
 
 def load_source(folder, split):
@@ -134,7 +167,7 @@ def evaluate(example):
     except DocumentError:
         return [
             dict(split=split, invoice=index, field=field, expected=expected[field],
-                 rules=None, row=None, rule_diagnostic="document_error")
+                 rules=None, row=None, row_and_header=None, rule_diagnostic="document_error")
             for field in FIELDS
         ]
     proposed = candidates(tokens)
@@ -147,6 +180,9 @@ def evaluate(example):
     amounts = reconciled_amounts(tokens)
     if amounts is not None:
         trial.update(zip(FIELDS[4:], amounts, strict=True))
+    header_trial = dict(trial)
+    for field, value in header_values(tokens).items():
+        header_trial.setdefault(field, value)
     output = []
     for field, truth in expected.items():
         value = baseline.get(field)
@@ -163,7 +199,8 @@ def evaluate(example):
             else:
                 reason = "rule_filtering"
         output.append(dict(split=split, invoice=index, field=field, expected=truth,
-                           rules=value, row=trial.get(field), rule_diagnostic=reason))
+                           rules=value, row=trial.get(field), row_and_header=header_trial.get(field),
+                           rule_diagnostic=reason))
     return output
 
 
@@ -201,7 +238,7 @@ def main():
             "rule_diagnostics": dict(Counter(r["rule_diagnostic"] for r in records)),
             **{method: {"micro": metrics(records, method), "fields": {
                 field: metrics([r for r in records if r["field"] == field], method) for field in FIELDS
-            }} for method in ("rules", "row")},
+            }} for method in METHODS},
         }
     (args.directory / "metrics.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
 

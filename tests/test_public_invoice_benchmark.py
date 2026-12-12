@@ -1,4 +1,4 @@
-from operia.public_invoice_benchmark import metrics, reconciled_amounts, references
+from operia.public_invoice_benchmark import header_values, metrics, reconciled_amounts, references
 
 
 def tokens(line, y=0):
@@ -28,3 +28,24 @@ def test_ambiguous_or_unlabeled_values_do_not_enter_denominators():
     assert references(parsed)["date"] == "2024-02-13"
     scored = metrics([{"expected": None, "rules": "USD"}, {"expected": "11.00", "rules": "11.00"}], "rules")
     assert scored["scorable"] == scored["predicted"] == scored["correct"] == 1
+
+
+def test_invoice_header_uses_explicit_issue_labels_and_preserves_leading_zeroes():
+    page = (
+        tokens("Invoice no : 00001234")
+        + tokens("Date of issue: 13/02/2024", 100)
+        + tokens("Due date: 28/02/2024", 200)
+    )
+    assert header_values(page) == {"invoice_number": "00001234", "date": "2024-02-13"}
+    assert header_values(tokens("Invoice date: 2024-02-13")) == {"date": "2024-02-13"}
+
+
+def test_invoice_header_abstains_on_conflicts_and_ambiguous_values():
+    page = (
+        tokens("Invoice no: 001234")
+        + tokens("Invoice number: 009999", 100)
+        + tokens("Date of issue: 02/03/2024", 200)
+    )
+    assert header_values(page) == {}
+    assert header_values(tokens("Invoice date: 29/02/2023")) == {}
+    assert header_values(tokens("Invoice no: 00001234 Purchase order: 123")) == {}
