@@ -1,5 +1,6 @@
 'use client';
 
+import { Brand } from "./brand";
 import { useEffect, useRef, useState } from 'react';
 import { FIELDS, LABELS, LIMIT, fileMime, valueSchemas, type Extraction, type Field } from '../lib/contract';
 import { DocumentView } from './document-view';
@@ -195,7 +196,7 @@ export function Workspace() {
   return <>
     <header className="topbar">
       <div className="top-inner">
-        <div className="brand"><span className="brand-icon"><Icon name="lens"/></span><span>Operia <b>Lens</b></span><span className="brand-divider"/> <small>Operia Dev</small></div>
+        <Brand />
         <div className="service"><span data-ready={ready}/>{ready === undefined ? 'Checking service' : ready ? 'Service ready' : 'Service unavailable'}</div>
       </div>
     </header>
