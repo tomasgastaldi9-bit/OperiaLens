@@ -26,6 +26,15 @@ HEADING_FIELDS = {
 }
 
 
+def agree(item):
+    supported = [
+        candidate for candidate in item["candidates"]
+        if candidate["source"] == "crop" and candidate["box"] is not None
+        and candidate["value"] == candidate["anchor_value"]
+    ]
+    return supported[0] if len({c["value"] for c in supported}) == 1 else None
+
+
 def read_crop(crop):
     with TemporaryDirectory() as directory:
         path = Path(directory) / "crop.png"

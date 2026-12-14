@@ -16,7 +16,7 @@ from sklearn.metrics import brier_score_loss
 from xgboost import XGBClassifier, XGBRanker
 
 from operia.dataset import SIZE
-from operia.ml_v4_candidates import FIELDS
+from operia.ml_v4_candidates import FIELDS, agree
 from operia.pilot import overlap
 
 
@@ -184,15 +184,6 @@ def reliability(labels, probabilities):
         if items else dict(count=0, observed=None, predicted=None)
         for items in bins
     ]
-
-
-def agree(item):
-    pool = pool_for(item)
-    supported = [
-        candidate for candidate in pool
-        if candidate["source"] == "crop" and candidate["value"] == candidate["anchor_value"]
-    ]
-    return supported[0] if len({c["value"] for c in supported}) == 1 else None
 
 
 def read(paths):
