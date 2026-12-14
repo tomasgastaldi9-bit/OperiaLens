@@ -76,7 +76,8 @@ def shadow(raster):
         return paddle_candidates(p),p["text"]
 
 
-def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,date_reread=False):
+def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,date_reread=False,
+              number_agreement=False):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
@@ -122,8 +123,18 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
         if value is not None:
             date_field.update(value=value, evidence_box=box, decision_source="rule",
                               state="review_required", abstention_reason=None)
-    main_ms=(perf_counter()-start)*1000
     pool=[proposal(p,doc["engine"]) for p in proposed]
+    number_field = fields["invoice_number"]
+    if number_agreement and doc["engine"] == "tesseract" and number_field["value"] is None:
+        from operia.ml_v4_candidates import agree, build_pool
+
+        candidates_by_field, _, _ = build_pool(
+            {"fields": fields, "candidates": pool}, doc, fields=("invoice_number",)
+        )
+        if suggestion := agree(candidates_by_field["invoice_number"]):
+            number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
+                                decision_source="rule", state="review_required", abstention_reason=None)
+    main_ms=(perf_counter()-start)*1000
     shadow_result=None
     if paddle:
         from operia.recovery_experiment import deduplicate

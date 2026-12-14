@@ -43,7 +43,8 @@ def execute(role, mode, data, version):
                 items, _ = shadow(image_page(data))
             return {"status": "ok", "count": len(items)}
         result = inference(data, model="logistic", mode=mode, inspect_text=mode == "native",
-                           date_reread=os.environ.get("OPERIA_REVIEW_DATE_REREAD") == "1")
+                           date_reread=os.environ.get("OPERIA_REVIEW_DATE_REREAD") == "1",
+                           number_agreement=os.environ.get("OPERIA_REVIEW_NUMBER_AGREEMENT") == "1")
     except DocumentError:
         return {"status": "unavailable" if role == "shadow" else "invalid"}
     if result["route"] is None:

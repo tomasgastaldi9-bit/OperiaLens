@@ -24,7 +24,8 @@ class Slot:
         self.directory = TemporaryDirectory(prefix="operia-worker-")
         env = {
             key: os.environ[key] for key in (
-                "PATH", "LD_LIBRARY_PATH", "TESSDATA_PREFIX", "LANG", "OPERIA_REVIEW_DATE_REREAD"
+                "PATH", "LD_LIBRARY_PATH", "TESSDATA_PREFIX", "LANG", "OPERIA_REVIEW_DATE_REREAD",
+                "OPERIA_REVIEW_NUMBER_AGREEMENT",
             )
             if key in os.environ
         }
