@@ -1,0 +1,44 @@
+{
+  "train_documents": 280,
+  "calibration_fit_documents": 88,
+  "cutoff_documents": 88,
+  "thresholds": {
+    "logistic": {
+      "invoice_number": 0.13672131122747366,
+      "subtotal": null,
+      "tax": null,
+      "total": null
+    },
+    "xgboost": {
+      "invoice_number": 0.1323387561193079,
+      "subtotal": null,
+      "tax": null,
+      "total": null
+    },
+    "ranker": {
+      "invoice_number": 0.10445555708577456,
+      "subtotal": null,
+      "tax": null,
+      "total": null
+    }
+  },
+  "code_commit": "5466c689378e78e93f4bce62922de48ac5aacaa7",
+  "artifact_sha256": "c89f011236d52a5422793c4c509d202147fd374504139c3f65271496b3446a3d",
+  "candidate_content_sha256": {
+    "fatura-calibration.json.gz": "f48ca29899e87443067a0fb9fa174cc6aa16cc820d68c39704233d23825405b9",
+    "fatura-train.json.gz": "09a3ee2eedf78569ca9bb78eef726c93f10fc40335ebcba74e56d17df6b010d5",
+    "synthetic-calibration.json.gz": "90b734d1e15847fce950d873784c9fb88bcdf98cfd894dd72d5f3b145850d9c5",
+    "synthetic-train.json.gz": "62503f79d0395a53408853a8ac74ad4822536204040b3f71f3c4ba2d20aa5c19"
+  },
+  "fatura2_training": {
+    "documents": 160,
+    "unannotated": 32,
+    "annotated": 128,
+    "baseline_grounded": 1,
+    "with_localized_value": 50,
+    "page_reachable": 28,
+    "union_reachable": 55,
+    "crop_candidates": 50,
+    "crop_candidates_grounded": 49
+  }
+}
