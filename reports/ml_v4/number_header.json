@@ -1,0 +1,228 @@
+{
+  "source_sha256": "9b9fdd5f83b9e1bb9311f9046e61770f1ee979b502b955afd4047dfb4e3e769d",
+  "summaries": {
+    "development": {
+      "degraded": {
+        "documents": 60,
+        "baseline": {
+          "present": 1,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 1,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 14,
+          "correct": 10,
+          "grounded": 10,
+          "po_confusion": 0
+        },
+        "gains": 10,
+        "new_errors": 3,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 59,
+        "header_ms_median": 474.2803829940385,
+        "stages": {
+          "confirmed": 13,
+          "no_header_candidate": 39,
+          "unconfirmed_header_read": 7,
+          "baseline_answer": 1
+        },
+        "prior_failures": {
+          "invoice_label_not_recognized": 59,
+          "baseline_answer_wrong_or_ungrounded": 1
+        }
+      }
+    },
+    "reserved": {
+      "rendered": {
+        "documents": 40,
+        "baseline": {
+          "present": 4,
+          "correct": 2,
+          "grounded": 2,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 23,
+          "correct": 21,
+          "grounded": 21,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 28,
+          "correct": 26,
+          "grounded": 26,
+          "po_confusion": 0
+        },
+        "gains": 5,
+        "new_errors": 0,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 11,
+        "header_ms_median": 659.6801539999433,
+        "stages": {
+          "page_agreement": 19,
+          "no_header_candidate": 6,
+          "baseline_answer": 4,
+          "existing_anchor": 6,
+          "confirmed": 5
+        },
+        "prior_failures": {
+          "invoice_label_not_recognized": 8,
+          "baseline_answer_wrong_or_ungrounded": 2,
+          "anchor_not_corroborated": 6,
+          "exact_value_not_recognized_at_reference": 3
+        }
+      },
+      "degraded": {
+        "documents": 40,
+        "baseline": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 8,
+          "correct": 7,
+          "grounded": 7,
+          "po_confusion": 0
+        },
+        "gains": 7,
+        "new_errors": 1,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 40,
+        "header_ms_median": 481.88681800456834,
+        "stages": {
+          "no_header_candidate": 31,
+          "unconfirmed_header_read": 1,
+          "confirmed": 8
+        },
+        "prior_failures": {
+          "invoice_label_not_recognized": 40
+        }
+      }
+    }
+  },
+  "meets_local_trial_criterion": false,
+  "ids": {
+    "development": [
+      "syn-inv-0126",
+      "syn-inv-0101",
+      "syn-inv-0186",
+      "syn-inv-0166",
+      "syn-inv-0001",
+      "syn-inv-0026",
+      "syn-inv-0136",
+      "syn-inv-0106",
+      "syn-inv-0151",
+      "syn-inv-0121",
+      "syn-inv-0181",
+      "syn-inv-0056",
+      "syn-inv-0028",
+      "syn-inv-0033",
+      "syn-inv-0038",
+      "syn-inv-0198",
+      "syn-inv-0153",
+      "syn-inv-0078",
+      "syn-inv-0108",
+      "syn-inv-0168",
+      "syn-inv-0103",
+      "syn-inv-0173",
+      "syn-inv-0163",
+      "syn-inv-0063",
+      "syn-inv-0125",
+      "syn-inv-0115",
+      "syn-inv-0105",
+      "syn-inv-0090",
+      "syn-inv-0005",
+      "syn-inv-0055",
+      "syn-inv-0150",
+      "syn-inv-0040",
+      "syn-inv-0170",
+      "syn-inv-0030",
+      "syn-inv-0185",
+      "syn-inv-0130",
+      "syn-inv-0142",
+      "syn-inv-0152",
+      "syn-inv-0022",
+      "syn-inv-0047",
+      "syn-inv-0032",
+      "syn-inv-0082",
+      "syn-inv-0012",
+      "syn-inv-0052",
+      "syn-inv-0162",
+      "syn-inv-0002",
+      "syn-inv-0132",
+      "syn-inv-0192",
+      "syn-inv-0194",
+      "syn-inv-0159",
+      "syn-inv-0094",
+      "syn-inv-0039",
+      "syn-inv-0109",
+      "syn-inv-0089",
+      "syn-inv-0034",
+      "syn-inv-0009",
+      "syn-inv-0139",
+      "syn-inv-0004",
+      "syn-inv-0049",
+      "syn-inv-0114"
+    ],
+    "reserved": [
+      "syn-inv-0176",
+      "syn-inv-0006",
+      "syn-inv-0016",
+      "syn-inv-0036",
+      "syn-inv-0046",
+      "syn-inv-0111",
+      "syn-inv-0131",
+      "syn-inv-0031",
+      "syn-inv-0143",
+      "syn-inv-0023",
+      "syn-inv-0018",
+      "syn-inv-0193",
+      "syn-inv-0053",
+      "syn-inv-0043",
+      "syn-inv-0123",
+      "syn-inv-0183",
+      "syn-inv-0070",
+      "syn-inv-0140",
+      "syn-inv-0025",
+      "syn-inv-0035",
+      "syn-inv-0095",
+      "syn-inv-0065",
+      "syn-inv-0010",
+      "syn-inv-0165",
+      "syn-inv-0102",
+      "syn-inv-0107",
+      "syn-inv-0062",
+      "syn-inv-0092",
+      "syn-inv-0157",
+      "syn-inv-0077",
+      "syn-inv-0147",
+      "syn-inv-0072",
+      "syn-inv-0074",
+      "syn-inv-0084",
+      "syn-inv-0019",
+      "syn-inv-0029",
+      "syn-inv-0134",
+      "syn-inv-0104",
+      "syn-inv-0179",
+      "syn-inv-0174"
+    ]
+  }
+}
