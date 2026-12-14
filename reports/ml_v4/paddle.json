@@ -1,0 +1,31 @@
+{
+  "documents": 18,
+  "annotated": 16,
+  "tesseract_page_reachable": 4,
+  "tesseract_with_crops_reachable": 7,
+  "paddle_reachable": 5,
+  "union_reachable": 10,
+  "ids": [
+    "Template15_Instance107.jpg",
+    "Template15_Instance139.jpg",
+    "Template19_Instance114.jpg",
+    "Template19_Instance39.jpg",
+    "Template1_Instance154.jpg",
+    "Template1_Instance45.jpg",
+    "Template22_Instance157.jpg",
+    "Template22_Instance27.jpg",
+    "Template24_Instance75.jpg",
+    "Template24_Instance95.jpg",
+    "Template42_Instance143.jpg",
+    "Template42_Instance9.jpg",
+    "Template43_Instance119.jpg",
+    "Template43_Instance85.jpg",
+    "Template6_Instance131.jpg",
+    "Template6_Instance42.jpg",
+    "Template9_Instance103.jpg",
+    "Template9_Instance165.jpg"
+  ],
+  "paddle_version": "3.3.1",
+  "paddleocr_version": "3.8.0",
+  "paddle_ocr_ms_median": 3982.590228499248
+}
