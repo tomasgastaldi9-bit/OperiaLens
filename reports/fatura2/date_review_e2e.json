@@ -1,0 +1,148 @@
+{
+  "off": {
+    "enabled": false,
+    "measurements": [
+      {
+        "fixture": "Template14_Instance35.jpg",
+        "case": "agreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 503
+      },
+      {
+        "fixture": "Template14_Instance51.jpg",
+        "case": "disagreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 521
+      },
+      {
+        "fixture": "Template26_Instance116.jpg",
+        "case": "agreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 375
+      },
+      {
+        "fixture": "Template36_Instance171.jpg",
+        "case": "disagreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 406
+      },
+      {
+        "fixture": "Template36_Instance91.jpg",
+        "case": "agreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 388
+      },
+      {
+        "fixture": "Template45_Instance153.jpg",
+        "case": "disagreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 377
+      },
+      {
+        "fixture": "Template47_Instance137.jpg",
+        "case": "agreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 337
+      },
+      {
+        "fixture": "ambiguous_issue.pdf",
+        "case": "ambiguous",
+        "suggestion": false,
+        "dateEntry": false,
+        "exportMatches": true,
+        "extractionMs": 415
+      }
+    ],
+    "documents": 8,
+    "dateEntries": 7,
+    "correctDateExports": 8,
+    "medianExtractionMs": 397.0
+  },
+  "on": {
+    "enabled": true,
+    "measurements": [
+      {
+        "fixture": "Template14_Instance35.jpg",
+        "case": "agreement",
+        "suggestion": true,
+        "dateEntry": false,
+        "exportMatches": true,
+        "extractionMs": 504
+      },
+      {
+        "fixture": "Template14_Instance51.jpg",
+        "case": "disagreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 498
+      },
+      {
+        "fixture": "Template26_Instance116.jpg",
+        "case": "agreement",
+        "suggestion": true,
+        "dateEntry": false,
+        "exportMatches": true,
+        "extractionMs": 509
+      },
+      {
+        "fixture": "Template36_Instance171.jpg",
+        "case": "disagreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 505
+      },
+      {
+        "fixture": "Template36_Instance91.jpg",
+        "case": "agreement",
+        "suggestion": true,
+        "dateEntry": false,
+        "exportMatches": true,
+        "extractionMs": 558
+      },
+      {
+        "fixture": "Template45_Instance153.jpg",
+        "case": "disagreement",
+        "suggestion": false,
+        "dateEntry": true,
+        "exportMatches": true,
+        "extractionMs": 569
+      },
+      {
+        "fixture": "Template47_Instance137.jpg",
+        "case": "agreement",
+        "suggestion": true,
+        "dateEntry": false,
+        "exportMatches": true,
+        "extractionMs": 451
+      },
+      {
+        "fixture": "ambiguous_issue.pdf",
+        "case": "ambiguous",
+        "suggestion": false,
+        "dateEntry": false,
+        "exportMatches": true,
+        "extractionMs": 494
+      }
+    ],
+    "documents": 8,
+    "dateEntries": 3,
+    "correctDateExports": 8,
+    "medianExtractionMs": 504.5
+  }
+}

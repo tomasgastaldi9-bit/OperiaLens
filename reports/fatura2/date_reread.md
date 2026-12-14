@@ -24,3 +24,5 @@ OMP_THREAD_LIMIT=1 uv run --locked --no-group research pytest -q tests/test_date
 ```
 
 El experimento ejecutó la política de [d0b2ce2](https://github.com/tomasgastaldi9-bit/OperiaLens/commit/d0b2ce2) con Tesseract 5.5.0 y DuckDB 1.4.3. Los valores y cajas individuales quedan en la salida local. Solo se publican el manifiesto y las métricas.
+
+El seguimiento en Chromium, con exportación y comparación del trabajo de ingreso manual, está en [Prueba de revisión](date_review_e2e.md).

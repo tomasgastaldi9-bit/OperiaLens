@@ -122,7 +122,7 @@ test('auth, invalid media, invalid document and upload limits', async ({page}) =
   await expect(page.getByRole('region', {name: 'Document'}).getByRole('alert')).toContainText('could not read this file');
   await screenshot(page, 'invalid');
   await page.getByLabel('Invoice file').setInputFiles({name: 'large.pdf', mimeType: 'application/pdf', buffer: Buffer.alloc(LIMIT + 1)});
-  await expect(page.getByRole('region', {name: 'Document'}).getByRole('alert')).toContainText('exceeds the 15 MiB limit');
+  await expect(page.getByRole('region', {name: 'Document'}).getByRole('alert')).toHaveText('This document exceeds the size limit.');
 });
 
 test('service unavailable and actual worker saturation with manual retry', async ({page}) => {
