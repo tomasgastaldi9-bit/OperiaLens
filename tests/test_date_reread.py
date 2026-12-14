@@ -42,18 +42,33 @@ def test_preserves_correct_serving_dates_on_native_and_ocr_routes():
 
 
 def test_review_worker_option_returns_a_date_with_evidence_for_human_review(monkeypatch):
+    from fastapi.testclient import TestClient
+
     from operia.issue_date_benchmark import reserved_document
     from operia.pilot import overlap
+    from operia.serving.api import create_app
     from operia.serving.contracts import InvoiceFields
-    from operia.serving.worker import execute
 
     pdf, (truth, box) = reserved_document("due_above", 0)
+    token = "local-date-reread-test-token"
+    monkeypatch.setenv("OPERIA_API_TOKEN", token)
+    monkeypatch.setenv("OPERIA_WORKERS", "1")
+    monkeypatch.delenv("OPERIA_SHADOW", raising=False)
+
+    def extract():
+        with TestClient(create_app()) as client:
+            response = client.post("/v1/extract", content=pdf, headers={
+                "Authorization": f"Bearer {token}", "Content-Type": "application/pdf",
+            })
+            assert response.status_code == 200, response.text
+            return response.json()
+
     monkeypatch.delenv("OPERIA_REVIEW_DATE_REREAD", raising=False)
-    baseline = execute("primary", "ocr", pdf, "test")["result"]
+    baseline = extract()
     assert baseline["fields"]["date"]["value"] is None
 
     monkeypatch.setenv("OPERIA_REVIEW_DATE_REREAD", "1")
-    trial = execute("primary", "ocr", pdf, "test")["result"]
+    trial = extract()
     date = InvoiceFields.model_validate(trial["fields"]).date
     assert trial["review_required"] and date.state == "review_required"
     assert date.value == truth and overlap(date.evidence_box, box)
