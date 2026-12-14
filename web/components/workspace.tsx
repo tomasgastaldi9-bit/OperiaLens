@@ -1,8 +1,9 @@
 'use client';
 
 import { Brand } from "./brand";
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { FIELDS, LABELS, LIMIT, UPLOAD_MIB, fileMime, valueSchemas, type Extraction, type Field } from '../lib/contract';
+import { datePilotCsv, type DatePilotRow } from '../lib/date-pilot';
 import { DocumentView } from './document-view';
 import { Icon } from './icon';
 
@@ -28,6 +29,13 @@ function retryDelay(value: string | null) {
   return Number.isFinite(duration) ? Math.max(1000, duration) : 1000;
 }
 
+const noSubscribe = () => () => {};
+function getPilotMode(): DatePilotRow['mode'] | undefined {
+  if (process.env.NEXT_PUBLIC_OPERIA_DATE_PILOT !== '1') return undefined;
+  const mode = new URLSearchParams(window.location.search).get('datePilot');
+  return mode === 'on' || mode === 'off' ? mode : undefined;
+}
+
 export function Workspace() {
   const [file, setFile] = useState<File>();
   const [preview, setPreview] = useState('');
@@ -48,6 +56,15 @@ export function Workspace() {
   const active = useRef(false);
   const input = useRef<HTMLInputElement>(null);
   const previewUrl = useRef("");
+  const pilotMode = useSyncExternalStore(noSubscribe, getPilotMode, () => undefined);
+  const [pilotRows, setPilotRows] = useState<DatePilotRow[]>([]);
+  const clock = useRef<{start: number; visible?: number; verified?: number} | undefined>(undefined);
+
+  useEffect(() => {
+    if (draft && result && clock.current && clock.current.visible === undefined) {
+      clock.current.visible = performance.now();
+    }
+  }, [draft, result]);
 
   useEffect(() => {
     const aborter = new AbortController();
@@ -64,6 +81,7 @@ export function Workspace() {
 
   function reset() {
     generation.current++;
+    clock.current = undefined;
     controller.current?.abort();
     active.current = false;
     setBusy(undefined);
@@ -83,6 +101,7 @@ export function Workspace() {
   async function send(phase: Phase, document: File, count: number) {
     if (active.current) return;
     const id = generation.current;
+    if (pilotMode && phase === 'extract') clock.current = {start: performance.now()};
     const aborter = new AbortController();
     controller.current = aborter;
     active.current = true;
@@ -158,7 +177,10 @@ export function Workspace() {
     }
   }
 
-  function change(field: Field, value: string, verified: boolean) {
+  function change(field: Field, value: string, verified: boolean, eventTime: number) {
+    if (pilotMode && field === 'date' && clock.current) {
+      clock.current.verified = verified ? eventTime : undefined;
+    }
     setDraft(current => current && ({...current, [field]: {value, verified}}));
     setConfirmed(false);
     setExportNote('');
@@ -187,10 +209,32 @@ export function Workspace() {
       link.download = 'operia-review.' + format;
       link.click();
       window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+      if (pilotMode && file && clock.current) {
+        const caseId = /^([AB]0[1-6])\.(?:jpg|pdf)$/.exec(file.name)?.[1];
+        const {start, visible, verified} = clock.current;
+        const exportedDate = reviewed.date.value;
+        if (caseId && visible !== undefined && verified !== undefined && verified >= visible) {
+          const extractionMs = Math.round(visible - start);
+          const reviewMs = Math.round(verified - visible);
+          const row: DatePilotRow = {caseId, mode: pilotMode, extractionMs, reviewMs,
+            totalMs: extractionMs + reviewMs, suggested: result.original.fields.date.value !== null,
+            edited: exportedDate !== result.original.fields.date.value, exportedDate};
+          setPilotRows(rows => [...rows.filter(prior => prior.caseId !== caseId), row]);
+        }
+      }
       setExportNote(format.toUpperCase() + ' exported.');
     } catch {
       if (id === generation.current) setExportNote('Export failed. Confirm the review and try again.');
     } finally { if (id === generation.current) setExporting(false); }
+  }
+
+  function downloadPilot() {
+    const url = URL.createObjectURL(new Blob([datePilotCsv(pilotRows)], {type: 'text/csv'}));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `operia-date-pilot-${pilotMode}.csv`;
+    link.click();
+    window.setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
 
   return <>
@@ -205,6 +249,10 @@ export function Workspace() {
         <div><h1>Invoice review</h1><p>Extract invoice fields, inspect the evidence, and verify every value before export.</p></div>
         {file && <button className="secondary" onClick={() => input.current?.click()}><Icon name="upload" size={16}/> Replace document</button>}
       </div>
+      {pilotMode && <div className="review-action">
+        <p>Date pilot · {pilotRows.length} exported cases recorded</p>
+        <button className="secondary" disabled={!pilotRows.length} onClick={downloadPilot}>Download pilot CSV</button>
+      </div>}
       <input type="file" className="sr-only" aria-label="Invoice file" ref={input} accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff"
         onChange={event => {const document = event.target.files?.[0]; event.target.value = ''; if (document) choose(document);}}/>
       <div className="surface">
@@ -258,9 +306,9 @@ export function Workspace() {
                 <div className="field-title"><button className="field-label" onClick={() => setSelected(field)} aria-pressed={selected === field}>{LABELS[field]}</button>
                   <span className={'field-state ' + (edited ? 'edited' : '')}>{entry.verified ? 'Verified' : edited ? 'Corrected' : original.value === null ? 'No answer' : 'Extracted'}</span></div>
                 <div className="field-controls"><input aria-label={LABELS[field] + ' value'} placeholder="No value" value={entry.value}
-                  aria-invalid={!valid} onFocus={() => setSelected(field)} onChange={event => change(field, event.target.value, false)}/>
+                  aria-invalid={!valid} onFocus={() => setSelected(field)} onChange={event => change(field, event.target.value, false, event.timeStamp)}/>
                   <label className="verify"><input type="checkbox" aria-label={'Verify ' + LABELS[field]} checked={entry.verified}
-                    disabled={!valid} onChange={event => change(field, entry.value, event.target.checked)}/> Verify</label></div>
+                    disabled={!valid} onChange={event => change(field, entry.value, event.target.checked, event.timeStamp)}/> Verify</label></div>
                 {!valid && <div className="field-note invalid">Enter a valid value or leave blank and verify the absence.</div>}
                 {edited && <div className="field-note">Original: {original.value ?? 'No answer'} · No evidence assigned to correction</div>}
                 {!edited && original.value === null && <div className="field-note">{original.abstention_reason?.replaceAll('_', ' ') ?? 'No model answer'}</div>}
