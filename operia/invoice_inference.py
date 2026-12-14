@@ -76,7 +76,7 @@ def shadow(raster):
         return paddle_candidates(p),p["text"]
 
 
-def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True):
+def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,date_reread=False):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
@@ -110,6 +110,18 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
             confidence_kind="uncalibrated_model_score" if selected and not rule else None,
             decision_source="rule" if rule else "model" if selected else None,
             state="review_required" if selected else "abstained",abstention_reason=reason)
+    date_field = fields["date"]
+    if date_reread and doc["engine"] == "tesseract" and date_field["value"] is None:
+        from operia.date_reread import confirmed_date
+        from operia.header_policy_experiment import supplemental_headers
+
+        baseline = {name: (fields[name]["value"], fields[name]["evidence_box"])
+                    for name in ("invoice_number", "date")}
+        suggestion = supplemental_headers(tokens, baseline)["date"]
+        (value, box), _ = confirmed_date(baseline["date"], suggestion, doc["raster"])
+        if value is not None:
+            date_field.update(value=value, evidence_box=box, decision_source="rule",
+                              state="review_required", abstention_reason=None)
     main_ms=(perf_counter()-start)*1000
     pool=[proposal(p,doc["engine"]) for p in proposed]
     shadow_result=None

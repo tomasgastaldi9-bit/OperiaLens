@@ -8,12 +8,8 @@ from concurrent.futures import ProcessPoolExecutor
 from io import BytesIO
 from pathlib import Path
 
-from reportlab.pdfbase.pdfmetrics import stringWidth
-from reportlab.pdfgen.canvas import Canvas
-
 from operia.invoice_inference import inference
 from operia.invoice_io import canonical_box, route
-from operia.invoice_layout_benchmark import LAYOUTS, fixture
 from operia.pilot import overlap
 from operia.public_invoice_benchmark import evidence, located_rows, reference_date
 
@@ -54,6 +50,9 @@ def select_issue_date(baseline, roles):
 
 def reserved_document(layout, index):
     """New layouts and date pairs, separate from the original failure fixtures."""
+    from reportlab.pdfbase.pdfmetrics import stringWidth
+    from reportlab.pdfgen.canvas import Canvas
+
     year = 2025 + index
     iso = f"{year}-09-23"
     day_first = f"23/09/{year}"
@@ -92,6 +91,8 @@ def reserved_document(layout, index):
 def evaluate(job):
     cohort, layout, index, mode = job
     if cohort == "original_errors":
+        from operia.invoice_layout_benchmark import LAYOUTS, fixture
+
         pdf, expected = fixture(LAYOUTS[layout], index)
         truth, truth_box = expected["date"]
     else:

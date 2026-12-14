@@ -7,6 +7,7 @@ import subprocess
 from collections import Counter, defaultdict
 from concurrent.futures import ProcessPoolExecutor
 from datetime import datetime
+from functools import partial
 from io import BytesIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -14,6 +15,7 @@ from urllib.request import urlopen
 
 from PIL import Image
 
+from operia.date_reread import confirmed_date
 from operia.extraction import normalize
 from operia.header_policy_experiment import supplemental_headers
 from operia.invoice_inference import inference
@@ -64,7 +66,7 @@ def sample(paths):
             for name in sorted(names, key=lambda s: hashlib.sha256(s.encode()).digest())[:6]]
 
 
-def held_out_sample(paths, development):
+def held_out_sample(paths, development, *, offset=0):
     development_templates = {TEMPLATE.fullmatch(name)[1] for name in development}
     groups = defaultdict(list)
     for name in paths:
@@ -75,7 +77,7 @@ def held_out_sample(paths, development):
             groups[match[1]].append(name)
     if len(set(paths)) != len(paths) or len(groups) != 43 or any(len(names) != 200 for names in groups.values()):
         raise ValueError("Unexpected template composition in FATURA2 train partition")
-    selected = sorted(groups, key=lambda s: hashlib.sha256(s.encode()).digest())[:8]
+    selected = sorted(groups, key=lambda s: hashlib.sha256(s.encode()).digest())[offset:offset+8]
     return [name for key in selected
             for name in sorted(groups[key], key=lambda s: hashlib.sha256(s.encode()).digest())[:6]]
 
@@ -134,7 +136,7 @@ def compare_headers(output, tokens):
     return baselines, revised, supplemental_headers(tokens, baselines)
 
 
-def evaluate(row):
+def evaluate(row, *, reread=False):
     name, image, tokens, tags, boxes = row
     with Image.open(BytesIO(image)) as bitmap:
         ref = references(tokens, tags, boxes, *bitmap.size)
@@ -145,7 +147,7 @@ def evaluate(row):
         raise RuntimeError(f"Unexpected OCR route for {name}")
     baselines, revised, adapted = compare_headers(output, doc["tokens"])
     roles = list(date_roles(doc["tokens"]))
-    return dict(name=name, template=TEMPLATE.fullmatch(name)[1], sha256=hashlib.sha256(image).hexdigest(),
+    record = dict(name=name, template=TEMPLATE.fullmatch(name)[1], sha256=hashlib.sha256(image).hexdigest(),
                 has_due_date=ref["due_date"][0] is not None,
                 explicit_issue_rows=sum(r["label"] in ISSUE for r in roles),
                 fields={field: dict(
@@ -156,6 +158,10 @@ def evaluate(row):
                         and inside_region(c["box"], ref[field][1]) for c in output["candidates"]
                     ),
                 ) for field in FIELDS})
+    if reread:
+        confirmed, second = confirmed_date(baselines["date"], adapted["date"], doc["raster"])
+        record["fields"]["date"].update(confirmed=confirmed, second_read=second)
+    return record
 
 
 def summarize(results):
@@ -168,7 +174,7 @@ def summarize(results):
             scores["annotated"] += expected is not None
             scores["reference_observed"] += item.get("reference_observed", False)
             scores["reference_candidate"] += item.get("reference_candidate", False)
-            names = ("base", "policy", "adapted") if "adapted" in item else ("base", "policy")
+            names = [name for name in ("base", "policy", "adapted", "confirmed") if name in item]
             for name in names:
                 value, box = item[name]
                 correct = expected is not None and value == expected
@@ -178,7 +184,7 @@ def summarize(results):
                 scores[f"{name}_abstentions"] += expected is not None and value is None
                 scores[f"{name}_unannotated_predictions"] += expected is None and value is not None
                 if name != "base":
-                    prefix = "adapted_" if name == "adapted" else ""
+                    prefix = "" if name == "policy" else f"{name}_"
                     scores[prefix + "changed"] += base != item[name]
                     scores[prefix + "correct_gained"] += correct and base[0] != expected
                     scores[prefix + "correct_lost"] += expected is not None and base[0] == expected and not correct
@@ -193,7 +199,11 @@ def main():
     parser.add_argument("--directory", type=Path, default=Path("private/fatura2"))
     parser.add_argument("--jobs", type=int, default=4)
     parser.add_argument("--partition", choices=("test", "train"), default="test")
+    parser.add_argument("--reread", action="store_true")
+    parser.add_argument("--fresh-templates", action="store_true", help="Use the next eight train templates")
     args = parser.parse_args()
+    if args.fresh_templates and args.partition != "train":
+        parser.error("--fresh-templates requires --partition train")
     args.directory.mkdir(parents=True, exist_ok=True)
     with duckdb.connect() as db:
         development = str(source_file(args.directory))
@@ -201,14 +211,14 @@ def main():
         file = str(source_file(args.directory, args.partition))
         if args.partition == "train":
             available = [row[0] for row in db.execute("SELECT image.path FROM read_parquet(?)", [file]).fetchall()]
-            names = held_out_sample(available, names)
+            names = held_out_sample(available, names, offset=8 if args.fresh_templates else 0)
         rows = db.execute(
             "SELECT image.path, image.bytes, tokens, ner_tags, bboxes "
             "FROM read_parquet(?) WHERE image.path IN (SELECT unnest(?)) ORDER BY image.path",
             [file, names],
         ).fetchall()
     with ProcessPoolExecutor(max_workers=args.jobs) as pool:
-        results = list(pool.map(evaluate, rows))
+        results = list(pool.map(partial(evaluate, reread=args.reread), rows))
     report = dict(revision=REVISION, partition=args.partition,
                   parquet_sha256=SHA256 if args.partition == "test" else TRAIN_SHA256,
                   model="logistic", documents=len(results),
@@ -219,6 +229,8 @@ def main():
                                for key in sorted({r["template"] for r in results})},
                   sample=[{k: r[k] for k in ("name", "sha256", "has_due_date", "explicit_issue_rows")} for r in results])
     suffix = "" if args.partition == "test" else "-held-out"
+    suffix += "-fresh" if args.fresh_templates else ""
+    suffix += "-reread" if args.reread else ""
     (args.directory / f"metrics{suffix}.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     (args.directory / f"predictions{suffix}.json").write_text(json.dumps(results, indent=2) + "\n", encoding="utf-8")
 

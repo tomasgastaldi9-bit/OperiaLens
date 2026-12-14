@@ -23,7 +23,9 @@ class Slot:
     async def start(self):
         self.directory = TemporaryDirectory(prefix="operia-worker-")
         env = {
-            key: os.environ[key] for key in ("PATH", "LD_LIBRARY_PATH", "TESSDATA_PREFIX", "LANG")
+            key: os.environ[key] for key in (
+                "PATH", "LD_LIBRARY_PATH", "TESSDATA_PREFIX", "LANG", "OPERIA_REVIEW_DATE_REREAD"
+            )
             if key in os.environ
         }
         env.update(TMPDIR=self.directory.name, HOME=self.directory.name, PYTHONUNBUFFERED="1",
