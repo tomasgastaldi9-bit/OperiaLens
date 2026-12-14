@@ -19,8 +19,7 @@ FIELD = "invoice_number"
 PROFILES = ("rendered", "degraded")
 
 
-def evaluate(job):
-    directory, fixture, profile = job
+def load_capture(directory, fixture, profile):
     original = (directory / fixture["file"]).read_bytes()
     if hashlib.sha256(original).hexdigest() != fixture["sha256"]:
         raise ValueError(f"Raster changed for {fixture['id']}")
@@ -34,7 +33,12 @@ def evaluate(job):
             with BytesIO() as buffer:
                 resized.save(buffer, format="JPEG", quality=35)
                 data = buffer.getvalue()
+    return data, region
 
+
+def evaluate(job):
+    directory, fixture, profile = job
+    data, region = load_capture(directory, fixture, profile)
     baseline = inference(data, mode="ocr", inspect_text=False)
     base_field = baseline["fields"][FIELD]
     candidate = None
