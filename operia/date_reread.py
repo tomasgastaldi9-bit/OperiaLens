@@ -10,6 +10,9 @@ from operia.dataset import SIZE
 from operia.header_policy_experiment import normalize_issue_value
 from operia.ocr import recognize
 
+CROP_SCALE = 3
+CROP_BORDER = 12
+
 
 def crop_bounds(size, box, *, horizontal_margin=.15):
     if box is None:
@@ -34,8 +37,10 @@ def date_crop(raster, box, *, horizontal_margin=.15):
     if bounds is None:
         return None
     crop = raster.crop(bounds).convert("L")
-    return ImageOps.expand(crop.resize((crop.width*3, crop.height*3), Image.Resampling.LANCZOS),
-                           border=12, fill=255)
+    return ImageOps.expand(
+        crop.resize((crop.width*CROP_SCALE, crop.height*CROP_SCALE), Image.Resampling.LANCZOS),
+        border=CROP_BORDER, fill=255,
+    )
 
 
 def read_date_crop(crop):
