@@ -1,0 +1,252 @@
+{
+  "source_sha256": "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d10745228cd12f21",
+  "revision": "68380c7fc2c5257b40d4b6f2013f0626b11d45f9",
+  "ids": [
+    "ledgerlens-00886",
+    "ledgerlens-00610",
+    "ledgerlens-01948",
+    "ledgerlens-01748",
+    "ledgerlens-00439",
+    "ledgerlens-00348",
+    "ledgerlens-00367",
+    "ledgerlens-00290",
+    "ledgerlens-01204",
+    "ledgerlens-01511",
+    "ledgerlens-01039",
+    "ledgerlens-01631",
+    "ledgerlens-00561",
+    "ledgerlens-00549",
+    "ledgerlens-00463",
+    "ledgerlens-01772",
+    "ledgerlens-01997",
+    "ledgerlens-01972",
+    "ledgerlens-01309",
+    "ledgerlens-00780",
+    "ledgerlens-00051",
+    "ledgerlens-00324",
+    "ledgerlens-01051",
+    "ledgerlens-00686",
+    "ledgerlens-00670",
+    "ledgerlens-00624",
+    "ledgerlens-01313",
+    "ledgerlens-00882",
+    "ledgerlens-00740",
+    "ledgerlens-00711",
+    "ledgerlens-01064",
+    "ledgerlens-01932",
+    "ledgerlens-01391",
+    "ledgerlens-00766",
+    "ledgerlens-01956",
+    "ledgerlens-01353",
+    "ledgerlens-00334",
+    "ledgerlens-00149",
+    "ledgerlens-01154",
+    "ledgerlens-00683"
+  ],
+  "po_invoices": 20,
+  "po_box_vertical_gap_px_median": 108.0,
+  "profiles": {
+    "rendered": {
+      "line": {
+        "documents": 40,
+        "baseline": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "gains": 0,
+        "new_errors": 0,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 40,
+        "header_ms_median": 7589.44736400008,
+        "stages": {
+          "no_header_candidate": 40
+        },
+        "prior_failures": {
+          "value_read_but_unassociated": 34,
+          "no_token_aligned_with_reference": 2,
+          "exact_value_not_recognized_at_reference": 3,
+          "invoice_label_not_recognized": 1
+        }
+      },
+      "word": {
+        "documents": 40,
+        "baseline": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "gains": 0,
+        "new_errors": 0,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 40,
+        "header_ms_median": 7589.44736400008,
+        "stages": {
+          "no_header_candidate": 40
+        },
+        "prior_failures": {
+          "value_read_but_unassociated": 34,
+          "no_token_aligned_with_reference": 2,
+          "exact_value_not_recognized_at_reference": 3,
+          "invoice_label_not_recognized": 1
+        }
+      },
+      "grounded_locations": 0,
+      "locations": 0,
+      "word_only_attempts": 0,
+      "word_only_correct": 0,
+      "word_only_errors": 0,
+      "lost_line_grounded": 0,
+      "confirm_ms_median": 0.0014069998997001676,
+      "locator_diagnosis": {
+        "exact_word_at_region": 36,
+        "unsupported_trailing_text": 36,
+        "exact_next_to_label": 36,
+        "exceeds_distance": 36
+      }
+    },
+    "degraded": {
+      "line": {
+        "documents": 40,
+        "baseline": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "gains": 0,
+        "new_errors": 0,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 40,
+        "header_ms_median": 7208.361907499921,
+        "stages": {
+          "no_header_candidate": 40
+        },
+        "prior_failures": {
+          "exact_value_not_recognized_at_reference": 26,
+          "value_read_but_unassociated": 5,
+          "invoice_label_not_recognized": 9
+        }
+      },
+      "word": {
+        "documents": 40,
+        "baseline": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "gains": 0,
+        "new_errors": 0,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 40,
+        "header_ms_median": 7208.361907499921,
+        "stages": {
+          "no_header_candidate": 40
+        },
+        "prior_failures": {
+          "exact_value_not_recognized_at_reference": 26,
+          "value_read_but_unassociated": 5,
+          "invoice_label_not_recognized": 9
+        }
+      },
+      "grounded_locations": 0,
+      "locations": 0,
+      "word_only_attempts": 0,
+      "word_only_correct": 0,
+      "word_only_errors": 0,
+      "lost_line_grounded": 0,
+      "confirm_ms_median": 0.0013669998679688433,
+      "locator_diagnosis": {
+        "exact_word_at_region": 36,
+        "unsupported_trailing_text": 36,
+        "exact_next_to_label": 36,
+        "exceeds_distance": 36
+      }
+    }
+  },
+  "paddle_runtime": {
+    "workers": [
+      {
+        "paddle": "3.3.1",
+        "paddleocr": "3.8.0",
+        "threads": 2,
+        "onednn": false,
+        "load_seconds": 0.18584721399975024,
+        "peak_rss_mib": 995.66796875
+      },
+      {
+        "paddle": "3.3.1",
+        "paddleocr": "3.8.0",
+        "threads": 2,
+        "onednn": false,
+        "load_seconds": 0.18502186700015955,
+        "peak_rss_mib": 959.96484375
+      }
+    ],
+    "batch_wall_ms": 305030.6858949998,
+    "max_det_side": 1600
+  },
+  "meets_quality_criterion": false,
+  "hyperbots_diagnostic_replay": {
+    "recrops": 14,
+    "grounded_candidates": 10,
+    "matching_words_on_grounded_candidates": 2,
+    "matching_words_on_other_candidates": 0,
+    "geometry_check_applied": false
+  }
+}

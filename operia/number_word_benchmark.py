@@ -3,12 +3,14 @@ import argparse
 import hashlib
 import json
 import subprocess
+from collections import Counter
 from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 from statistics import median
 from tempfile import TemporaryDirectory
 from time import perf_counter
 
+from operia.header_policy_experiment import DATE_LABEL, ID_VALUE, NUMBER
 from operia.invoice_io import image_page
 from operia.ledgerlens_number_cohort import SHA256
 from operia.ml_v4_number_external import PROFILES, load_capture
@@ -17,6 +19,8 @@ from operia.number_header_benchmark import evaluate, summarize
 from operia.number_header_reread import expanded_header, locate_header_number, project_header_tokens
 from operia.number_paddle_locator_benchmark import WORKER, score
 from operia.number_word_confirmation import compare_confirmation
+from operia.pilot import overlap
+from operia.public_invoice_benchmark import evidence, located_rows
 
 MAX_DET_SIDE = 1600
 
@@ -38,10 +42,32 @@ def prepare(task):
     return row, job
 
 
+def locator_diagnosis(tokens, expected, region):
+    height = median(t["box"][3]-t["box"][1] for t in tokens) if tokens else 1
+    stages = set()
+    for text, spans in located_rows(tokens):
+        for label in NUMBER.finditer(text):
+            value = ID_VALUE.match(text, label.end())
+            if value is None or value[0] != expected:
+                continue
+            box = evidence(spans, *value.span())
+            if not overlap(box, region):
+                continue
+            stages.add("exact_next_to_label")
+            if box[0]-evidence(spans, label.start(), label.end())[2] > 6*height:
+                stages.add("exceeds_distance")
+            tail = text[value.end():].lstrip(" ;|")
+            if tail and not (DATE_LABEL.match(tail) or NUMBER.match(tail)):
+                stages.add("unsupported_trailing_text")
+        if any(t["text"] == expected and overlap(t["box"], region) for _, _, t in spans):
+            stages.add("exact_word_at_region")
+    return stages
+
+
 def confirm(task):
     directory, fixture, row, reading = task
     if reading is None:
-        return row, row, None, False, 0.0
+        return row, row, None, False, 0.0, set()
     data, region = load_capture(directory, fixture, row["profile"])
     raster = image_page(data)
     start = perf_counter()
@@ -57,7 +83,8 @@ def confirm(task):
                     status=status, header_added=result is not None,
                     header_ms=reading["latency_ms"] + (started-start)*1000)
 
-    return record(line), record(line or word), score(candidate, fixture, region), bool(word and not line), (started-before)*1000
+    return (record(line), record(line or word), score(candidate, fixture, region), bool(word and not line),
+            (started-before)*1000, locator_diagnosis(tokens, fixture["expected"], region))
 
 
 def box_gap(first, second):
@@ -106,20 +133,21 @@ def run(directory, previous, jobs):
             ]))
     summaries = {}
     for profile in PROFILES:
-        group = [(line, word, located, added, ms) for line, word, located, added, ms in paired
-                 if word["profile"] == profile]
-        times = [ms for _, _, _, _, ms in group if ms]
+        group = [item for item in paired if item[1]["profile"] == profile]
+        times = [ms for _, _, _, _, ms, _ in group if ms]
+        diagnosis = Counter(stage for *_, stages in group for stage in stages)
         summaries[profile] = dict(
             line=summarize([line for line, *_ in group]),
             word=summarize([word for _, word, *_ in group]),
-            grounded_locations=sum(located["grounded"] for _, _, located, _, _ in group if located),
-            locations=sum(located["present"] for _, _, located, _, _ in group if located),
-            word_only_attempts=sum(added for *_, added, _ in group),
-            word_only_correct=sum(added and word["header"]["grounded"] for _, word, _, added, _ in group),
-            word_only_errors=sum(added and not word["header"]["grounded"] for _, word, _, added, _ in group),
+            grounded_locations=sum(located["grounded"] for _, _, located, *_ in group if located),
+            locations=sum(located["present"] for _, _, located, *_ in group if located),
+            word_only_attempts=sum(added for _, _, _, added, *_ in group),
+            word_only_correct=sum(added and word["header"]["grounded"] for _, word, _, added, *_ in group),
+            word_only_errors=sum(added and not word["header"]["grounded"] for _, word, _, added, *_ in group),
             lost_line_grounded=sum(line["header"]["grounded"] and not word["header"]["grounded"]
                                    for line, word, *_ in group),
             confirm_ms_median=median(times) if times else None,
+            locator_diagnosis=dict(diagnosis),
         )
     po_gaps = [box_gap(r["region"], r["purchase_order_box"]) for r in by_id.values() if r["purchaseOrder"]]
     return dict(

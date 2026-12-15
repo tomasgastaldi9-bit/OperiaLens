@@ -31,3 +31,20 @@ El ensayo reutiliza las cajas de palabras de Tesseract y verifica su posición d
 Se acotó a 1.600 píxeles el lado mayor que entra al detector de Paddle para este ensayo. Durante la primera ejecución, las imágenes de LedgerLens generaban encabezados de hasta 4.665 píxeles y el detector tardó hasta 24 s por encabezado observado. Se interrumpió esa pasada antes de obtener métricas de extracción y se fijó el límite para todo el lote. La API de Paddle proyecta las cajas a los píxeles del encabezado original y la prueba conserva el mismo recorte Tesseract para ambos métodos.
 
 La ejecución publicada divide las entradas de manera alternada entre dos procesos Paddle independientes, con un hilo de cómputo por proceso en el entorno de dos CPU. Las latencias por encabezado se miden con ambos procesos activos. La partición y la regla de confirmación se mantienen fijadas.
+
+## Resultados
+
+En el diagnóstico de Hyperbots, dos de los diez recortes bien localizados contienen una palabra exacta con prefijo admitido según la nueva regla. Ninguno de los otros cuatro recortes pasó ese filtro. Esta comprobación reutiliza los PNG guardados del recorte y evalúa solo la coincidencia de tokens. La prueba unitaria verifica la proyección al documento. Otra prueba usa Tesseract real y verifica que una orden de compra junto al número provoque abstención.
+
+| LedgerLens | Capturas | Candidatos emitidos por el localizador | Confirmaciones por línea | Confirmaciones nuevas por palabra |
+| --- | ---: | ---: | ---: | ---: |
+| Originales | 40 | 0 | 0 | 0 |
+| Degradadas | 40 | 0 | 0 | 0 |
+
+En 36 de las 40 capturas de **cada condición**, Paddle leyó el número exacto en su región y el valor seguía a la etiqueta en su fila. En esos 36 casos, las cajas excedían la distancia permitida de seis alturas de texto y había texto a la derecha que la regla de asociación no admite. La muestra contiene 20 facturas con orden de compra anotada. La separación vertical mediana entre ambas cajas es de 108 píxeles en la imagen original. El ensayo de token con ambos identificadores en una misma línea se cubre en la prueba de OCR real.
+
+El tiempo mediano del encabezado fue 7,59 s en originales y 7,21 s en degradadas. La separación de los recortes no alcanzó el umbral de integración porque el filtro de asociación no generó candidatos en este corpus. Los resultados de la evaluación son sobre facturas sintéticas. [Métricas, cohortes y diagnóstico](number_word_confirmation.json)
+
+**Siguiente experimento.** Asociar «Invoice number» con el valor en la columna de datos de su fila, con compatibilidad explícita para la etiqueta bilingüe en la tercera columna. Medir primero cuántas de las 36 lecturas existentes llegan a candidatas con evidencia y luego aplicar confirmación por palabra. Reservar nuevos documentos para medir errores con órdenes de compra.
+
+Pasaron 26 pruebas. [Código de ejecución](https://github.com/tomasgastaldi9-bit/OperiaLens/commit/6bd520a)
