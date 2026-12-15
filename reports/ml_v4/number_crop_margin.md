@@ -26,3 +26,26 @@ OMP_THREAD_LIMIT=1 uv run --locked --no-group research python -m operia.number_c
 ```
 
 La latencia de encabezado incluye OCR Paddle con el modelo cargado y confirmación del valor. Cada margen conserva un cronómetro separado para la confirmación. La mediana de OCR Paddle se registra por condición.
+
+## Diagnóstico de desarrollo
+
+| Margen horizontal, en alturas de caja | Recortes con toda la caja de referencia | OCR con el número exacto más texto | Lecturas con texto sin el número exacto | Lecturas vacías | Sugerencias correctas nuevas |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 0,15 | 10 | 5 | 4 | 1 | 0 |
+| 0,40 | 10 | 6 | 3 | 1 | 0 |
+| 0,70 | 10 | 6 | 3 | 1 | 0 |
+
+Se inspeccionaron los 30 recortes de los diez casos localizados correctamente. Los recortes incluyen parte o toda la etiqueta junto al valor. Por ejemplo, Tesseract devolvió una línea con el prefijo «No.» seguido del número exacto. El normalizador actual exige que la línea completa sea un identificador. Por eso rechaza también lecturas que contienen el número correcto junto a la etiqueta. En otros casos quedaron sustituciones de caracteres o una lectura vacía, aun con toda la caja de referencia. El margen de 0,15 se mantuvo como control según el criterio fijado. [Métricas de desarrollo y selección](number_crop_margin_development.json)
+
+## Evaluación reservada y decisión
+
+| Condición | Documentos | Aciertos con evidencia antes del encabezado | Aciertos nuevos | Errores nuevos | Latencia mediana del encabezado cuando se intentó |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Original | 20 | 8 | 0 | 0 | 5,40 s en 6 intentos |
+| Degradada | 20 | 0 | 0 | 0 | 2,46 s en 20 intentos |
+
+En las copias degradadas se localizaron diez candidatos. Ninguno se confirmó con el margen de control. Se conservaron las respuestas anteriores en los dos grupos. El criterio para una prueba local quedó por debajo del umbral de ocho aciertos. El resultado tampoco cambia el límite de memoria observado al ejecutar Paddle bajo el presupuesto del worker principal. [Resultados reservados](number_crop_margin_holdout.json)
+
+El siguiente experimento consiste en usar las cajas de palabras del OCR de confirmación para separar el número del resto de la línea. Debe exigir coincidencia exacta con el candidato del encabezado y rechazar las líneas ambiguas o las que incluyan una orden de compra como posible valor. Hyperbots ya se usó en su totalidad y hace falta otro corpus para la siguiente evaluación reservada.
+
+Pasaron 24 pruebas. El código de evaluación quedó fijado en `436897e` y la selección se publicó en `6af1d75` antes de ejecutar el lote reservado. El entorno usó Chromium 156, Tesseract 5.5.0 y PaddleOCR 3.8.0 con PaddlePaddle 3.3.1.
