@@ -16,17 +16,14 @@ const hasZero = row => /(?:^|[-/])0\d/.test(row.labels.entities.invoice_number);
 const layouts = [...new Set(rows.map(row => row.layout))].sort();
 if (layouts.length !== 5 || new Set(rows.map(row => row.id)).size !== 200) throw new Error('Unexpected corpus');
 const bounds = split === 'reserved' ? [6, 10] : [0, 6];
-const earlier = layouts.flatMap(layout => [false, true].flatMap(po => rows
+const strata = layouts.flatMap(layout => [false, true].map(po => rows
   .filter(row => row.layout === layout && Boolean(row.labels.entities.po_number) === po)
-  .sort((a, b) => Number(hasZero(b)) - Number(hasZero(a)) || hash(a.id).localeCompare(hash(b.id)))
-  .slice(...bounds)));
-const used = new Set(layouts.flatMap(layout => [false, true].flatMap(po => rows
-  .filter(row => row.layout === layout && Boolean(row.labels.entities.po_number) === po)
-  .sort((a, b) => Number(hasZero(b)) - Number(hasZero(a)) || hash(a.id).localeCompare(hash(b.id)))
-  .slice(0, 10).map(row => row.id))));
+  .sort((a, b) => Number(hasZero(b)) - Number(hasZero(a)) || hash(a.id).localeCompare(hash(b.id)))));
+const used = new Set(strata.flatMap(stratum => stratum.slice(0, 10).map(row => row.id)));
 const selected = split === 'confirmation' ? layouts.flatMap(layout => rows
   .filter(row => row.layout === layout && !used.has(row.id))
-  .sort((a, b) => hash(a.id).localeCompare(hash(b.id))).slice(0, 8)) : earlier;
+  .sort((a, b) => hash(a.id).localeCompare(hash(b.id))).slice(0, 8))
+  : strata.flatMap(stratum => stratum.slice(...bounds));
 if (selected.length !== (split === 'confirmation' ? 40 : (bounds[1] - bounds[0]) * 10)) {
   throw new Error('Unexpected cohort size');
 }
