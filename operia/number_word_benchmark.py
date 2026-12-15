@@ -17,6 +17,8 @@ from operia.number_header_reread import locate_header_number, project_header_tok
 from operia.number_paddle_locator_benchmark import WORKER, prepare, score
 from operia.number_word_confirmation import compare_confirmation
 
+MAX_DET_SIDE = 1600
+
 
 def confirm(task):
     directory, fixture, row, reading = task
@@ -63,7 +65,8 @@ def run(directory, previous, jobs):
             request, response = crops / "request.json", crops / "response.json"
             request.write_text(json.dumps(pending))
             start = perf_counter()
-            subprocess.run([str(PADDLE), str(WORKER), str(request), str(response)], check=True, timeout=600)
+            subprocess.run([str(PADDLE), str(WORKER), str(request), str(response),
+                            "--max-det-side", str(MAX_DET_SIDE)], check=True, timeout=420)
             elapsed = (perf_counter() - start) * 1000
             metadata = json.loads(response.read_text())
             readings = {r["id"]: r for r in metadata.pop("rows")}
@@ -94,7 +97,7 @@ def run(directory, previous, jobs):
     return dict(
         source_sha256=fixtures["checksum"], revision=fixtures["revision"], ids=list(by_id),
         po_invoices=len(po_gaps), po_box_vertical_gap_px_median=median(po_gaps),
-        profiles=summaries, paddle_runtime=dict(metadata, batch_wall_ms=elapsed),
+        profiles=summaries, paddle_runtime=dict(metadata, batch_wall_ms=elapsed, max_det_side=MAX_DET_SIDE),
         meets_quality_criterion=summaries["degraded"]["word_only_correct"] >= 8 and all(
             not (p["word"]["new_errors"] or p["lost_line_grounded"] or p["word"]["changed_existing"])
             for p in summaries.values()

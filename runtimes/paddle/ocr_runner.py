@@ -37,13 +37,16 @@ def main():
     p.add_argument("manifest", type=Path)
     p.add_argument("output", type=Path)
     p.add_argument("--onednn", action="store_true")
+    p.add_argument("--max-det-side", type=int)
     args = p.parse_args()
     start=perf_counter()
+    limit = ({"text_det_limit_side_len": args.max_det_side, "text_det_limit_type": "max"}
+             if args.max_det_side else {})
     ocr=PaddleOCR(device="cpu",cpu_threads=2,enable_mkldnn=args.onednn,
                   use_doc_orientation_classify=False,use_doc_unwarping=False,use_textline_orientation=False,
                   text_detection_model_name="PP-OCRv5_mobile_det",text_detection_model_dir="data/session10_assets/det",
                   text_recognition_model_name="en_PP-OCRv5_mobile_rec",text_recognition_model_dir="data/session10_assets/rec",
-                  return_word_box=True,text_rec_score_thresh=0.)
+                  return_word_box=True,text_rec_score_thresh=0., **limit)
     load=perf_counter()-start
     rows=[]
     for item in json.loads(args.manifest.read_text()):
