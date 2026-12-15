@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const require = createRequire(new URL('../../web/package.json', import.meta.url));
 const { chromium } = require('playwright');
 const [source, output, split = 'development'] = process.argv.slice(2);
-if (!['development', 'reserved'].includes(split)) throw new Error('Unknown split');
+if (!['development', 'reserved', 'confirmation'].includes(split)) throw new Error('Unknown split');
 const checksum = '9b9fdd5f83b9e1bb9311f9046e61770f1ee979b502b955afd4047dfb4e3e769d';
 const contents = await readFile(source);
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -16,11 +16,20 @@ const hasZero = row => /(?:^|[-/])0\d/.test(row.labels.entities.invoice_number);
 const layouts = [...new Set(rows.map(row => row.layout))].sort();
 if (layouts.length !== 5 || new Set(rows.map(row => row.id)).size !== 200) throw new Error('Unexpected corpus');
 const bounds = split === 'reserved' ? [6, 10] : [0, 6];
-const selected = layouts.flatMap(layout => [false, true].flatMap(po => rows
+const earlier = layouts.flatMap(layout => [false, true].flatMap(po => rows
   .filter(row => row.layout === layout && Boolean(row.labels.entities.po_number) === po)
   .sort((a, b) => Number(hasZero(b)) - Number(hasZero(a)) || hash(a.id).localeCompare(hash(b.id)))
   .slice(...bounds)));
-if (selected.length !== (bounds[1] - bounds[0]) * 10) throw new Error('Unexpected cohort size');
+const used = new Set(layouts.flatMap(layout => [false, true].flatMap(po => rows
+  .filter(row => row.layout === layout && Boolean(row.labels.entities.po_number) === po)
+  .sort((a, b) => Number(hasZero(b)) - Number(hasZero(a)) || hash(a.id).localeCompare(hash(b.id)))
+  .slice(0, 10).map(row => row.id))));
+const selected = split === 'confirmation' ? layouts.flatMap(layout => rows
+  .filter(row => row.layout === layout && !used.has(row.id))
+  .sort((a, b) => hash(a.id).localeCompare(hash(b.id))).slice(0, 8)) : earlier;
+if (selected.length !== (split === 'confirmation' ? 40 : (bounds[1] - bounds[0]) * 10)) {
+  throw new Error('Unexpected cohort size');
+}
 await mkdir(output, { recursive: true });
 const browser = await chromium.launch({
   executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE ?? '/usr/bin/chromium',

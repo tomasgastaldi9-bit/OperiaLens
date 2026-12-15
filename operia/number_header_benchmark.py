@@ -17,7 +17,7 @@ from operia.pilot import overlap
 from operia.public_invoice_benchmark import located_rows
 
 
-def evaluate(job):
+def evaluate(job, *, header_reader=read_header_number):
     directory, fixture, profile, cohort = job
     data, region = load_capture(directory, fixture, profile)
     original = inference(data, mode="ocr", inspect_text=False)
@@ -38,7 +38,7 @@ def evaluate(job):
         status = "page_agreement" if prior else "existing_anchor"
         if not prior and not anchors:
             start = perf_counter()
-            extra, status = read_header_number(document["raster"])
+            extra, status = header_reader(document["raster"])
             extra_ms = (perf_counter()-start)*1000
         if not prior:
             if anchors:

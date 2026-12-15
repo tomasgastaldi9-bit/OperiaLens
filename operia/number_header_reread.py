@@ -34,18 +34,24 @@ def header_tokens(raster):
     return tokens
 
 
+def locate_header_number(raster, *, read_header=header_tokens):
+    value, box = supplemental_headers(read_header(raster), EMPTY)["invoice_number"]
+    if value is None or box is None:
+        return None
+    return {"value": value, "box": box}
+
+
 def read_header_number(raster, *, read_header=header_tokens, read_value=read_crop):
     try:
-        tokens = read_header(raster)
-        value, box = supplemental_headers(tokens, EMPTY)["invoice_number"]
-        if value is None or box is None:
+        candidate = locate_header_number(raster, read_header=read_header)
+        if candidate is None:
             return None, "no_header_candidate"
-        crop = date_crop(raster, box)
+        crop = date_crop(raster, candidate["box"])
         if crop is None:
             return None, "invalid_crop"
         second = crop_value("invoice_number", read_value(crop)["text"])
     except (OSError, SubprocessError):
         return None, "ocr_failed"
-    if second != value:
+    if second != candidate["value"]:
         return None, "unconfirmed_header_read"
-    return {"value": value, "box": box}, "confirmed"
+    return candidate, "confirmed"
