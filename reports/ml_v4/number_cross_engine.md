@@ -19,3 +19,24 @@ OMP_THREAD_LIMIT=1 uv run --locked --no-group research python -m operia.number_c
   --directory "$work_dir/confirmation" --development "$work_dir/rendered" \
   --reserved "$work_dir/reserved" --output "$work_dir/cross-engine.json"
 ```
+
+## Resultados
+
+| Lote reservado | Acuerdo de página, aciertos con evidencia | Encabezado confirmado por Tesseract | Encabezado confirmado por PaddleOCR |
+| --- | ---: | ---: | ---: |
+| 40 originales | 23 | 23 | 24 |
+| 40 copias degradadas | 0 | 1 | 2 |
+
+En las copias degradadas, Tesseract confirmó dos números incorrectos. PaddleOCR rechazó ambos y conservó el acierto de Tesseract. También confirmó un número correcto que Tesseract había rechazado. La variante con PaddleOCR conservó todas las respuestas anteriores, agregó cero errores y tuvo cero confusiones nuevas con órdenes de compra. En las copias degradadas, solo seis encabezados produjeron un número para recortar y dos de esos candidatos tenían el valor y la caja correctos. [Resultados y manifiesto](number_cross_engine.json)
+
+La mediana de reconocimiento por recorte degradado fue de 105 ms para Tesseract y 75 ms para PaddleOCR en seis recortes. La inicialización del reconocedor Paddle tomó 85 ms dentro del proceso, con la importación de Python y las bibliotecas fuera de ese cronómetro. Los tiempos de los reconocedores se midieron en etapas distintas de la ejecución. El tiempo de recorte no representa la latencia de la ruta completa.
+
+**Decisión.** Mantener esta variante en evaluación. Se confirmaron dos aciertos degradados frente al mínimo acordado de ocho. El siguiente experimento es probar PaddleOCR como localizador de etiquetas y valores desde el encabezado y medir cuántas regiones correctas aporta antes de confirmar. Se necesita un lote nuevo reservado y el mismo criterio de errores y aciertos.
+
+La ejecución usó Chromium 156, Tesseract 5.5.0 y PaddleOCR 3.8.0 con PaddlePaddle 3.3.1. Pasaron 16 pruebas, incluidas conservación de respuestas previas, rechazo de discrepancias y proyección de evidencia.
+
+```sh
+OMP_THREAD_LIMIT=1 uv run --locked --no-group research --with 'xgboost-cpu==3.4.1' pytest -q \
+  tests/test_number_cross_engine_benchmark.py tests/test_number_header_reread.py \
+  tests/test_number_agreement_serving.py tests/test_serving.py
+```

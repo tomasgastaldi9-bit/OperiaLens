@@ -1,0 +1,216 @@
+{
+  "source_sha256": "9b9fdd5f83b9e1bb9311f9046e61770f1ee979b502b955afd4047dfb4e3e769d",
+  "chromium": "156.0.8078.79",
+  "ids": [
+    "syn-inv-0091",
+    "syn-inv-0061",
+    "syn-inv-0086",
+    "syn-inv-0011",
+    "syn-inv-0096",
+    "syn-inv-0041",
+    "syn-inv-0081",
+    "syn-inv-0116",
+    "syn-inv-0178",
+    "syn-inv-0093",
+    "syn-inv-0088",
+    "syn-inv-0128",
+    "syn-inv-0098",
+    "syn-inv-0113",
+    "syn-inv-0188",
+    "syn-inv-0068",
+    "syn-inv-0050",
+    "syn-inv-0160",
+    "syn-inv-0135",
+    "syn-inv-0080",
+    "syn-inv-0200",
+    "syn-inv-0145",
+    "syn-inv-0075",
+    "syn-inv-0015",
+    "syn-inv-0007",
+    "syn-inv-0037",
+    "syn-inv-0067",
+    "syn-inv-0027",
+    "syn-inv-0187",
+    "syn-inv-0127",
+    "syn-inv-0172",
+    "syn-inv-0017",
+    "syn-inv-0199",
+    "syn-inv-0069",
+    "syn-inv-0014",
+    "syn-inv-0054",
+    "syn-inv-0129",
+    "syn-inv-0119",
+    "syn-inv-0154",
+    "syn-inv-0124"
+  ],
+  "paddle_runtime": {
+    "paddle": "3.3.1",
+    "paddleocr": "3.8.0",
+    "load_ms": 85.2326929999947
+  },
+  "by_profile": {
+    "rendered": {
+      "tesseract": {
+        "documents": 40,
+        "baseline": {
+          "present": 2,
+          "correct": 1,
+          "grounded": 1,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 24,
+          "correct": 23,
+          "grounded": 23,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 24,
+          "correct": 23,
+          "grounded": 23,
+          "po_confusion": 0
+        },
+        "gains": 0,
+        "new_errors": 0,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 12,
+        "header_ms_median": 692.2542789999966,
+        "stages": {
+          "page_agreement": 22,
+          "baseline_answer": 2,
+          "existing_anchor": 4,
+          "unconfirmed_header_read": 1,
+          "no_header_candidate": 11
+        },
+        "prior_failures": {
+          "baseline_answer_wrong_or_ungrounded": 1,
+          "anchor_not_corroborated": 4,
+          "exact_value_not_recognized_at_reference": 1,
+          "invoice_label_not_recognized": 11
+        }
+      },
+      "paddle": {
+        "documents": 40,
+        "baseline": {
+          "present": 2,
+          "correct": 1,
+          "grounded": 1,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 24,
+          "correct": 23,
+          "grounded": 23,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 25,
+          "correct": 24,
+          "grounded": 24,
+          "po_confusion": 0
+        },
+        "gains": 1,
+        "new_errors": 0,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 12,
+        "stages": {
+          "page_agreement": 22,
+          "baseline_answer": 2,
+          "existing_anchor": 4,
+          "confirmed": 1,
+          "no_header_candidate": 11
+        },
+        "prior_failures": {
+          "baseline_answer_wrong_or_ungrounded": 1,
+          "anchor_not_corroborated": 4,
+          "exact_value_not_recognized_at_reference": 1,
+          "invoice_label_not_recognized": 11
+        }
+      },
+      "crops": 1,
+      "grounded_header_candidates": 1,
+      "correct_tesseract_gains_lost": 0,
+      "tesseract_crop_ms_median": 157.0511129999943,
+      "paddle_crop_ms_median": 99.6958759999984
+    },
+    "degraded": {
+      "tesseract": {
+        "documents": 40,
+        "baseline": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 3,
+          "correct": 1,
+          "grounded": 1,
+          "po_confusion": 0
+        },
+        "gains": 1,
+        "new_errors": 2,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 40,
+        "header_ms_median": 462.2694334999977,
+        "stages": {
+          "no_header_candidate": 34,
+          "unconfirmed_header_read": 3,
+          "confirmed": 3
+        },
+        "prior_failures": {
+          "invoice_label_not_recognized": 40
+        }
+      },
+      "paddle": {
+        "documents": 40,
+        "baseline": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "agreement": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "header": {
+          "present": 2,
+          "correct": 2,
+          "grounded": 2,
+          "po_confusion": 0
+        },
+        "gains": 2,
+        "new_errors": 0,
+        "lost_grounded": 0,
+        "changed_existing": 0,
+        "attempts": 40,
+        "stages": {
+          "no_header_candidate": 34,
+          "unconfirmed_header_read": 4,
+          "confirmed": 2
+        },
+        "prior_failures": {
+          "invoice_label_not_recognized": 40
+        }
+      },
+      "crops": 6,
+      "grounded_header_candidates": 2,
+      "correct_tesseract_gains_lost": 0,
+      "tesseract_crop_ms_median": 104.68349900000362,
+      "paddle_crop_ms_median": 74.80571150000515
+    }
+  },
+  "meets_local_trial_criterion": false
+}
