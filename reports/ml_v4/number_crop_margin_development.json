@@ -1,0 +1,189 @@
+{
+  "ids": [
+    "syn-inv-0196",
+    "syn-inv-0161",
+    "syn-inv-0146",
+    "syn-inv-0141",
+    "syn-inv-0051",
+    "syn-inv-0171",
+    "syn-inv-0071",
+    "syn-inv-0191",
+    "syn-inv-0133",
+    "syn-inv-0118",
+    "syn-inv-0003",
+    "syn-inv-0058",
+    "syn-inv-0013",
+    "syn-inv-0073",
+    "syn-inv-0083",
+    "syn-inv-0138",
+    "syn-inv-0020",
+    "syn-inv-0155",
+    "syn-inv-0085",
+    "syn-inv-0110",
+    "syn-inv-0190",
+    "syn-inv-0100",
+    "syn-inv-0195",
+    "syn-inv-0060",
+    "syn-inv-0182",
+    "syn-inv-0057",
+    "syn-inv-0087",
+    "syn-inv-0097",
+    "syn-inv-0122",
+    "syn-inv-0112",
+    "syn-inv-0177",
+    "syn-inv-0167",
+    "syn-inv-0189",
+    "syn-inv-0164",
+    "syn-inv-0064",
+    "syn-inv-0169",
+    "syn-inv-0149",
+    "syn-inv-0059",
+    "syn-inv-0024",
+    "syn-inv-0099"
+  ],
+  "source_sha256": "9b9fdd5f83b9e1bb9311f9046e61770f1ee979b502b955afd4047dfb4e3e769d",
+  "paddle_runtime": {
+    "paddle": "3.3.1",
+    "paddleocr": "3.8.0",
+    "threads": 2,
+    "onednn": false,
+    "load_seconds": 0.23566473599998972,
+    "peak_rss_mib": 861.46484375
+  },
+  "profiles": {
+    "degraded": {
+      "margins": {
+        "0.15": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 40,
+          "header_ms_median": 2291.09598499997,
+          "stages": {
+            "no_header_candidate": 26,
+            "unconfirmed_header_read": 14
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 40
+          }
+        },
+        "0.4": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 40,
+          "header_ms_median": 2274.452419000056,
+          "stages": {
+            "no_header_candidate": 26,
+            "unconfirmed_header_read": 14
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 40
+          }
+        },
+        "0.7": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 40,
+          "header_ms_median": 2292.5963980001143,
+          "stages": {
+            "no_header_candidate": 26,
+            "unconfirmed_header_read": 14
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 40
+          }
+        }
+      },
+      "paddle_ocr_ms_median": 2232.180703499978
+    }
+  },
+  "selected_margin": 0.15,
+  "audit": {
+    "grounded_candidates": 10,
+    "by_margin": {
+      "0.15": {
+        "full_reference_coverage": 10,
+        "exact_number_with_context": 5,
+        "exact_normalized_number": 0,
+        "nonempty_without_exact_number": 4,
+        "empty_readings": 1
+      },
+      "0.4": {
+        "full_reference_coverage": 10,
+        "exact_number_with_context": 6,
+        "exact_normalized_number": 0,
+        "nonempty_without_exact_number": 3,
+        "empty_readings": 1
+      },
+      "0.7": {
+        "full_reference_coverage": 10,
+        "exact_number_with_context": 6,
+        "exact_normalized_number": 0,
+        "nonempty_without_exact_number": 3,
+        "empty_readings": 1
+      }
+    }
+  }
+}
