@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 REVISION = "68380c7fc2c5257b40d4b6f2013f0626b11d45f9"
-SHA256 = "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d40745228cd12f21"
+SHA256 = "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d10745228cd12f21"
 URL = (f"https://huggingface.co/datasets/Fawaz0ibra/ledgerlens-synthetic-invoices/resolve/"
        f"{REVISION}/data/test-00000-of-00001.parquet")
 
