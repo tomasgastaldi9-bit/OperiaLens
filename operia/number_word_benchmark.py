@@ -3,7 +3,7 @@ import argparse
 import hashlib
 import json
 import subprocess
-from concurrent.futures import ProcessPoolExecutor
+from concurrent.futures import ProcessPoolExecutor, ThreadPoolExecutor
 from pathlib import Path
 from statistics import median
 from tempfile import TemporaryDirectory
@@ -66,6 +66,21 @@ def box_gap(first, second):
     return max(0, first[1]-second[3], second[1]-first[3])
 
 
+def read_headers(folder, pending):
+    def worker(index):
+        request = folder / f"request-{index}.json"
+        response = folder / f"response-{index}.json"
+        request.write_text(json.dumps(pending[index::2]))
+        subprocess.run([str(PADDLE), str(WORKER), str(request), str(response),
+                        "--max-det-side", str(MAX_DET_SIDE)], check=True, timeout=600)
+        return json.loads(response.read_text())
+
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        outputs = list(pool.map(worker, range(2)))
+    readings = {row["id"]: row for output in outputs for row in output.pop("rows")}
+    return readings, outputs
+
+
 def run(directory, previous, jobs):
     fixtures = manifest(directory)
     by_id = {r["id"]: r for r in fixtures["documents"]}
@@ -80,14 +95,9 @@ def run(directory, previous, jobs):
         with ProcessPoolExecutor(max_workers=jobs) as pool:
             prepared = list(pool.map(prepare, tasks))
             pending = [job for _, job in prepared if job]
-            request, response = crops / "request.json", crops / "response.json"
-            request.write_text(json.dumps(pending))
             start = perf_counter()
-            subprocess.run([str(PADDLE), str(WORKER), str(request), str(response),
-                            "--max-det-side", str(MAX_DET_SIDE)], check=True, timeout=420)
+            readings, runtimes = read_headers(crops, pending)
             elapsed = (perf_counter() - start) * 1000
-            metadata = json.loads(response.read_text())
-            readings = {r["id"]: r for r in metadata.pop("rows")}
             if readings.keys() != {job["id"] for job in pending}:
                 raise ValueError("Unexpected Paddle response")
             paired = list(pool.map(confirm, [
@@ -115,7 +125,7 @@ def run(directory, previous, jobs):
     return dict(
         source_sha256=fixtures["checksum"], revision=fixtures["revision"], ids=list(by_id),
         po_invoices=len(po_gaps), po_box_vertical_gap_px_median=median(po_gaps),
-        profiles=summaries, paddle_runtime=dict(metadata, batch_wall_ms=elapsed, max_det_side=MAX_DET_SIDE),
+        profiles=summaries, paddle_runtime=dict(workers=runtimes, batch_wall_ms=elapsed, max_det_side=MAX_DET_SIDE),
         meets_quality_criterion=summaries["degraded"]["word_only_correct"] >= 8 and all(
             not (p["word"]["new_errors"] or p["lost_line_grounded"] or p["word"]["changed_existing"])
             for p in summaries.values()
