@@ -6,7 +6,7 @@ import { join } from 'node:path';
 const require = createRequire(new URL('../../web/package.json', import.meta.url));
 const { chromium } = require('playwright');
 const [source, output, split = 'development'] = process.argv.slice(2);
-if (!['development', 'reserved', 'confirmation', 'localization'].includes(split)) throw new Error('Unknown split');
+if (!['development', 'reserved', 'confirmation', 'localization', 'margin'].includes(split)) throw new Error('Unknown split');
 const checksum = '9b9fdd5f83b9e1bb9311f9046e61770f1ee979b502b955afd4047dfb4e3e769d';
 const contents = await readFile(source);
 const hash = bytes => createHash('sha256').update(bytes).digest('hex');
@@ -23,10 +23,11 @@ const used = new Set(strata.flatMap(stratum => stratum.slice(0, 10).map(row => r
 const remaining = layouts.map(layout => rows
   .filter(row => row.layout === layout && !used.has(row.id))
   .sort((a, b) => hash(a.id).localeCompare(hash(b.id))));
-const slices = { confirmation: [0, 8], localization: [8, 16] };
+const slices = { confirmation: [0, 8], localization: [8, 16], margin: [16, 20] };
 const selected = slices[split] ? remaining.flatMap(group => group.slice(...slices[split]))
   : strata.flatMap(stratum => stratum.slice(...bounds));
-if (selected.length !== (slices[split] ? 40 : (bounds[1] - bounds[0]) * 10)) {
+const expectedCount = slices[split] ? 5 * (slices[split][1] - slices[split][0]) : (bounds[1] - bounds[0]) * 10;
+if (selected.length !== expectedCount) {
   throw new Error('Unexpected cohort size');
 }
 await mkdir(output, { recursive: true });

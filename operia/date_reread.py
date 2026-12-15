@@ -11,19 +11,27 @@ from operia.header_policy_experiment import normalize_issue_value
 from operia.ocr import recognize
 
 
-def date_crop(raster, box):
+def crop_bounds(size, box, *, horizontal_margin=.15):
     if box is None:
         return None
-    width, height = raster.size
+    width, height = size
     left, top, right, bottom = (coordinate * pixels / canonical
                                 for coordinate, pixels, canonical in zip(
                                     box, (width, height)*2, SIZE*2, strict=True))
     if right <= left or bottom <= top:
         return None
     pad = max(1, (bottom - top) * .15)
-    bounds = (max(0, floor(left-pad)), max(0, floor(top-pad)),
-              min(width, ceil(right+pad)), min(height, ceil(bottom+pad)))
+    horizontal_pad = max(1, (bottom - top) * horizontal_margin)
+    bounds = (max(0, floor(left-horizontal_pad)), max(0, floor(top-pad)),
+              min(width, ceil(right+horizontal_pad)), min(height, ceil(bottom+pad)))
     if bounds[0] >= bounds[2] or bounds[1] >= bounds[3]:
+        return None
+    return bounds
+
+
+def date_crop(raster, box, *, horizontal_margin=.15):
+    bounds = crop_bounds(raster.size, box, horizontal_margin=horizontal_margin)
+    if bounds is None:
         return None
     crop = raster.crop(bounds).convert("L")
     return ImageOps.expand(crop.resize((crop.width*3, crop.height*3), Image.Resampling.LANCZOS),
