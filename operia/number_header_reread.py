@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 from PIL import Image
 
 from operia.header_policy_experiment import supplemental_headers
-from operia.invoice_io import canonical_box
+from operia.invoice_io import canonical
 from operia.ml_v4_candidates import crop_value, read_crop
 from operia.date_reread import date_crop
 from operia.ocr import recognize
@@ -17,21 +17,24 @@ SCALE = 3
 EMPTY = {"invoice_number": (None, None), "date": (None, None)}
 
 
-def header_tokens(raster):
+def expanded_header(raster):
     width, height = raster.size
     bottom = ceil(height * HEADER_FRACTION)
     crop = raster.crop((0, 0, width, bottom)).convert("L")
-    expanded = crop.resize((width*SCALE, bottom*SCALE), Image.Resampling.LANCZOS)
+    return crop.resize((width*SCALE, bottom*SCALE), Image.Resampling.LANCZOS)
+
+
+def project_header_tokens(tokens, raster):
+    width, height = raster.size
+    return canonical(tokens, width*SCALE, height*SCALE)
+
+
+def header_tokens(raster):
     with TemporaryDirectory() as directory:
         path = Path(directory) / "header.png"
-        expanded.save(path)
+        expanded_header(raster).save(path)
         result = recognize(path, psm=6, dpi=300)
-    tokens = []
-    for token in result["tokens"]:
-        box = canonical_box(token["box"], width*SCALE, height*SCALE)
-        if box is not None:
-            tokens.append({**token, "box": box, "image_box": box})
-    return tokens
+    return project_header_tokens(result["tokens"], raster)
 
 
 def locate_header_number(raster, *, read_header=header_tokens):
