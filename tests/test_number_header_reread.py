@@ -45,3 +45,22 @@ def test_purchase_order_alone_cannot_trigger_value_recrop():
     assert read_header_number(raster, read_header=lambda _: tokens, read_value=None) == (
         None, "no_header_candidate"
     )
+
+
+def test_paddle_header_tokens_keep_line_metadata_and_full_page_evidence():
+    from operia.number_header_reread import project_header_tokens
+
+    raster = Image.new("L", (380, 255), 255)
+    raw = [
+        {"text": "Invoice", "box": [30, 90, 105, 108], "confidence": 95, "line": 2},
+        {"text": "#", "box": [108, 90, 120, 108], "confidence": 90, "line": 2},
+        {"text": "0008", "box": [126, 90, 172, 108], "confidence": 98, "line": 2},
+    ]
+    tokens = project_header_tokens(raw, raster)
+    assert tokens[2]["line"] == 2
+    assert tokens[2]["box"] == tokens[2]["image_box"]
+    assert tokens[2]["box"][1] == 60
+    reading, status = read_header_number(raster, read_header=lambda _: tokens,
+                                         read_value=lambda _: {"text": "0008"})
+    assert status == "confirmed"
+    assert reading["value"] == "0008" and reading["box"] == tokens[2]["image_box"]

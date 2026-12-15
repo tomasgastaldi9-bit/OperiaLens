@@ -44,11 +44,10 @@ def locate_header_number(raster, *, read_header=header_tokens):
     return {"value": value, "box": box}
 
 
-def read_header_number(raster, *, read_header=header_tokens, read_value=read_crop):
+def confirm_header_number(raster, candidate, *, read_value=read_crop):
+    if candidate is None:
+        return None, "no_header_candidate"
     try:
-        candidate = locate_header_number(raster, read_header=read_header)
-        if candidate is None:
-            return None, "no_header_candidate"
         crop = date_crop(raster, candidate["box"])
         if crop is None:
             return None, "invalid_crop"
@@ -58,3 +57,11 @@ def read_header_number(raster, *, read_header=header_tokens, read_value=read_cro
     if second != candidate["value"]:
         return None, "unconfirmed_header_read"
     return candidate, "confirmed"
+
+
+def read_header_number(raster, *, read_header=header_tokens, read_value=read_crop):
+    try:
+        candidate = locate_header_number(raster, read_header=read_header)
+    except (OSError, SubprocessError):
+        return None, "ocr_failed"
+    return confirm_header_number(raster, candidate, read_value=read_value)
