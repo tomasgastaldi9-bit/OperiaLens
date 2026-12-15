@@ -21,3 +21,22 @@ OMP_THREAD_LIMIT=1 uv run --locked --no-group research python -m operia.number_p
 ```
 
 La mediana del encabezado con Paddle suma su detección y reconocimiento al tiempo de proyección, asociación y confirmación. Corresponde al motor cargado. El informe también publica el tiempo de carga interno y la duración del lote completo. Los tiempos de Tesseract incluyen la preparación auxiliar de la imagen del encabezado para la comparación.
+
+## Resultados reservados
+
+Cada condición incluye 40 documentos de cinco diseños. En 28 documentos aparece una orden de compra. El lote carece de números con segmentos que empiezan en cero. La prueba unitaria cubre la conservación de esos ceros.
+
+| Condición y localizador | Intentos | Candidatos con valor y caja correctos | Aciertos confirmados nuevos | Errores confirmados nuevos |
+| --- | ---: | ---: | ---: | ---: |
+| Original, Tesseract | 15 | 2 | 2 | 0 |
+| Original, PaddleOCR | 15 | 2 | 0 | 0 |
+| Degradada, Tesseract | 40 | 5 | 2 | 2 |
+| Degradada, PaddleOCR | 40 | 10 | 0 | 0 |
+
+En las copias degradadas, PaddleOCR obtuvo 12 candidatos con valor correcto, 10 con caja correcta. Tesseract PSM 7 no confirmó ninguno de los 14 candidatos detectados por PaddleOCR. Se conservaron los 15 aciertos con evidencia del acuerdo de página en los originales. No hubo confusiones nuevas con órdenes de compra. [Resultados y manifiesto](number_paddle_locator.json)
+
+La ruta de Paddle con el motor cargado tuvo una mediana de 2,22 s por copia degradada y 5,27 s por original elegible. El proceso por lotes observó un pico de RSS de 1.565 MiB. Una comprobación adicional ejecutó el mismo runner en el encabezado degradado `syn-inv-0196` bajo el límite de espacio de direcciones de 1.536 MiB, 20 s de CPU y 25 s de tiempo total del worker principal. El detector terminó con `ResourceExhaustedError` al asignar memoria. El alcance de esa comprobación es un encabezado.
+
+**Decisión.** La variante queda en evaluación. El número de regiones correctas aumentó y el filtro de confirmación se abstuvo en todas. Para el próximo ensayo, conviene inspeccionar los diez recortes correctos y medir si PSM 7 falla por un ajuste demasiado estrecho o por la lectura del texto. Cualquier variante de confirmación se prueba primero fuera del worker principal y se evalúa sobre un lote reservado nuevo.
+
+Pasaron 17 pruebas, incluidas la proyección al documento, el rechazo de órdenes de compra aisladas, la confirmación y el servicio. Se usaron Tesseract 5.5.0, Chromium 156, PaddleOCR 3.8.0 y PaddlePaddle 3.3.1.
