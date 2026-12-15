@@ -1,5 +1,6 @@
 """Compare line and word confirmation on independently generated invoices."""
 import argparse
+import hashlib
 import json
 import subprocess
 from concurrent.futures import ProcessPoolExecutor
@@ -12,12 +13,29 @@ from operia.invoice_io import image_page
 from operia.ledgerlens_number_cohort import SHA256
 from operia.ml_v4_number_external import PROFILES, load_capture
 from operia.number_cross_engine_benchmark import PADDLE, manifest
-from operia.number_header_benchmark import summarize
-from operia.number_header_reread import locate_header_number, project_header_tokens
-from operia.number_paddle_locator_benchmark import WORKER, prepare, score
+from operia.number_header_benchmark import evaluate, summarize
+from operia.number_header_reread import expanded_header, locate_header_number, project_header_tokens
+from operia.number_paddle_locator_benchmark import WORKER, score
 from operia.number_word_confirmation import compare_confirmation
 
 MAX_DET_SIDE = 1600
+
+
+def prepare(task):
+    directory, fixture, profile, crops = task
+    job = None
+
+    def save_header(raster):
+        nonlocal job
+        key = f"{fixture['id']}-{profile}"
+        path = crops / f"{key}.png"
+        expanded_header(raster).save(path)
+        job = dict(id=key, path=str(path), sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
+                   profile=profile, split="ledgerlens")
+        return None, "header_queued"
+
+    row = evaluate((directory, fixture, profile, "ledgerlens"), header_reader=save_header)
+    return row, job
 
 
 def confirm(task):
@@ -61,7 +79,7 @@ def run(directory, previous, jobs):
         tasks = [(directory, item, profile, crops) for item in by_id.values() for profile in PROFILES]
         with ProcessPoolExecutor(max_workers=jobs) as pool:
             prepared = list(pool.map(prepare, tasks))
-            pending = [job for _, job, _ in prepared if job]
+            pending = [job for _, job in prepared if job]
             request, response = crops / "request.json", crops / "response.json"
             request.write_text(json.dumps(pending))
             start = perf_counter()
@@ -74,7 +92,7 @@ def run(directory, previous, jobs):
                 raise ValueError("Unexpected Paddle response")
             paired = list(pool.map(confirm, [
                 (directory, by_id[row["id"]], row, readings[job["id"]] if job else None)
-                for row, job, _ in prepared
+                for row, job in prepared
             ]))
     summaries = {}
     for profile in PROFILES:
