@@ -1,0 +1,713 @@
+{
+  "code_commit": "efe27e5d41ac92a9401dff4aabe0448e0bcbde12",
+  "development": {
+    "revision": "68380c7fc2c5257b40d4b6f2013f0626b11d45f9",
+    "sha256": "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d10745228cd12f21",
+    "page_gate": false,
+    "profiles": {
+      "rendered": {
+        "isolated": {
+          "captures": 40,
+          "raw_exact": 39,
+          "digit_veto": 34,
+          "page_grounded": 0,
+          "legacy_grounded": 5,
+          "new_candidate": 33,
+          "new_candidate_grounded": 33,
+          "new_grounded": 33,
+          "new_error": 0,
+          "new_po_confusion": 0
+        },
+        "eligible": {
+          "captures": 40,
+          "raw_exact": 39,
+          "digit_veto": 34,
+          "page_grounded": 0,
+          "legacy_grounded": 5,
+          "new_candidate": 33,
+          "new_candidate_grounded": 33,
+          "new_grounded": 33,
+          "new_error": 0,
+          "new_po_confusion": 0
+        },
+        "runtime": {
+          "attempts": 40,
+          "statuses": {
+            "ok": 40
+          },
+          "wall_ms_p95": 1674.4618660001152,
+          "successful_wall_ms_p95": 1674.4618660001152
+        },
+        "by_layout": {
+          "a": {
+            "captures": 20,
+            "raw_exact": 20,
+            "digit_veto": 20,
+            "page_grounded": 0,
+            "legacy_grounded": 0,
+            "new_candidate": 20,
+            "new_candidate_grounded": 20,
+            "new_grounded": 20,
+            "new_error": 0,
+            "new_po_confusion": 0
+          },
+          "b": {
+            "captures": 20,
+            "raw_exact": 19,
+            "digit_veto": 14,
+            "page_grounded": 0,
+            "legacy_grounded": 5,
+            "new_candidate": 13,
+            "new_candidate_grounded": 13,
+            "new_grounded": 13,
+            "new_error": 0,
+            "new_po_confusion": 0
+          }
+        },
+        "with_po": {
+          "captures": 20,
+          "raw_exact": 20,
+          "digit_veto": 15,
+          "page_grounded": 0,
+          "legacy_grounded": 5,
+          "new_candidate": 14,
+          "new_candidate_grounded": 14,
+          "new_grounded": 14,
+          "new_error": 0,
+          "new_po_confusion": 0
+        }
+      },
+      "degraded": {
+        "isolated": {
+          "captures": 40,
+          "raw_exact": 39,
+          "digit_veto": 29,
+          "page_grounded": 0,
+          "legacy_grounded": 10,
+          "new_candidate": 19,
+          "new_candidate_grounded": 19,
+          "new_grounded": 19,
+          "new_error": 0,
+          "new_po_confusion": 0
+        },
+        "eligible": {
+          "captures": 40,
+          "raw_exact": 39,
+          "digit_veto": 29,
+          "page_grounded": 0,
+          "legacy_grounded": 10,
+          "new_candidate": 19,
+          "new_candidate_grounded": 19,
+          "new_grounded": 19,
+          "new_error": 0,
+          "new_po_confusion": 0
+        },
+        "runtime": {
+          "attempts": 40,
+          "statuses": {
+            "ok": 40
+          },
+          "wall_ms_p95": 990.570359000003,
+          "successful_wall_ms_p95": 990.570359000003
+        },
+        "by_layout": {
+          "a": {
+            "captures": 20,
+            "raw_exact": 20,
+            "digit_veto": 19,
+            "page_grounded": 0,
+            "legacy_grounded": 1,
+            "new_candidate": 19,
+            "new_candidate_grounded": 19,
+            "new_grounded": 19,
+            "new_error": 0,
+            "new_po_confusion": 0
+          },
+          "b": {
+            "captures": 20,
+            "raw_exact": 19,
+            "digit_veto": 10,
+            "page_grounded": 0,
+            "legacy_grounded": 9,
+            "new_candidate": 0,
+            "new_candidate_grounded": 0,
+            "new_grounded": 0,
+            "new_error": 0,
+            "new_po_confusion": 0
+          }
+        },
+        "with_po": {
+          "captures": 20,
+          "raw_exact": 20,
+          "digit_veto": 19,
+          "page_grounded": 0,
+          "legacy_grounded": 1,
+          "new_candidate": 9,
+          "new_candidate_grounded": 9,
+          "new_grounded": 9,
+          "new_error": 0,
+          "new_po_confusion": 0
+        }
+      }
+    },
+    "documents": [
+      {
+        "id": "ledgerlens-01712",
+        "sha256": "7127bc979222248ca33ee46c7afc8cb154b6d06a0b4e3a5a096599a2eb925f42",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00147",
+        "sha256": "5563d8e4baaeea5a96629f42d36163d10ad055334700f5df77bfdabaeccc7bf4",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01042",
+        "sha256": "d80a71ad970b6e6f5aa38b587309a9d1e15c73c2043b709bd0f8e19fd8039903",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00938",
+        "sha256": "a2172754f5b423e912c589486b6879e368bd7e37adf7d469384ef0dc084d0dc0",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00378",
+        "sha256": "80ab4ee4a4f8f1bfea775a239dedd622786bb0c7a72802ef2a88848eb54729ef",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01903",
+        "sha256": "f51799e577fc9c3fa95d7de851972da5a52a68c2bab816b098399f7657bf94de",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01637",
+        "sha256": "fd090de6c0fc6d2c47ffff3daeeb5bc02b939a778281d98279fe01913b10d91b",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00511",
+        "sha256": "b126f4f1c68c4449b0f6925455ab390fca98070f0bc0441a8a6650eb68223825",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01688",
+        "sha256": "baffbd13c97dc0dfad314f938319442c4e23ada98f1079a2967f011e7f2ab4b6",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00906",
+        "sha256": "f5fbb60e7856bb6295038dd789a2aaf02958ac2d84d94062d2771a9a4a06492a",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01544",
+        "sha256": "2d45c1fdcc16997c21f11a655b38aff9a22eb30f70bc409954525d0b0d9bf4a2",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00847",
+        "sha256": "d6159a8e4480319ae583080b1d59cb7fafca6fc5dc0747b3745661476e48ccfd",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00800",
+        "sha256": "4c57cc68d5b1e3ae62810b51640389cfe7af69f77453515f4ae81000d7adbb2c",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00898",
+        "sha256": "ceba14c73d8107c0c0ee84c4e40b541ef05ab38c64ca50de4595998ab1372a81",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01240",
+        "sha256": "23c380272381b0645cd4e3a66031f9fa188f0b8b0694359958db343c91752598",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01342",
+        "sha256": "5ca43e299da3942a5a8c3c0eb60f28ae35426556bd82ed157f74e7efe73d5af7",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00681",
+        "sha256": "7f1c1ad700e13ac625d3aaeaffa7fe07fc8e0eb19bbebed5357536830e5eb3db",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00195",
+        "sha256": "2024b39512527a399c9ce96d75413a8ecb7d7782f1c60bb3d7b563231988d0f5",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00250",
+        "sha256": "8b734f779ca5b97fb4f6f9a34e0e9e8916b9b7d7b8ca633867b15853f370a138",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01437",
+        "sha256": "7d23b13265e8de0eb3d481e431189d772c1d2dc09a0b87eb381cc95eaae5dc3e",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01339",
+        "sha256": "25065a9cedbc9192fe71749f302215f922942a451510cdef61d4b7adc6b1708f",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00702",
+        "sha256": "15c43e55d0ff23f4ce2bedbe32bfc6feae64265853cdf55104eac9bcd8636411",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00263",
+        "sha256": "3f2cb92b94b5abe98708395b11a942413c3f20854686e5d03714b69e9641c117",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01641",
+        "sha256": "e9412d973445b471c1630ec6096af8714887fd48b4620761cd496c7c89d52e5c",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00880",
+        "sha256": "6f72bba881121e9fb2e23552adbcd3f033167e395ce9b7da6900c95cc19569d5",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00485",
+        "sha256": "24b7faa629a287bc2808de12bb29e4e0cc05f9548f20ea0351ed17bb2953fc00",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01158",
+        "sha256": "4b362698b2da936d0a1bd14791b97fc884174812d9734fbd5dbaac9dfb56da80",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01427",
+        "sha256": "ebee949b2b02fe9ae91be883b55bf42a2d4b14a944d893f3fecc7fb4526e77b9",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01320",
+        "sha256": "a0ff958b4d2f2ea0a60069b49597997835c953aec4dcf927a136aad113ab1b8b",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00026",
+        "sha256": "f19eece0d3c9a0d1042eacd0365898402db98397886b41cf85ddf2733f41130e",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01374",
+        "sha256": "e1277dd2206f47036a064e5ff82e438e63d7ce3ca0dcb82fb01e94605549bfa0",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00849",
+        "sha256": "0845ca0d3b391e0384e443382c0aadf222718479271a2be2a273bb646555d5b0",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01406",
+        "sha256": "8ad2aff83ea8016f53e41b73183b3e893e38174b2c059d4181f484c36306130c",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01534",
+        "sha256": "a8811065ef2052c0724da74a92fb55f94545b9ea88762696db5a32e34397b4d8",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01445",
+        "sha256": "e3e2af644056e232811f270289f0c5d9b9de4ee254c83e045b7e56bdfd5e51dd",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00436",
+        "sha256": "1eeb59f52592307565b947fb728e30d6fcdb9255d5b64ddcd2ce209619b89c03",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00319",
+        "sha256": "cb341f116a6d8a1d10cccbbe00e11e035c9313f6dd39e3f5bcc6705bbb2e0bc0",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01708",
+        "sha256": "71a88707b7dc8f0dc83cbb61fa60b4f95acfeb62d2adcb92b46cb54921bf2424",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00969",
+        "sha256": "299d624cea5ea51725919767758e4cf91cad87a9f22a7cdaf00d51ce208efd5f",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00708",
+        "sha256": "49ef8f922c025835b3314a4dedcbf9bfbda10bae59fde3b64d79d845e50a73c1",
+        "layout": "b"
+      }
+    ],
+    "passes_quality": true,
+    "passes_stage": true
+  },
+  "reserved": {
+    "revision": "68380c7fc2c5257b40d4b6f2013f0626b11d45f9",
+    "sha256": "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d10745228cd12f21",
+    "page_gate": true,
+    "profiles": {
+      "rendered": {
+        "isolated": {
+          "captures": 40,
+          "raw_exact": 37,
+          "digit_veto": 29,
+          "page_grounded": 0,
+          "legacy_grounded": 8,
+          "new_candidate": 29,
+          "new_candidate_grounded": 29,
+          "new_grounded": 28,
+          "new_error": 0,
+          "new_po_confusion": 0
+        },
+        "eligible": {
+          "captures": 40,
+          "raw_exact": 37,
+          "digit_veto": 29,
+          "page_grounded": 0,
+          "legacy_grounded": 8,
+          "new_candidate": 29,
+          "new_candidate_grounded": 29,
+          "new_grounded": 28,
+          "new_error": 0,
+          "new_po_confusion": 0
+        },
+        "runtime": {
+          "attempts": 40,
+          "statuses": {
+            "ok": 40
+          },
+          "wall_ms_p95": 1115.7225509999762,
+          "successful_wall_ms_p95": 1115.7225509999762
+        },
+        "by_layout": {
+          "a": {
+            "captures": 20,
+            "raw_exact": 20,
+            "digit_veto": 20,
+            "page_grounded": 0,
+            "legacy_grounded": 0,
+            "new_candidate": 20,
+            "new_candidate_grounded": 20,
+            "new_grounded": 19,
+            "new_error": 0,
+            "new_po_confusion": 0
+          },
+          "b": {
+            "captures": 20,
+            "raw_exact": 17,
+            "digit_veto": 9,
+            "page_grounded": 0,
+            "legacy_grounded": 8,
+            "new_candidate": 9,
+            "new_candidate_grounded": 9,
+            "new_grounded": 9,
+            "new_error": 0,
+            "new_po_confusion": 0
+          }
+        },
+        "with_po": {
+          "captures": 20,
+          "raw_exact": 20,
+          "digit_veto": 12,
+          "page_grounded": 0,
+          "legacy_grounded": 8,
+          "new_candidate": 12,
+          "new_candidate_grounded": 12,
+          "new_grounded": 12,
+          "new_error": 0,
+          "new_po_confusion": 0
+        }
+      },
+      "degraded": {
+        "isolated": {
+          "captures": 40,
+          "raw_exact": 37,
+          "digit_veto": 29,
+          "page_grounded": 0,
+          "legacy_grounded": 8,
+          "new_candidate": 20,
+          "new_candidate_grounded": 19,
+          "new_grounded": 19,
+          "new_error": 0,
+          "new_po_confusion": 0
+        },
+        "eligible": {
+          "captures": 40,
+          "raw_exact": 37,
+          "digit_veto": 29,
+          "page_grounded": 0,
+          "legacy_grounded": 8,
+          "new_candidate": 20,
+          "new_candidate_grounded": 19,
+          "new_grounded": 19,
+          "new_error": 0,
+          "new_po_confusion": 0
+        },
+        "runtime": {
+          "attempts": 40,
+          "statuses": {
+            "ok": 40
+          },
+          "wall_ms_p95": 729.9204180000061,
+          "successful_wall_ms_p95": 729.9204180000061
+        },
+        "by_layout": {
+          "a": {
+            "captures": 20,
+            "raw_exact": 20,
+            "digit_veto": 19,
+            "page_grounded": 0,
+            "legacy_grounded": 1,
+            "new_candidate": 19,
+            "new_candidate_grounded": 19,
+            "new_grounded": 19,
+            "new_error": 0,
+            "new_po_confusion": 0
+          },
+          "b": {
+            "captures": 20,
+            "raw_exact": 17,
+            "digit_veto": 10,
+            "page_grounded": 0,
+            "legacy_grounded": 7,
+            "new_candidate": 1,
+            "new_candidate_grounded": 0,
+            "new_grounded": 0,
+            "new_error": 0,
+            "new_po_confusion": 0
+          }
+        },
+        "with_po": {
+          "captures": 20,
+          "raw_exact": 20,
+          "digit_veto": 19,
+          "page_grounded": 0,
+          "legacy_grounded": 1,
+          "new_candidate": 9,
+          "new_candidate_grounded": 9,
+          "new_grounded": 9,
+          "new_error": 0,
+          "new_po_confusion": 0
+        }
+      }
+    },
+    "documents": [
+      {
+        "id": "ledgerlens-00877",
+        "sha256": "a0488328bc40a1f55dbe6bcedaa3b082596c25dff269ade471db843901db7c2a",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01099",
+        "sha256": "fa5eb7a7cb67d34df0827f6170dbb322f2e91cb76ca2d1770abb96176936a86b",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00836",
+        "sha256": "22120508184d154e75d29ed3f4b4b4499933f5d0502f50de6bac208631a004be",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01758",
+        "sha256": "f62798d07619572613e0f84b85daed4795aec29b8d3eb1c053b69f8f488fa3df",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00355",
+        "sha256": "776381feab2fb11e1cc23ba5414528116a7ba1e43e5b4fb4e69dea674752017b",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00789",
+        "sha256": "524d3f432aeb662aa5c3df797e5b68a01018c9a498176bcafb23993fb48f1ac3",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00136",
+        "sha256": "9e76fd0c4402b84f666232bd3455234038446ece7bbb9fc73994917595640a24",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01501",
+        "sha256": "a265ef391239609726d077fc446f7f4ba38c048628fa79bc914242df25576f71",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01433",
+        "sha256": "eccf04b9c610f32943065996ac9ca0763087a0bca552b1056d6c4e686af9e7b6",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01336",
+        "sha256": "549efad2179a08a5ace7d1111a0be155d3a6c039d0104cc44358ae5738dfee38",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00284",
+        "sha256": "8e1efa295fd3e29866ec3bf81e25c91730809eefe2ffbb0bd6e765e8c2de99e8",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01559",
+        "sha256": "13f95c8db9259c5b90279a2ee1097919bf76de1a966e720f3ec37df9fbb84197",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01849",
+        "sha256": "c94e825ab4c3f24497aac6c2c4d995909387bd53e30519f845268749252f1d9c",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01853",
+        "sha256": "0e9ecd41243ba52ab2b16879571412630d94a522da43bb1641b20b29e9798f7d",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00831",
+        "sha256": "c0233a1c9dc0a912956a1d8a58a828992e4899b90360d836eb1aeeb2efd99627",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00347",
+        "sha256": "3cfdd0eb20683c8ed6b32ec54b837e29865801e93f07b54194308b8772336deb",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01230",
+        "sha256": "6f5510e93c6d4663de628ec57ea7b48059f0e9b3a36f8fbfc962a21e383fcad9",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-00857",
+        "sha256": "973c7b9bba5cf02e0f8a460b11b2ad17915bfbdfe63615055a046c9ad89b7bcc",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01801",
+        "sha256": "c7ea174f004ec7d5a3ac125889181b2d8282f992ba8ab456d63291f98b9d990e",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01097",
+        "sha256": "38ebaf5c8208ce406888248556c130a3c33fd6e43c5f2b7c22930e37bb4492b2",
+        "layout": "a"
+      },
+      {
+        "id": "ledgerlens-01781",
+        "sha256": "8ec428d62ae990796a710f99daa561c7b5ea54386efd64491074933eca898c9c",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01118",
+        "sha256": "af2fc5e6e046a59be9bb702a6e90d872adbf8ab1ba80335c35122539bf47c685",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01656",
+        "sha256": "e57d2978a2e5112511f5c7d8c5b68fbf88b096b8ee9ad5910a8fa1c3ef325f9d",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00012",
+        "sha256": "5dd94f33a7919c5f077f433765f10af918e0d72dd9a6b390f14a487400c24ab8",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00189",
+        "sha256": "feaceb8b6e3ea49c31700b0561a02ae51e1f4e705a1b3a52cae5696a645be8d5",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00920",
+        "sha256": "26115c786bba84d48223415c4bc45f119af496ea5136259f79a25905670bd6d6",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01430",
+        "sha256": "3accec8b55d4136f7c2d848b6c5659f6c8072005b7b737ce567f107e7ab3284b",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01203",
+        "sha256": "466e569c68ae797f397b153beb5abc22409c3d000f9e0b847f9d1c4e88a8b374",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01277",
+        "sha256": "9ec89ea09936201060a3d79b6f35cfa2ebb5c8d466335a3a391b7586e8d68912",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01942",
+        "sha256": "5909c7afa3b0cdf3bfcf556426798636021ebab06362baeb91b83d2b692a9c77",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00790",
+        "sha256": "82a03b59ea33d39a90b63077adcaa70239a2ddaa0648cd0c90c5384ebad7dbde",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00688",
+        "sha256": "beac150189acebdb47d699252d0a77cb4b35ea52b67678db85ab537fbb525d21",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01564",
+        "sha256": "cc2954a4a57f7673f4758e020eb3210b858d2b215d4ef621e034cf4cc1c813b8",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00586",
+        "sha256": "73de9c563d7bcff5aee91b9978d9aaa50aa32a027540537f01025d122102a03e",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00046",
+        "sha256": "74fdfafe77662e7a8f5433b95c08400b73898c724ae83a5db90ab861b71f3b1d",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01192",
+        "sha256": "c10372a385cb794b114dbdcca364c8d0052945a8a7956b4d2b7b96d16c5170f2",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00400",
+        "sha256": "5e58c0ad3943a74a3f7cf75bcda8e8d154314c4ec7f991b55a4952c1cc53b882",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00186",
+        "sha256": "c755cb126655df716541b0d91fe88f262754f613e4cac95b9872674df35b0e31",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-00053",
+        "sha256": "8bcb8b20791ebbc5bf03fc6df5705d90786bc52e148a87cfe90d6a9563d9ea55",
+        "layout": "b"
+      },
+      {
+        "id": "ledgerlens-01165",
+        "sha256": "3f6bc90f76257a9b1bf0023513118599514f929b0e8072ad55dc1f0a1296d922",
+        "layout": "b"
+      }
+    ],
+    "passes_quality": true,
+    "passes_stage": true
+  }
+}
