@@ -14,7 +14,7 @@ def hashed(value):
     return hashlib.sha256(value.encode()).digest()
 
 
-def materialize(source, output):
+def materialize(source, output, *, after_diagnostic=False):
     import duckdb
 
     with source.open("rb") as file:
@@ -33,8 +33,9 @@ def materialize(source, output):
             if truth["anomaly"] is not None or truth["index"] != index:
                 raise ValueError("Unexpected LedgerLens annotation")
             buckets[truth["design"], bool(truth["invoice"]["purchase_order_number"])].append((index, truth))
+        offset = 10 if after_diagnostic else 0
         selected = [item for group in buckets.values()
-                    for item in sorted(group, key=lambda row: hashed(str(row[0])))[:10]]
+                    for item in sorted(group, key=lambda row: hashed(str(row[0])))[offset:offset+10]]
         if len(selected) != 40 or len({r[0] for r in selected}) != 40:
             raise ValueError("Expected 40 distinct invoices")
         for index, truth in selected:
@@ -67,8 +68,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--parquet", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--after-diagnostic", action="store_true",
+                        help="Select the next ten originals per stratum after the diagnostic cohort")
     args = parser.parse_args()
-    materialize(args.parquet, args.output)
+    materialize(args.parquet, args.output, after_diagnostic=args.after_diagnostic)
 
 
 if __name__ == "__main__":
