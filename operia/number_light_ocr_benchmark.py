@@ -45,7 +45,7 @@ def read_header(path, method, rapid_python, wall_seconds):
     return status, elapsed, tokens
 
 
-def recognize_capture(raster, header, preparation_ms, method, rapid_python, *, eligible):
+def recognize_capture(raster, header, preparation_ms, method, rapid_python, *, eligible, fallback=None):
     start = perf_counter()
     deadline = start + WALL_SECONDS - preparation_ms / 1000
     ocr_status, ocr_ms, raw = read_header(header, method, rapid_python, deadline - perf_counter())
@@ -53,9 +53,13 @@ def recognize_capture(raster, header, preparation_ms, method, rapid_python, *, e
     tokens = project_header_tokens(raw, raster)
     candidate = None
     confirmed = None
+    added_candidate = False
     crop_status = None
     if status == "ok" and eligible:
         candidate = locate_header_number(raster, read_header=lambda _: tokens) or locate_column_number(tokens)
+        if candidate is None and fallback is not None:
+            candidate = fallback(tokens)
+            added_candidate = candidate is not None
         if candidate is not None:
             def read_crop(crop):
                 nonlocal crop_status
@@ -72,7 +76,7 @@ def recognize_capture(raster, header, preparation_ms, method, rapid_python, *, e
     elif crop_status not in (None, "ok"):
         status = f"confirmation_{crop_status}"
     return dict(tokens=tokens, candidate=candidate, confirmed=confirmed, ocr_ms=ocr_ms,
-                ocr_status=ocr_status, wall_ms=stage_ms, status=status)
+                ocr_status=ocr_status, wall_ms=stage_ms, status=status, added_candidate=added_candidate)
 
 
 def evaluate_capture(task, *, methods, rapid_python):
