@@ -41,9 +41,15 @@ def recognize(path, method="original", *, psm=3, dpi=None):
         options.extend(["--dpi", str(dpi)])
     data = subprocess.run(["tesseract", "stdin", "stdout", *options, "tsv"], input=encoded,
                           capture_output=True, check=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
+    tokens, lines = parse_tsv(data.stdout)
+    return dict(text="\n".join(" ".join(words) for words in lines.values()),
+                tokens=tokens, latency_ms=(perf_counter() - start) * 1000)
+
+
+def parse_tsv(data):
     tokens = []
     lines = defaultdict(list)
-    for row in csv.DictReader(data.stdout.decode().splitlines(), delimiter="\t", quoting=csv.QUOTE_NONE):
+    for row in csv.DictReader(data.decode().splitlines(), delimiter="\t", quoting=csv.QUOTE_NONE):
         if row["level"] != "5" or not row["text"].strip():
             continue
         x, y, w, h = (int(row[k]) for k in ("left", "top", "width", "height"))
@@ -51,8 +57,7 @@ def recognize(path, method="original", *, psm=3, dpi=None):
         word = row["text"]
         lines[line].append(word)
         tokens.append(dict(text=word, box=[x, y, x+w, y+h], confidence=float(row["conf"]), line=line))
-    return dict(text="\n".join(" ".join(words) for words in lines.values()),
-                tokens=tokens, latency_ms=(perf_counter() - start) * 1000)
+    return tokens, lines
 
 
 def benchmark():

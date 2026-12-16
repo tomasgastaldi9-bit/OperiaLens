@@ -14,7 +14,7 @@ from operia.external_header_benchmark import (
 from operia.ml_v4_cohorts import hashed_name
 
 
-def materialize(directory, previous, output):
+def materialize(directory, previous, output, *, exclude=()):
     import duckdb
 
     prior = json.loads(previous.read_text())
@@ -30,7 +30,8 @@ def materialize(directory, previous, output):
         old_test = sample(test_paths)
         old_train = held_out_sample(train_paths, old_test) + held_out_sample(train_paths, old_test, offset=8)
         old_train += [name for split in prior["splits"].values() for name in split["documents"]]
-        excluded = set(old_train)
+        newer = [row for path in exclude for row in json.loads(path.read_text())["documents"]]
+        excluded = set(old_train) | {row["id"] for row in newer}
         reference_templates = set(prior["splits"]["test"]["templates"])
         groups = defaultdict(list)
         names = db.execute(
@@ -56,6 +57,7 @@ def materialize(directory, previous, output):
                 [source, entries],
             ).fetchall()
         }
+        previous_hashes.update(row["sha256"] for row in newer)
         for name in selected:
             _, data, tokens, tags, boxes = by_name[name]
             words, regions = zip(*[(token, box) for token, tag, box in zip(tokens, tags, boxes, strict=True)
@@ -78,5 +80,7 @@ if __name__ == "__main__":
     parser.add_argument("--fatura", required=True, type=Path)
     parser.add_argument("--previous", default=Path("reports/ml_v4/fatura2_cohorts.json"), type=Path)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--exclude", action="append", default=[], type=Path,
+                        help="Exclude IDs and image hashes in a prior FATURA2 capture manifest")
     args = parser.parse_args()
-    materialize(args.fatura, args.previous, args.output)
+    materialize(args.fatura, args.previous, args.output, exclude=args.exclude)

@@ -37,22 +37,8 @@ def bounded(task):
     request = folder / f"{job['id']}.request.json"
     response = folder / f"{job['id']}.response.json"
     request.write_text(json.dumps([job]))
-    address = ADDRESS_MIB * 1024**2
-    command = ["prlimit", f"--as={address}:{address}", f"--cpu={CPU_LIMIT[0]}:{CPU_LIMIT[1]}",
-               "--", str(PADDLE), str(WORKER), str(request), str(response), "--max-det-side", str(MAX_DET_SIDE)]
-    start = perf_counter()
-    with subprocess.Popen(command, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, start_new_session=True) as process:
-        try:
-            _, stderr = process.communicate(timeout=max(0, WALL_SECONDS - (perf_counter() - start)))
-            status = "ok" if process.returncode == 0 else failure(process.returncode, stderr)
-        except subprocess.TimeoutExpired:
-            try:
-                os.killpg(process.pid, signal.SIGKILL)
-            except ProcessLookupError:
-                pass
-            process.communicate()
-            status = "wall_limit"
-    elapsed = (perf_counter() - start) * 1000
+    command = [str(PADDLE), str(WORKER), str(request), str(response), "--max-det-side", str(MAX_DET_SIDE)]
+    status, elapsed, _ = run_limited(command)
     reading = None
     if status == "ok":
         try:
@@ -63,6 +49,27 @@ def bounded(task):
             reading = None
             status = "invalid_response"
     return dict(id=job["id"], profile=job["profile"], status=status, wall_ms=elapsed), reading
+
+
+def run_limited(command, *, wall_seconds=WALL_SECONDS):
+    address = ADDRESS_MIB * 1024**2
+    limits = ["prlimit", f"--as={address}:{address}", f"--cpu={CPU_LIMIT[0]}:{CPU_LIMIT[1]}", "--"]
+    start = perf_counter()
+    with subprocess.Popen(limits + command, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                          start_new_session=True) as process:
+        try:
+            output, stderr = process.communicate(timeout=max(0, wall_seconds - (perf_counter() - start)))
+            status = "ok" if process.returncode == 0 else failure(process.returncode, stderr)
+        except subprocess.TimeoutExpired:
+            try:
+                os.killpg(process.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            process.communicate()
+            output = b""
+            status = "wall_limit"
+    elapsed = (perf_counter() - start) * 1000
+    return status, elapsed, output
 
 
 def summarize_runtime(records):
