@@ -1,0 +1,812 @@
+{
+  "source": {
+    "revision": "68380c7fc2c5257b40d4b6f2013f0626b11d45f9",
+    "checksum": "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d10745228cd12f21",
+    "documents": [
+      {
+        "id": "ledgerlens-01632",
+        "layout": "a",
+        "sha256": "d3ef73505d1002af8bc5658eec0aafdc61afdec2904eda77b931a5c0646c77de"
+      },
+      {
+        "id": "ledgerlens-01649",
+        "layout": "a",
+        "sha256": "ad0b97997c444a22d7a1fd2e4fdc18cad7ae5e10c3ad01d05374e0cd003e263a"
+      },
+      {
+        "id": "ledgerlens-00164",
+        "layout": "a",
+        "sha256": "33c2f0174c7955195c5d50868b9dafde82103386144afd113dd8f05ce675e513"
+      },
+      {
+        "id": "ledgerlens-00013",
+        "layout": "a",
+        "sha256": "acab0163412c519f0847023440cb0632d8814317478efe9d58b834ecd432eb77"
+      },
+      {
+        "id": "ledgerlens-01358",
+        "layout": "a",
+        "sha256": "d1b4417c3ce890562e866a16c46c8b24f79e43cbefc8b619d0c12cc65aba2ea3"
+      },
+      {
+        "id": "ledgerlens-00713",
+        "layout": "a",
+        "sha256": "ebbb6be02dc805eab601627cf4c93ca79f60e7ab5d871b1a96a51fdebd864d8a"
+      },
+      {
+        "id": "ledgerlens-00582",
+        "layout": "a",
+        "sha256": "b4432b950f296d431810557cc4bed22b434b6cf65313562d5c03cda88ca96da2"
+      },
+      {
+        "id": "ledgerlens-01978",
+        "layout": "a",
+        "sha256": "a2570f3612bf6667d13bbc4d2223fb5f392c42a020369a15ef7cd07d5f522cfe"
+      },
+      {
+        "id": "ledgerlens-01902",
+        "layout": "a",
+        "sha256": "fd8637182c0053f4400dee2f30ad5cc5905969b81c1065a7fec9f15588435759"
+      },
+      {
+        "id": "ledgerlens-01394",
+        "layout": "a",
+        "sha256": "3c6a50b4807e1de3e121c5c87ed57f197cd741f202aabce9b745e89e904c8db8"
+      },
+      {
+        "id": "ledgerlens-00190",
+        "layout": "a",
+        "sha256": "f2b43172f528fb6e4fd9840d29205effb7d39c00d8677bbfc787ad2a64f45b3b"
+      },
+      {
+        "id": "ledgerlens-00288",
+        "layout": "a",
+        "sha256": "083fe0dab07358c8578d80d28dcb0d4501fae178c4ea927697db84dfad592c3f"
+      },
+      {
+        "id": "ledgerlens-01719",
+        "layout": "a",
+        "sha256": "e117e61c2d85e046a738a7f25cdeadf2650c0649fa7368142870d9e4440b2d70"
+      },
+      {
+        "id": "ledgerlens-00128",
+        "layout": "a",
+        "sha256": "8bd566f3c8f4cbe721b64277da47fc0ab5b742cf9d0deba534b6e5673f0be54d"
+      },
+      {
+        "id": "ledgerlens-00600",
+        "layout": "a",
+        "sha256": "29ebcc1444b7808520dfc61333d75c45f2f9686b9312cd878f295aad75d5e4dd"
+      },
+      {
+        "id": "ledgerlens-00701",
+        "layout": "a",
+        "sha256": "926df950e1e749c2ee8a773a31afcf162a877b715ba293397f8946f345608a35"
+      },
+      {
+        "id": "ledgerlens-01286",
+        "layout": "a",
+        "sha256": "9ed3b55c90b2b158148cfa999d5457b5beb39f9e4b680ebec23ea5b57f4311d3"
+      },
+      {
+        "id": "ledgerlens-01625",
+        "layout": "a",
+        "sha256": "e0b297e94a2b11996023f51af1300ad68ab6056d912380ce6d3dde8843417e59"
+      },
+      {
+        "id": "ledgerlens-00008",
+        "layout": "a",
+        "sha256": "868e313823422cfa948a9a14a2e66998dbc34139094ad3791d7f123b270299fb"
+      },
+      {
+        "id": "ledgerlens-00141",
+        "layout": "a",
+        "sha256": "7b0fa047d312d906aab8e4e835d0687d23fa253f9c42d80d0a792f524fc2dd4d"
+      },
+      {
+        "id": "ledgerlens-00587",
+        "layout": "b",
+        "sha256": "96732f3d84b0d173992025d70984c4ea89b67c183b77b59fff6ad9f93f52cf6b"
+      },
+      {
+        "id": "ledgerlens-01096",
+        "layout": "b",
+        "sha256": "5f389cd7e657002e2fa670385062f3e582333c97f0ab125ed7dc77312c83c75b"
+      },
+      {
+        "id": "ledgerlens-00460",
+        "layout": "b",
+        "sha256": "6fea142b885738818ee79c5cf156f78f578fa1bd0f157c4fdedfa98b8ab51afb"
+      },
+      {
+        "id": "ledgerlens-00464",
+        "layout": "b",
+        "sha256": "0a61c1e7001c81df39a7bd5e4b386934bdb648868a766159403216b82f4e9e43"
+      },
+      {
+        "id": "ledgerlens-00197",
+        "layout": "b",
+        "sha256": "1b2e9a5d74bb479ce130a5856fbb099b22ab8dc4ab635df7dffcf8c504fcfcef"
+      },
+      {
+        "id": "ledgerlens-01530",
+        "layout": "b",
+        "sha256": "3867ea8b545996840e72c0813c1dc560d6c20025c430655a93ebd235cc6cb1f1"
+      },
+      {
+        "id": "ledgerlens-01128",
+        "layout": "b",
+        "sha256": "c9c6e4ff832f877026c6408a7d5479a0857bb29cd913f7af9783e720d0c59033"
+      },
+      {
+        "id": "ledgerlens-00340",
+        "layout": "b",
+        "sha256": "1e56519d4fd4650268f5a29cbb660194d5aaa092632b4b8ac2823f9e69e16a80"
+      },
+      {
+        "id": "ledgerlens-00207",
+        "layout": "b",
+        "sha256": "f4d2fb680ce7ce8cb7ed4a0ffd9c6b6db8c0054b2d4bb0caddb67a5ef169576f"
+      },
+      {
+        "id": "ledgerlens-01693",
+        "layout": "b",
+        "sha256": "35b4926a4457e5c8a594164b5ed5d9607221861fad212783e3f8fffb8621313e"
+      },
+      {
+        "id": "ledgerlens-00357",
+        "layout": "b",
+        "sha256": "0429c350fb8ae0393700ea14ec95eed20e22a1103c59bcd66fff27628bdb5c55"
+      },
+      {
+        "id": "ledgerlens-01306",
+        "layout": "b",
+        "sha256": "61a63f440835a6c84ad5772f401c109483a45f1a89b69b88848b283799809707"
+      },
+      {
+        "id": "ledgerlens-00986",
+        "layout": "b",
+        "sha256": "1416494381615b5c94b0fa44730ee5ff6d4188368aad3fcea7fe0594bbd91083"
+      },
+      {
+        "id": "ledgerlens-01814",
+        "layout": "b",
+        "sha256": "a3d6970d88acd03e170b0ae3f0c9940d675a69aec6a0c8def57afdb44a1d1d96"
+      },
+      {
+        "id": "ledgerlens-00639",
+        "layout": "b",
+        "sha256": "8f6b783f7b0e760ebe42b5e62ab11bd8588b465c34d5659325ce9f5481ca0e01"
+      },
+      {
+        "id": "ledgerlens-00965",
+        "layout": "b",
+        "sha256": "20ceea8103da569e61ea37e81c2019daf53ac64055fbe1616c407e58e4b4ac7c"
+      },
+      {
+        "id": "ledgerlens-00470",
+        "layout": "b",
+        "sha256": "6a4307b036ba80305a90c7e7efbab76b540e2507e2ecae3837d037033862e5f3"
+      },
+      {
+        "id": "ledgerlens-01235",
+        "layout": "b",
+        "sha256": "9589c1ea2e88c1f8c19673b03cefe13fab0938dd8143407714250b8a68f58ed6"
+      },
+      {
+        "id": "ledgerlens-00812",
+        "layout": "b",
+        "sha256": "20a154587cb5f24eccef2d8f3c069c9275ca0d7bf5761c7e30c05ec1531c88f1"
+      },
+      {
+        "id": "ledgerlens-00996",
+        "layout": "b",
+        "sha256": "87010b998ab3ed475078f75144ce804299a31c40924a843e9d59054d64ad9509"
+      }
+    ]
+  },
+  "right_margin": 5,
+  "comparison_margin": 10,
+  "reserved": {
+    "served": {
+      "5": {
+        "captures": 240,
+        "flagged": 0,
+        "truncated_prefixes": 0,
+        "truncated_flagged": 0,
+        "truncated_without_warning": 0,
+        "complete_values": 0,
+        "complete_flagged": 0,
+        "errors_flagged": 0
+      },
+      "10": {
+        "captures": 240,
+        "flagged": 0,
+        "truncated_prefixes": 0,
+        "truncated_flagged": 0,
+        "truncated_without_warning": 0,
+        "complete_values": 0,
+        "complete_flagged": 0,
+        "errors_flagged": 0
+      }
+    },
+    "experimental": {
+      "5": {
+        "captures": 240,
+        "flagged": 0,
+        "truncated_prefixes": 0,
+        "truncated_flagged": 0,
+        "truncated_without_warning": 0,
+        "complete_values": 59,
+        "complete_flagged": 0,
+        "errors_flagged": 0
+      },
+      "10": {
+        "captures": 240,
+        "flagged": 0,
+        "truncated_prefixes": 0,
+        "truncated_flagged": 0,
+        "truncated_without_warning": 0,
+        "complete_values": 59,
+        "complete_flagged": 0,
+        "errors_flagged": 0
+      }
+    }
+  },
+  "photo": {
+    "served": {
+      "5": {
+        "captures": 160,
+        "flagged": 0,
+        "truncated_prefixes": 0,
+        "truncated_flagged": 0,
+        "truncated_without_warning": 0,
+        "complete_values": 0,
+        "complete_flagged": 0,
+        "errors_flagged": 0
+      },
+      "10": {
+        "captures": 160,
+        "flagged": 0,
+        "truncated_prefixes": 0,
+        "truncated_flagged": 0,
+        "truncated_without_warning": 0,
+        "complete_values": 0,
+        "complete_flagged": 0,
+        "errors_flagged": 0
+      }
+    },
+    "experimental": {
+      "5": {
+        "captures": 160,
+        "flagged": 0,
+        "truncated_prefixes": 0,
+        "truncated_flagged": 0,
+        "truncated_without_warning": 0,
+        "complete_values": 20,
+        "complete_flagged": 0,
+        "errors_flagged": 0
+      },
+      "10": {
+        "captures": 160,
+        "flagged": 0,
+        "truncated_prefixes": 0,
+        "truncated_flagged": 0,
+        "truncated_without_warning": 0,
+        "complete_values": 20,
+        "complete_flagged": 0,
+        "errors_flagged": 0
+      }
+    }
+  },
+  "profiles": {
+    "original": {
+      "served": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      },
+      "experimental": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 39,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 39,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      }
+    },
+    "photo-full": {
+      "served": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      },
+      "experimental": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 20,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 20,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      }
+    },
+    "photo-right-51": {
+      "served": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      },
+      "experimental": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      }
+    },
+    "photo-right-70": {
+      "served": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      },
+      "experimental": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      }
+    },
+    "photo-right-74": {
+      "served": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      },
+      "experimental": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      }
+    },
+    "photo-tight-complete": {
+      "served": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      },
+      "experimental": {
+        "5": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 40,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 0,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      }
+    }
+  },
+  "experimental_runtime": {
+    "attempts": 240,
+    "statuses": {
+      "ok": 240
+    },
+    "wall_ms_p95": 1306.3494280004306,
+    "successful_wall_ms_p95": 1306.3494280004306
+  },
+  "protocol_commit": "bda3fee",
+  "control_commit": "0c8a1fcfa04655e3c61326602a49a8a3590a2716",
+  "photo_geometry": {
+    "original": {
+      "clipped": 0,
+      "missing": 0
+    },
+    "photo-full": {
+      "clipped": 0,
+      "missing": 0
+    },
+    "photo-right-51": {
+      "clipped": 40,
+      "missing": 20
+    },
+    "photo-right-70": {
+      "clipped": 20,
+      "missing": 0
+    },
+    "photo-right-74": {
+      "clipped": 20,
+      "missing": 0
+    },
+    "photo-tight-complete": {
+      "clipped": 0,
+      "missing": 0
+    }
+  },
+  "authored_control": {
+    "specs": [
+      [
+        0,
+        51000
+      ],
+      [
+        0,
+        51001
+      ],
+      [
+        0,
+        51002
+      ],
+      [
+        0,
+        51003
+      ],
+      [
+        1,
+        51010
+      ],
+      [
+        1,
+        51011
+      ],
+      [
+        1,
+        51012
+      ],
+      [
+        1,
+        51013
+      ],
+      [
+        2,
+        51020
+      ],
+      [
+        2,
+        51021
+      ],
+      [
+        2,
+        51022
+      ],
+      [
+        2,
+        51023
+      ],
+      [
+        3,
+        51030
+      ],
+      [
+        3,
+        51031
+      ],
+      [
+        3,
+        51032
+      ],
+      [
+        3,
+        51033
+      ],
+      [
+        4,
+        51040
+      ],
+      [
+        4,
+        51041
+      ],
+      [
+        4,
+        51042
+      ],
+      [
+        4,
+        51043
+      ],
+      [
+        5,
+        51050
+      ],
+      [
+        5,
+        51051
+      ],
+      [
+        5,
+        51052
+      ],
+      [
+        5,
+        51053
+      ]
+    ],
+    "right_margin": 5,
+    "comparison_margin": 10,
+    "profiles": {
+      "photo-full": {
+        "5": {
+          "captures": 24,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 4,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 24,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 4,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        }
+      },
+      "photo-right-51": {
+        "5": {
+          "captures": 24,
+          "flagged": 4,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 6,
+          "complete_flagged": 0,
+          "errors_flagged": 4
+        },
+        "10": {
+          "captures": 24,
+          "flagged": 4,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 6,
+          "complete_flagged": 0,
+          "errors_flagged": 4
+        }
+      },
+      "photo-tight-complete": {
+        "5": {
+          "captures": 24,
+          "flagged": 0,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 12,
+          "complete_flagged": 0,
+          "errors_flagged": 0
+        },
+        "10": {
+          "captures": 24,
+          "flagged": 4,
+          "truncated_prefixes": 0,
+          "truncated_flagged": 0,
+          "truncated_without_warning": 0,
+          "complete_values": 12,
+          "complete_flagged": 1,
+          "errors_flagged": 3
+        }
+      }
+    }
+  },
+  "scripted_review": {
+    "on": {
+      "corrected": 6,
+      "samples_ms": [
+        112,
+        110,
+        120,
+        160,
+        105,
+        103
+      ],
+      "median_ms": 111.0
+    },
+    "off": {
+      "corrected": 6,
+      "samples_ms": [
+        122,
+        113,
+        138,
+        131,
+        98,
+        132
+      ],
+      "median_ms": 126.5
+    }
+  }
+}
