@@ -14,9 +14,13 @@ def hashed(value):
     return hashlib.sha256(value.encode()).digest()
 
 
-def materialize(source, output, *, after_diagnostic=False):
+def materialize(source, output, *, after_diagnostic=False, offset=None):
     import duckdb
 
+    if offset is None:
+        offset = 10 if after_diagnostic else 0
+    if offset < 0:
+        raise ValueError("Cohort offset must be nonnegative")
     with source.open("rb") as file:
         if hashlib.file_digest(file, "sha256").hexdigest() != SHA256:
             raise ValueError("LedgerLens Parquet hash mismatch")
@@ -33,7 +37,6 @@ def materialize(source, output, *, after_diagnostic=False):
             if truth["anomaly"] is not None or truth["index"] != index:
                 raise ValueError("Unexpected LedgerLens annotation")
             buckets[truth["design"], bool(truth["invoice"]["purchase_order_number"])].append((index, truth))
-        offset = 10 if after_diagnostic else 0
         selected = [item for group in buckets.values()
                     for item in sorted(group, key=lambda row: hashed(str(row[0])))[offset:offset+10]]
         if len(selected) != 40 or len({r[0] for r in selected}) != 40:
@@ -68,10 +71,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--parquet", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--after-diagnostic", action="store_true",
-                        help="Select the next ten originals per stratum after the diagnostic cohort")
+    selection = parser.add_mutually_exclusive_group()
+    selection.add_argument("--after-diagnostic", action="store_true",
+                           help="Select the next ten originals per stratum after the diagnostic cohort")
+    selection.add_argument("--offset", type=int, help="Skip this many originals per stratum")
     args = parser.parse_args()
-    materialize(args.parquet, args.output, after_diagnostic=args.after_diagnostic)
+    materialize(args.parquet, args.output, after_diagnostic=args.after_diagnostic, offset=args.offset)
 
 
 if __name__ == "__main__":

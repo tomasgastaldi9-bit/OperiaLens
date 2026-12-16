@@ -25,6 +25,10 @@ CONFIDENT_WORD = 80
 MAX_FALSE_RATE = .10
 
 
+def confidence_share(tokens):
+    return sum(t["confidence"] >= CONFIDENT_WORD for t in tokens) / len(tokens) if tokens else 0
+
+
 def capture_variants(original):
     yield "original", original
     with Image.open(BytesIO(original)) as bitmap:
@@ -54,11 +58,10 @@ def evaluate(task):
             confirmation = read["confirmed"]
             grounded = (confirmation is not None and confirmation["value"] == fixture["expected"]
                         and inside_region(confirmation["box"], region))
-            confident_share = sum(t["confidence"] >= CONFIDENT_WORD for t in tokens) / len(tokens) if tokens else 0
             records[profile] = dict(
                 raw_exact=exact, grounded=grounded, confirmed=confirmation is not None,
                 value=confirmation["value"] if confirmation else None,
-                confidence=confident_share, status=read["status"], wall_ms=read["wall_ms"],
+                confidence=confidence_share(tokens), status=read["status"], wall_ms=read["wall_ms"],
                 bytes=len(data),
             )
     return records
@@ -69,7 +72,11 @@ def should_recapture(row, threshold):
 
 
 def recapture_metrics(rows, threshold):
-    attempts = [(row, should_recapture(row, threshold)) for row in rows]
+    return count_recapture((row, should_recapture(row, threshold)) for row in rows)
+
+
+def count_recapture(attempts):
+    attempts = list(attempts)
     return dict(
         readable=sum(row["raw_exact"] for row, _ in attempts),
         unreadable=sum(not row["raw_exact"] for row, _ in attempts),
