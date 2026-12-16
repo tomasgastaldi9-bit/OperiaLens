@@ -99,7 +99,7 @@ def variants(original, box):
             yield name, output.getvalue(), region
 
 
-def evaluate(task):
+def evaluate(task, *, fallback=None):
     directory, fixture, grounding = task
     original, _ = load_capture(directory, fixture, "rendered")
     results = {}
@@ -110,7 +110,8 @@ def evaluate(task):
             raster = image_page(data)
             expanded_header(raster).save(header)
             preparation_ms = (perf_counter() - start) * 1000
-            read = recognize_capture(raster, header, preparation_ms, "tesseract-6", None, eligible=True)
+            read = recognize_capture(raster, header, preparation_ms, "tesseract-6", None,
+                                     eligible=True, fallback=fallback)
             tokens = read["tokens"]
             confirmation = read["confirmed"]
             exact = region is not None and any(t["text"] == fixture["expected"] and grounding(t["box"], region)
@@ -123,6 +124,7 @@ def evaluate(task):
                                   and confirmation["value"] == fixture["purchaseOrder"]),
                 confidence=confidence_share(tokens), local_confidence=local_confidence(tokens),
                 status=read["status"], wall_ms=read["wall_ms"], region_present=region is not None,
+                added_candidate=read["added_candidate"], ocr_status=read["ocr_status"],
             )
     return results
 
