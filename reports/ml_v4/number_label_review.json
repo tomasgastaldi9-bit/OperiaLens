@@ -1,0 +1,334 @@
+{
+  "revision": "68380c7fc2c5257b40d4b6f2013f0626b11d45f9",
+  "checksum": "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d10745228cd12f21",
+  "documents": [
+    {
+      "id": "ledgerlens-01976",
+      "layout": "a",
+      "sha256": "61ee688116ec86644a75743e4b8ec3e63df93633bb7eb75b36189bc47e94a6cb"
+    },
+    {
+      "id": "ledgerlens-00003",
+      "layout": "a",
+      "sha256": "634b0d4b5ba20f1c0b39902b2bee2c3b64c7eba6bc3360082fe956f625e436cb"
+    },
+    {
+      "id": "ledgerlens-00365",
+      "layout": "a",
+      "sha256": "848a0557cb0090bb2c7dc62f1a3d04077efdfbd9af41ce93748f49c3dc45703a"
+    },
+    {
+      "id": "ledgerlens-00879",
+      "layout": "a",
+      "sha256": "2666bfcb1675a373aa11b2a70b40ee123c5aa4bf6fa500cd589a2e94d414ebe3"
+    },
+    {
+      "id": "ledgerlens-00729",
+      "layout": "a",
+      "sha256": "d9b0ca914f7be28b36ce6ae7c0827a61c98262b8515cd40b99a02146b915f4dd"
+    },
+    {
+      "id": "ledgerlens-01552",
+      "layout": "a",
+      "sha256": "ac4ffa88fe0775a57bd37dc33ec6d40a461b5497fe308d4b31a9f993820d1320"
+    },
+    {
+      "id": "ledgerlens-01871",
+      "layout": "a",
+      "sha256": "aadd1bd7c017fc0fbde8d94a93a19c0088259593d07d6d11702f43e22da4d7e7"
+    },
+    {
+      "id": "ledgerlens-00184",
+      "layout": "a",
+      "sha256": "1ff0776e3a3676e095219758f272737d8e198053667c0b225524b91c180f122d"
+    },
+    {
+      "id": "ledgerlens-01639",
+      "layout": "a",
+      "sha256": "0928add50dfda811aacdd8cc884b7d1b30e91f155167fba2d76dd4dd234a24a2"
+    },
+    {
+      "id": "ledgerlens-00223",
+      "layout": "a",
+      "sha256": "4470cf63525f1985493b6c6d24d99f42a9f62ac61a5720cf676146004a772c5d"
+    },
+    {
+      "id": "ledgerlens-01205",
+      "layout": "a",
+      "sha256": "14294e999f028040ae544d9f65e7f5f9d41fbdca7e57f4d876141ca05971ff8c"
+    },
+    {
+      "id": "ledgerlens-01013",
+      "layout": "a",
+      "sha256": "6d3dfcfd9d5948884dcb0c667db03af331bb7522b5bdaebdbd2b15e0939fe9e4"
+    },
+    {
+      "id": "ledgerlens-00931",
+      "layout": "a",
+      "sha256": "d17b10c0925c67e10afe0f0ae5e1a5da0b28415d16e19544d53e66895705bc30"
+    },
+    {
+      "id": "ledgerlens-00054",
+      "layout": "a",
+      "sha256": "353a52ee21245a4a77b8345808fa52594ef06dbdb70868db92fbf846565dc4e6"
+    },
+    {
+      "id": "ledgerlens-01698",
+      "layout": "a",
+      "sha256": "4ce4f7cb3b6d83d84223c0d576b598bc0c2446f83ea6d84af8abc62f3155d53c"
+    },
+    {
+      "id": "ledgerlens-00119",
+      "layout": "a",
+      "sha256": "fdfd02b0d9b589c6a2a89188431cb0fe197a5a8d57c7f6f5723147ee8378bcfc"
+    },
+    {
+      "id": "ledgerlens-00179",
+      "layout": "a",
+      "sha256": "5cc2e8b739e4154a7f2237b2ece68811d938e7c12952d22aa5c36727d257ffb5"
+    },
+    {
+      "id": "ledgerlens-00299",
+      "layout": "a",
+      "sha256": "a2d6fe567388cf0f8ca913b47ca1491129f5f1c0c421302ca24e1252a3524518"
+    },
+    {
+      "id": "ledgerlens-01195",
+      "layout": "a",
+      "sha256": "7d242c573d4a0b25cbb1a9d00b4658665b94ffec7cc33426d3bd7edcd0906abd"
+    },
+    {
+      "id": "ledgerlens-01326",
+      "layout": "a",
+      "sha256": "b45787a348f59f069f705532292cc8f33636b205b5dcdd8b2b7e2bcb2a33d5fa"
+    },
+    {
+      "id": "ledgerlens-01495",
+      "layout": "b",
+      "sha256": "b2d9121bdadedb06548408f3d054df39ed99f1d5d1987c006ef6f5baf74bcaf7"
+    },
+    {
+      "id": "ledgerlens-01405",
+      "layout": "b",
+      "sha256": "00ad120dc941b2054543460c19a85aa63510d3dccddd463632c73fc331a53cb0"
+    },
+    {
+      "id": "ledgerlens-00289",
+      "layout": "b",
+      "sha256": "cdd671593ad3ca2a955e595f77c671ba887f7117b1cf9971da653dd27783581b"
+    },
+    {
+      "id": "ledgerlens-01414",
+      "layout": "b",
+      "sha256": "df32423ee20b0327c6687dd0dfcf7206715b995ddedf2347a4366d0bb3167e10"
+    },
+    {
+      "id": "ledgerlens-01090",
+      "layout": "b",
+      "sha256": "1ea08854e563c470418afb1bcb7c054ac864bcb53bd339567cbf176eb9c54fa3"
+    },
+    {
+      "id": "ledgerlens-01502",
+      "layout": "b",
+      "sha256": "62f99435179339de6db2b87a0eda708b6353bb29ca0e7d1f123a8c6ba8de5c56"
+    },
+    {
+      "id": "ledgerlens-01485",
+      "layout": "b",
+      "sha256": "c5a2d9bf96e1d6841c8efd8f984755077983fa678e2a08df041041484ebce575"
+    },
+    {
+      "id": "ledgerlens-00917",
+      "layout": "b",
+      "sha256": "877c8639e087acd507e2f7e3fc3720b2ebd91b0f257c76551b3a7b66c38a01f0"
+    },
+    {
+      "id": "ledgerlens-00799",
+      "layout": "b",
+      "sha256": "906453e8a73bc2938291b469e190cf9c75e836d108b7dc25951852762879fe0c"
+    },
+    {
+      "id": "ledgerlens-00133",
+      "layout": "b",
+      "sha256": "b95f2a6eaeba45e83cf9546a5ca078240b57595e1f349475aa9bfdeef0ce3a9a"
+    },
+    {
+      "id": "ledgerlens-00496",
+      "layout": "b",
+      "sha256": "feefa098489f482ff3a95c5e97572c099b8f4209e430e48cd44583f25a524f94"
+    },
+    {
+      "id": "ledgerlens-01816",
+      "layout": "b",
+      "sha256": "00788e1a82ad888d83a20d6108428201943dd0c5ac795d6031d17170592b597f"
+    },
+    {
+      "id": "ledgerlens-00384",
+      "layout": "b",
+      "sha256": "0cceb74cbfb6bb43f06c80af54a4cbe94687f23f347cdad29ccf84cb4f1444de"
+    },
+    {
+      "id": "ledgerlens-00362",
+      "layout": "b",
+      "sha256": "102cf5ab00b87fd950d53d28cfdd87030849b83a9539a8ab36c8abdbade98843"
+    },
+    {
+      "id": "ledgerlens-00260",
+      "layout": "b",
+      "sha256": "decd82a4ce67f549feb087d91624c266b0025f26210f4d3f64a4498e0ecfa5aa"
+    },
+    {
+      "id": "ledgerlens-00910",
+      "layout": "b",
+      "sha256": "64e2e9e3f16aa1d050adf8ef673768e0bd96c5352e08b1d8077690079ed08909"
+    },
+    {
+      "id": "ledgerlens-01570",
+      "layout": "b",
+      "sha256": "5f5feb0576524b92ba24437894f2ebdca626706a6724e1c43b1955a585443b8f"
+    },
+    {
+      "id": "ledgerlens-00066",
+      "layout": "b",
+      "sha256": "8615d2127a10d39ac0523929e9ff87d7528485c42c5890da4d5b959e6db73e24"
+    },
+    {
+      "id": "ledgerlens-01149",
+      "layout": "b",
+      "sha256": "754e3d937c1065a3b13c61a10ac029c722171987e8130b994d662e4e6e4fef5e"
+    },
+    {
+      "id": "ledgerlens-01201",
+      "layout": "b",
+      "sha256": "e733753a6d84dd865ae8b9f227f963ab107af0badb16d90016694e280b511d70"
+    }
+  ],
+  "profiles": {
+    "original": {
+      "captures": 40,
+      "blank": 40,
+      "label": 38,
+      "edge": 0,
+      "clipped": 0,
+      "missing_region": 0,
+      "baseline_grounded": 0,
+      "raw_exact": 38,
+      "recovered": 37,
+      "wrong_recovery": 0,
+      "label_with_raw_exact": 37,
+      "recovered_with_label": 36,
+      "blank_and_clipped": 0,
+      "edge_and_clipped": 0,
+      "edge_without_clipping": 0,
+      "runtime": {
+        "attempts": 40,
+        "statuses": {
+          "ok": 40
+        },
+        "wall_ms_p95": 1898.9889959993889,
+        "successful_wall_ms_p95": 1898.9889959993889
+      }
+    },
+    "photo-full": {
+      "captures": 40,
+      "blank": 40,
+      "label": 34,
+      "edge": 0,
+      "clipped": 0,
+      "missing_region": 0,
+      "baseline_grounded": 0,
+      "raw_exact": 38,
+      "recovered": 20,
+      "wrong_recovery": 0,
+      "label_with_raw_exact": 32,
+      "recovered_with_label": 20,
+      "blank_and_clipped": 0,
+      "edge_and_clipped": 0,
+      "edge_without_clipping": 0,
+      "runtime": {
+        "attempts": 40,
+        "statuses": {
+          "ok": 40
+        },
+        "wall_ms_p95": 1380.2347319988257,
+        "successful_wall_ms_p95": 1380.2347319988257
+      }
+    },
+    "photo-right-51": {
+      "captures": 40,
+      "blank": 40,
+      "label": 20,
+      "edge": 17,
+      "clipped": 40,
+      "missing_region": 20,
+      "baseline_grounded": 0,
+      "raw_exact": 0,
+      "recovered": 0,
+      "wrong_recovery": 0,
+      "label_with_raw_exact": 0,
+      "recovered_with_label": 0,
+      "blank_and_clipped": 40,
+      "edge_and_clipped": 17,
+      "edge_without_clipping": 0,
+      "runtime": {
+        "attempts": 40,
+        "statuses": {
+          "ok": 40
+        },
+        "wall_ms_p95": 690.661239000292,
+        "successful_wall_ms_p95": 690.661239000292
+      }
+    },
+    "photo-right-74": {
+      "captures": 40,
+      "blank": 40,
+      "label": 40,
+      "edge": 15,
+      "clipped": 20,
+      "missing_region": 0,
+      "baseline_grounded": 0,
+      "raw_exact": 21,
+      "recovered": 0,
+      "wrong_recovery": 0,
+      "label_with_raw_exact": 21,
+      "recovered_with_label": 0,
+      "blank_and_clipped": 20,
+      "edge_and_clipped": 15,
+      "edge_without_clipping": 0,
+      "runtime": {
+        "attempts": 40,
+        "statuses": {
+          "ok": 40
+        },
+        "wall_ms_p95": 1020.9539630004656,
+        "successful_wall_ms_p95": 1020.9539630004656
+      }
+    }
+  },
+  "total": {
+    "captures": 160,
+    "blank": 160,
+    "label": 132,
+    "edge": 32,
+    "clipped": 60,
+    "missing_region": 20,
+    "baseline_grounded": 0,
+    "raw_exact": 97,
+    "recovered": 57,
+    "wrong_recovery": 0,
+    "label_with_raw_exact": 90,
+    "recovered_with_label": 56,
+    "blank_and_clipped": 60,
+    "edge_and_clipped": 32,
+    "edge_without_clipping": 0,
+    "runtime": {
+      "attempts": 160,
+      "statuses": {
+        "ok": 160
+      },
+      "wall_ms_p95": 1504.681208000875,
+      "successful_wall_ms_p95": 1504.681208000875
+    }
+  },
+  "code_commit": "c59b910"
+}
