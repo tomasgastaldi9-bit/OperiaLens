@@ -17,7 +17,7 @@ from operia.pilot import overlap
 from operia.public_invoice_benchmark import located_rows
 
 
-def evaluate(job, *, header_reader=read_header_number):
+def evaluate(job, *, header_reader=read_header_number, grounded=overlap):
     directory, fixture, profile, cohort = job
     data, region = load_capture(directory, fixture, profile)
     original = inference(data, mode="ocr", inspect_text=False)
@@ -46,19 +46,19 @@ def evaluate(job, *, header_reader=read_header_number):
             elif not any(NUMBER.search(text) for text, _ in located_rows(document["tokens"])):
                 failure = "invoice_label_not_recognized"
             else:
-                tokens = [t for t in document["tokens"] if overlap(t["image_box"], region)]
+                tokens = [t for t in document["tokens"] if grounded(t["image_box"], region)]
                 if not tokens:
                     failure = "no_token_aligned_with_reference"
                 elif not any(crop_value(FIELD, t["text"]) == expected for t in tokens):
                     failure = "exact_value_not_recognized_at_reference"
                 else:
                     failure = "value_read_but_unassociated"
-    elif base_field["value"] != expected or not overlap(base_field["evidence_box"], region):
+    elif base_field["value"] != expected or not grounded(base_field["evidence_box"], region):
         failure = "baseline_answer_wrong_or_ungrounded"
 
     def score(value, box):
         return dict(present=value is not None, correct=value == expected,
-                    grounded=value == expected and overlap(box, region),
+                    grounded=value == expected and grounded(box, region),
                     po_confusion=value is not None and value != expected and value == fixture["purchaseOrder"])
 
     base = (base_field["value"], base_field["evidence_box"])

@@ -17,9 +17,10 @@ from operia.number_header_reread import locate_header_number, project_header_tok
 from operia.number_paddle_locator_benchmark import score
 from operia.number_word_benchmark import MAX_DET_SIDE, prepare, read_headers
 from operia.number_word_confirmation import compare_confirmation
+from operia.pilot import overlap
 
 
-def compare(task):
+def compare(task, *, grounded=overlap):
     directory, fixture, row, reading = task
     if reading is None:
         return row, row, None, False
@@ -41,13 +42,13 @@ def compare(task):
             word_only = bool(added and not full_line)
 
     def record(result, location, elapsed):
-        return dict(row, header=score(result, fixture, region) if result else row["agreement"],
+        return dict(row, header=score(result, fixture, region, grounded=grounded) if result else row["agreement"],
                     status="confirmed" if result else "unconfirmed_header_read" if location else "no_header_candidate",
                     header_added=result is not None, header_ms=reading["latency_ms"] + elapsed)
 
     return (record(baseline, legacy, baseline_ms),
             record(baseline or added, legacy or candidate, (perf_counter() - started) * 1000),
-            score(candidate, fixture, region), word_only)
+            score(candidate, fixture, region, grounded=grounded), word_only)
 
 
 def metrics(paired):

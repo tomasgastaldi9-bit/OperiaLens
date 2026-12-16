@@ -25,7 +25,7 @@ from operia.public_invoice_benchmark import evidence, located_rows
 MAX_DET_SIDE = 1600
 
 
-def prepare(task):
+def prepare(task, *, grounded=overlap, cohort="ledgerlens"):
     directory, fixture, profile, crops = task
     job = None
 
@@ -35,10 +35,10 @@ def prepare(task):
         path = crops / f"{key}.png"
         expanded_header(raster).save(path)
         job = dict(id=key, path=str(path), sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                   profile=profile, split="ledgerlens")
+                   profile=profile, split=cohort)
         return None, "header_queued"
 
-    row = evaluate((directory, fixture, profile, "ledgerlens"), header_reader=save_header)
+    row = evaluate((directory, fixture, profile, cohort), header_reader=save_header, grounded=grounded)
     return row, job
 
 

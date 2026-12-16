@@ -25,12 +25,12 @@ from operia.pilot import overlap
 WORKER = Path("runtimes/paddle/ocr_runner.py")
 
 
-def score(candidate, fixture, region):
+def score(candidate, fixture, region, *, grounded=overlap):
     if candidate is None:
         return dict(present=False, correct=False, grounded=False, po_confusion=False)
     value = candidate["value"]
     correct = value == fixture["expected"]
-    return dict(present=True, correct=correct, grounded=correct and overlap(candidate["box"], region),
+    return dict(present=True, correct=correct, grounded=correct and grounded(candidate["box"], region),
                 po_confusion=not correct and value == fixture["purchaseOrder"])
 
 
