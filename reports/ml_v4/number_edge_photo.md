@@ -42,7 +42,7 @@ PLAYWRIGHT_CHROMIUM_EXECUTABLE=/usr/bin/chromium npm run test:e2e -- tests/numbe
 
 ## Resultados
 
-En LedgerLens, 80 regiones anotadas cruzaron el borde derecho del encuadre, de las cuales 20 quedaron totalmente fuera. El extractor con la configuración habitual se abstuvo en las 240 capturas. La ruta experimental acertó en 39 originales y 20 fotos de encuadre completo. No emitió prefijos en los recortes. Por lo tanto, este lote verifica la transferencia del ensayo y su encuadre, con un denominador de cero prefijos para comparar la cobertura del aviso. Las 240 fases experimentales terminaron dentro de los límites y el p95 fue de 1,31 s.
+En LedgerLens, 80 regiones anotadas cruzaron el borde derecho del encuadre, de las cuales 20 quedaron totalmente fuera. El extractor con la configuración habitual obtuvo cero aciertos con evidencia y cero avisos en las 240 capturas. La ruta experimental acertó en 39 originales y 20 fotos de encuadre completo. Ninguna de las dos rutas emitió prefijos en los recortes. Este lote deja un denominador de cero prefijos para comparar la cobertura del aviso. Las 240 fases experimentales terminaron dentro de los límites y el p95 fue de 1,31 s.
 
 Como control suplementario se renderizaron 24 facturas sintéticas de Operia con seis familias y cuatro índices nuevos por familia. Se aplicaron las mismas transformaciones al encuadre completo, al recorte al 51 % y al control de número completo cercano al borde. La configuración del piloto y los dos umbrales se mantuvieron fijos. El control se puede ejecutar desde el commit `0c8a1fc`.
 
@@ -59,6 +59,6 @@ La prueba de navegador corrigió el número recortado y verificó la exportació
 | Recorte al 51 % | 6/24 | 4 | 0 | 0 |
 | Número completo junto al borde | 12/24 | 0 | 0 | 1 |
 
-El control soltó propuestas incorrectas en los recortes, con cero prefijos estrictos entre ellas. La distancia de cinco píxeles marcó cuatro errores del recorte al 51 % y ningún número correcto. Tampoco este control aporta suficientes prefijos para estimar cobertura. El ajuste de cinco píxeles queda optativo y la cobertura demostrada en otro generador sigue pendiente. [Métricas, manifiesto y tiempos automatizados](number_edge_photo.json)
+El control emitió propuestas incorrectas en los recortes, con cero prefijos estrictos entre ellas. La distancia de cinco píxeles marcó cuatro errores del recorte al 51 % y ningún número correcto. Tampoco este control aporta prefijos para estimar cobertura. El ajuste de cinco píxeles queda optativo y la cobertura en otro generador sigue pendiente. [Métricas, manifiesto y tiempos automatizados](number_edge_photo.json)
 
 **Siguiente experimento.** Medir un estado de revisión cuando el extractor se abstiene pese a tener una etiqueta de número utilizable. En un lote reservado, contar cuántas abstenciones contienen un número recuperable, cuántas muestran un recorte y cuántas indicaciones se disparan en capturas normales. Con esas tasas, preparar una prueba corta con revisor sobre casos sintéticos antes de decidir la activación por defecto.
