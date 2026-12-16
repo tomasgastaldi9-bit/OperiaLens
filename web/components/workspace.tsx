@@ -4,6 +4,7 @@ import { Brand } from "./brand";
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { FIELDS, LABELS, LIMIT, UPLOAD_MIB, fileMime, valueSchemas, type Extraction, type Field } from '../lib/contract';
 import { datePilotCsv, type DatePilotRow } from '../lib/date-pilot';
+import edgeReview from '../lib/invoice-edge-review.json';
 import { DocumentView } from './document-view';
 import { Icon } from './icon';
 
@@ -35,6 +36,9 @@ function getPilotMode(): DatePilotRow['mode'] | undefined {
   const mode = new URLSearchParams(window.location.search).get('datePilot');
   return mode === 'on' || mode === 'off' ? mode : undefined;
 }
+function getEdgeReviewTrial() {
+  return new URLSearchParams(window.location.search).get('numberEdgeReview') === '1';
+}
 
 export function Workspace() {
   const [file, setFile] = useState<File>();
@@ -57,6 +61,7 @@ export function Workspace() {
   const input = useRef<HTMLInputElement>(null);
   const previewUrl = useRef("");
   const pilotMode = useSyncExternalStore(noSubscribe, getPilotMode, () => undefined);
+  const edgeReviewTrial = useSyncExternalStore(noSubscribe, getEdgeReviewTrial, () => false);
   const [pilotRows, setPilotRows] = useState<DatePilotRow[]>([]);
   const clock = useRef<{start: number; visible?: number; verified?: number} | undefined>(undefined);
 
@@ -302,13 +307,23 @@ export function Workspace() {
               const value = entry.value.trim() || null;
               const edited = value !== original.value;
               const valid = valueSchemas[field].nullable().safeParse(value).success;
+              const checkFullNumber = edgeReviewTrial && field === 'invoice_number' && !entry.verified
+                && result.original.document_kind === 'image' && original.value !== null && original.evidence_box !== null
+                && result.original.coordinates.width - original.evidence_box[2] <= edgeReview.rightMargin;
+              const edgeNoteId = checkFullNumber ? 'invoice-number-edge-review' : undefined;
               return <div className="field" data-selected={selected === field} key={field}>
                 <div className="field-title"><button className="field-label" onClick={() => setSelected(field)} aria-pressed={selected === field}>{LABELS[field]}</button>
-                  <span className={'field-state ' + (edited ? 'edited' : '')}>{entry.verified ? 'Verified' : edited ? 'Corrected' : original.value === null ? 'No answer' : 'Extracted'}</span></div>
+                  <span className={'field-state ' + (edited ? 'edited' : '')}>{entry.verified ? 'Verified'
+                    : checkFullNumber ? 'Check for cutoff' : edited ? 'Corrected' : original.value === null ? 'No answer' : 'Extracted'}</span></div>
                 <div className="field-controls"><input aria-label={LABELS[field] + ' value'} placeholder="No value" value={entry.value}
-                  aria-invalid={!valid} onFocus={() => setSelected(field)} onChange={event => change(field, event.target.value, false, event.timeStamp)}/>
+                  aria-invalid={!valid} aria-describedby={edgeNoteId} onFocus={() => setSelected(field)}
+                  onChange={event => change(field, event.target.value, false, event.timeStamp)}/>
                   <label className="verify"><input type="checkbox" aria-label={'Verify ' + LABELS[field]} checked={entry.verified}
-                    disabled={!valid} onChange={event => change(field, entry.value, event.target.checked, event.timeStamp)}/> Verify</label></div>
+                    disabled={!valid} aria-describedby={edgeNoteId}
+                    onChange={event => change(field, entry.value, event.target.checked, event.timeStamp)}/> Verify</label></div>
+                {checkFullNumber && <p className="field-note" id={edgeNoteId}>
+                  The number is close to the image edge. Check that it is complete, correct it, or clear it if you can’t verify it.
+                </p>}
                 {!valid && <div className="field-note invalid">Enter a valid value or leave blank and verify the absence.</div>}
                 {edited && <div className="field-note">Original: {original.value ?? 'No answer'} · No evidence assigned to correction</div>}
                 {!edited && original.value === null && <div className="field-note">{original.abstention_reason?.replaceAll('_', ' ') ?? 'No model answer'}</div>}
