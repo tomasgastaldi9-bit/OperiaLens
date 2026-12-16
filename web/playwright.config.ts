@@ -17,7 +17,7 @@ export default defineConfig({
   webServer: [
     {command: (process.env.OPERIA_TEST_PYTHON ?? '.venv/bin/python') +
       ' -m uvicorn operia.serving.api:app --host 127.0.0.1 --port 3100 --no-access-log',
-      cwd: '..', url: api + '/ready', env: {OPERIA_WORKERS: '1'}, timeout: 30000},
+      cwd: '..', url: api + '/ready', env: {OPERIA_WORKERS: '1', OPERIA_REVIEW_NUMBER_LABEL: '1'}, timeout: 30000},
     {command: 'PORT=3101 HOSTNAME=127.0.0.1 node .next/standalone/server.js', url: web, timeout: 30000,
       env: {OPERIA_API_URL: api, NEXT_TELEMETRY_DISABLED: '1'}},
     {command: 'PORT=3102 HOSTNAME=127.0.0.1 node .next/standalone/server.js', url: 'http://127.0.0.1:3102', timeout: 30000,

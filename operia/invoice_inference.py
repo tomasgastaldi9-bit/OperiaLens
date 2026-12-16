@@ -77,7 +77,7 @@ def shadow(raster):
 
 
 def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,date_reread=False,
-              number_agreement=False):
+              number_agreement=False,number_label_review=False):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
@@ -134,6 +134,11 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
         if suggestion := agree(candidates_by_field["invoice_number"]):
             number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
                                 decision_source="rule", state="review_required", abstention_reason=None)
+    if number_label_review and doc["kind"] == "image" and doc["engine"] == "tesseract" and number_field["value"] is None:
+        from operia.number_label_review import number_label_reason
+
+        if reason := number_label_reason(tokens, doc["raster"]):
+            number_field["abstention_reason"] = reason
     main_ms=(perf_counter()-start)*1000
     shadow_result=None
     if paddle:
