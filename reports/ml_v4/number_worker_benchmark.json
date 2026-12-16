@@ -1,0 +1,1847 @@
+{
+  "revision": "bcbb2fbb3c4701b87f5659ecbfbc55ad695aac21",
+  "source_sha256": "26672c2216cbb9821b391798301bceeeaa3cc570d5ebb1f195f98e602647cd83",
+  "documents": [
+    {
+      "id": "Template19_Instance20.jpg",
+      "layout": "Template19",
+      "sha256": "d05530129e626d82dc7c3aba7b186c6c4bd547fc97bb011cd823e6fb69f2d2f3"
+    },
+    {
+      "id": "Template19_Instance57.jpg",
+      "layout": "Template19",
+      "sha256": "5670e53979c43385c8c4e5bf6f2529bc7440b565f326ff0b9074303638520b4b"
+    },
+    {
+      "id": "Template19_Instance174.jpg",
+      "layout": "Template19",
+      "sha256": "1462a4b25f3ec55e510cba7d20ec9977a712e1dffb707bacc7da1aff9f5dab57"
+    },
+    {
+      "id": "Template19_Instance87.jpg",
+      "layout": "Template19",
+      "sha256": "c21a43efc8e59bbc9b6039b24b984b6b066dcfe8815dfeb2a89df4c1362e1e6a"
+    },
+    {
+      "id": "Template19_Instance106.jpg",
+      "layout": "Template19",
+      "sha256": "bee58d5cde796f9ea5afc8966e5e1bfb16ae381fdab7956f42e79e9730de668d"
+    },
+    {
+      "id": "Template19_Instance99.jpg",
+      "layout": "Template19",
+      "sha256": "9b4ceb4450d3153cdf067c3499c2065825a9b9b3b51d89e5362719ba13b24609"
+    },
+    {
+      "id": "Template19_Instance14.jpg",
+      "layout": "Template19",
+      "sha256": "47864125935b56d74a411e1bd1c76f18bd15c34a283187dca3f8f604483c115c"
+    },
+    {
+      "id": "Template19_Instance94.jpg",
+      "layout": "Template19",
+      "sha256": "c276a1aee68757e53fd11f3c796c59bc5d91ebb8ffde7a9229d4481ba75ea247"
+    },
+    {
+      "id": "Template42_Instance189.jpg",
+      "layout": "Template42",
+      "sha256": "590e247c4f3d6114d57651202074d300264e1c4f2fa93935a55aeb79a1df8f02"
+    },
+    {
+      "id": "Template42_Instance65.jpg",
+      "layout": "Template42",
+      "sha256": "d01bbfc0c9785a66fc484326cf12ad9b12e8b3c5746b0516a4daf531f702773d"
+    },
+    {
+      "id": "Template42_Instance110.jpg",
+      "layout": "Template42",
+      "sha256": "10beb8130498854a15bf9a2c2de8d485018eca9eca00b4095515960418123213"
+    },
+    {
+      "id": "Template42_Instance50.jpg",
+      "layout": "Template42",
+      "sha256": "7653e7c3bc2d874fe8da6e44d96467b8606bc006ffb343a3f57caaacd82ca9b6"
+    },
+    {
+      "id": "Template42_Instance70.jpg",
+      "layout": "Template42",
+      "sha256": "0c0ebe6e6b3888533c39d0c5138bbd11d42bd1daa62d4a9d15506d42dba9b372"
+    },
+    {
+      "id": "Template42_Instance179.jpg",
+      "layout": "Template42",
+      "sha256": "9ec00b2a24e4bd6e054030ef9ae1aeaf4850a96f815e5bca633c46ef051eb79a"
+    },
+    {
+      "id": "Template42_Instance185.jpg",
+      "layout": "Template42",
+      "sha256": "07752a9581a38c7dc0607e67403719eaab895bdab3e5bb879ad2525dc9a53d49"
+    },
+    {
+      "id": "Template42_Instance159.jpg",
+      "layout": "Template42",
+      "sha256": "fce23b4f2ca147bcf05be851136087c0cd2511ea70e9bd78c89f9e1249bb269b"
+    },
+    {
+      "id": "Template24_Instance40.jpg",
+      "layout": "Template24",
+      "sha256": "82cbb8b80341b931459a03417eef48c2076d8319a60d047c91e07066fd27512e"
+    },
+    {
+      "id": "Template24_Instance190.jpg",
+      "layout": "Template24",
+      "sha256": "bbc21036bde926180a7a614488e71f388f1c51cf5946db8c8af32e7844a56639"
+    },
+    {
+      "id": "Template24_Instance162.jpg",
+      "layout": "Template24",
+      "sha256": "24c64ef6a0bfa3ac403d422be68db05addc0b21b4f591a8a8708681b4c2278c0"
+    },
+    {
+      "id": "Template24_Instance198.jpg",
+      "layout": "Template24",
+      "sha256": "a49bbb1639357ae6337b51b29286350c8f88205aba1de9b493be4a4a99371f7b"
+    },
+    {
+      "id": "Template24_Instance129.jpg",
+      "layout": "Template24",
+      "sha256": "4c42125697943b7c99a7e5134dc092a2520ce2c2a46dbb0a9e2d3fa13e9f590d"
+    },
+    {
+      "id": "Template24_Instance191.jpg",
+      "layout": "Template24",
+      "sha256": "d9cddb48ce4c71f3ce031efa770634e4b2712302a85dacc624c248e1782bfb28"
+    },
+    {
+      "id": "Template24_Instance15.jpg",
+      "layout": "Template24",
+      "sha256": "b5a465956d6e409bc83cd5ed1e01f6053cbb82c16bc3d88a7d2595edf5dc21c0"
+    },
+    {
+      "id": "Template24_Instance9.jpg",
+      "layout": "Template24",
+      "sha256": "9701b1987fbac091cda80127113cb554a20a2320d4782fd5600ba831274555ba"
+    },
+    {
+      "id": "Template9_Instance120.jpg",
+      "layout": "Template9",
+      "sha256": "53039a4c1120d87290dabfd3d961670241a605c63531ec841bb3444bc47737b8"
+    },
+    {
+      "id": "Template9_Instance158.jpg",
+      "layout": "Template9",
+      "sha256": "6a9e3644bce4d71713fa8d2f2076fec0c7bbf35226fdf1dc2e093904969dc5f6"
+    },
+    {
+      "id": "Template9_Instance119.jpg",
+      "layout": "Template9",
+      "sha256": "a7858496c4a25bd34b31aafbf9cfaa5dbbe4c126a33039191c2757ab1346a025"
+    },
+    {
+      "id": "Template9_Instance64.jpg",
+      "layout": "Template9",
+      "sha256": "75845ddf09d989a47fd67f205390c885cc5d2c87c6025e4af7f43b526e5a7ae4"
+    },
+    {
+      "id": "Template9_Instance15.jpg",
+      "layout": "Template9",
+      "sha256": "bdd5c27e4d8fc1fcfd85faad8a5a47bade5adfb6ea71e18b84606f680007846a"
+    },
+    {
+      "id": "Template9_Instance2.jpg",
+      "layout": "Template9",
+      "sha256": "bc37bbc7cb92a675f1f59dba0b1ee746601a422a6425135fd7c7da28990e2c01"
+    },
+    {
+      "id": "Template9_Instance172.jpg",
+      "layout": "Template9",
+      "sha256": "3d70eb76a1aa90d50150faae056882a7255cabd9d58a03254a45f5113ff621fb"
+    },
+    {
+      "id": "Template9_Instance65.jpg",
+      "layout": "Template9",
+      "sha256": "f84069b457f6661c760aaf77acb35ea3ed24fb3bf40b3ffaaedd13dca131709d"
+    },
+    {
+      "id": "Template6_Instance136.jpg",
+      "layout": "Template6",
+      "sha256": "8ff05fbaeef800e5b6a69336ccbb6e6ec8d953f325aa29cc73a1af4936a0f78b"
+    },
+    {
+      "id": "Template6_Instance91.jpg",
+      "layout": "Template6",
+      "sha256": "19d1586f2507d1310cfe6cc45f8120cbad582b70073b13a073e97b2a4930b5b0"
+    },
+    {
+      "id": "Template6_Instance72.jpg",
+      "layout": "Template6",
+      "sha256": "7fddf5db470efff9895123ba5643cee435188bd95763593cbe9b01cb905595d4"
+    },
+    {
+      "id": "Template6_Instance105.jpg",
+      "layout": "Template6",
+      "sha256": "36c3f4afdd43760dcc5b19d673cd0f462ce6032017e708e4942f0248379ca6d8"
+    },
+    {
+      "id": "Template6_Instance4.jpg",
+      "layout": "Template6",
+      "sha256": "d5ceabab50594413e963a69d547e2b34df0f95480a3c70315a19211743f1c8d2"
+    },
+    {
+      "id": "Template6_Instance163.jpg",
+      "layout": "Template6",
+      "sha256": "22dcc72cfd64bdeaa89ebf4a074a4dcbd4c5a8374c6da61bb4dc69f2c9b6c6b0"
+    },
+    {
+      "id": "Template6_Instance145.jpg",
+      "layout": "Template6",
+      "sha256": "28a045b0d418591a4844b7fa2590c6bc9794faa88311247db36f835c5ff26af6"
+    },
+    {
+      "id": "Template6_Instance155.jpg",
+      "layout": "Template6",
+      "sha256": "249e9746b35edaed0ca27dd7decfc0c3f4e998e2be62dae8de2104cb2aa1e16c"
+    }
+  ],
+  "limits": {
+    "address_mib": 1536,
+    "cpu_soft_seconds": 20,
+    "cpu_hard_seconds": 22,
+    "wall_seconds": 25,
+    "max_det_side": 1600
+  },
+  "profiles": {
+    "rendered": {
+      "unrestricted": {
+        "legacy": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 9,
+            "correct": 9,
+            "grounded": 9,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 35,
+            "correct": 35,
+            "grounded": 30,
+            "po_confusion": 0
+          },
+          "gains": 21,
+          "new_errors": 5,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 26,
+          "header_ms_median": 3212.030306001907,
+          "stages": {
+            "confirmed": 26,
+            "page_agreement": 9,
+            "existing_anchor": 5
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 22,
+            "anchor_not_corroborated": 5,
+            "exact_value_not_recognized_at_reference": 4
+          }
+        },
+        "trial": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 9,
+            "correct": 9,
+            "grounded": 9,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 35,
+            "correct": 35,
+            "grounded": 30,
+            "po_confusion": 0
+          },
+          "gains": 21,
+          "new_errors": 5,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 26,
+          "header_ms_median": 3212.0850435003376,
+          "stages": {
+            "confirmed": 26,
+            "page_agreement": 9,
+            "existing_anchor": 5
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 22,
+            "anchor_not_corroborated": 5,
+            "exact_value_not_recognized_at_reference": 4
+          }
+        },
+        "column_locations": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "new_grounded": 0,
+        "new_errors": 0,
+        "new_po_confusions": 0,
+        "new_word_only": 0,
+        "lost_grounded": 0
+      },
+      "limited": {
+        "legacy": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 9,
+            "correct": 9,
+            "grounded": 9,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 9,
+            "correct": 9,
+            "grounded": 9,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 26,
+          "header_ms_median": 89.05206150120648,
+          "stages": {
+            "header_queued": 26,
+            "page_agreement": 9,
+            "existing_anchor": 5
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 22,
+            "anchor_not_corroborated": 5,
+            "exact_value_not_recognized_at_reference": 4
+          }
+        },
+        "trial": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 9,
+            "correct": 9,
+            "grounded": 9,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 9,
+            "correct": 9,
+            "grounded": 9,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 26,
+          "header_ms_median": 89.05206150120648,
+          "stages": {
+            "header_queued": 26,
+            "page_agreement": 9,
+            "existing_anchor": 5
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 22,
+            "anchor_not_corroborated": 5,
+            "exact_value_not_recognized_at_reference": 4
+          }
+        },
+        "column_locations": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "new_grounded": 0,
+        "new_errors": 0,
+        "new_po_confusions": 0,
+        "new_word_only": 0,
+        "lost_grounded": 0
+      },
+      "runtime": {
+        "attempts": 26,
+        "statuses": {
+          "allocation_failure": 26
+        },
+        "wall_ms_p95": 1864.7041299991542,
+        "successful_wall_ms_p95": null
+      },
+      "lost_unrestricted_legacy": 21,
+      "by_template": {
+        "Template19": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 2,
+              "correct": 2,
+              "grounded": 2,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 7,
+              "correct": 7,
+              "grounded": 5,
+              "po_confusion": 0
+            },
+            "gains": 3,
+            "new_errors": 2,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 5,
+            "header_ms_median": 3350.216017999628,
+            "stages": {
+              "confirmed": 5,
+              "page_agreement": 2,
+              "existing_anchor": 1
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 5,
+              "anchor_not_corroborated": 1
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 2,
+              "correct": 2,
+              "grounded": 2,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 7,
+              "correct": 7,
+              "grounded": 5,
+              "po_confusion": 0
+            },
+            "gains": 3,
+            "new_errors": 2,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 5,
+            "header_ms_median": 3350.2249819975987,
+            "stages": {
+              "confirmed": 5,
+              "page_agreement": 2,
+              "existing_anchor": 1
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 5,
+              "anchor_not_corroborated": 1
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        },
+        "Template24": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 4,
+              "correct": 4,
+              "grounded": 4,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 7,
+              "correct": 7,
+              "grounded": 7,
+              "po_confusion": 0
+            },
+            "gains": 3,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 3,
+            "header_ms_median": 3707.5883360012085,
+            "stages": {
+              "confirmed": 3,
+              "page_agreement": 4,
+              "existing_anchor": 1
+            },
+            "prior_failures": {
+              "exact_value_not_recognized_at_reference": 1,
+              "invoice_label_not_recognized": 2,
+              "anchor_not_corroborated": 1
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 4,
+              "correct": 4,
+              "grounded": 4,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 7,
+              "correct": 7,
+              "grounded": 7,
+              "po_confusion": 0
+            },
+            "gains": 3,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 3,
+            "header_ms_median": 3707.595987001696,
+            "stages": {
+              "confirmed": 3,
+              "page_agreement": 4,
+              "existing_anchor": 1
+            },
+            "prior_failures": {
+              "exact_value_not_recognized_at_reference": 1,
+              "invoice_label_not_recognized": 2,
+              "anchor_not_corroborated": 1
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        },
+        "Template42": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 1,
+              "correct": 1,
+              "grounded": 1,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 6,
+              "correct": 6,
+              "grounded": 6,
+              "po_confusion": 0
+            },
+            "gains": 5,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 5,
+            "header_ms_median": 3697.579151001264,
+            "stages": {
+              "existing_anchor": 2,
+              "confirmed": 5,
+              "page_agreement": 1
+            },
+            "prior_failures": {
+              "anchor_not_corroborated": 2,
+              "invoice_label_not_recognized": 4,
+              "exact_value_not_recognized_at_reference": 1
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 1,
+              "correct": 1,
+              "grounded": 1,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 6,
+              "correct": 6,
+              "grounded": 6,
+              "po_confusion": 0
+            },
+            "gains": 5,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 5,
+            "header_ms_median": 3697.588965002069,
+            "stages": {
+              "existing_anchor": 2,
+              "confirmed": 5,
+              "page_agreement": 1
+            },
+            "prior_failures": {
+              "anchor_not_corroborated": 2,
+              "invoice_label_not_recognized": 4,
+              "exact_value_not_recognized_at_reference": 1
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        },
+        "Template6": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 2,
+              "correct": 2,
+              "grounded": 2,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 7,
+              "correct": 7,
+              "grounded": 5,
+              "po_confusion": 0
+            },
+            "gains": 3,
+            "new_errors": 2,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 5,
+            "header_ms_median": 2965.006402999279,
+            "stages": {
+              "page_agreement": 2,
+              "confirmed": 5,
+              "existing_anchor": 1
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 3,
+              "exact_value_not_recognized_at_reference": 2,
+              "anchor_not_corroborated": 1
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 2,
+              "correct": 2,
+              "grounded": 2,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 7,
+              "correct": 7,
+              "grounded": 5,
+              "po_confusion": 0
+            },
+            "gains": 3,
+            "new_errors": 2,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 5,
+            "header_ms_median": 2965.014274999703,
+            "stages": {
+              "page_agreement": 2,
+              "confirmed": 5,
+              "existing_anchor": 1
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 3,
+              "exact_value_not_recognized_at_reference": 2,
+              "anchor_not_corroborated": 1
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        },
+        "Template9": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 8,
+              "correct": 8,
+              "grounded": 7,
+              "po_confusion": 0
+            },
+            "gains": 7,
+            "new_errors": 1,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 3061.6010049998295,
+            "stages": {
+              "confirmed": 8
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 8,
+              "correct": 8,
+              "grounded": 7,
+              "po_confusion": 0
+            },
+            "gains": 7,
+            "new_errors": 1,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 3061.610158500116,
+            "stages": {
+              "confirmed": 8
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        }
+      }
+    },
+    "degraded": {
+      "unrestricted": {
+        "legacy": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 40,
+          "header_ms_median": 1932.981951500551,
+          "stages": {
+            "unconfirmed_header_read": 10,
+            "no_header_candidate": 30
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 40
+          }
+        },
+        "trial": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 40,
+          "header_ms_median": 1934.7072649998154,
+          "stages": {
+            "unconfirmed_header_read": 10,
+            "no_header_candidate": 30
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 40
+          }
+        },
+        "column_locations": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "new_grounded": 0,
+        "new_errors": 0,
+        "new_po_confusions": 0,
+        "new_word_only": 0,
+        "lost_grounded": 0
+      },
+      "limited": {
+        "legacy": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 40,
+          "header_ms_median": 21.261411498926464,
+          "stages": {
+            "header_queued": 40
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 40
+          }
+        },
+        "trial": {
+          "documents": 40,
+          "baseline": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "agreement": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "header": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "gains": 0,
+          "new_errors": 0,
+          "lost_grounded": 0,
+          "changed_existing": 0,
+          "attempts": 40,
+          "header_ms_median": 21.261411498926464,
+          "stages": {
+            "header_queued": 40
+          },
+          "prior_failures": {
+            "invoice_label_not_recognized": 40
+          }
+        },
+        "column_locations": {
+          "present": 0,
+          "correct": 0,
+          "grounded": 0,
+          "po_confusion": 0
+        },
+        "new_grounded": 0,
+        "new_errors": 0,
+        "new_po_confusions": 0,
+        "new_word_only": 0,
+        "lost_grounded": 0
+      },
+      "runtime": {
+        "attempts": 40,
+        "statuses": {
+          "allocation_failure": 40
+        },
+        "wall_ms_p95": 1936.6198479983723,
+        "successful_wall_ms_p95": null
+      },
+      "lost_unrestricted_legacy": 0,
+      "by_template": {
+        "Template19": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 2007.0628070006933,
+            "stages": {
+              "unconfirmed_header_read": 6,
+              "no_header_candidate": 2
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 2007.256018998305,
+            "stages": {
+              "unconfirmed_header_read": 6,
+              "no_header_candidate": 2
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        },
+        "Template24": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 1964.896310997574,
+            "stages": {
+              "no_header_candidate": 8
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 1964.9679889971594,
+            "stages": {
+              "no_header_candidate": 8
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        },
+        "Template42": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 2190.4357809999055,
+            "stages": {
+              "unconfirmed_header_read": 2,
+              "no_header_candidate": 6
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 2190.5249360006565,
+            "stages": {
+              "unconfirmed_header_read": 2,
+              "no_header_candidate": 6
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        },
+        "Template6": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 1765.382633999252,
+            "stages": {
+              "unconfirmed_header_read": 2,
+              "no_header_candidate": 6
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 1765.5729564994544,
+            "stages": {
+              "unconfirmed_header_read": 2,
+              "no_header_candidate": 6
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        },
+        "Template9": {
+          "legacy": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 1698.7610289997974,
+            "stages": {
+              "no_header_candidate": 8
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "trial": {
+            "documents": 8,
+            "baseline": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "agreement": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "header": {
+              "present": 0,
+              "correct": 0,
+              "grounded": 0,
+              "po_confusion": 0
+            },
+            "gains": 0,
+            "new_errors": 0,
+            "lost_grounded": 0,
+            "changed_existing": 0,
+            "attempts": 8,
+            "header_ms_median": 1698.8154765003856,
+            "stages": {
+              "no_header_candidate": 8
+            },
+            "prior_failures": {
+              "invoice_label_not_recognized": 8
+            }
+          },
+          "column_locations": {
+            "present": 0,
+            "correct": 0,
+            "grounded": 0,
+            "po_confusion": 0
+          },
+          "new_grounded": 0,
+          "new_errors": 0,
+          "new_po_confusions": 0,
+          "new_word_only": 0,
+          "lost_grounded": 0
+        }
+      }
+    }
+  },
+  "bounded_runs": [
+    {
+      "id": "Template19_Instance20.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1784.6681470000476
+    },
+    {
+      "id": "Template19_Instance20.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1936.6198479983723
+    },
+    {
+      "id": "Template19_Instance57.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1620.494154998596
+    },
+    {
+      "id": "Template19_Instance57.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1849.2008489993168
+    },
+    {
+      "id": "Template19_Instance174.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1797.1950119972462
+    },
+    {
+      "id": "Template19_Instance87.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1951.6122530003486
+    },
+    {
+      "id": "Template19_Instance106.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1705.7095319978544
+    },
+    {
+      "id": "Template19_Instance99.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1513.6687190024531
+    },
+    {
+      "id": "Template19_Instance99.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1744.972463002341
+    },
+    {
+      "id": "Template19_Instance14.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1671.778178999375
+    },
+    {
+      "id": "Template19_Instance14.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1761.6887750009482
+    },
+    {
+      "id": "Template19_Instance94.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1574.4252510012302
+    },
+    {
+      "id": "Template19_Instance94.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1808.2752529990103
+    },
+    {
+      "id": "Template42_Instance189.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1853.2564059969445
+    },
+    {
+      "id": "Template42_Instance65.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1640.9510470002715
+    },
+    {
+      "id": "Template42_Instance65.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1783.0627039984392
+    },
+    {
+      "id": "Template42_Instance110.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1588.637060001929
+    },
+    {
+      "id": "Template42_Instance110.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1792.7697859995533
+    },
+    {
+      "id": "Template42_Instance50.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 2261.1849669992807
+    },
+    {
+      "id": "Template42_Instance50.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 2302.329338999698
+    },
+    {
+      "id": "Template42_Instance70.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1679.4335649974528
+    },
+    {
+      "id": "Template42_Instance179.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1698.1320140002936
+    },
+    {
+      "id": "Template42_Instance185.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1461.5532370007713
+    },
+    {
+      "id": "Template42_Instance185.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1662.8849310000078
+    },
+    {
+      "id": "Template42_Instance159.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1521.6532660015218
+    },
+    {
+      "id": "Template42_Instance159.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1711.09288200023
+    },
+    {
+      "id": "Template24_Instance40.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1533.6883399977523
+    },
+    {
+      "id": "Template24_Instance40.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1631.3893080005073
+    },
+    {
+      "id": "Template24_Instance190.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1691.536845999508
+    },
+    {
+      "id": "Template24_Instance162.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1730.9666870023648
+    },
+    {
+      "id": "Template24_Instance198.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1510.4692109998723
+    },
+    {
+      "id": "Template24_Instance198.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1765.8905690004758
+    },
+    {
+      "id": "Template24_Instance129.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1815.0009810015035
+    },
+    {
+      "id": "Template24_Instance191.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1800.0474879991089
+    },
+    {
+      "id": "Template24_Instance15.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1734.8409939986595
+    },
+    {
+      "id": "Template24_Instance9.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1464.798361001158
+    },
+    {
+      "id": "Template24_Instance9.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1673.5615270008566
+    },
+    {
+      "id": "Template9_Instance120.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1484.4499790015107
+    },
+    {
+      "id": "Template9_Instance120.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1680.8601670018106
+    },
+    {
+      "id": "Template9_Instance158.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1615.812037998694
+    },
+    {
+      "id": "Template9_Instance158.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1778.914681999595
+    },
+    {
+      "id": "Template9_Instance119.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1572.1536909986753
+    },
+    {
+      "id": "Template9_Instance119.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1754.3058209994342
+    },
+    {
+      "id": "Template9_Instance64.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1572.723113000393
+    },
+    {
+      "id": "Template9_Instance64.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1738.9673959987704
+    },
+    {
+      "id": "Template9_Instance15.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1553.4922810002172
+    },
+    {
+      "id": "Template9_Instance15.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1699.5603360010136
+    },
+    {
+      "id": "Template9_Instance2.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1537.2578369970142
+    },
+    {
+      "id": "Template9_Instance2.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1742.7449140013778
+    },
+    {
+      "id": "Template9_Instance172.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1564.1381700006605
+    },
+    {
+      "id": "Template9_Instance172.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1860.2761660004035
+    },
+    {
+      "id": "Template9_Instance65.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1864.7041299991542
+    },
+    {
+      "id": "Template9_Instance65.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1657.2159989991633
+    },
+    {
+      "id": "Template6_Instance136.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1652.9057730003842
+    },
+    {
+      "id": "Template6_Instance91.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1593.6816679968615
+    },
+    {
+      "id": "Template6_Instance72.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1504.7297899982368
+    },
+    {
+      "id": "Template6_Instance72.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1807.5834269984625
+    },
+    {
+      "id": "Template6_Instance105.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1556.6484769988165
+    },
+    {
+      "id": "Template6_Instance105.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1677.1141450008145
+    },
+    {
+      "id": "Template6_Instance4.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1435.8320370010915
+    },
+    {
+      "id": "Template6_Instance4.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1751.5882740008237
+    },
+    {
+      "id": "Template6_Instance163.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1533.813022000686
+    },
+    {
+      "id": "Template6_Instance163.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1740.9387910010992
+    },
+    {
+      "id": "Template6_Instance145.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1694.7139149997383
+    },
+    {
+      "id": "Template6_Instance155.jpg-rendered",
+      "profile": "rendered",
+      "status": "allocation_failure",
+      "wall_ms": 1461.2558660010109
+    },
+    {
+      "id": "Template6_Instance155.jpg-degraded",
+      "profile": "degraded",
+      "status": "allocation_failure",
+      "wall_ms": 1601.8249459993967
+    }
+  ],
+  "unlimited_paddle": {
+    "workers": [
+      {
+        "paddle": "3.3.1",
+        "paddleocr": "3.8.0",
+        "threads": 2,
+        "onednn": false,
+        "load_seconds": 0.3530878429992299,
+        "peak_rss_mib": 946.88671875
+      },
+      {
+        "paddle": "3.3.1",
+        "paddleocr": "3.8.0",
+        "threads": 2,
+        "onednn": false,
+        "load_seconds": 0.35092143200017745,
+        "peak_rss_mib": 946.97265625
+      }
+    ],
+    "batch_ms": 84783.89894499924
+  },
+  "passes_unrestricted_quality": false,
+  "passes_limited_quality": false,
+  "passes_paddle_runtime": false,
+  "code_commit": "8776a2dae485fc01bef88074a9df05b503669794",
+  "read_diagnosis": {
+    "method": "Exact Paddle word within annotated row using the FATURA2 containment rule, before association and confirmation.",
+    "rendered": {
+      "eligible": 26,
+      "exact_in_region": 14,
+      "exact_on_row_with_invoice_label": 14
+    },
+    "degraded": {
+      "eligible": 40,
+      "exact_in_region": 1,
+      "exact_on_row_with_invoice_label": 0
+    }
+  },
+  "size_probe": {
+    "id": "ledgerlens-01040",
+    "profile": "degraded",
+    "allocation_failure_at_max_det_side": [
+      1600,
+      1280,
+      960,
+      640
+    ]
+  }
+}
