@@ -11,7 +11,6 @@ from operia.number_edge_guard import near_truncated_edge
 from operia.number_worker_benchmark import summarize_runtime
 
 SETTINGS = Path(__file__).resolve().parents[1] / "web/lib/invoice-edge-review.json"
-PREVIOUS_MARGIN = 5
 
 
 def review_counts(rows, margin):
@@ -30,6 +29,7 @@ def review_counts(rows, margin):
 def run(directory, previous, jobs):
     fixtures = check_fatura(directory, previous)
     margin = json.loads(SETTINGS.read_text())["rightMargin"]
+    comparison = 10 if margin == 5 else 5
     with ProcessPoolExecutor(max_workers=jobs) as pool:
         results = list(pool.map(evaluate, [(directory, row) for row in fixtures]))
     rows = [row for result in results for row in result.values()]
@@ -37,8 +37,8 @@ def run(directory, previous, jobs):
         source=dict(revision=REVISION, checksum=TRAIN_SHA256, documents=[
             {key: row[key] for key in ("id", "layout", "sha256")} for row in fixtures
         ]),
-        right_margin=margin, previous_margin=PREVIOUS_MARGIN,
-        review=review_counts(rows, margin), previous=review_counts(rows, PREVIOUS_MARGIN),
+        right_margin=margin, previous_margin=comparison,
+        review=review_counts(rows, margin), previous=review_counts(rows, comparison),
         profiles={profile: review_counts([result[profile] for result in results], margin) for profile in results[0]},
         runtime=summarize_runtime(rows),
     )
