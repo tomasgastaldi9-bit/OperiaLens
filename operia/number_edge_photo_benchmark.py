@@ -11,9 +11,9 @@ import cv2
 import numpy as np
 from PIL import Image
 
-from operia.dataset import degrade, transform
+from operia.dataset import degrade, render, transform
 from operia.invoice_inference import inference
-from operia.invoice_io import image_page
+from operia.invoice_io import canonical_box, image_page
 from operia.invoice_local_recapture_benchmark import check_reserved, crop_region
 from operia.ledgerlens_number_cohort import REVISION, SHA256
 from operia.ml_v4_number_external import load_capture
@@ -101,6 +101,39 @@ def compare(rows, margin):
     }
 
 
+def authored_control(task):
+    family, index = task
+    pixels, values, _, annotations, _ = render(index, family)
+    (field,) = [item for item in annotations if item["field"] == "invoice_number"]
+    box = field["box"]
+    ok, png = cv2.imencode(".png", pixels)
+    if not ok:
+        raise ValueError("PNG encoding failed")
+    result = {}
+    for name, blob, region, clipped in photo_variants(png.tobytes(), box, canonical_box(box, *pixels.shape[::-1])):
+        if name not in {"photo-full", "photo-right-51", "photo-tight-complete"}:
+            continue
+        number = inference(blob, model="logistic", mode="ocr", inspect_text=False)["fields"]["invoice_number"]
+        result[name] = review_record(image_page(blob), {"value": number["value"], "box": number["evidence_box"]},
+                                     values["invoice_number"], region, clipped)
+    return result
+
+
+def run_control(jobs):
+    margin = json.loads(SETTINGS.read_text())["rightMargin"]
+    tasks = [(family, 51_000 + 10*family + slot) for family in range(6) for slot in range(4)]
+    with ProcessPoolExecutor(max_workers=jobs) as pool:
+        results = list(pool.map(authored_control, tasks))
+    return dict(
+        specs=tasks, right_margin=margin, comparison_margin=ALTERNATIVE_MARGIN,
+        profiles={
+            name: {str(n): review_counts([result[name] for result in results], n)
+                   for n in (margin, ALTERNATIVE_MARGIN)}
+            for name in results[0]
+        },
+    )
+
+
 def run(directory, previous, jobs):
     fixtures = check_reserved(directory, previous)
     margin = json.loads(SETTINGS.read_text())["rightMargin"]
@@ -121,10 +154,14 @@ def run(directory, previous, jobs):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--reserved", required=True, type=Path)
-    parser.add_argument("--previous", required=True, nargs=4, type=Path)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--reserved", type=Path)
+    source.add_argument("--control-only", action="store_true")
+    parser.add_argument("--previous", nargs=4, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--jobs", type=int, default=2)
     args = parser.parse_args()
-    result = run(args.reserved, args.previous, args.jobs)
+    if args.reserved and not args.previous:
+        parser.error("--reserved requires --previous")
+    result = run_control(args.jobs) if args.control_only else run(args.reserved, args.previous, args.jobs)
     args.output.write_text(json.dumps(result, indent=2) + "\n")
