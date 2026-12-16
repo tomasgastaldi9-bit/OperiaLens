@@ -45,6 +45,36 @@ def read_header(path, method, rapid_python, wall_seconds):
     return status, elapsed, tokens
 
 
+def recognize_capture(raster, header, preparation_ms, method, rapid_python, *, eligible):
+    start = perf_counter()
+    deadline = start + WALL_SECONDS - preparation_ms / 1000
+    ocr_status, ocr_ms, raw = read_header(header, method, rapid_python, deadline - perf_counter())
+    status = ocr_status
+    tokens = project_header_tokens(raw, raster)
+    candidate = None
+    confirmed = None
+    crop_status = None
+    if status == "ok" and eligible:
+        candidate = locate_header_number(raster, read_header=lambda _: tokens) or locate_column_number(tokens)
+        if candidate is not None:
+            def read_crop(crop):
+                nonlocal crop_status
+                png = header.with_name("confirmation.png")
+                crop.save(png)
+                crop_status, _, words, text = read_tesseract(png, 7, deadline - perf_counter())
+                return dict(tokens=words, text=text)
+
+            _, confirmed = compare_confirmation(raster, candidate, read=read_crop)
+    stage_ms = (perf_counter() - start) * 1000 + preparation_ms
+    if stage_ms > WALL_SECONDS * 1000:
+        status = "stage_deadline"
+        confirmed = None
+    elif crop_status not in (None, "ok"):
+        status = f"confirmation_{crop_status}"
+    return dict(tokens=tokens, candidate=candidate, confirmed=confirmed, ocr_ms=ocr_ms,
+                ocr_status=ocr_status, wall_ms=stage_ms, status=status)
+
+
 def evaluate_capture(task, *, methods, rapid_python):
     directory, fixture, profile = task
     data, region = load_capture(directory, fixture, profile)
@@ -59,32 +89,13 @@ def evaluate_capture(task, *, methods, rapid_python):
         expanded_header(raster).save(header)
         preparation_ms = (perf_counter() - start) * 1000
         for method in methods:
-            start = perf_counter()
-            deadline = start + WALL_SECONDS - preparation_ms / 1000
-            ocr_status, ocr_ms, raw = read_header(header, method, rapid_python, deadline - perf_counter())
-            status = ocr_status
-            tokens = project_header_tokens(raw, raster)
+            reading = recognize_capture(raster, header, preparation_ms, method, rapid_python, eligible=eligible)
+            tokens = reading["tokens"]
             exact = any(t["text"] == fixture["expected"] and inside_region(t["box"], region) for t in tokens)
-            candidate = None
-            confirmed = None
-            crop_status = None
-            if status == "ok" and eligible:
-                candidate = locate_header_number(raster, read_header=lambda _: tokens) or locate_column_number(tokens)
-                if candidate is not None:
-                    def read_crop(crop):
-                        nonlocal crop_status
-                        png = Path(folder) / "confirmation.png"
-                        crop.save(png)
-                        crop_status, _, words, text = read_tesseract(png, 7, deadline - perf_counter())
-                        return dict(tokens=words, text=text)
-
-                    _, confirmed = compare_confirmation(raster, candidate, read=read_crop)
-            stage_ms = (perf_counter() - start) * 1000 + preparation_ms
-            if stage_ms > WALL_SECONDS * 1000:
-                status = "stage_deadline"
-                confirmed = None
-            elif crop_status not in (None, "ok"):
-                status = f"confirmation_{crop_status}"
+            candidate = reading["candidate"]
+            confirmed = reading["confirmed"]
+            stage_ms = reading["wall_ms"]
+            status = reading["status"]
             if not eligible:
                 stage = base["status"]
             elif status != "ok":
@@ -97,7 +108,8 @@ def evaluate_capture(task, *, methods, rapid_python):
             result = dict(base, header=header_score, header_added=bool(confirmed),
                           header_ms=stage_ms if eligible else None, status=stage)
             results[method] = dict(
-                row=result, raw_exact=exact, ocr_ms=ocr_ms, ocr_status=ocr_status, wall_ms=stage_ms, status=status,
+                row=result, raw_exact=exact, ocr_ms=reading["ocr_ms"], ocr_status=reading["ocr_status"],
+                wall_ms=stage_ms, status=status,
                 eligible=eligible, candidate_grounded=score(candidate, fixture, region, grounded=inside_region)["grounded"],
             )
     return results
