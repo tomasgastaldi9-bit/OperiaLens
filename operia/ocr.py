@@ -26,7 +26,7 @@ def distance(left, right):
     return row[-1]
 
 
-def recognize(path, method="original", *, psm=3, dpi=None):
+def recognize(path, method="original", *, psm=3, dpi=None, timeout=None):
     start = perf_counter()
     encoded = path.read_bytes()
     if method != "original":
@@ -40,7 +40,8 @@ def recognize(path, method="original", *, psm=3, dpi=None):
     if dpi is not None:
         options.extend(["--dpi", str(dpi)])
     data = subprocess.run(["tesseract", "stdin", "stdout", *options, "tsv"], input=encoded,
-                          capture_output=True, check=True, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
+                          capture_output=True, check=True, timeout=timeout,
+                          env={**os.environ, "OMP_THREAD_LIMIT": "1"})
     tokens, lines = parse_tsv(data.stdout)
     return dict(text="\n".join(" ".join(words) for words in lines.values()),
                 tokens=tokens, latency_ms=(perf_counter() - start) * 1000)

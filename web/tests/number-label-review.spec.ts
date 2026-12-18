@@ -48,3 +48,39 @@ test('recognized label guides manual entry without proposing an invoice number',
     value: 'INV-0128', evidence_box: null, corrected: true, verified: true,
   });
 });
+
+test('a recovered number with evidence stays editable and needs verification', async ({page}) => {
+  const image = await sharp(Buffer.from(
+    '<svg xmlns="http://www.w3.org/2000/svg" width="760" height="510">' +
+    '<rect width="760" height="510" fill="white"/><g font-family="DejaVu Sans" font-size="21" fill="black">' +
+    '<text x="25" y="43">INVOICE</text>' +
+    '<text x="37" y="115">Invoice number</text><text x="350" y="115">INV-00917</text>' +
+    '<text x="622" y="115">Reference</text><text x="37" y="149">Issue date</text>' +
+    '<text x="355" y="149">12/08/2026</text><text x="622" y="149">Date</text></g></svg>',
+  )).png().toBuffer();
+  await page.goto('/review?numberEdgeReview=1');
+  await page.getByLabel('Invoice file').setInputFiles({name: 'column-number.png', mimeType: 'image/png', buffer: image});
+  await expect(page.getByAltText('Original document rendered for OCR')).toBeVisible();
+  const reply = page.waitForResponse(response => response.url().endsWith('/api/extract'));
+  await page.getByRole('button', {name: 'Extract fields'}).click();
+  const original = (await (await reply).json()).original.fields.invoice_number;
+  expect(original).toMatchObject({value: 'INV-00917', state: 'review_required', decision_source: 'rule'});
+  expect(original.evidence_box[0]).toBeGreaterThan(300);
+  const input = page.getByRole('textbox', {name: 'Invoice number value', exact: true});
+  await expect(input).toHaveValue('INV-00917');
+  await input.focus();
+  await expect(page.getByTestId('evidence')).toBeVisible();
+  await expect(page.getByLabel('Verify Invoice number', {exact: true})).not.toBeChecked();
+  await expect(page.getByRole('button', {name: 'Export JSON'})).toBeDisabled();
+  await input.fill('INV-00918');
+  await expect(page.getByTestId('evidence')).toHaveCount(0);
+  for (const field of FIELDS) await page.getByLabel('Verify ' + LABELS[field], {exact: true}).check();
+  await page.getByLabel('I confirm my review of all seven fields.').check();
+  const download = page.waitForEvent('download');
+  await page.getByRole('button', {name: 'Export JSON'}).click();
+  const artifact = JSON.parse(await readFile(await (await download).path(), 'utf8'));
+  expect(artifact.original.fields.invoice_number.value).toBe('INV-00917');
+  expect(artifact.human_review.fields.invoice_number).toEqual({
+    value: 'INV-00918', evidence_box: null, corrected: true, verified: true,
+  });
+});
