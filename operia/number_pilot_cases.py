@@ -53,6 +53,9 @@ def write_cases(output):
         csv.writer(file).writerow(("revisor_anonimo", "caso", "modo", "duracion_ms", "numero_verificado", "pidio_otra_captura"))
     (output / "LEEME.md").write_text(
         "# Ejercicio sintético de revisión\n\n"
+        "Usá el worker Python con OPERIA_REVIEW_NUMBER_LABEL=1 y abrí /review?numberEdgeReview=1. "
+        "En el modo de control, configurá OPERIA_REVIEW_NUMBER_HEADER=0. En el modo piloto, usá 1. "
+        "Reiniciá la API al cambiar de modo para cargar la configuración del worker.\n\n"
         "Revisá los seis casos de un grupo con la segunda lectura deshabilitada y los seis del otro grupo con ella habilitada. "
         "Invertí el orden y la asignación de grupos entre revisores. Mantené el aviso de etiqueta habilitado en ambos modos.\n\n"
         "Empezá a medir cuando aparecen los campos extraídos y terminá al verificar el número. Registrá el número verificado "
