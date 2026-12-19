@@ -6,6 +6,7 @@ from statistics import median
 from operia.dataset import SIZE
 from operia.header_policy_experiment import DATE_VALUE, ID_VALUE
 from operia.number_edge_guard import RIGHT_MARGIN
+from operia.number_role_evidence import compact
 from operia.public_invoice_benchmark import evidence, located_rows
 
 # Tesseract's English dictionary reads abbreviated number signs in several forms.
@@ -113,7 +114,7 @@ def localized_number_evidence(tokens):
                     number_slots.append((anchor, same_row, below))
                 continue
             reason = REASONS[role]
-            competing.extend((token["text"], token["image_box"], reason)
+            competing.extend((compact(token["text"]), token["image_box"], reason)
                              for start, end, token in spans if match.start() <= start and end <= match.end())
             region_tokens = same_row[:3] if role == "date" else same_row[:1]
             if below is not None and not region_tokens:
@@ -122,7 +123,7 @@ def localized_number_evidence(tokens):
                 value = candidate(token, role)
                 box = token["image_box"]
                 if value and box[0] - anchor[2] <= 22 * height:
-                    competing.append((value, box, reason))
+                    competing.append((compact(value), box, reason))
                     if role == "date":
                         support.append((anchor, box))
                     break
