@@ -1,0 +1,66 @@
+[
+  {
+    "id": "es-ticketbai-credit-note.adjustment.es",
+    "language": "es",
+    "layout": "gobl_credit_note",
+    "path": "es-ticketbai-credit-note.adjustment.es.png",
+    "sha256": "a7d7f396a1729fb998ea31bcd155248f1971e220376c77c83041ab19a43a7596",
+    "number": "FR-012",
+    "box": [
+      149.1403,
+      33.2454,
+      190.521,
+      39.8136
+    ],
+    "source_url": "https://github.com/invopop/gobl.html/blob/fa07f767fdd19c489693fb9621cb3d0e24383fc4/examples/out/es-ticketbai-credit-note.adjustment.es.html",
+    "reference_url": "https://github.com/invopop/gobl.html/blob/fa07f767fdd19c489693fb9621cb3d0e24383fc4/examples/es-ticketbai-credit-note.adjustment.es.json"
+  },
+  {
+    "id": "es-verifactu-credit-note.adjustment.es",
+    "language": "es",
+    "layout": "gobl_credit_note",
+    "path": "es-verifactu-credit-note.adjustment.es.png",
+    "sha256": "862831bceb3a77298c01b2dd009158c2c439c8700700158c36f84465187d3e43",
+    "number": "CN-0131232328387092873491782093478910237840917283904710923874",
+    "box": [
+      29.2997,
+      40.1999,
+      375.6983,
+      53.7227
+    ],
+    "source_url": "https://github.com/invopop/gobl.html/blob/fa07f767fdd19c489693fb9621cb3d0e24383fc4/examples/out/es-verifactu-credit-note.adjustment.es.html",
+    "reference_url": "https://github.com/invopop/gobl.html/blob/fa07f767fdd19c489693fb9621cb3d0e24383fc4/examples/es-verifactu-credit-note.adjustment.es.json"
+  },
+  {
+    "id": "sped-da-danfe",
+    "language": "pt",
+    "layout": "danfe_homologacao",
+    "path": "danfe.pdf",
+    "sha256": "fdeb9ba58f2b632d625b18bdf4a4002501e54ed7a6035370fd58d9e9ff3ccf87",
+    "number": "992346",
+    "box": [
+      265.5174,
+      48.1722,
+      308.1085,
+      59.3792
+    ],
+    "source_url": "https://github.com/nfephp-org/sped-da/blob/cfc671ac2a5e9c7082e467e5f3fb94836ded49ea/examples/nfe/test.pdf",
+    "reference_url": "https://github.com/nfephp-org/sped-da/blob/cfc671ac2a5e9c7082e467e5f3fb94836ded49ea/examples/nfe/test.pdf"
+  },
+  {
+    "id": "sped-da-danfse",
+    "language": "pt",
+    "layout": "danfse_preview",
+    "path": "danfse.png",
+    "sha256": "5574f0cbaff9d0dc93898ba40423ce710420f6f2d56d4ebd3a9dcf7b466c1c36",
+    "number": "987654321",
+    "box": [
+      11.0278,
+      44.4615,
+      56.977,
+      48.3846
+    ],
+    "source_url": "https://github.com/nfephp-org/sped-da/blob/cfc671ac2a5e9c7082e467e5f3fb94836ded49ea/docs/assets/danfse-v2-preview.png",
+    "reference_url": "https://github.com/nfephp-org/sped-da/blob/cfc671ac2a5e9c7082e467e5f3fb94836ded49ea/examples/nfse/fixtures/nfse-v2.xml"
+  }
+]
