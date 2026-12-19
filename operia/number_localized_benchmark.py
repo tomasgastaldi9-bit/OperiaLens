@@ -107,7 +107,7 @@ def compare(task):
             with pdf_page(data, inspect_text=False) as (raster, _, _):
                 data = png(raster)
     else:
-        data, truth = (synthetic if cohort == "previous" else fixture)(*args)
+        data, truth = (fixture if cohort == "reserved" else synthetic)(*args)
     doc = route(data, "ocr", inspect_text=False)
     read = any(token["text"] == truth["number"] and overlap(token["image_box"], truth["box"])
                for token in doc["tokens"])
@@ -153,9 +153,13 @@ def summarize(rows):
 
 
 def run(jobs, cohort, public_manifest, public_root):
-    cases = ([(language, layout, index) for language in LANGUAGES for layout in PREVIOUS_LAYOUTS for index in range(6)]
-             if cohort == "previous" else
-             [(language, layout, scenario) for language in LANGUAGES for layout in LAYOUTS for scenario in SCENARIOS])
+    if cohort == "reserved":
+        cases = [(language, layout, scenario)
+                 for language in LANGUAGES for layout in LAYOUTS for scenario in SCENARIOS]
+    else:
+        variant = int(cohort == "date_challenge")
+        cases = [(language, layout, index, variant)
+                 for language in LANGUAGES for layout in PREVIOUS_LAYOUTS for index in range(6)]
     tasks = [(cohort, args) for args in cases]
     external = json.loads(public_manifest.read_text()) if public_manifest else []
     with ProcessPoolExecutor(max_workers=jobs) as pool:
@@ -175,7 +179,7 @@ def run(jobs, cohort, public_manifest, public_root):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cohort", choices=("previous", "reserved"), default="reserved")
+    parser.add_argument("--cohort", choices=("previous", "reserved", "date_challenge"), default="reserved")
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--public-manifest", type=Path)

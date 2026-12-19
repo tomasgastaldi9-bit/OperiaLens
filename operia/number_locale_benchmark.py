@@ -35,14 +35,15 @@ def png(raster):
     return output.getvalue()
 
 
-def synthetic(language, layout, index):
+def synthetic(language, layout, index, variant=0):
     title, labels, date, order, reference, item, amount, tax, total = LANGUAGES[language]
     raster = Image.new("L", SIZE, 255)
     draw = ImageDraw.Draw(raster)
     family = "DejaVuSans" if layout in ("inline", "right_header", "two_column") else "DejaVuSerif"
     font = ImageFont.truetype(str(FONT_DIR / f"{family}.ttf"), 25 if layout != "number_stamp" else 20)
     headline = ImageFont.truetype(str(FONT_DIR / f"{family}.ttf"), 38)
-    date_value, po_value = f"{10 + index:02}/07/2026", f"OC-{58100 + index}"
+    date_value = f"{10 + index:02}/{7 + variant:02}/2026"
+    po_value = f"OC-{58100 + 133 * variant + index}"
     competitors = {"date": [], "purchase_order": [], "reference": []}
 
     def put(x, y, text, face=font):
@@ -54,8 +55,9 @@ def synthetic(language, layout, index):
                 competitors[role].append(canonical_box(box, *SIZE))
         return box
 
-    number = (f"AB-{30140 + index}", f"000{742 + index}", f"A-0003-{86000 + index}",
-              f"FT/2026/{524 + index}", None, None)[index]
+    serial = index + 29 * variant
+    number = (f"AB-{30140 + serial}", f"000{742 + serial}", f"A-0003-{86000 + serial}",
+              f"FT/2026/{524 + serial}", None, None)[index]
     label = labels[(index + (DEVELOPMENT + RESERVED).index(layout)) % len(labels)]
     put(50, 26, title, headline)
     put(50, 95, "Empresa Modelo")
@@ -106,8 +108,9 @@ def synthetic(language, layout, index):
         put(50, 263, f"{order} {po_value}")
     label_box = canonical_box(put(x, y, label), *SIZE)
     box = canonical_box(put(value_x, value_y, number), *SIZE) if number else None
+    fixture_id = f"{language}-{layout}-{index}" if variant == 0 else f"{language}-{layout}-{index}-v{variant}"
     return png(raster), dict(
-        id=f"{language}-{layout}-{index}", language=language, layout=layout,
+        id=fixture_id, language=language, layout=layout,
         number=number, box=box, label=label, label_box=label_box, competitors=competitors,
     )
 
