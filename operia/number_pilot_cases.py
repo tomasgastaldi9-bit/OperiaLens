@@ -8,6 +8,11 @@ from PIL import Image, ImageDraw, ImageFont
 from operia.dataset import FONT_DIR, SIZE
 
 SCENARIOS = ("inline", "column", "near-margin", "cut", "missing", "competing")
+DEMO_CASES = (
+    ("number-recovery.png", "inline", "INV-09018"),
+    ("number-cutoff.png", "label-at-edge", "INV-09021"),
+    ("number-complete.png", "near-margin", "INV-09020"),
+)
 
 
 def make_image(number, scenario, serial):
@@ -15,11 +20,14 @@ def make_image(number, scenario, serial):
     draw = ImageDraw.Draw(raster)
     font = ImageFont.truetype(str(FONT_DIR / "DejaVuSans.ttf"), 21)
     for text, x, y in (("INVOICE", 37, 25), ("Example Office Supply", 37, 62),
-                       ("Issue date", 37, 130), ("12/08/2026", 355, 130),
+                       ("Issue date", 37, 130), ("12/08/2026", 770 if scenario == "label-at-edge" else 355, 130),
                        ("Subtotal: 25.00", 37, 240), ("Tax: 2.00", 37, 279), ("Total: 27.00", 37, 316)):
         draw.text((x, y), text, font=font, fill=20)
     if scenario == "inline":
         draw.text((37, 96), "Invoice number: " + number, font=font, fill=20)
+    elif scenario == "label-at-edge":
+        draw.text((758, 96), "Invoice number:", font=font, fill=20, anchor="ra")
+        draw.text((770, 96), number, font=font, fill=20)
     elif scenario in ("near-margin", "cut"):
         draw.text((758 if scenario == "near-margin" else 778, 96),
                   "Invoice number: " + number, font=font, fill=20, anchor="ra")
@@ -66,7 +74,15 @@ def write_cases(output):
     )
 
 
+def write_demo(output):
+    output.mkdir(parents=True, exist_ok=True)
+    for filename, scenario, number in DEMO_CASES:
+        make_image(number, scenario, 0).save(output / filename)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
-    write_cases(parser.parse_args().output)
+    parser.add_argument("--demo", action="store_true")
+    args = parser.parse_args()
+    (write_demo if args.demo else write_cases)(args.output)

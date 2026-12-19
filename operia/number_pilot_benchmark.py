@@ -20,6 +20,7 @@ from operia.pilot import overlap
 from operia.serving.api import create_app
 
 TOKEN = "invoice-pilot-local-synthetic-token"
+MIN_ORIGINAL_GAINS = 8
 
 
 def captures(directory, fixtures, source):
@@ -102,12 +103,28 @@ def benchmark(directory, fixtures, source):
     return outcomes
 
 
+def regression_failures(profiles, *, min_original_gains=MIN_ORIGINAL_GAINS):
+    failures = []
+    for profile, row in profiles.items():
+        for key in ("wrong_new", "on_clipped", "changed_existing", "changed_other_fields"):
+            if row[key]:
+                failures.append(f"{profile}: {key}={row[key]}")
+        for mode in ("baseline_runtime", "trial_runtime"):
+            runtime = row[mode]
+            if runtime["statuses"] != {"ok": row["documents"]} or runtime["timeout_count"]:
+                failures.append(f"{profile}: {mode} did not complete all requests within 25 seconds")
+    if profiles.get("original", {}).get("gains", 0) < min_original_gains:
+        failures.append(f"original: expected at least {min_original_gains} new grounded invoice numbers")
+    return failures
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--directory", required=True, type=Path)
     parser.add_argument("--source", choices=("ledger", "fatura"), required=True)
     parser.add_argument("--previous", nargs="+", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
+    parser.add_argument("--check", action="store_true", help="Exit with an error if the pilot quality gates fail")
     args = parser.parse_args()
     if args.source == "ledger":
         fixtures = check_reserved(args.directory, args.previous)
@@ -116,6 +133,9 @@ if __name__ == "__main__":
         fixtures = check_fatura(args.directory, args.previous)
         revision, checksum = FATURA_REVISION, TRAIN_SHA256
     report = benchmark(args.directory, fixtures, args.source)
+    failures = regression_failures(report)
     args.output.write_text(json.dumps(dict(source=args.source, revision=revision, checksum=checksum,
                                           documents=[{k: doc[k] for k in ("id", "sha256", "layout")} for doc in fixtures],
-                                          profiles=report), indent=2) + "\n")
+                                          profiles=report, regression_failures=failures), indent=2) + "\n")
+    if args.check and failures:
+        raise SystemExit("\n".join(failures))

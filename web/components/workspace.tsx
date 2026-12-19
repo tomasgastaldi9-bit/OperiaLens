@@ -52,6 +52,7 @@ export function Workspace() {
   const [exporting, setExporting] = useState(false);
   const [exportNote, setExportNote] = useState('');
   const [ready, setReady] = useState<boolean>();
+  const [numberRecovery, setNumberRecovery] = useState<boolean>();
   const [dragging, setDragging] = useState(false);
   const [now, setNow] = useState(0);
   const [attempts, setAttempts] = useState(0);
@@ -73,7 +74,12 @@ export function Workspace() {
 
   useEffect(() => {
     const aborter = new AbortController();
-    void fetch('/api/ready', {signal: aborter.signal}).then(res => setReady(res.ok)).catch(() => {
+    void fetch('/api/ready', {signal: aborter.signal}).then(async response => {
+      const status = response.ok ? await response.json() : null;
+      if (aborter.signal.aborted) return;
+      setReady(response.ok);
+      setNumberRecovery(response.ok ? status?.numberRecovery === true : undefined);
+    }).catch(() => {
       if (!aborter.signal.aborted) setReady(false);
     });
     return () => { aborter.abort(); controller.current?.abort(); URL.revokeObjectURL(previewUrl.current); };
@@ -170,13 +176,15 @@ export function Workspace() {
   }
 
   async function sample(name: string) {
+    const type = fileMime(name);
+    if (!type) return;
     reset();
     const id = generation.current;
     try {
       const response = await fetch('/samples/' + name, {signal: AbortSignal.timeout(5000)});
       if (!response.ok) throw new Error('Sample unavailable');
       const bytes = await response.blob();
-      if (id === generation.current) choose(new File([bytes], name, {type: 'application/pdf'}));
+      if (id === generation.current) choose(new File([bytes], name, {type}));
     } catch {
       if (id === generation.current) setProblem({message: 'The sample could not be loaded.'});
     }
@@ -258,6 +266,17 @@ export function Workspace() {
         <p>Date pilot · {pilotRows.length} exported cases recorded</p>
         <button className="secondary" disabled={!pilotRows.length} onClick={downloadPilot}>Download pilot CSV</button>
       </div>}
+      {edgeReviewTrial && <section className="samples number-samples" aria-label="Invoice number examples">
+        <div>
+          <strong>Try invoice number recovery</strong>
+          <p>{numberRecovery === false
+            ? 'Recovery is disabled on this service. The examples use the standard extractor.'
+            : 'Choose a synthetic invoice, then extract its fields.'}</p>
+        </div>
+        <button type="button" className="secondary" onClick={() => void sample('number-recovery.png')}>Recoverable number</button>
+        <button type="button" className="secondary" onClick={() => void sample('number-cutoff.png')}>Cropped number</button>
+        <button type="button" className="secondary" onClick={() => void sample('number-complete.png')}>Complete number near the edge</button>
+      </section>}
       <input type="file" className="sr-only" aria-label="Invoice file" ref={input} accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff"
         onChange={event => {const document = event.target.files?.[0]; event.target.value = ''; if (document) choose(document);}}/>
       <div className="surface">

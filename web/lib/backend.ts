@@ -50,14 +50,16 @@ export function sign(original: Extraction) {
 export async function readiness() {
   if (process.env.OPERIA_OCR === 'embedded') {
     const {access} = await import('node:fs/promises');
-    return access(process.cwd() + '/node_modules/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz')
+    const ready = await access(process.cwd() + '/node_modules/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz')
       .then(()=>true,()=>false);
+    return {ready, numberRecovery: false};
   }
   try {
     const url = process.env.OPERIA_API_URL ?? 'http://127.0.0.1:3000';
     const response = await fetch(new URL('/ready', url), {cache: 'no-store', signal: AbortSignal.timeout(2000)});
-    return response.ok && (await response.json()).status === 'ready';
-  } catch { return false; }
+    const status = response.ok ? await response.json() : null;
+    return {ready: status?.status === 'ready', numberRecovery: status?.number_recovery === true};
+  } catch { return {ready: false, numberRecovery: false}; }
 }
 
 export async function documentRequest(request: Request, operation: 'extract' | 'preview') {

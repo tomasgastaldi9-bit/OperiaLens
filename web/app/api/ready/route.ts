@@ -4,6 +4,6 @@ import { readiness } from '../../../lib/backend';
 export async function GET(request: Request) {
   const rejected = await guard(request);
   if (rejected) return rejected;
-  const ready = await readiness();
-  return Response.json({ready}, {status: ready ? 200 : 503, headers: {'Cache-Control': 'no-store'}});
+  const status = await readiness();
+  return Response.json(status, {status: status.ready ? 200 : 503, headers: {'Cache-Control': 'no-store'}});
 }

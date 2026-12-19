@@ -37,6 +37,7 @@ p { color:var(--muted); }
 .samples { display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-top:19px; padding:6px 0; }
 .samples div { margin-right:auto; }
 .samples p { font-size:12px; margin-top:3px; }
+.number-samples { margin:0 0 16px; padding:12px; border:1px solid var(--line); border-radius:10px; background:#fff; }
 .review-heading,.review-action { padding:17px 20px; }
 .review-heading { display:flex; justify-content:space-between; gap:8px; align-items:start; border-bottom:1px solid var(--line); }
 .review-heading p,.review-action p { font-size:13px; margin:3px 0 9px; }

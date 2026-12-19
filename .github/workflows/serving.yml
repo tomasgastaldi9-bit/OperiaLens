@@ -2,9 +2,9 @@ name: Serving smoke tests
 on:
   push:
     branches: [main]
-    paths: [operia/**, tests/test_serving.py, tests/test_real_invoice.py, reports/session13/registry/**, reports/session13/ocr.json, reports/session13/runtime-requirements.txt, Dockerfile, compose.yaml, uv.lock, pyproject.toml, .github/workflows/serving.yml]
+    paths: [operia/**, tests/test_serving.py, tests/test_real_invoice.py, tests/test_number_pilot_gate.py, web/public/samples/number-*.png, reports/session13/registry/**, reports/session13/ocr.json, reports/session13/runtime-requirements.txt, Dockerfile, compose.yaml, uv.lock, pyproject.toml, .github/workflows/serving.yml]
   pull_request:
-    paths: [operia/**, tests/test_serving.py, tests/test_real_invoice.py, reports/session13/registry/**, reports/session13/ocr.json, reports/session13/runtime-requirements.txt, Dockerfile, compose.yaml, uv.lock, pyproject.toml, .github/workflows/serving.yml]
+    paths: [operia/**, tests/test_serving.py, tests/test_real_invoice.py, tests/test_number_pilot_gate.py, web/public/samples/number-*.png, reports/session13/registry/**, reports/session13/ocr.json, reports/session13/runtime-requirements.txt, Dockerfile, compose.yaml, uv.lock, pyproject.toml, .github/workflows/serving.yml]
 permissions:
   contents: read
 concurrency:
@@ -25,4 +25,4 @@ jobs:
           cp reports/session13/runtime-requirements.txt /tmp/operia-runtime-expected.txt
           uv export --locked --no-default-groups --group serving --no-emit-project --format requirements-txt -o reports/session13/runtime-requirements.txt
           cmp /tmp/operia-runtime-expected.txt reports/session13/runtime-requirements.txt
-          OPERIA_VERIFY_LEAN=1 uv run --locked --no-default-groups --group serving --group serving-test pytest -q tests/test_serving.py tests/test_real_invoice.py
+          OPERIA_VERIFY_LEAN=1 uv run --locked --no-default-groups --group serving --group serving-test pytest -q tests/test_serving.py tests/test_real_invoice.py tests/test_number_pilot_gate.py
