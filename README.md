@@ -20,6 +20,10 @@ docker compose up --build --wait
 
 Open `http://127.0.0.1:3001/review` and sign in as `reviewer` with the web password. Choose **Digital PDF**, then **Extract fields**. Select **Total** to inspect its evidence, verify all seven fields including the blank supplier, confirm the review, and export JSON or CSV. FastAPI listens separately on port 3000. For a host-only setup or to reproduce browser validation, follow the [session 14 runbook](reports/session14/README.md).
 
+### Invoice number demo
+
+Start Compose with `OPERIA_REVIEW_NUMBER_LABEL=1 OPERIA_REVIEW_NUMBER_HEADER=1 docker compose up --build --wait` and open `http://127.0.0.1:3001/review?numberEdgeReview=1`. The workspace has synthetic examples for a recoverable number, a crop, and a complete number near the edge. The [demo and regression runbook](reports/ml_v4/invoice_number_demo.md) includes automatic checks that use the real OCR worker.
+
 ## Architecture
 
 ```mermaid

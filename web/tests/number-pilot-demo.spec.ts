@@ -50,6 +50,7 @@ test('built-in number examples use OCR, preserve evidence and export reviewed ed
   await expect(exportJson).toBeDisabled();
   await extract('Complete number near the edge');
   await expect(field).toHaveValue('INV-09020');
+  await expect(page.getByText('The number is close to the image edge.', {exact: false})).toBeVisible();
   await expect(verify).not.toBeChecked();
   await expect(exportJson).toBeDisabled();
 });
