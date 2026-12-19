@@ -1,0 +1,4618 @@
+{
+  "implementation_commit": "42c28d1",
+  "design_holdout_commit": "6c44471",
+  "date_challenge_commit": "be42c08",
+  "configuration": {
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "tesseract": "5.5.0",
+    "ocr_language": "eng",
+    "eng_traineddata_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212"
+  },
+  "development": {
+    "cohort": "previous",
+    "total": {
+      "documents": 48,
+      "expected_numbers": 32,
+      "before_correct": 9,
+      "after_correct": 46,
+      "before_numbers": 0,
+      "after_numbers": 30,
+      "before_date_confusions": 9,
+      "after_date_confusions": 0,
+      "after_incorrect_suggestions": 0,
+      "lost_correct": 0,
+      "new_incorrect": 0,
+      "other_fields_changed": 0
+    },
+    "by_language": {
+      "es": {
+        "documents": 24,
+        "expected_numbers": 16,
+        "before_correct": 4,
+        "after_correct": 24,
+        "before_numbers": 0,
+        "after_numbers": 16,
+        "before_date_confusions": 5,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      },
+      "pt": {
+        "documents": 24,
+        "expected_numbers": 16,
+        "before_correct": 5,
+        "after_correct": 22,
+        "before_numbers": 0,
+        "after_numbers": 14,
+        "before_date_confusions": 4,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      }
+    },
+    "documents": [
+      {
+        "id": "es-right_header-0",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "0d7e45831dec40428fffd9a55a5fbd9cd06f3fcb5e76a91ef8d7413ef04d61a2",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30140",
+          "box": [
+            459.8,
+            51.0,
+            561.64,
+            61.674418604651166
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-1",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "07de7eedddb4e18e12c4e189743a2219cdd205f934002ae3701918901207854e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "wrong_suggestion",
+          "value": "11/07/2026",
+          "box": [
+            538.08,
+            87.17441860465117,
+            643.72,
+            99.62790697674419
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000743",
+          "box": [
+            414.96,
+            52.77906976744186,
+            484.88,
+            63.45348837209303
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-2",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "59f14f8c89cc2321b6adcaa561f3a8130aef20d58ddd2672b7efdfc8613d43fe",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86002",
+          "box": [
+            548.72,
+            54.55813953488372,
+            681.72,
+            65.23255813953489
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-3",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "5beeda463e15b7fb08f3bdd9919d302d73ec94babbc9126bd9b9e28d73dc75ba",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/527",
+          "box": [
+            503.88,
+            56.33720930232558,
+            620.16,
+            68.79069767441861
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-4",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "2469412a6d623b23f3b64b33c62da65c77fc015999be61be55a04c962af76d6d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-5",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "1ed4998c56f4480bcdffb42898e0530ae0e8318d8353033c00972fef46807e3e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "15/07/2026",
+          "box": [
+            538.08,
+            94.29069767441861,
+            643.72,
+            106.74418604651163
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-0",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "73d73ee2487b80423b8c1b131cbcbfba13dc6decf776c8610f0519c759de7e56",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30140",
+          "box": [
+            39.52,
+            141.13953488372093,
+            133.0,
+            151.8139534883721
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-1",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "63a11b9a08d5a914cc34771b2d36ff74fe059be0793c19fd7755b6830dbcd516",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000743",
+          "box": [
+            41.04,
+            141.7325581395349,
+            110.96,
+            152.40697674418604
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-2",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "66e87395a8520a10462fb273912b55dbaf3da21911cf7c444c438700d9980e77",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86002",
+          "box": [
+            39.52,
+            142.32558139534885,
+            173.28,
+            153.0
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-3",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "81b8e951e1db395dff08333f0f188e4e9a88114f29356d9b2b6b539cae6b7d81",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/527",
+          "box": [
+            40.28,
+            142.91860465116278,
+            161.12,
+            155.37209302325581
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-4",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "c974dbccca9a3a62b5f88690b46bd61fcc2112414ead4fa6cb7f3cce5e39444b",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "14/07/2026",
+          "box": [
+            279.68,
+            143.51162790697674,
+            385.32,
+            155.96511627906978
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-5",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "703fd1e4a769ae14d18507d5e52cf8b9b491bd58ccda6a51f45db6795addf87e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-0",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "94b69cc9ae16233e4a9b57967ae58cd44e19888751b64f35181e4be6e8a89ea9",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30140",
+          "box": [
+            273.6,
+            110.8953488372093,
+            365.56,
+            121.56976744186046
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-1",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "b19665a0300d445ce8c951ec3798a8e1fdb938be35677ce7aa9e31de2713fa1d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000743",
+          "box": [
+            275.12,
+            112.67441860465117,
+            345.04,
+            123.34883720930233
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-2",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "a3cdcf8b14266073da6a4b51ced7407161980562c4b37b9c5c56c86a702920d4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86002",
+          "box": [
+            273.6,
+            114.45348837209302,
+            406.6,
+            125.12790697674419
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-3",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "a54b954ac1f4f3c9f774f353bc6000479d9cef45dc7c4dda8006040972c38d64",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/527",
+          "box": [
+            275.12,
+            116.23255813953489,
+            391.4,
+            128.6860465116279
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-4",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "4ecf08f14b0cb0c3c25bbd719999fa10626426a443e9b14a8f31512ab736681e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-5",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "32315c62ac2f193d4101095fd264e4d36a4423f8192d47088209ce492b339f98",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "15/07/2026",
+          "box": [
+            275.88,
+            154.77906976744185,
+            381.52,
+            167.2325581395349
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-0",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "56f988f466736a037193032a3e368bb075a3080c5b992fcc60a88999bcd2d580",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30140",
+          "box": [
+            544.16,
+            113.86046511627907,
+            619.4,
+            122.75581395348837
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-1",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "6cb2ce91e6cc9bc7f4cdb5dac93f9f1413992a0d58b12ce56e2fe4a843a9eef7",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000743",
+          "box": [
+            544.92,
+            115.04651162790698,
+            601.16,
+            123.94186046511628
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-2",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "49cb6bcd9fe4a65c945089d60159107f066d34975ffa5235aec21e85ac7092fa",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86002",
+          "box": [
+            544.16,
+            116.23255813953489,
+            651.32,
+            125.12790697674419
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-3",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "62d4a7531bd2d2a208219b62258350da9a4667735f58607c168463cbf3035c29",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/527",
+          "box": [
+            544.92,
+            117.4186046511628,
+            641.44,
+            126.90697674418605
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-4",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "90306ec6f809d08b2b5beeabefe9b9320036821c034f3e8be6b12b57244d7b4a",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "14/07/2026",
+          "box": [
+            183.92,
+            126.90697674418605,
+            269.04,
+            136.3953488372093
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-5",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "9f69b7358b04dcb1db2b3225aa8d7ff716cdb81e031d64a51b050932b1262d7c",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-0",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "785b3191c40aa0f4b6fe4a9ee4ff49f64594a4fd7c92d6cdc699553c029832b6",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "wrong_suggestion",
+          "value": "10/07/2026",
+          "box": [
+            532.0,
+            85.3953488372093,
+            637.64,
+            97.84883720930233
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-1",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "97dc9ed5daf52aa66c0ba9845af668c211371f4e45240e97c98ce98d1b427980",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000743",
+          "box": [
+            528.2,
+            52.77906976744186,
+            598.12,
+            63.45348837209303
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-2",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "04308ab733b39f9f81a41e1180992aaad5127214b40fab02fc61220bccecb166",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86002",
+          "box": [
+            538.08,
+            54.55813953488372,
+            671.08,
+            65.23255813953489
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-3",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "91cb507bc3be4acbb5c063585145b9248a8e547328e1ca9f0bbb6b773a2eff76",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/527",
+          "box": [
+            493.24,
+            56.33720930232558,
+            609.52,
+            68.79069767441861
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-4",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "2ae7e28ab4fbd9610fea3b0e402bbe93b25394396653746a506287ddfefdc57e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-5",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "54b09e6bea96f01dad393785b032682a72eaae3d3b934f09cf687bd8ca74d863",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-0",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "fb326f75aa7080b9b60f32a580631fe783b3c1d83b3189a7597faabc2b12871f",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30140",
+          "box": [
+            39.52,
+            141.13953488372093,
+            133.0,
+            151.8139534883721
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-1",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "453a289c8f4798a08964e77abcda0fbda78f389c8ba2de3edc89019f788804d3",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000743",
+          "box": [
+            41.04,
+            141.7325581395349,
+            110.96,
+            152.40697674418604
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-2",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "b20bcb792c3aa8860d76032b09ad93dd6b856c49c1b3aaf43e31748efb561c7c",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86002",
+          "box": [
+            39.52,
+            142.32558139534885,
+            173.28,
+            153.0
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-3",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "f67f53a55e69fd7f91c474e3be7317f6357ddceca5d64e2b6c66be026e56b9c4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/527",
+          "box": [
+            40.28,
+            142.91860465116278,
+            161.12,
+            155.37209302325581
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-4",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "d924cba2993ee0cc3b07029d1c3a559e12b81779e0f56b3347bd0be2b1f57aca",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-5",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "045e3d7abe7f2e691a1f410e832897eee3331144977be187a38e9aa6ecd62816",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-0",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "53b1ad277e402ab6eb5b0aec87cfd617639af731231f688a6b78597b4f45899d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30140",
+          "box": [
+            273.6,
+            110.8953488372093,
+            365.56,
+            121.56976744186046
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-1",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "ed231f5e1262e9db07dc2c7022a251c2df2df1f4d575c46ddc564a0868c7a1f3",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000743",
+          "box": [
+            275.12,
+            112.67441860465117,
+            345.04,
+            123.34883720930233
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-2",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "d71e99fff04562dc6aa3970441623d920b2aa2374c0956f103ccf51b9cc64729",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86002",
+          "box": [
+            273.6,
+            114.45348837209302,
+            406.6,
+            125.12790697674419
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-3",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "0f7c84696fb9e24e55d2ce2c7d0797fc4701f842e661ad6251e02642ffbbe0d4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/527",
+          "box": [
+            275.12,
+            116.23255813953489,
+            391.4,
+            128.6860465116279
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-4",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "cd748d65e3d3ddf3932fd155a5c9075463ed66c8df1ab687eb3db3e01358f6cc",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-5",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "476518f3c315b7557f4052dfc515f19c9d189c149744fc9522eba6345e49008d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "15/07/2026",
+          "box": [
+            275.88,
+            154.77906976744185,
+            381.52,
+            167.2325581395349
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-0",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "2a347120b130d2de0cc9d9788a5151fa4d57c63f40ca7f12d4db5437280bb0d1",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30140",
+          "box": [
+            544.16,
+            113.86046511627907,
+            619.4,
+            122.75581395348837
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-1",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "48489813b8a906643d67e1a17edd5e9c10a289db5677c35fc312be639fbf0760",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000743",
+          "box": [
+            544.92,
+            115.04651162790698,
+            601.16,
+            123.94186046511628
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-2",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "c0e8780ca4a955c1a2a55293d833f38e4ff973379f3c5b177c20dcceed10283d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-3",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "39ad18b784eefc98ca0e27a691ffbb311131d71feaa4d8c5485d820cfdc63234",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/527",
+          "box": [
+            544.92,
+            117.4186046511628,
+            641.44,
+            126.90697674418605
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-4",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "5e78091c4a4ed1bb60fd09f8896ddcf149caa2840c1836dba5875cd2dd0d0b9c",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "14/07/2026",
+          "box": [
+            176.32,
+            126.90697674418605,
+            262.2,
+            136.3953488372093
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-5",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "dbf49a9868496d3c32f7e4455e41d80c353fbf9699beb8b662589b93c6739dca",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "15/07/2026",
+          "box": [
+            176.32,
+            126.90697674418605,
+            262.2,
+            136.3953488372093
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      }
+    ],
+    "public": {
+      "total": {
+        "documents": 0,
+        "expected_numbers": 0,
+        "before_correct": 0,
+        "after_correct": 0,
+        "before_numbers": 0,
+        "after_numbers": 0,
+        "before_date_confusions": 0,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      },
+      "documents": []
+    },
+    "passes": true
+  },
+  "reserved": {
+    "cohort": "reserved",
+    "total": {
+      "documents": 64,
+      "expected_numbers": 40,
+      "before_correct": 25,
+      "after_correct": 61,
+      "before_numbers": 1,
+      "after_numbers": 37,
+      "before_date_confusions": 0,
+      "after_date_confusions": 0,
+      "after_incorrect_suggestions": 0,
+      "lost_correct": 0,
+      "new_incorrect": 0,
+      "other_fields_changed": 0
+    },
+    "by_language": {
+      "es": {
+        "documents": 32,
+        "expected_numbers": 20,
+        "before_correct": 13,
+        "after_correct": 31,
+        "before_numbers": 1,
+        "after_numbers": 19,
+        "before_date_confusions": 0,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      },
+      "pt": {
+        "documents": 32,
+        "expected_numbers": 20,
+        "before_correct": 12,
+        "after_correct": 30,
+        "before_numbers": 0,
+        "after_numbers": 18,
+        "before_date_confusions": 0,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      }
+    },
+    "documents": [
+      {
+        "id": "es-divided_header-serial",
+        "language": "es",
+        "layout": "divided_header",
+        "scenario": "serial",
+        "sha256": "5de55161e6610a4f1d5630e96614dafe35dd516dd9fc3ba73b2259c36d458ea9",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-80270",
+          "box": [
+            236.76923076923077,
+            86.80851063829788,
+            328.84615384615387,
+            97.11702127659575
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-divided_header-number",
+        "language": "es",
+        "layout": "divided_header",
+        "scenario": "number",
+        "sha256": "b034f49c7a1823f1519faa2e1317768f17a66902e8a3f3b37b48c0d1e78ad21e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "001974",
+          "box": [
+            192.19230769230768,
+            87.8936170212766,
+            262.34615384615387,
+            98.20212765957447
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-divided_header-series",
+        "language": "es",
+        "layout": "divided_header",
+        "scenario": "series",
+        "sha256": "ae3e66fb8eedd139a025f4e23ed1963aa0ee64e5d823d68f39afd3d83443c9da",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "B-14-62830",
+          "box": [
+            159.30769230769232,
+            88.97872340425532,
+            268.1923076923077,
+            99.2872340425532
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-divided_header-slash",
+        "language": "es",
+        "layout": "divided_header",
+        "scenario": "slash",
+        "sha256": "4e613d26fbbc934238e9298c97f213c40b88e40cd43de15fe02f8bf3ccf34a23",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7840",
+          "box": [
+            103.03846153846153,
+            90.06382978723404,
+            232.3846153846154,
+            101.45744680851064
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-divided_header-same_as_order",
+        "language": "es",
+        "layout": "divided_header",
+        "scenario": "same_as_order",
+        "sha256": "80ab31bc2e152dcfd48abdf81ec97389dfbe056928e2eb1db190fc99e7acd392",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "OC-49384",
+          "box": [
+            237.5,
+            91.14893617021276,
+            331.03846153846155,
+            101.45744680851064
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-divided_header-blank",
+        "language": "es",
+        "layout": "divided_header",
+        "scenario": "blank",
+        "sha256": "f3840fd0165065e0bbf1011a03ff6979133e62aec169201493e7ae3bd521db83",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-divided_header-competing_numbers",
+        "language": "es",
+        "layout": "divided_header",
+        "scenario": "competing_numbers",
+        "sha256": "c0e4074e68fa12c7775433d1ad58106303211f60978cddab0e83f73e7e497339",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-divided_header-foreign_id",
+        "language": "es",
+        "layout": "divided_header",
+        "scenario": "foreign_id",
+        "sha256": "54802dcc94c6f632493b34610c19da010ba48de377f5fc64d8019f84caaa19d4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-side_panel-serial",
+        "language": "es",
+        "layout": "side_panel",
+        "scenario": "serial",
+        "sha256": "520d17118b4c4c00cf3b73b07858d5932af96b11d1a0e6478d3c56ecebd903f1",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-80271",
+          "box": [
+            469.15384615384613,
+            77.58510638297872,
+            557.5769230769231,
+            87.35106382978724
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-side_panel-number",
+        "language": "es",
+        "layout": "side_panel",
+        "scenario": "number",
+        "sha256": "b0edf02f42c57dcd816c684c0cb6df0c855bb39aa491ec6bed59b8570a609df5",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "001975",
+          "box": [
+            470.61538461538464,
+            79.2127659574468,
+            537.8461538461538,
+            88.97872340425532
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-side_panel-series",
+        "language": "es",
+        "layout": "side_panel",
+        "scenario": "series",
+        "sha256": "ab807a96fd565d0139638f3e6c63199eea7cca8f7e6ad1c5c5abe206766d2862",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "B-14-62831",
+          "box": [
+            469.88461538461536,
+            80.84042553191489,
+            573.6538461538462,
+            90.6063829787234
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-side_panel-slash",
+        "language": "es",
+        "layout": "side_panel",
+        "scenario": "slash",
+        "sha256": "11a54d84195491df37b0191b52adeedb749c4ed0e37f38abfbe1e21fb2c01cfa",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7841",
+          "box": [
+            469.88461538461536,
+            82.46808510638297,
+            596.3076923076923,
+            93.86170212765957
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-side_panel-same_as_order",
+        "language": "es",
+        "layout": "side_panel",
+        "scenario": "same_as_order",
+        "sha256": "538271ee8aeb9d389d6f712255992b6fe401610357d7af6f8ab53e7b5300e3a4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "OC-49404",
+          "box": [
+            469.88461538461536,
+            84.09574468085107,
+            561.9615384615385,
+            93.86170212765957
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-side_panel-blank",
+        "language": "es",
+        "layout": "side_panel",
+        "scenario": "blank",
+        "sha256": "9a0d93c6b6f5c47d2c7ed0c3a0a275fc02bddaab2f8071604f325e1cc25866e9",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-side_panel-competing_numbers",
+        "language": "es",
+        "layout": "side_panel",
+        "scenario": "competing_numbers",
+        "sha256": "90de8e2488e9a485ebf929bf861f6f6ebb6e43e26c44370417d0464cd9eb0cad",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-side_panel-foreign_id",
+        "language": "es",
+        "layout": "side_panel",
+        "scenario": "foreign_id",
+        "sha256": "7951f9e84db6a358402b556ab62a472ef529dce071a737dac5a4e0fcf4fd8474",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-bordered_cells-serial",
+        "language": "es",
+        "layout": "bordered_cells",
+        "scenario": "serial",
+        "sha256": "1e94146dff9927be238b8e7cc27f477348b0220604aef78c5aa90d481820bdde",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-80272",
+          "box": [
+            43.84615384615385,
+            125.87234042553192,
+            133.0,
+            143.77659574468086
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-bordered_cells-number",
+        "language": "es",
+        "layout": "bordered_cells",
+        "scenario": "number",
+        "sha256": "387bb488cefcf5f0adf38e2b557a5adbe1d581a80cdffa985852f8e2dcf2163a",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "001976",
+          "box": [
+            48.23076923076923,
+            129.67021276595744,
+            112.53846153846153,
+            139.43617021276594
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-bordered_cells-series",
+        "language": "es",
+        "layout": "bordered_cells",
+        "scenario": "series",
+        "sha256": "8ee48cdbac91481ddf84b94fb0769953bc865703d7f0722c8f92354bf82676b0",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "B-14-62832",
+          "box": [
+            47.5,
+            130.75531914893617,
+            148.34615384615384,
+            140.5212765957447
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-bordered_cells-slash",
+        "language": "es",
+        "layout": "bordered_cells",
+        "scenario": "slash",
+        "sha256": "d919b10436b309bb68b0ed7f604149ee9cfa938b7dd3bbc4f8e7cea7b8e6e007",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7842",
+          "box": [
+            47.5,
+            131.8404255319149,
+            170.26923076923077,
+            142.69148936170214
+          ],
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7842",
+          "box": [
+            47.5,
+            131.8404255319149,
+            170.26923076923077,
+            142.69148936170214
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-bordered_cells-same_as_order",
+        "language": "es",
+        "layout": "bordered_cells",
+        "scenario": "same_as_order",
+        "sha256": "1db09abea6b56c158d0fda7aecd2adfdc01e9b8661738778077d2f0d055c1a33",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "OC-49424",
+          "box": [
+            47.5,
+            132.9255319148936,
+            135.19230769230768,
+            142.69148936170214
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-bordered_cells-blank",
+        "language": "es",
+        "layout": "bordered_cells",
+        "scenario": "blank",
+        "sha256": "a907b0edbeddce4ffff5d032e1bc19a670e7e80d9df16fef31a2c262ab497b4e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-bordered_cells-competing_numbers",
+        "language": "es",
+        "layout": "bordered_cells",
+        "scenario": "competing_numbers",
+        "sha256": "530378fb94acc287c7d8595484829a543d60898775a23f262d3579d2f94fb2bb",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-bordered_cells-foreign_id",
+        "language": "es",
+        "layout": "bordered_cells",
+        "scenario": "foreign_id",
+        "sha256": "12091b4133dca5dd3d1435947470bc639bc0fbbabea611588f24afa515aa0fff",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-document_grid-serial",
+        "language": "es",
+        "layout": "document_grid",
+        "scenario": "serial",
+        "sha256": "785bea2f254346daf882775c75f8a6b83458595840209af43389e6f9935b5cdd",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-80273",
+          "box": [
+            279.88461538461536,
+            103.62765957446808,
+            361.0,
+            112.85106382978724
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-document_grid-number",
+        "language": "es",
+        "layout": "document_grid",
+        "scenario": "number",
+        "sha256": "6a21a11fda54c0d680622ffe45af572e983327bf0932fd360b4c7b1ec37fbbc5",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "001977",
+          "box": [
+            280.61538461538464,
+            104.7127659574468,
+            342.7307692307692,
+            113.93617021276596
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-document_grid-series",
+        "language": "es",
+        "layout": "document_grid",
+        "scenario": "series",
+        "sha256": "e8f079f79163a5172c2c6c61e28aaa85c47bb9f4e7bdc5fa0a20cf7f9b333578",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "B-14-62833",
+          "box": [
+            281.34615384615387,
+            105.79787234042553,
+            377.0769230769231,
+            115.02127659574468
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-document_grid-slash",
+        "language": "es",
+        "layout": "document_grid",
+        "scenario": "slash",
+        "sha256": "41d750f9a68be346f55d73873ef33c932264213659efafe0ad2776303cabe6c5",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7843",
+          "box": [
+            281.34615384615387,
+            106.88297872340425,
+            395.34615384615387,
+            117.19148936170212
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-document_grid-same_as_order",
+        "language": "es",
+        "layout": "document_grid",
+        "scenario": "same_as_order",
+        "sha256": "f74b1fc63ccbac1046967ae64f773756a41925a55e48c024c7846b0769d409ab",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_value_not_read",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "abstained_value_not_read",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-document_grid-blank",
+        "language": "es",
+        "layout": "document_grid",
+        "scenario": "blank",
+        "sha256": "5443d2419ca1c931f7f3667547bf2f0a5b51c29e9f75681b1b6d733ef86f8338",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-document_grid-competing_numbers",
+        "language": "es",
+        "layout": "document_grid",
+        "scenario": "competing_numbers",
+        "sha256": "14c6581e2d7c2ce8a68fc03d7cb9af88bde03c437f638aa2552d8808cebecec2",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-document_grid-foreign_id",
+        "language": "es",
+        "layout": "document_grid",
+        "scenario": "foreign_id",
+        "sha256": "46b113f0ba03a7ec3b3c561df9c52bda0ebabdd7607f5a41ef33097851741023",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-divided_header-serial",
+        "language": "pt",
+        "layout": "divided_header",
+        "scenario": "serial",
+        "sha256": "875d5dff97dd7d8273c918605a2cbc7b960dcb0202b15dd31cc4477bebcd6a3a",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-80270",
+          "box": [
+            226.53846153846155,
+            86.80851063829788,
+            318.61538461538464,
+            97.11702127659575
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-divided_header-number",
+        "language": "pt",
+        "layout": "divided_header",
+        "scenario": "number",
+        "sha256": "1a5572c1e6a8633a956525a801a94b274bdb0648127e601aca6e4f64450bfd11",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-divided_header-series",
+        "language": "pt",
+        "layout": "divided_header",
+        "scenario": "series",
+        "sha256": "4317b4562d157f8d8674cf8b9d0d43bd4a61040a6c14804cb937cee70119db2b",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "B-14-62830",
+          "box": [
+            146.15384615384616,
+            88.97872340425532,
+            255.03846153846155,
+            99.2872340425532
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-divided_header-slash",
+        "language": "pt",
+        "layout": "divided_header",
+        "scenario": "slash",
+        "sha256": "fd69de1be53e49600ed683cdb78c63e1fe5f99c7c28ad652861a07a70135dc75",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7840",
+          "box": [
+            216.30769230769232,
+            90.06382978723404,
+            345.65384615384613,
+            101.45744680851064
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-divided_header-same_as_order",
+        "language": "pt",
+        "layout": "divided_header",
+        "scenario": "same_as_order",
+        "sha256": "f7d38c53d24db2d0a4dfa2b229db0a7d072b3b7e3c12b388115fdd2aac3b415a",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "OC-49384",
+          "box": [
+            227.26923076923077,
+            91.14893617021276,
+            320.8076923076923,
+            101.45744680851064
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-divided_header-blank",
+        "language": "pt",
+        "layout": "divided_header",
+        "scenario": "blank",
+        "sha256": "b8aa2e62d7d5837fc54549e2398abe0eb068d6f4eb5a08a90c9a1a69fa64c90f",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-divided_header-competing_numbers",
+        "language": "pt",
+        "layout": "divided_header",
+        "scenario": "competing_numbers",
+        "sha256": "85fc75c666af7930804ce6711bd5a63a5e1601a632bff38b9206f28aee1992be",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-divided_header-foreign_id",
+        "language": "pt",
+        "layout": "divided_header",
+        "scenario": "foreign_id",
+        "sha256": "6e98e1156d93ad3d9bc9e12c7ff8eccfc69337610f089c9f9349b04bba210c41",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-side_panel-serial",
+        "language": "pt",
+        "layout": "side_panel",
+        "scenario": "serial",
+        "sha256": "b725b831216e99946328ee0c635917367d8495182d98e78b6cba60d6ce2508ad",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-80271",
+          "box": [
+            469.15384615384613,
+            77.58510638297872,
+            557.5769230769231,
+            87.35106382978724
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-side_panel-number",
+        "language": "pt",
+        "layout": "side_panel",
+        "scenario": "number",
+        "sha256": "3eb0b79aef893553a016245ba1f853773c0f95bc730dd49b47300027a4d25485",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "001975",
+          "box": [
+            470.61538461538464,
+            79.2127659574468,
+            537.8461538461538,
+            88.97872340425532
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-side_panel-series",
+        "language": "pt",
+        "layout": "side_panel",
+        "scenario": "series",
+        "sha256": "267418b900d2344ecdada6cdc936e22d6a98da8704ab01fc0ea0cead45de799d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "B-14-62831",
+          "box": [
+            469.88461538461536,
+            80.84042553191489,
+            573.6538461538462,
+            90.6063829787234
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-side_panel-slash",
+        "language": "pt",
+        "layout": "side_panel",
+        "scenario": "slash",
+        "sha256": "adec2aef4cb8ae32915921b4f85cc192730a93e3d5776131e9334debcfc1954d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7841",
+          "box": [
+            469.88461538461536,
+            82.46808510638297,
+            596.3076923076923,
+            93.86170212765957
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-side_panel-same_as_order",
+        "language": "pt",
+        "layout": "side_panel",
+        "scenario": "same_as_order",
+        "sha256": "e91e5989ed4c1e7e0f4cf9626d9a1e194030ef650cbe7251f2e47ed2b21f0c4a",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "OC-49404",
+          "box": [
+            469.88461538461536,
+            84.09574468085107,
+            561.9615384615385,
+            93.86170212765957
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-side_panel-blank",
+        "language": "pt",
+        "layout": "side_panel",
+        "scenario": "blank",
+        "sha256": "35a13b64ed4790b711252d3d9d150c996a8426dbc8e0d48cc42df03551494f3a",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-side_panel-competing_numbers",
+        "language": "pt",
+        "layout": "side_panel",
+        "scenario": "competing_numbers",
+        "sha256": "d766a5354acddb23854b6da0989678f758eae7649993ba4f51f361142ccd2810",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-side_panel-foreign_id",
+        "language": "pt",
+        "layout": "side_panel",
+        "scenario": "foreign_id",
+        "sha256": "2829269d7a9152d3c81a7b40ace696412779fcd06574033b877729e24e386d65",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-bordered_cells-serial",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "scenario": "serial",
+        "sha256": "628b6539e62796e72bc09d69b8a5a66e506e5cdf94552d732a18fd9fd1e404e2",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-80272",
+          "box": [
+            43.84615384615385,
+            125.87234042553192,
+            133.0,
+            143.77659574468086
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-bordered_cells-number",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "scenario": "number",
+        "sha256": "61f88c3eab2f99ec7c6d9a1080531a569a32df95e6491c47545418d4d0327138",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "001976",
+          "box": [
+            48.23076923076923,
+            129.67021276595744,
+            112.53846153846153,
+            139.43617021276594
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-bordered_cells-series",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "scenario": "series",
+        "sha256": "f2351ba3fc2ef47f781ad276b03541b77091c793c6bb4f2946a4ba4ec15e0c67",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "B-14-62832",
+          "box": [
+            47.5,
+            130.75531914893617,
+            148.34615384615384,
+            140.5212765957447
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-bordered_cells-slash",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "scenario": "slash",
+        "sha256": "8e30eb16e49606c9a5ff36533feecc3395c29cf91549428b11849972f0dd0f91",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7842",
+          "box": [
+            47.5,
+            131.8404255319149,
+            170.26923076923077,
+            142.69148936170214
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-bordered_cells-same_as_order",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "scenario": "same_as_order",
+        "sha256": "d55de68afa0ad876d9c181249ccaff8cb6aeb7c6a3d862f9b625f1877c0709f8",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "OC-49424",
+          "box": [
+            47.5,
+            132.9255319148936,
+            135.19230769230768,
+            142.69148936170214
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-bordered_cells-blank",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "scenario": "blank",
+        "sha256": "96a11030691dea499da17d73cbd7916c7e0452554c2c253b8a408b7f317f8feb",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-bordered_cells-competing_numbers",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "scenario": "competing_numbers",
+        "sha256": "3ba3b327e5d15f99530e36d454ac1145afbadb13a07a8aa76ac5d6a17574336b",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-bordered_cells-foreign_id",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "scenario": "foreign_id",
+        "sha256": "563bbe8a9e0711bae633f584cae191861671d363ef157775057d93e00c3843fb",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-document_grid-serial",
+        "language": "pt",
+        "layout": "document_grid",
+        "scenario": "serial",
+        "sha256": "749ed01bc83d8cbc3555b23e2acc9ab2d1011ed2e2e8439dfbbaa252d187dbd2",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-80273",
+          "box": [
+            279.88461538461536,
+            103.62765957446808,
+            361.0,
+            112.85106382978724
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-document_grid-number",
+        "language": "pt",
+        "layout": "document_grid",
+        "scenario": "number",
+        "sha256": "9ba086f93ab473ed7450d575ef77e7c20cbeb9dba52828dd5f8eff99ebd2ba9a",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "001977",
+          "box": [
+            280.61538461538464,
+            104.7127659574468,
+            342.7307692307692,
+            113.93617021276596
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-document_grid-series",
+        "language": "pt",
+        "layout": "document_grid",
+        "scenario": "series",
+        "sha256": "cbf31019fc8869d0d774c01b784e7da86e43d1658f9b7dab018bca270b8bc389",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "B-14-62833",
+          "box": [
+            281.34615384615387,
+            105.79787234042553,
+            377.0769230769231,
+            115.02127659574468
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-document_grid-slash",
+        "language": "pt",
+        "layout": "document_grid",
+        "scenario": "slash",
+        "sha256": "c6a0673cf130ddfc485befb0a47035328e30e9a81b903ed3947acc5657873e6d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/7843",
+          "box": [
+            281.34615384615387,
+            106.88297872340425,
+            395.34615384615387,
+            117.19148936170212
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-document_grid-same_as_order",
+        "language": "pt",
+        "layout": "document_grid",
+        "scenario": "same_as_order",
+        "sha256": "01e8e96f690e099cbbd80b7b8f3ec4a9358004847a5eae28fd828913369ea29c",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_value_not_read",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "abstained_value_not_read",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-document_grid-blank",
+        "language": "pt",
+        "layout": "document_grid",
+        "scenario": "blank",
+        "sha256": "496a96725c18873e3fe6813b1861e56a283f0af51e7cc0e205417a76c20c43bd",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-document_grid-competing_numbers",
+        "language": "pt",
+        "layout": "document_grid",
+        "scenario": "competing_numbers",
+        "sha256": "9cea5d21cfcd35f239b7398805311005552d1c5ae97611c8f9ba9e6297ce6fdb",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-document_grid-foreign_id",
+        "language": "pt",
+        "layout": "document_grid",
+        "scenario": "foreign_id",
+        "sha256": "ebda27faef635f59033f41d41d571475d4a38e2e87f33f8c6bec0921e128b3c1",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      }
+    ],
+    "public": {
+      "total": {
+        "documents": 4,
+        "expected_numbers": 4,
+        "before_correct": 0,
+        "after_correct": 0,
+        "before_numbers": 0,
+        "after_numbers": 0,
+        "before_date_confusions": 0,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      },
+      "documents": [
+        {
+          "id": "es-ticketbai-credit-note.adjustment.es",
+          "language": "es",
+          "layout": "gobl_credit_note",
+          "scenario": null,
+          "sha256": "a7d7f396a1729fb998ea31bcd155248f1971e220376c77c83041ab19a43a7596",
+          "other_fields_changed": false,
+          "before": {
+            "outcome": "abstained_candidate_without_rule_support",
+            "value": null,
+            "box": null,
+            "wrong_region": null
+          },
+          "after": {
+            "outcome": "abstained_candidate_without_rule_support",
+            "value": null,
+            "box": null,
+            "wrong_region": null
+          }
+        },
+        {
+          "id": "es-verifactu-credit-note.adjustment.es",
+          "language": "es",
+          "layout": "gobl_credit_note",
+          "scenario": null,
+          "sha256": "862831bceb3a77298c01b2dd009158c2c439c8700700158c36f84465187d3e43",
+          "other_fields_changed": false,
+          "before": {
+            "outcome": "abstained_value_not_read",
+            "value": null,
+            "box": null,
+            "wrong_region": null
+          },
+          "after": {
+            "outcome": "abstained_value_not_read",
+            "value": null,
+            "box": null,
+            "wrong_region": null
+          }
+        },
+        {
+          "id": "sped-da-danfe",
+          "language": "pt",
+          "layout": "danfe_homologacao",
+          "scenario": null,
+          "sha256": "7648f4f8362a8be843b00720b5a4fd5f1059b985e9fd50222c6abb7888a9ea1c",
+          "other_fields_changed": false,
+          "before": {
+            "outcome": "abstained_value_not_read",
+            "value": null,
+            "box": null,
+            "wrong_region": null
+          },
+          "after": {
+            "outcome": "abstained_value_not_read",
+            "value": null,
+            "box": null,
+            "wrong_region": null
+          }
+        },
+        {
+          "id": "sped-da-danfse",
+          "language": "pt",
+          "layout": "danfse_preview",
+          "scenario": null,
+          "sha256": "5574f0cbaff9d0dc93898ba40423ce710420f6f2d56d4ebd3a9dcf7b466c1c36",
+          "other_fields_changed": false,
+          "before": {
+            "outcome": "abstained_value_not_read",
+            "value": null,
+            "box": null,
+            "wrong_region": null
+          },
+          "after": {
+            "outcome": "abstained_value_not_read",
+            "value": null,
+            "box": null,
+            "wrong_region": null
+          }
+        }
+      ]
+    },
+    "passes": false
+  },
+  "date_challenge": {
+    "cohort": "date_challenge",
+    "total": {
+      "documents": 48,
+      "expected_numbers": 32,
+      "before_correct": 8,
+      "after_correct": 46,
+      "before_numbers": 0,
+      "after_numbers": 30,
+      "before_date_confusions": 10,
+      "after_date_confusions": 0,
+      "after_incorrect_suggestions": 0,
+      "lost_correct": 0,
+      "new_incorrect": 0,
+      "other_fields_changed": 0
+    },
+    "by_language": {
+      "es": {
+        "documents": 24,
+        "expected_numbers": 16,
+        "before_correct": 4,
+        "after_correct": 24,
+        "before_numbers": 0,
+        "after_numbers": 16,
+        "before_date_confusions": 5,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      },
+      "pt": {
+        "documents": 24,
+        "expected_numbers": 16,
+        "before_correct": 4,
+        "after_correct": 22,
+        "before_numbers": 0,
+        "after_numbers": 14,
+        "before_date_confusions": 5,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      }
+    },
+    "documents": [
+      {
+        "id": "es-right_header-0-v1",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "1eb7f1c366443bada80bca7507c192eaf87598840e820e730dbd9d512ad7d801",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30169",
+          "box": [
+            459.8,
+            51.0,
+            561.64,
+            61.674418604651166
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-1-v1",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "d99eb58c40f7e918e856efba6a4ddbe61c9355eb1d243e33aa2ffd4cda37564f",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "wrong_suggestion",
+          "value": "11/08/2026",
+          "box": [
+            538.08,
+            87.17441860465117,
+            643.72,
+            99.62790697674419
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000772",
+          "box": [
+            414.96,
+            52.77906976744186,
+            484.12,
+            63.45348837209303
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-2-v1",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "8f8cde6aca31b1ec358c7299d26febe97ab2daa89319f2b24e6c166ba708489e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86031",
+          "box": [
+            548.72,
+            54.55813953488372,
+            682.48,
+            65.23255813953489
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-3-v1",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "f62b658daef47da96a717988d6486438fbe4319093c334893b9d8894bb23e038",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/556",
+          "box": [
+            503.88,
+            56.33720930232558,
+            620.16,
+            68.79069767441861
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-4-v1",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "278e85b8f167feaef72622fded7f5000dcba5ab31ed9ea0375a2095584cff7c8",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-right_header-5-v1",
+        "language": "es",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "0ae12701ff8f5024125ae7eea5bd4026cd68692774198293abd0ae0553729892",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "15/08/2026",
+          "box": [
+            538.08,
+            94.29069767441861,
+            643.72,
+            106.74418604651163
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-0-v1",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "f4bef7d89c588255574d957408f8af475c8fd28d96ee421bebc48e0bfe6e431d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30169",
+          "box": [
+            39.52,
+            141.13953488372093,
+            133.0,
+            151.8139534883721
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-1-v1",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "52ed3d9e66b20b2fdb2e2065579894e574e6e4bc37e7ea6885267d230aff3b33",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000772",
+          "box": [
+            41.04,
+            141.7325581395349,
+            110.96,
+            152.40697674418604
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-2-v1",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "cfb48fb6f9de1f04e4345a29400c1456bdcffa854ae34e7fbe5f02baec69cb4f",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86031",
+          "box": [
+            39.52,
+            142.32558139534885,
+            171.76,
+            153.0
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-3-v1",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "9d7b35275909ef328ad95e329b2d3ff01c536f6d646399ee10aebb2a51280385",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/556",
+          "box": [
+            40.28,
+            142.91860465116278,
+            161.12,
+            155.37209302325581
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-4-v1",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "bbfd62b6cd65f52291858b6eed9dae3879098aadfd4530c8ba69682f43875bf3",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "14/08/2026",
+          "box": [
+            279.68,
+            143.51162790697674,
+            385.32,
+            155.96511627906978
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-metadata_grid-5-v1",
+        "language": "es",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "599079c90e38e335a546138b0e52366114820da4b28383af9ecbd42ddb56d56c",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-0-v1",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "11e6be4fbd519653d7667d8db6cbd04ce2e6f9edf2c4ebcd6382366f64f121c4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30169",
+          "box": [
+            273.6,
+            110.8953488372093,
+            365.56,
+            121.56976744186046
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-1-v1",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "af2ea1817fb0f9498003af8764372615e92d8273adad1cc2aac585e701e9f9c4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000772",
+          "box": [
+            275.12,
+            112.67441860465117,
+            344.28,
+            123.34883720930233
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-2-v1",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "4957ae7d01a79f0eec14d62a5a48fb82b4e183352ab8159c4e04525e8430e5bc",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86031",
+          "box": [
+            273.6,
+            114.45348837209302,
+            407.36,
+            125.12790697674419
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-3-v1",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "480672bdd8a55121577f13bcff1fdb3527ff37fb361712415872c8014a412185",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/556",
+          "box": [
+            275.12,
+            116.23255813953489,
+            391.4,
+            128.6860465116279
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-4-v1",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "490ad5759bfbcf9e94406489d42c38b06e2185d7db344c6c949a401e5a7922ad",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-two_column-5-v1",
+        "language": "es",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "8ca37ef34fb1d4a61b3bf30958550ea54459a157d88167aac5dd0b298eeaefe4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "15/08/2026",
+          "box": [
+            275.88,
+            154.77906976744185,
+            381.52,
+            167.2325581395349
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-0-v1",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "130587d6ccf9b0210ebba97cb39bc59ad72490acada0d9a5f7f13c51b9d3097d",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30169",
+          "box": [
+            544.16,
+            113.86046511627907,
+            618.64,
+            122.75581395348837
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-1-v1",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "efc81e67bf976a1c4269e1c56cbbfc7eb9eb304b88df523f41a17218b21f7969",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000772",
+          "box": [
+            544.92,
+            115.04651162790698,
+            601.16,
+            123.94186046511628
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-2-v1",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "936161a5794ad332fbb364317c0486e4631d2e12392db56875c285886f35e7bd",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86031",
+          "box": [
+            544.16,
+            116.23255813953489,
+            650.56,
+            125.12790697674419
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-3-v1",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "e97b913b849cf036f0ee4ceec0c26e668b8aa9abf8aab79b81b787b2564b8719",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/556",
+          "box": [
+            544.92,
+            117.4186046511628,
+            642.2,
+            126.90697674418605
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-4-v1",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "c61d249dd57c7dcc7bcf4eee42dcd59e732664ae94116f091237aae9a6109ea0",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "14/08/2026",
+          "box": [
+            183.92,
+            126.90697674418605,
+            269.04,
+            136.3953488372093
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "es-number_stamp-5-v1",
+        "language": "es",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "dfeb1be9d1f8d55b1b1cab30e0120771650d895430f0a3d30b3db70765233768",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-0-v1",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "5a22a5235f17bf3e7d9bdfbeb992d8a0c3ff4b46483b3de9f1f6d1d1c361e4c4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "wrong_suggestion",
+          "value": "10/08/2026",
+          "box": [
+            532.0,
+            85.3953488372093,
+            637.64,
+            97.84883720930233
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-1-v1",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "7e3c3179630dbff0c6d346f73f4f8d9df0c08b90343a907dd5325ce178b64341",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000772",
+          "box": [
+            528.2,
+            52.77906976744186,
+            597.36,
+            63.45348837209303
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-2-v1",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "6daaff10e8923e602e148d066d0fccb48c31797cd498d13e5e851352726f85b9",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86031",
+          "box": [
+            538.08,
+            54.55813953488372,
+            671.84,
+            65.23255813953489
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-3-v1",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "2a3daf7de89f3523c07dbef12378ef9b5e6d070b02ecbc3feafd5d7eb916570b",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/556",
+          "box": [
+            493.24,
+            56.33720930232558,
+            609.52,
+            68.79069767441861
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-4-v1",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "1a5d757e02c3fa6c8dda0ce6549c3f98515e202cb79355b54ca6ad5fd62ca411",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-right_header-5-v1",
+        "language": "pt",
+        "layout": "right_header",
+        "scenario": null,
+        "sha256": "e5c372002f2670ba12b0d5397993fa9a48cd1d39cc8a83aac1ae00963e4322f8",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-0-v1",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "435d3e828a81fabab05eff3c0704a5d485dd131918cdba9f85680fd388f62994",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30169",
+          "box": [
+            39.52,
+            141.13953488372093,
+            133.0,
+            151.8139534883721
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-1-v1",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "76143baa5fafa7a35dacf2c83e5286622b01b3f85392a80304a8d0d246752c6c",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000772",
+          "box": [
+            41.04,
+            141.7325581395349,
+            110.96,
+            152.40697674418604
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-2-v1",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "b5b7035bde34e7a92b221dd97d6467e2e7cbdf0bef6be4a18184cc757b7ab861",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86031",
+          "box": [
+            39.52,
+            142.32558139534885,
+            171.76,
+            153.0
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-3-v1",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "9efb22c75417def4081c5a37d55c88d716eda2f38fd817f0b85650a39c0d5517",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/556",
+          "box": [
+            40.28,
+            142.91860465116278,
+            161.12,
+            155.37209302325581
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-4-v1",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "e6f3ba6890a9273a06e8fd9f7ed37191083b7dc907278e06bc7b56babb7f1a87",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "14/08/2026",
+          "box": [
+            279.68,
+            143.51162790697674,
+            385.32,
+            155.96511627906978
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-metadata_grid-5-v1",
+        "language": "pt",
+        "layout": "metadata_grid",
+        "scenario": null,
+        "sha256": "d7c0bf635977e56e5b946405e893b5f0f99271bec0a7543391d1e1b740fad82a",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-0-v1",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "f27f7dfeb025829a12a674a9b5c360101ab55ed84871509d2cdf741e465e69ab",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30169",
+          "box": [
+            273.6,
+            110.8953488372093,
+            365.56,
+            121.56976744186046
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-1-v1",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "a6a56b20d81d7c9a4eff1d1cb8ab1b3ed3e4ef145ccbebeb77405de10db37015",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000772",
+          "box": [
+            275.12,
+            112.67441860465117,
+            344.28,
+            123.34883720930233
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-2-v1",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "efc5a75eeca72d39c141eb5b0c85904a722fa927a391fe5992fa0e337a9c48e6",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "A-0003-86031",
+          "box": [
+            273.6,
+            114.45348837209302,
+            407.36,
+            125.12790697674419
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-3-v1",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "08b2aa0d0df7aa7ca1ef9ec845abe45f0ce6aba46a980c0d82e004242a01582e",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/556",
+          "box": [
+            275.12,
+            116.23255813953489,
+            391.4,
+            128.6860465116279
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-4-v1",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "a5d2cda7cbcd68a31d6afee40a2888fb4582a36becb26a62fd1f946dde1bcff9",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-two_column-5-v1",
+        "language": "pt",
+        "layout": "two_column",
+        "scenario": null,
+        "sha256": "8d6f937c73fd23f7da0219d539790acd3e176a938b4123d6b2298593b1403318",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "15/08/2026",
+          "box": [
+            275.88,
+            154.77906976744185,
+            381.52,
+            167.2325581395349
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-0-v1",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "ef372f4af407744abf317ef62b4bf86358c43d3e87dd4a6f6d83c1dfa98316f4",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "AB-30169",
+          "box": [
+            544.16,
+            113.86046511627907,
+            618.64,
+            122.75581395348837
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-1-v1",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "113c1b1f6bd436ff301b35fd513826e9480bd44a87b2c3cc77e9ba541e56d21b",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "000772",
+          "box": [
+            544.92,
+            115.04651162790698,
+            601.16,
+            123.94186046511628
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-2-v1",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "a156885cb4417f158eab176a1364362cfc37b5f38757bb05aada55eb65545c93",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-3-v1",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "e8049c1e9ea728935fac3d09e0848004c5ced8e304b4adbeeb57f56156f8b3be",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "abstained_candidate_without_rule_support",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        },
+        "after": {
+          "outcome": "correct_number",
+          "value": "FT/2026/556",
+          "box": [
+            544.92,
+            117.4186046511628,
+            642.2,
+            126.90697674418605
+          ],
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-4-v1",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "f1281090bcda9666a1ab9403156664c65db99ab4f23e0333272301ebc8be3e64",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "14/08/2026",
+          "box": [
+            176.32,
+            126.90697674418605,
+            262.2,
+            136.3953488372093
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      },
+      {
+        "id": "pt-number_stamp-5-v1",
+        "language": "pt",
+        "layout": "number_stamp",
+        "scenario": null,
+        "sha256": "2766efb8531068e6f7abc16c389af0942ff5c54f7c03066c9d7ada9a7d6a5778",
+        "other_fields_changed": false,
+        "before": {
+          "outcome": "false_positive_on_blank",
+          "value": "15/08/2026",
+          "box": [
+            176.32,
+            126.90697674418605,
+            262.2,
+            136.3953488372093
+          ],
+          "wrong_region": "date"
+        },
+        "after": {
+          "outcome": "correct_blank",
+          "value": null,
+          "box": null,
+          "wrong_region": null
+        }
+      }
+    ],
+    "public": {
+      "total": {
+        "documents": 0,
+        "expected_numbers": 0,
+        "before_correct": 0,
+        "after_correct": 0,
+        "before_numbers": 0,
+        "after_numbers": 0,
+        "before_date_confusions": 0,
+        "after_date_confusions": 0,
+        "after_incorrect_suggestions": 0,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "other_fields_changed": 0
+      },
+      "documents": []
+    },
+    "passes": true
+  },
+  "pilot": {
+    "ledger": {
+      "source": "ledger",
+      "revision": "68380c7fc2c5257b40d4b6f2013f0626b11d45f9",
+      "checksum": "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d10745228cd12f21",
+      "documents": [
+        {
+          "id": "ledgerlens-01026",
+          "sha256": "8ff342abd570205f60716073bc44f5e35bfedf401ad02663a0eda266b14a0289",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01953",
+          "sha256": "6e7d6fc1edb891a5bfeb23aae963dac53d888ff1d64f2f19b8c87a7805faec38",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01941",
+          "sha256": "05f1e51598eb54a32c2a9ca9e28a392f9ed91152bb50a1c083dd57cd156fc1d1",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01542",
+          "sha256": "bb3ad2748922e5132e1d85bf4018d81bd72f5f16c9026b77f9c56aac5b778cee",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00579",
+          "sha256": "521e184c31c315c83b0fcc6b4ef7d086842c38d25c77dad94b9dc4605900e9d6",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01325",
+          "sha256": "3eec991e06dbaa041654a4e994532dca890b752cf7b248f94dc7565e566fce95",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00834",
+          "sha256": "92499a460b1b6baba4c7564a50f675d46470fe3f09575e56d1ba945f239aea82",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00888",
+          "sha256": "816394a9665cb410606ef66b625547989207f1434174a3ba231ea0acf0b1c522",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01076",
+          "sha256": "b6ce384395e414178e4f89b41bf9f6551cc2d9b24fb107f19e459d3e77e751fd",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00564",
+          "sha256": "70591f7bb400d5e5b68df42891c2caae43c367d92ebb23d28562601b8ac48191",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01668",
+          "sha256": "2bcd0aac31c03e70f22ff74e99fa7a8c94216bedd90e8daa41af140dbd638b7a",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01848",
+          "sha256": "c039b28e6bc6b33d055aa513174f5ecc15222e95c04e38c276e5d8e30b595783",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01473",
+          "sha256": "1a2cd893644c80aca2df6c2a30007955ff4fe95a33b2aa5cb63d667b61c969cf",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01071",
+          "sha256": "035a27e3757bcbfd94aec214dfc7f65f8617cdcfd966cdcbe0890c94f587e39b",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01951",
+          "sha256": "4d46f45841a76a0b8d7a25bb89d79289647a8250a8e880add63185321c8389b6",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00444",
+          "sha256": "cb16b54443e3d941ead4b78be6501ea8c0e3fb88194507d14c0c33dae4eda693",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01136",
+          "sha256": "8dc6aa2a95f2bb6a1c9a3b3f8331d771ece37cf8001f3be25bd60331e1598f33",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01751",
+          "sha256": "2bf197b9609d4115dc3963795f3e406b83720bb21f1373caecfd2bd85b5f5908",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01604",
+          "sha256": "14dc1bce17048bbf5e3db48e4db16ce54e148d2d92ad22edc7293fff901a12b4",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01196",
+          "sha256": "792a905433423874ef0fb5df99b12b08479142e4e605a88663e3bd29274718bb",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00553",
+          "sha256": "52f62bb8bb6f59f715a0a18f3bd02149ad32847e9198043b491c77a25f90e074",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00656",
+          "sha256": "28044e73d5ee2602c7b375b6510937f6be77f5918e1f17a39cde644325104a1c",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01104",
+          "sha256": "1aafbd0da760a9b76522d1b9a27877ed73825b0211235020c60b7b0bd657cb35",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00453",
+          "sha256": "ee6ac718b0302dac60247a23adc415e9ccec88dcb4201e3851386dd78af3a5af",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00804",
+          "sha256": "77fec5b5146c432e8a096048c4d035f635c4603289957f93132672c13572b96e",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00373",
+          "sha256": "1921f0424eb04a9516ea408a023277073f3232fecd79554ab8caa43cc5f8f975",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01423",
+          "sha256": "43e4d60eea6c21412ca28287a93c224109d6c4ffae85d598525821b4dae8e230",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00278",
+          "sha256": "973352c5beaec89abc0ea2166b001e1612598a656c3c47893cc2bc18643d6469",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00005",
+          "sha256": "5ad2595c78ea0fbe07417d7c80a7c86bd8ee65e6aa498fea930aa581a054ae75",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00758",
+          "sha256": "44743a83e3a72553bd9818263b24987038229c44424da84c2b249aa63459e4d2",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01837",
+          "sha256": "37072c1c39e99a46fd99b7f065e04beb4c00258ec80f3eea3134805c9dd5f931",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01045",
+          "sha256": "9982198f0eb486ce50397413dad0434b31e8b9eb0a1a7295ce31857beb3ebdf9",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01859",
+          "sha256": "5381add9ae19e4937e1084f2f7e0dbb6d69ac1241c1512581682f38b73a9c668",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01779",
+          "sha256": "35be21012ce1ab95d155f00d341b30f3a0613fbc50265bb3af4de88d7b60facb",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01025",
+          "sha256": "ae8f0b206c8c627637f4c664146a1466f927284461491ab9990893ba908e6fc7",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00892",
+          "sha256": "aa97a2b7d1a372661765f28b9c69e8f1cb04012b6bae1167783379989e561910",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00918",
+          "sha256": "b6e722dfc9413fa6804c231ddfeb78639bbf3aa265b53f2bf8f53bf7a17db194",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00802",
+          "sha256": "b868fcd212dc1bd05e4b17f63133fd89d3b1862ede7822adfd3193299b085882",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00483",
+          "sha256": "f4d55206a438c8fdc40a7abe1736a040fefd8ea94b4dad601b8c0ed7a71a50ff",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00067",
+          "sha256": "d9cbfe0ed66ada08570cd8cfb83d097844fd342bce3f88257678124eb3742261",
+          "layout": "b"
+        }
+      ],
+      "profiles": {
+        "original": {
+          "documents": 40,
+          "gains": 38,
+          "wrong_new": 0,
+          "on_clipped": 0,
+          "changed_existing": 0,
+          "changed_other_fields": 0,
+          "eligible": 38,
+          "new_suggestions": 38,
+          "baseline_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 3739.939083999161,
+            "successful_wall_ms_p95": 3739.939083999161,
+            "timeout_count": 0
+          },
+          "trial_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 3647.634181000285,
+            "successful_wall_ms_p95": 3647.634181000285,
+            "timeout_count": 0
+          }
+        },
+        "photo-right-74": {
+          "documents": 40,
+          "gains": 0,
+          "wrong_new": 0,
+          "on_clipped": 0,
+          "changed_existing": 0,
+          "changed_other_fields": 0,
+          "eligible": 22,
+          "new_suggestions": 0,
+          "baseline_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 2979.0469790004863,
+            "successful_wall_ms_p95": 2979.0469790004863,
+            "timeout_count": 0
+          },
+          "trial_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 2303.972504999365,
+            "successful_wall_ms_p95": 2303.972504999365,
+            "timeout_count": 0
+          }
+        }
+      },
+      "regression_failures": []
+    },
+    "fatura": {
+      "source": "fatura",
+      "revision": "bcbb2fbb3c4701b87f5659ecbfbc55ad695aac21",
+      "checksum": "26672c2216cbb9821b391798301bceeeaa3cc570d5ebb1f195f98e602647cd83",
+      "documents": [
+        {
+          "id": "Template19_Instance131.jpg",
+          "sha256": "383604dc9e28494257732de2a62f2503c2b99d8084c55c548d181ddf90c48465",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance191.jpg",
+          "sha256": "9ac03f42a45419f1f91654443e802bb330ca35ecc966f08eadde16cfc814d7d0",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance37.jpg",
+          "sha256": "dff968b4da80004e5d3f23d10979244ef4dc71981ce53e9747d9b0b9c6f526a2",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance122.jpg",
+          "sha256": "c1aa9d8eda0220c546fcbf87d6a716160ebfd96de8ab2a50899e5696aef31adb",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance19.jpg",
+          "sha256": "44f7ec82f93368d6eb2aff8fc97198b476c19872dca1c3c934f1e13fb25e2f2b",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance60.jpg",
+          "sha256": "0dea28c3c3f989b6074416d46a7aed65311b024b77063e904ddcd04585454fb1",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance173.jpg",
+          "sha256": "863f378414f8375c87c7cc445de15bb4771ad34d719bb89f0048a5899224a310",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance13.jpg",
+          "sha256": "91e32f59ff945db9f142335e271f94266843753a6754c403cd8d2625056bebde",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template42_Instance66.jpg",
+          "sha256": "7134114263ecdef4f24419de4242f90b8a0e3427d82de19b195f74ade924a70f",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance83.jpg",
+          "sha256": "9f8a9eb2bea04fc209ade4213142c5aeb2cc55f56c37d2ea7b00c0816c0c8a86",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance164.jpg",
+          "sha256": "360bc9d467a69ad96ebf531e41a6a6a8742763975aec87370e6f67c3a8f6b850",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance2.jpg",
+          "sha256": "2e906e760ffac1594513e57665bc3aad53ea15f72cd05311da5900c1c16eef02",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance98.jpg",
+          "sha256": "e4a87238e6b3adf4dbeadd7fb58aa42b54b484af18107df3fb0455d34dde4c8d",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance197.jpg",
+          "sha256": "7e1910f441367a3e5baae9352c1d2f9ae8029dd680bd24b0c616b3b8148de78d",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance165.jpg",
+          "sha256": "7c792e5c0b37072b48d95616c4cfdec87374d7c9b9dc1fc189704e0950cba553",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance94.jpg",
+          "sha256": "fc42eb9b23e28e815e6ebef8c8f3c047efe881618f86f3b9dc185240fdeced04",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template24_Instance178.jpg",
+          "sha256": "dde5fe49011e8c5d865a555a5f716e2c141a46e16ff467457183c181da9909c8",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance119.jpg",
+          "sha256": "b5eda435a3f7660eda4a0f740bf4a194fe2e5ab0f2fa54f2a5df8f218e5ce630",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance97.jpg",
+          "sha256": "f841f9d5a4cac95e48e61b50bc0f24d1d669444dbeea3d8ee1b8f304a66bc90a",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance16.jpg",
+          "sha256": "f72da85653a4894a3a5b5399e87bcdb347295ef0b87d9a1c34c54da08c3d8177",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance150.jpg",
+          "sha256": "3c18753a6ea7aa54dda7b6fdd51755706e554a2af8150cd63f42534b28271b48",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance34.jpg",
+          "sha256": "a43f234c9558331a4461c708672879fe7b7c96ebe63192ccf3f2fe6df6ed5988",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance193.jpg",
+          "sha256": "0f975893bcd3ad8e242933f7525a61f47cebcaf05ca4854e6a86759c4052f128",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance154.jpg",
+          "sha256": "818a4404bdbb4ae7165812caf3c79e33a832abc332d9b1e1aa5a155e379a4dd0",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template9_Instance46.jpg",
+          "sha256": "a75c63d79467672cc95407008621d0663617ba4705e8ae2ded9a9d5997831004",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance13.jpg",
+          "sha256": "65fae3d59e1b406b75f115c437c67b9b99ab296036f9da8cf576367b418bbdb7",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance69.jpg",
+          "sha256": "3cb6b74c7ae91a121dd23f18fceebff7f5f083fcd4df958aa815ec2f9580a7aa",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance16.jpg",
+          "sha256": "3dd42a983dbe210d45102bb3afe534bf6102bc0cd8b91571b1f269f04cbc8ad6",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance140.jpg",
+          "sha256": "94bf33a6509d53645918bce493f27945f1431cdfe9c6be89c226d3e6117a4c72",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance10.jpg",
+          "sha256": "7617d112b67270014e3de2ce099c885cdad92c13e2df61b2b14873ffe8b27b1d",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance29.jpg",
+          "sha256": "712b0b8586db099a3cb08eb117d956049e791cd559487d62bcf2b287248f02d8",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance104.jpg",
+          "sha256": "c5d092907e74fc6704e3343e732febc39b087e2d1c0169a9848b0cf9e41ed928",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template6_Instance195.jpg",
+          "sha256": "3a5749967a08310afcf8e63200bf2fa77a0a22c55aec8fd7346896d3508c9803",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance108.jpg",
+          "sha256": "5b2c7e1cb86d539df4e006480d3067ed0c9ccdd35e1d8116db3a31b9a425521b",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance138.jpg",
+          "sha256": "71902cb0ba36800230d2b85c7f6acec9a6762628b746ea7a45125a69dcddbb50",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance185.jpg",
+          "sha256": "bb3648f5f130d7b233be6eec9800139c5cedb294a2453ee00ec64d31bd9ad4f5",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance20.jpg",
+          "sha256": "59314592ebd8baa3cc2340eb778ebfe568b142208d782b835ae9fd6f80abbd4f",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance22.jpg",
+          "sha256": "17a96f9540190600ab29f7025b42f31724584964bd6187ee5623ac8c6841e07f",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance194.jpg",
+          "sha256": "af33f5c8b0df9dcd78821e309ed970736c78b002b1de9af853fdbf310fd1bb66",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance56.jpg",
+          "sha256": "957d57b907ca1f4f52a4997915e0699d4d2eb9e4851b84476481449326a47de6",
+          "layout": "Template6"
+        }
+      ],
+      "profiles": {
+        "original": {
+          "documents": 40,
+          "gains": 20,
+          "wrong_new": 0,
+          "on_clipped": 0,
+          "changed_existing": 0,
+          "changed_other_fields": 0,
+          "eligible": 21,
+          "new_suggestions": 20,
+          "baseline_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 394.09704900026554,
+            "successful_wall_ms_p95": 394.09704900026554,
+            "timeout_count": 0
+          },
+          "trial_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 718.1989780001459,
+            "successful_wall_ms_p95": 718.1989780001459,
+            "timeout_count": 0
+          }
+        },
+        "crop-right": {
+          "documents": 40,
+          "gains": 3,
+          "wrong_new": 0,
+          "on_clipped": 0,
+          "changed_existing": 0,
+          "changed_other_fields": 0,
+          "eligible": 4,
+          "new_suggestions": 3,
+          "baseline_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 364.65411000062886,
+            "successful_wall_ms_p95": 364.65411000062886,
+            "timeout_count": 0
+          },
+          "trial_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 559.1822640008104,
+            "successful_wall_ms_p95": 559.1822640008104,
+            "timeout_count": 0
+          }
+        }
+      },
+      "regression_failures": []
+    }
+  },
+  "tests": {
+    "lean_python_passed": 31,
+    "playwright_passed": 9
+  }
+}
