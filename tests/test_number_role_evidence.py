@@ -28,6 +28,14 @@ def test_purchase_order_label_is_separate_from_an_invoice_identifier_with_po_pre
     assert not competing_number_evidence(tokens[2:])
 
 
+def test_purchase_order_misread_as_ro_keeps_its_value_and_label_out_of_invoice_number():
+    tokens = [token("RO.", 20, 44), token("26-003", 205, 252)]
+    competing = competing_number_evidence(tokens)
+    assert number_role_conflict("26-003", tokens[1]["box"], competing) == "invoice_number_is_purchase_order"
+    assert number_role_conflict("RO.", tokens[0]["box"], competing) == "invoice_number_is_purchase_order"
+    assert not competing_number_evidence(tokens[:1])
+
+
 def test_served_worker_keeps_role_conflicts_blank(monkeypatch):
     token_value = "synthetic-number-role-test-token"
     monkeypatch.setenv("OPERIA_API_TOKEN", token_value)

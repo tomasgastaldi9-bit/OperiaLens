@@ -6,7 +6,8 @@ from operia.pilot import overlap
 from operia.public_invoice_benchmark import evidence, located_rows
 
 PO_LABEL = re.compile(
-    r"(?<!\w)(?:purchase\s+order|p\.?\s*o\.?)(?=$|\s|[:#])"
+    # Serif P.O. was read as RO. by Tesseract. Accept that form only with a following value.
+    r"(?<!\w)(?:purchase\s+order|p\.?\s*o\.?|ro\.)(?=$|\s|[:#])"
     r"(?:\s+(?:number\b|id\b|no\b\.?))?\s*[:#]?\s*",
     re.IGNORECASE,
 )
@@ -28,6 +29,8 @@ def competing_number_evidence(tokens):
                 value = value_pattern.match(text, label.end())
                 if value and any(char.isdigit() for char in value[0]):
                     result.append((compact(value[0]), evidence(spans, *value.span()), reason))
+                    result.extend((compact(token["text"]), token["image_box"], reason)
+                                  for start, end, token in spans if label.start() <= start and end <= label.end())
     return result
 
 

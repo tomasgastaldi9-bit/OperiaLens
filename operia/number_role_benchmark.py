@@ -51,12 +51,12 @@ def fixture(scenario, index):
     competitors = {}
     if scenario not in ("purchase_order_only", "number_and_purchase_order", "same_value_as_purchase_order"):
         label = "Due date" if index % 2 and scenario not in ("column_and_date", "same_value_as_date") else "Issue date"
-        put(x, top + 34, label)
-        competitors["date"] = (date, put(355 if index % 2 else 320, top + 34, date))
+        label_box = put(x, top + 34, label)
+        competitors["date"] = (label_box, put(355 if index % 2 else 320, top + 34, date))
     if scenario in ("purchase_order_only", "both_only", "number_and_purchase_order", "same_value_as_purchase_order"):
         y = top + (68 if scenario == "both_only" else 34)
-        put(x, y, ("Purchase order:", "PO Number:", "P.O.")[index % 3])
-        competitors["purchase_order"] = (po, put(355 if index % 2 else 320, y, po))
+        label_box = put(x, y, ("Purchase order:", "PO Number:", "P.O.")[index % 3])
+        competitors["purchase_order"] = (label_box, put(355 if index % 2 else 320, y, po))
     png = BytesIO()
     raster.save(png, format="PNG")
     return png.getvalue(), expected, invoice_box, competitors
@@ -65,8 +65,8 @@ def fixture(scenario, index):
 def assess(item, expected, invoice_box, competitors):
     value, box = item["value"], item["evidence_box"]
     correct = value == expected and (value is None or overlap(box, invoice_box))
-    competing = next((role for role, (text, region) in competitors.items()
-                      if value == text and overlap(box, region)), None)
+    competing = next((role for role, regions in competitors.items()
+                      if not correct and any(overlap(box, region) for region in regions)), None)
     return dict(correct=correct, abstained=value is None, competing=competing, value=value, box=box)
 
 
@@ -86,6 +86,7 @@ def summarize(rows):
         documents=len(rows),
         before_correct=sum(row["before"]["correct"] for row in rows),
         after_correct=sum(row["after"]["correct"] for row in rows),
+        after_wrong_suggestions=sum(not row["after"]["correct"] and not row["after"]["abstained"] for row in rows),
         lost_correct=sum(row["before"]["correct"] and not row["after"]["correct"] for row in rows),
         new_wrong_suggestions=sum(
             not row["after"]["correct"] and not row["after"]["abstained"]
@@ -100,15 +101,15 @@ def summarize(rows):
     return total
 
 
-def run(jobs):
-    tasks = [(scenario, index) for scenario in SCENARIOS for index in range(8)]
+def run(jobs, offset):
+    tasks = [(scenario, index) for scenario in SCENARIOS for index in range(offset, offset+8)]
     with ProcessPoolExecutor(max_workers=jobs) as pool:
         rows = list(pool.map(evaluate, tasks))
     if len({row["sha256"] for row in rows}) != len(rows):
         raise ValueError("Repeated synthetic fixture")
     total = summarize(rows)
     return dict(
-        total=total,
+        offset=offset, total=total,
         by_scenario={scenario: summarize([row for row in rows if row["scenario"] == scenario]) for scenario in SCENARIOS},
         documents=[{k: row[k] for k in ("scenario", "index", "sha256")} for row in rows],
         passes=(total["before_date_confusions"] > 0 and total["before_purchase_order_confusions"] > 0
@@ -121,8 +122,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--jobs", type=int, default=2)
+    parser.add_argument("--offset", type=int, choices=(0, 8), default=8)
     args = parser.parse_args()
-    report = run(args.jobs)
+    report = run(args.jobs, args.offset)
     args.output.write_text(json.dumps(report, indent=2) + "\n")
     if not report["passes"]:
         raise SystemExit("The invoice-number role gates failed")
