@@ -77,7 +77,7 @@ def shadow(raster):
 
 
 def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,date_reread=False,
-              number_agreement=False,number_label_review=False,number_header_review=False):
+              number_agreement=False,number_label_review=False,number_header_review=False,number_role_guard=True):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
@@ -125,13 +125,21 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
                               state="review_required", abstention_reason=None)
     pool=[proposal(p,doc["engine"]) for p in proposed]
     number_field = fields["invoice_number"]
+    from operia.number_role_evidence import competing_number_evidence, number_role_conflict
+
+    competing = competing_number_evidence(tokens) if number_role_guard and doc["engine"] == "tesseract" else ()
+    conflict = number_role_conflict(number_field["value"], number_field["evidence_box"], competing)
+    if conflict:
+        number_field.update(value=None, evidence_box=None, confidence=None, confidence_kind=None,
+                            decision_source=None, state="abstained", abstention_reason=conflict)
     if number_agreement and doc["engine"] == "tesseract" and number_field["value"] is None:
         from operia.ml_v4_candidates import agree, build_pool
 
         candidates_by_field, _, _ = build_pool(
             {"fields": fields, "candidates": pool}, doc, fields=("invoice_number",)
         )
-        if suggestion := agree(candidates_by_field["invoice_number"]):
+        suggestion = agree(candidates_by_field["invoice_number"])
+        if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
             number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
                                 decision_source="rule", state="review_required", abstention_reason=None)
     if ((number_label_review or number_header_review) and doc["kind"] == "image"
@@ -139,12 +147,14 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
         from operia.number_label_review import LABEL_FOUND, number_label_reason
 
         reason = number_label_reason(tokens, doc["raster"])
-        if reason and number_label_review:
+        if reason and number_label_review and not conflict:
             number_field["abstention_reason"] = reason
         if number_header_review and reason == LABEL_FOUND:
             from operia.number_header_review import header_review_suggestion
 
-            if suggestion := header_review_suggestion(doc["raster"], extraction_started=start):
+            suggestion = header_review_suggestion(doc["raster"], extraction_started=start,
+                                                  number_role_guard=number_role_guard)
+            if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
                                     decision_source="rule", state="review_required", abstention_reason=None)
     main_ms=(perf_counter()-start)*1000
