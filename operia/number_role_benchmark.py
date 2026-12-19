@@ -76,12 +76,13 @@ def evaluate(task):
     results = {}
     for enabled in (False, True):
         item = inference(data, mode="ocr", inspect_text=False, number_role_guard=enabled,
+                         number_reference_guard=False,
                          number_label_review=True, number_header_review=True)["fields"]["invoice_number"]
         results["after" if enabled else "before"] = assess(item, expected, box, competitors)
     return dict(scenario=scenario, index=index, sha256=hashlib.sha256(data).hexdigest(), **results)
 
 
-def summarize(rows):
+def summarize(rows, roles=("date", "purchase_order")):
     total = dict(
         documents=len(rows),
         before_correct=sum(row["before"]["correct"] for row in rows),
@@ -96,7 +97,7 @@ def summarize(rows):
         recovered_correct=sum(not row["before"]["correct"] and row["after"]["correct"] for row in rows),
     )
     for stage in ("before", "after"):
-        for role in ("date", "purchase_order"):
+        for role in roles:
             total[f"{stage}_{role}_confusions"] = sum(row[stage]["competing"] == role for row in rows)
     return total
 

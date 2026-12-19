@@ -17,7 +17,7 @@ MAX_EXTRA_SECONDS = 5
 EXTRACTION_CUTOFF = 22
 
 
-def header_review_suggestion(raster, *, extraction_started, number_role_guard=True):
+def header_review_suggestion(raster, *, extraction_started, number_role_guard=True, number_reference_guard=True):
     deadline = min(perf_counter() + MAX_EXTRA_SECONDS, extraction_started + EXTRACTION_CUTOFF)
     if perf_counter() >= deadline:
         return None
@@ -38,7 +38,8 @@ def header_review_suggestion(raster, *, extraction_started, number_role_guard=Tr
             if candidate is None or SIZE[0] - candidate["box"][2] <= RIGHT_MARGIN:
                 return None
             if number_role_guard and number_role_conflict(
-                candidate["value"], candidate["box"], competing_number_evidence(tokens)
+                candidate["value"], candidate["box"],
+                competing_number_evidence(tokens, include_reference=number_reference_guard)
             ):
                 return None
             _, word = compare_confirmation(raster, candidate, read=lambda crop: read(crop, 7))

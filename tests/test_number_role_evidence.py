@@ -36,6 +36,32 @@ def test_purchase_order_misread_as_ro_keeps_its_value_and_label_out_of_invoice_n
     assert not competing_number_evidence(tokens[:1])
 
 
+def test_reference_label_is_separate_from_an_explicit_inline_invoice_identifier():
+    inline = token("Reference", 112, 165)
+    column = token("Reference", 480, 533)
+    tokens = [token("Invoice number:", 20, 107), inline, column]
+    competing = competing_number_evidence(tokens)
+    assert number_role_conflict("Reference", inline["box"], competing) is None
+    assert number_role_conflict("Reference", column["box"], competing) == "invoice_number_is_reference_label"
+    assert not competing_number_evidence(tokens, include_reference=False)
+
+
+def test_reference_label_matching_does_not_block_real_codes():
+    assert not competing_number_evidence([token("REFERENCE-204", 130, 225), token("AXION", 300, 340)])
+    colon = token("Reference:", 112, 175)
+    competing = competing_number_evidence([token("Invoice number:", 20, 107), colon])
+    assert number_role_conflict("Reference", colon["box"], competing) == "invoice_number_is_reference_label"
+
+
+def test_customer_reference_label_requires_adjacent_words():
+    customer = token("Customer", 150, 230)
+    reference = token("Reference", 234, 310)
+    competing = competing_number_evidence([customer, reference])
+    assert number_role_conflict("Customer", customer["box"], competing) == "invoice_number_is_reference_label"
+    competing = competing_number_evidence([customer, token("Reference", 450, 526)])
+    assert number_role_conflict("Customer", customer["box"], competing) is None
+
+
 def test_served_worker_keeps_role_conflicts_blank(monkeypatch):
     token_value = "synthetic-number-role-test-token"
     monkeypatch.setenv("OPERIA_API_TOKEN", token_value)
@@ -44,9 +70,12 @@ def test_served_worker_keeps_role_conflicts_blank(monkeypatch):
     monkeypatch.setenv("OPERIA_REVIEW_NUMBER_LABEL", "1")
     monkeypatch.setenv("OPERIA_REVIEW_NUMBER_AGREEMENT", "1")
     with TestClient(create_app()) as client:
-        for scenario, reason in (("date_only", "invoice_number_is_date"),
-                                 ("purchase_order_only", "invoice_number_is_purchase_order")):
-            data, _, _, _ = fixture(scenario, 1)
+        for scenario, index, reason in (
+            ("date_only", 1, "invoice_number_is_date"),
+            ("purchase_order_only", 1, "invoice_number_is_purchase_order"),
+            ("purchase_order_only", 11, "invoice_number_is_reference_label"),
+        ):
+            data, _, _, _ = fixture(scenario, index)
             response = client.post("/v1/extract?route=ocr", content=data, headers={
                 "Authorization": f"Bearer {token_value}", "Content-Type": "image/png",
             })

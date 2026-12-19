@@ -77,7 +77,8 @@ def shadow(raster):
 
 
 def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,date_reread=False,
-              number_agreement=False,number_label_review=False,number_header_review=False,number_role_guard=True):
+              number_agreement=False,number_label_review=False,number_header_review=False,number_role_guard=True,
+              number_reference_guard=True):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
@@ -127,7 +128,9 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
     number_field = fields["invoice_number"]
     from operia.number_role_evidence import competing_number_evidence, number_role_conflict
 
-    competing = competing_number_evidence(tokens) if number_role_guard and doc["engine"] == "tesseract" else ()
+    competing = ()
+    if number_role_guard and doc["engine"] == "tesseract":
+        competing = competing_number_evidence(tokens, include_reference=number_reference_guard)
     conflict = number_role_conflict(number_field["value"], number_field["evidence_box"], competing)
     if conflict:
         number_field.update(value=None, evidence_box=None, confidence=None, confidence_kind=None,
@@ -153,7 +156,8 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
             from operia.number_header_review import header_review_suggestion
 
             suggestion = header_review_suggestion(doc["raster"], extraction_started=start,
-                                                  number_role_guard=number_role_guard)
+                                                  number_role_guard=number_role_guard,
+                                                  number_reference_guard=number_reference_guard)
             if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
                                     decision_source="rule", state="review_required", abstention_reason=None)
