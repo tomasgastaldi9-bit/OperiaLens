@@ -78,7 +78,7 @@ def shadow(raster):
 
 def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,date_reread=False,
               number_agreement=False,number_label_review=False,number_header_review=False,number_role_guard=True,
-              number_reference_guard=True):
+              number_reference_guard=True,number_locale_rules=True):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
@@ -128,13 +128,24 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
     number_field = fields["invoice_number"]
     from operia.number_role_evidence import competing_number_evidence, number_role_conflict
 
-    competing = ()
+    competing = []
+    localized = None
     if number_role_guard and doc["engine"] == "tesseract":
         competing = competing_number_evidence(tokens, include_reference=number_reference_guard)
+    if number_locale_rules and doc["engine"] == "tesseract":
+        from operia.number_localized import localized_number_evidence
+
+        localized, local_competitors = localized_number_evidence(tokens)
+        if number_role_guard:
+            competing.extend(local_competitors)
     conflict = number_role_conflict(number_field["value"], number_field["evidence_box"], competing)
     if conflict:
         number_field.update(value=None, evidence_box=None, confidence=None, confidence_kind=None,
                             decision_source=None, state="abstained", abstention_reason=conflict)
+    if (localized and number_field["value"] is None
+            and not number_role_conflict(localized["value"], localized["box"], competing)):
+        number_field.update(value=localized["value"], evidence_box=localized["box"],
+                            decision_source="rule", state="review_required", abstention_reason=None)
     if number_agreement and doc["engine"] == "tesseract" and number_field["value"] is None:
         from operia.ml_v4_candidates import agree, build_pool
 
@@ -157,7 +168,8 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
 
             suggestion = header_review_suggestion(doc["raster"], extraction_started=start,
                                                   number_role_guard=number_role_guard,
-                                                  number_reference_guard=number_reference_guard)
+                                                  number_reference_guard=number_reference_guard,
+                                                  number_locale_rules=number_locale_rules)
             if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
                                     decision_source="rule", state="review_required", abstention_reason=None)

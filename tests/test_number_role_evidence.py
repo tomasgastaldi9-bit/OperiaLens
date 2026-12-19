@@ -1,13 +1,16 @@
 from fastapi.testclient import TestClient
 
+from operia.number_locale_benchmark import synthetic
+from operia.number_localized import localized_number_evidence
 from operia.number_role_benchmark import fixture
 from operia.number_role_evidence import competing_number_evidence, number_role_conflict
+from operia.pilot import overlap
 from operia.serving.api import create_app
 
 
 def token(text, left, right, top=70):
     box = [left, top, right, top + 10]
-    return dict(text=text, box=box, image_box=box)
+    return dict(text=text, box=box, image_box=box, confidence=98)
 
 
 def test_equal_invoice_and_date_strings_remain_distinct_by_evidence_box():
@@ -62,6 +65,31 @@ def test_customer_reference_label_requires_adjacent_words():
     assert number_role_conflict("Customer", customer["box"], competing) is None
 
 
+def test_localized_number_and_date_are_grounded_under_their_own_columns():
+    invoice = token("OC-442", 20, 70, 94)
+    date = token("02/06/2026", 210, 275, 94)
+    po = token("OC-442", 355, 408, 94)
+    tokens = [
+        token("N.2 da fatura:", 20, 123), token("Data de emissão:", 210, 320),
+        token("Pedido de compra:", 355, 480), invoice, date, po,
+    ]
+    suggestion, competing = localized_number_evidence(tokens)
+    assert suggestion == {"value": "OC-442", "box": invoice["box"]}
+    assert number_role_conflict("02/06/2026", date["box"], competing) == "invoice_number_is_date"
+    assert number_role_conflict("OC-442", po["box"], competing) == "invoice_number_is_purchase_order"
+    assert number_role_conflict("OC-442", invoice["box"], competing) is None
+    assert localized_number_evidence([t for t in tokens if t is not invoice])[0] is None
+
+
+def test_localized_recovery_abstains_on_competing_labels_fiscal_folio_and_right_edge():
+    first = [token("Factura N°:", 20, 100), token("A-404", 105, 153)]
+    second = [token("Folio:", 20, 62, 110), token("B-410", 68, 120, 110)]
+    assert localized_number_evidence(first + second)[0] is None
+    assert localized_number_evidence([token("Folio fiscal:", 20, 130), token("A-404", 136, 190)])[0] is None
+    edge = [token("Número de factura:", 560, 690), token("A-40", 695, 752)]
+    assert localized_number_evidence(edge)[0] is None
+
+
 def test_served_worker_keeps_role_conflicts_blank(monkeypatch):
     token_value = "synthetic-number-role-test-token"
     monkeypatch.setenv("OPERIA_API_TOKEN", token_value)
@@ -83,3 +111,14 @@ def test_served_worker_keeps_role_conflicts_blank(monkeypatch):
             number = response.json()["fields"]["invoice_number"]
             assert number["value"] is None and number["evidence_box"] is None
             assert number["abstention_reason"] == reason
+
+        for language in ("es", "pt"):
+            data, truth = synthetic(language, "metadata_grid", 1)
+            response = client.post("/v1/extract?route=ocr", content=data, headers={
+                "Authorization": f"Bearer {token_value}", "Content-Type": "image/png",
+            })
+            assert response.status_code == 200
+            number = response.json()["fields"]["invoice_number"]
+            assert number["value"] == truth["number"]
+            assert number["state"] == "review_required"
+            assert overlap(number["evidence_box"], truth["box"])

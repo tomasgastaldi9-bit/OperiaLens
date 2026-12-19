@@ -3,6 +3,8 @@ from math import ceil, floor
 
 from operia.dataset import SIZE
 
+RIGHT_MARGIN = 10
+
 
 def right_edge_features(raster, box):
     """Measure the evidence margin and ink crossing the final image column."""

@@ -181,7 +181,8 @@ def evaluate(task):
     decisions = {}
     with patch("operia.invoice_inference.route", return_value=doc):
         for mode, pilot in (("default", False), ("pilot", True)):
-            result = inference(data, mode="ocr", number_label_review=pilot, number_header_review=pilot)
+            result = inference(data, mode="ocr", number_label_review=pilot, number_header_review=pilot,
+                               number_locale_rules=False)
             decisions[mode] = measure(result, number, box, read)
             decisions[f"{mode}_wrong_region"] = wrong_region(result, decisions[mode], truth.get("competitors", {}))
     return dict(
