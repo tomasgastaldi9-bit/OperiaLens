@@ -1,0 +1,4142 @@
+{
+  "protocol_commit": "932f8bedbbce6dc16a082ed6975590b00d7b42cf",
+  "configuration": {
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "tesseract": "5.5.0",
+    "ocr_language": "eng",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212",
+    "tesseract_eng_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "workers": 2,
+    "request_concurrency": 2,
+    "pilot_extra_limit_seconds": 5,
+    "inference_cutoff_seconds": 22,
+    "worker_hard_limit_seconds": 25
+  },
+  "development": {
+    "total": {
+      "documents": 26,
+      "expected": 12,
+      "gained": 10,
+      "wrong_new": 0,
+      "access_keys_new": 0,
+      "cuts_new": 0,
+      "existing_changed": 0,
+      "other_changed": 0,
+      "before": {
+        "p95_ms": 523.52,
+        "max_ms": 1211.94,
+        "failed_requests": 0,
+        "over_limit": 0,
+        "correct_numbers": 0
+      },
+      "after": {
+        "p95_ms": 1204.62,
+        "max_ms": 2356.25,
+        "failed_requests": 0,
+        "over_limit": 0,
+        "correct_numbers": 10
+      }
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 10,
+        "expected": 6,
+        "gained": 5,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 523.52,
+          "max_ms": 523.52,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 979.63,
+          "max_ms": 979.63,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 5
+        }
+      },
+      "danfse": {
+        "documents": 10,
+        "expected": 6,
+        "gained": 5,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 1211.94,
+          "max_ms": 1211.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 2356.25,
+          "max_ms": 2356.25,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 5
+        }
+      },
+      "control": {
+        "documents": 6,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 468.01,
+          "max_ms": 468.01,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 467.94,
+          "max_ms": 467.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      }
+    },
+    "by_profile": {
+      "clean": {
+        "documents": 2,
+        "expected": 2,
+        "gained": 2,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 523.52,
+          "max_ms": 523.52,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 831.88,
+          "max_ms": 831.88,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 2
+        }
+      },
+      "grouped": {
+        "documents": 2,
+        "expected": 2,
+        "gained": 2,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 480.98,
+          "max_ms": 480.98,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 875.31,
+          "max_ms": 875.31,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 2
+        }
+      },
+      "jpeg": {
+        "documents": 2,
+        "expected": 2,
+        "gained": 2,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 415.8,
+          "max_ms": 415.8,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 1019.98,
+          "max_ms": 1019.98,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 2
+        }
+      },
+      "wrapped_key": {
+        "documents": 2,
+        "expected": 2,
+        "gained": 2,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 383.97,
+          "max_ms": 383.97,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 1204.62,
+          "max_ms": 1204.62,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 2
+        }
+      },
+      "empty": {
+        "documents": 2,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 367.98,
+          "max_ms": 367.98,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 915.94,
+          "max_ms": 915.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "right_cut": {
+        "documents": 2,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 351.88,
+          "max_ms": 351.88,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 483.96,
+          "max_ms": 483.96,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "bottom_cut": {
+        "documents": 2,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 295.99,
+          "max_ms": 295.99,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 575.95,
+          "max_ms": 575.95,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "competing": {
+        "documents": 2,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 380.07,
+          "max_ms": 380.07,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 664.03,
+          "max_ms": 664.03,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "jpeg_heavy": {
+        "documents": 2,
+        "expected": 2,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 287.99,
+          "max_ms": 287.99,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 587.92,
+          "max_ms": 587.92,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "public": {
+        "documents": 2,
+        "expected": 2,
+        "gained": 2,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 1211.94,
+          "max_ms": 1211.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 2356.25,
+          "max_ms": 2356.25,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 2
+        }
+      },
+      "english": {
+        "documents": 6,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 468.01,
+          "max_ms": 468.01,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 467.94,
+          "max_ms": 467.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      }
+    },
+    "documents": [
+      {
+        "id": "danfe-0-clean-v2",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 0,
+        "sha256": "4ace0b00c415930c0c5b086876837b9a1dc98269d97c90689a42bd8cd6e72c82",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 523.52,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 774.78,
+          "correct": true,
+          "suggested": true,
+          "value": "726181",
+          "box": [
+            221.95718654434248,
+            55.0,
+            269.8348623853211,
+            62.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-0-grouped-v2",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 0,
+        "sha256": "3788ace927b60ea2d5eec9a227a439caae2931e81378e871d79fae0c04b7559d",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 480.98,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 758.91,
+          "correct": true,
+          "suggested": true,
+          "value": "000726252",
+          "box": [
+            221.72477064220183,
+            55.0,
+            304.0,
+            62.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-0-jpeg-v2",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 0,
+        "sha256": "56801ee48b16564fc596cdf62bb93ec7c94af32f1f0a7948269d00c84c1caf3c",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 415.8,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 683.28,
+          "correct": true,
+          "suggested": true,
+          "value": "726323",
+          "box": [
+            222.12034383954153,
+            54.67075038284839,
+            270.02865329512895,
+            62.480857580398165
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-0-wrapped_key-v2",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 0,
+        "sha256": "849afd89fb7f12439a81632c510ab3aad7036d55185011010576d655cc3d0a72",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 383.86,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 767.91,
+          "correct": true,
+          "suggested": true,
+          "value": "726394",
+          "box": [
+            221.95718654434248,
+            55.0,
+            270.5321100917431,
+            62.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-0-empty-v2",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 0,
+        "sha256": "e1a7b656c1e1f8325676d1b80e24203cc124dc6a5e446f17efe8f1df019036e6",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 363.92,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 639.87,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-0-right_cut-v2",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 0,
+        "sha256": "a9556e81896632bde2109f01811fbcf0b2205982b454174d7bab8962cbce66e2",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 351.88,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 483.96,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-0-bottom_cut-v2",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 0,
+        "sha256": "7016774cfcd608c6ebea41bbac4a7116fbf1809758f02dc6fa449d3bc8731e31",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 295.99,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 460.05,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-0-competing-v2",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 0,
+        "sha256": "df364dedbfafd87d91d3d9a6208a9594d7b4cec09d404cff9691507b3d2fa7f2",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 380.07,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 528.02,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-0-jpeg_heavy",
+        "kind": "danfe",
+        "profile": "jpeg_heavy",
+        "layout": 0,
+        "sha256": "0c7206f835f16341d0ea768abb5637b9313ba899b7a54edae0b906c8eca6e8e9",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 287.99,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 535.92,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-clean-v2",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 0,
+        "sha256": "f36bfeaabd8ce8f848a94d98e27c289b73c799abb941ce5889e0215ed7c5933f",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 411.89,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 831.88,
+          "correct": true,
+          "suggested": true,
+          "value": "726181",
+          "box": [
+            38.58103975535168,
+            67.0,
+            86.45871559633028,
+            74.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-grouped-v2",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 0,
+        "sha256": "ccde51ca53c10b626ba3baa3cb52b5fe9237d89a61ac95b6b7c2aad254ff13b9",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 375.91,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 875.31,
+          "correct": true,
+          "suggested": true,
+          "value": "000726252",
+          "box": [
+            38.34862385321101,
+            67.0,
+            112.25688073394495,
+            74.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-jpeg-v2",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 0,
+        "sha256": "ffbd78c9e81040b79a6534fa157652d571ba6c7d75cfc8aebe818988dffbfb8c",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 307.91,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 1019.98,
+          "correct": true,
+          "suggested": true,
+          "value": "726323",
+          "box": [
+            38.108882521489974,
+            67.16692189892802,
+            87.10601719197707,
+            74.19601837672282
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-wrapped_key-v2",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 0,
+        "sha256": "e3609a5fd6da612d19a2cae23d8b836636bdb7a91cc68bb0b0d0f4379db3ae0d",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 383.97,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 1204.62,
+          "correct": true,
+          "suggested": true,
+          "value": "31726394",
+          "box": [
+            38.34862385321101,
+            67.0,
+            104.58715596330275,
+            74.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-empty-v2",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 0,
+        "sha256": "bcdab58d84abb9e993194ef2a62322cb7eaed3b14edaa31e1583cb3d58e45e50",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 367.98,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 915.94,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-right_cut-v2",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 0,
+        "sha256": "3088b8f2a62409cc6b8aefdb3ac1ef8e41e8cc68f414d863cdd555ecb3af19c2",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 255.96,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 367.98,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-bottom_cut-v2",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 0,
+        "sha256": "8c018783030729c339f22024d9b4eec2968e76994509fc42a1d9f7a820745851",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 292.07,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 575.95,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-competing-v2",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 0,
+        "sha256": "7b1297d45dcf6211d47ae2db6e33f322b1f9acd6a6b69c9f9387244e978bd716",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 376.05,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 664.03,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-0-jpeg_heavy",
+        "kind": "danfse",
+        "profile": "jpeg_heavy",
+        "layout": 0,
+        "sha256": "d116e28b72a6b54dcccee877f21601f3dcab1e7024e1942024f45b84c13a83bd",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 287.76,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 587.92,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "sped-da-danfe",
+        "kind": "danfe",
+        "profile": "public",
+        "layout": "danfe_homologacao",
+        "sha256": "fdeb9ba58f2b632d625b18bdf4a4002501e54ed7a6035370fd58d9e9ff3ccf87",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 463.98,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 979.63,
+          "correct": true,
+          "suggested": true,
+          "value": "992346",
+          "box": [
+            265.923438549362,
+            47.94871794871795,
+            307.7770315648086,
+            56.98955365622032
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "sped-da-danfse",
+        "kind": "danfse",
+        "profile": "public",
+        "layout": "danfse_preview",
+        "sha256": "5574f0cbaff9d0dc93898ba40423ce710420f6f2d56d4ebd3a9dcf7b466c1c36",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 1211.94,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 2356.25,
+          "correct": true,
+          "suggested": true,
+          "value": "987654321",
+          "box": [
+            11.946795646916566,
+            44.8974358974359,
+            55.13905683192261,
+            47.94871794871795
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-inline",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "970bc8ff4fd6b0ba6c9f7ee156e43bcc5034a3fb1d29ee440a9ca4af1343e06f",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 447.94,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91320",
+          "box": [
+            216.0,
+            101.0,
+            322.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 463.96,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91320",
+          "box": [
+            216.0,
+            101.0,
+            322.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-column",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "b96145d986431b587930b9dfa0e5f9a0d8808cc35f93ee9d67458987735d835d",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 468.01,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91321",
+          "box": [
+            352.0,
+            101.0,
+            457.6666666666667,
+            116.0
+          ],
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 467.94,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91321",
+          "box": [
+            352.0,
+            101.0,
+            457.6666666666667,
+            116.0
+          ],
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-near-margin",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "89ba7b7e64f1e62316ee5e5c1cc81c3bfa212f955479d5130e76012a65d1c62d",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 272.0,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91322",
+          "box": [
+            651.0,
+            101.0,
+            756.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 283.98,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91322",
+          "box": [
+            651.0,
+            101.0,
+            756.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-cut",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "8b4d786ab18717ef181a729b82b4fc85c3c2070d4372c4de3934f97638e307f7",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 279.85,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-9132",
+          "box": [
+            671.0,
+            101.0,
+            760.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 271.96,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-9132",
+          "box": [
+            671.0,
+            101.0,
+            760.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-missing",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "75386cfc75224afda169e0e8e3616c4c1bf3590b3bbe54de3ab1bd5e6fdf0357",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 411.83,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 411.2,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-competing",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "1ea96053dd263a925d291b7a5e79b09a49135935fa798e8bcead5cf6900b69ff",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 291.93,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 279.74,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      }
+    ],
+    "gate_failures": []
+  },
+  "reserved": {
+    "total": {
+      "documents": 62,
+      "expected": 32,
+      "gained": 21,
+      "wrong_new": 0,
+      "access_keys_new": 0,
+      "cuts_new": 0,
+      "existing_changed": 0,
+      "other_changed": 0,
+      "before": {
+        "p95_ms": 437.97,
+        "max_ms": 1243.88,
+        "failed_requests": 0,
+        "over_limit": 0,
+        "correct_numbers": 0
+      },
+      "after": {
+        "p95_ms": 847.87,
+        "max_ms": 2347.94,
+        "failed_requests": 0,
+        "over_limit": 0,
+        "correct_numbers": 21
+      }
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 28,
+        "expected": 16,
+        "gained": 10,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 437.97,
+          "max_ms": 483.84,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 847.87,
+          "max_ms": 995.87,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 10
+        }
+      },
+      "danfse": {
+        "documents": 28,
+        "expected": 16,
+        "gained": 11,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 393.32,
+          "max_ms": 1243.88,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 847.99,
+          "max_ms": 2347.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 11
+        }
+      },
+      "control": {
+        "documents": 6,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 471.97,
+          "max_ms": 471.97,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 471.92,
+          "max_ms": 471.92,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      }
+    },
+    "by_profile": {
+      "clean": {
+        "documents": 6,
+        "expected": 6,
+        "gained": 6,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 437.97,
+          "max_ms": 437.97,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 806.97,
+          "max_ms": 806.97,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 6
+        }
+      },
+      "grouped": {
+        "documents": 6,
+        "expected": 6,
+        "gained": 6,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 404.17,
+          "max_ms": 404.17,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 831.89,
+          "max_ms": 831.89,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 6
+        }
+      },
+      "jpeg": {
+        "documents": 6,
+        "expected": 6,
+        "gained": 1,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 315.95,
+          "max_ms": 315.95,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 724.01,
+          "max_ms": 724.01,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 1
+        }
+      },
+      "wrapped_key": {
+        "documents": 6,
+        "expected": 6,
+        "gained": 6,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 376.05,
+          "max_ms": 376.05,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 847.99,
+          "max_ms": 847.99,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 6
+        }
+      },
+      "empty": {
+        "documents": 6,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 424.14,
+          "max_ms": 424.14,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 699.94,
+          "max_ms": 699.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "right_cut": {
+        "documents": 6,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 339.88,
+          "max_ms": 339.88,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 505.69,
+          "max_ms": 505.69,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "bottom_cut": {
+        "documents": 6,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 299.94,
+          "max_ms": 299.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 464.01,
+          "max_ms": 464.01,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "competing": {
+        "documents": 6,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 400.1,
+          "max_ms": 400.1,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 568.09,
+          "max_ms": 568.09,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "jpeg_heavy": {
+        "documents": 6,
+        "expected": 6,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 347.95,
+          "max_ms": 347.95,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 663.84,
+          "max_ms": 663.84,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      },
+      "public": {
+        "documents": 2,
+        "expected": 2,
+        "gained": 2,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 1243.88,
+          "max_ms": 1243.88,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 2347.94,
+          "max_ms": 2347.94,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 2
+        }
+      },
+      "english": {
+        "documents": 6,
+        "expected": 0,
+        "gained": 0,
+        "wrong_new": 0,
+        "access_keys_new": 0,
+        "cuts_new": 0,
+        "existing_changed": 0,
+        "other_changed": 0,
+        "before": {
+          "p95_ms": 471.97,
+          "max_ms": 471.97,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        },
+        "after": {
+          "p95_ms": 471.92,
+          "max_ms": 471.92,
+          "failed_requests": 0,
+          "over_limit": 0,
+          "correct_numbers": 0
+        }
+      }
+    },
+    "documents": [
+      {
+        "id": "danfe-4-clean-v2",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 4,
+        "sha256": "7998681156bef075f67a3dbf470b5b16111feb14fb3a00c368ca61b56f093d06",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 437.97,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 806.97,
+          "correct": true,
+          "suggested": true,
+          "value": "727773",
+          "box": [
+            237.76146788990826,
+            67.0,
+            293.54128440366975,
+            75.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-4-grouped-v2",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 4,
+        "sha256": "4c1468e52282c38d37e523ccba1dbfc96de5720ddd398cd38387c525a6ed4778",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 404.17,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 753.61,
+          "correct": true,
+          "suggested": true,
+          "value": "000727844",
+          "box": [
+            237.2966360856269,
+            67.0,
+            333.2844036697248,
+            75.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-4-jpeg-v2",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 4,
+        "sha256": "32c0bc66e0e3f92ac0ace0c2d23fdfa314ad29bad8a6bf924615413671c46e43",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 305.32,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 568.87,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-4-wrapped_key-v2",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 4,
+        "sha256": "b9df527302b7ff40ca242a55dfdb4bc3fffa681627b9c8e1593a4c533feb8fcc",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 376.05,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 847.87,
+          "correct": true,
+          "suggested": true,
+          "value": "727986",
+          "box": [
+            237.76146788990826,
+            67.0,
+            294.23853211009174,
+            75.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-4-empty-v2",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 4,
+        "sha256": "ee304edf5dbb61ed7dad60a29285e6724d36d801b1a379eeff69ed114af8b02c",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 423.84,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 635.89,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-4-right_cut-v2",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 4,
+        "sha256": "4bd8816774e921f20ab8073a05188f79c9d2b4b5bb8c81c47cb0e05e29af461e",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 339.69,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 495.9,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-4-bottom_cut-v2",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 4,
+        "sha256": "731076e7c5f000df4263a080010a1a1066520627f4ea5b3efb90009aeb4a8977",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 259.97,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 448.01,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-4-competing-v2",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 4,
+        "sha256": "409eba9f9ed55138666f1667f1f1ee8ae22e85c870a2a362cb400b8034a1ec1a",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 400.1,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 506.3,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-4-jpeg_heavy",
+        "kind": "danfe",
+        "profile": "jpeg_heavy",
+        "layout": 4,
+        "sha256": "76e4824488e42f8eda5431bb05e9e067b7402e0801bca8d7eabf309a930ad869",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 300.03,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 652.08,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-clean-v2",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 5,
+        "sha256": "22c2b1a7a3f4f218d954f2c996977ddac630adb58e0db03ea730be2e1d04021d",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 343.86,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 781.73,
+          "correct": true,
+          "suggested": true,
+          "value": "728171",
+          "box": [
+            306.7889908256881,
+            60.0,
+            353.5045871559633,
+            67.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-grouped-v2",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 5,
+        "sha256": "75d6606f9ea611f9e0c4a8749ca875f99e6502c169bd15e18b047997c2af60a4",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 343.86,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 831.89,
+          "correct": true,
+          "suggested": true,
+          "value": "000728242",
+          "box": [
+            306.091743119266,
+            60.0,
+            388.3669724770642,
+            67.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-jpeg-v2",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 5,
+        "sha256": "85aaf3f233d4012863cbe1a76cd6e1741ee74c1e640f2fe3f9762656c671b77f",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 299.97,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 647.91,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-wrapped_key-v2",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 5,
+        "sha256": "3abd0fb704ecb61970d6dc17a1594638efdaa9ba1c2abe0e4f09d9b959989ef3",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 339.95,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 782.12,
+          "correct": true,
+          "suggested": true,
+          "value": "728384",
+          "box": [
+            306.7889908256881,
+            60.0,
+            354.89908256880733,
+            67.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-empty-v2",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 5,
+        "sha256": "9bcd582a83c77c4e1d95ef1b9c713ee234c3d197515dabdc04018a7cccf752c1",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 368.02,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 688.12,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-right_cut-v2",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 5,
+        "sha256": "c0465a297c84d82f979e8bcc1573d1c77a8761dc51c33f74a03324749b3d1f97",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 292.1,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 505.69,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-bottom_cut-v2",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 5,
+        "sha256": "1bdbbfc62a7b2a778948a787fdca0e011f3c83c747162cf44f72a4e6b6f698dd",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 267.91,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 439.75,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-competing-v2",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 5,
+        "sha256": "7530b33dd2bd100b80ad29b2f013cf595b4d983a4efb5756b8c8c1219145b6d2",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 371.83,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 543.96,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-5-jpeg_heavy",
+        "kind": "danfe",
+        "profile": "jpeg_heavy",
+        "layout": 5,
+        "sha256": "a0252ccf2d7e217a051efd221a7cb394c13f38b82041960258b47e181b933b79",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 267.91,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 587.97,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-clean-v2",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 6,
+        "sha256": "680c46e4673ba06601f30b2bd53c23bd341d3e1993c7e52a069ffad16c5df7de",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 348.07,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 751.9,
+          "correct": true,
+          "suggested": true,
+          "value": "728569",
+          "box": [
+            251.70642201834863,
+            68.5,
+            302.60550458715596,
+            76.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-grouped-v2",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 6,
+        "sha256": "97962819ccc6b715284aafccfc17b68ce1caa97dfb4a27b52c5430d548f72227",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 383.96,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 799.98,
+          "correct": true,
+          "suggested": true,
+          "value": "000728640",
+          "box": [
+            251.0091743119266,
+            68.5,
+            337.4678899082569,
+            76.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-jpeg-v2",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 6,
+        "sha256": "34f491786ea82d616f05f75b472a378b9c840b9cf7587920825669a684bede93",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 311.85,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 720.05,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-wrapped_key-v2",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 6,
+        "sha256": "f21bbba238a6c57554c077544672c2728661e4a60cf2b03628e7101936c7b50e",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 352.17,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 827.94,
+          "correct": true,
+          "suggested": true,
+          "value": "728782",
+          "box": [
+            251.70642201834863,
+            68.5,
+            302.60550458715596,
+            76.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-empty-v2",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 6,
+        "sha256": "79664d3b32642cbbff2ced98175d21fa8ad840ba18b035ef18033b72bd33de2b",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 424.14,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 644.04,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-right_cut-v2",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 6,
+        "sha256": "e73ab82d408141439eaa999311428fc1a6e7e4199216dee00a4e3c4605a44dff",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 339.88,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 476.1,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-bottom_cut-v2",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 6,
+        "sha256": "19b89e88d13533c0e4eeff7029169603424447e71e840453b5204e272910a49c",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 263.79,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 431.75,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-competing-v2",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 6,
+        "sha256": "9a660aaee41653248b338c8ca078d078b2e6810e1d69122f47abeacef5c78cb8",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 363.88,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 547.89,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfe-6-jpeg_heavy",
+        "kind": "danfe",
+        "profile": "jpeg_heavy",
+        "layout": 6,
+        "sha256": "0ebdf1be0ebb716ad452a5c942476bef36d4c8255b08903e50661df9a79495c5",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 347.95,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 655.99,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-clean-v2",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 4,
+        "sha256": "22faddbe9c06af68ea29da7943401ab50337dfac9f809e75ba6624b9f6b2fbe0",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 391.97,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 795.93,
+          "correct": true,
+          "suggested": true,
+          "value": "727773",
+          "box": [
+            48.11009174311926,
+            79.0,
+            103.88990825688073,
+            87.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-grouped-v2",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 4,
+        "sha256": "ae0c170bc67930e9001a0b6f8d6431041b5fe64ca289fb3280c7f449a51f29de",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 372.0,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 779.98,
+          "correct": true,
+          "suggested": true,
+          "value": "000727844",
+          "box": [
+            47.64525993883792,
+            79.0,
+            133.87155963302752,
+            87.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-jpeg-v2",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 4,
+        "sha256": "77f28cc3fe9fa75939db872a042b3e7dc917a190ccc066e26a8aa24b9cc55e78",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 312.03,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 568.08,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-wrapped_key-v2",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 4,
+        "sha256": "5bd0696f3c15b989830c74d5aec2ac719e7e469e5e8e537a37aca7b1dbc8cac3",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 367.87,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 811.91,
+          "correct": true,
+          "suggested": true,
+          "value": "31727986",
+          "box": [
+            48.11009174311926,
+            79.0,
+            124.11009174311927,
+            87.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-empty-v2",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 4,
+        "sha256": "032dc98310e1dc63cd1bccf622025b15e3702b2fda098fd1b925c38731adedf2",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 363.85,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 655.78,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-right_cut-v2",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 4,
+        "sha256": "c5091742fd254551e54ba3157d708d225db826c13ac27e3294d0867347a45b95",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 260.03,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 252.04,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-bottom_cut-v2",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 4,
+        "sha256": "8ff9e5313b0da1aae3facc826fd9c4c19ed18ccc96d1f494c56f5968a87672db",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 299.94,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 448.1,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-competing-v2",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 4,
+        "sha256": "586eb3f69d19af9f786b87156eed7827306d2113810e2869b7d50fb93c965fd4",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 393.32,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 563.92,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-4-jpeg_heavy",
+        "kind": "danfse",
+        "profile": "jpeg_heavy",
+        "layout": 4,
+        "sha256": "52a6e3c65ba626f47d26e7059aad5483bf47c1b08f405f90ac370a8fd7f57824",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 320.0,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 663.84,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-clean-v2",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 5,
+        "sha256": "a2ce700846d2a6409029e60a9543836cff6bdd077bd18dfb898b75509c71abae",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 338.5,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 799.96,
+          "correct": true,
+          "suggested": true,
+          "value": "728171",
+          "box": [
+            90.64220183486239,
+            72.0,
+            137.3577981651376,
+            79.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-grouped-v2",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 5,
+        "sha256": "63695ce5a5977b32b13b615104afaed1fea4b1cccec1fb5c48841d2a59681337",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 343.96,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 787.93,
+          "correct": true,
+          "suggested": true,
+          "value": "000728242",
+          "box": [
+            89.94495412844037,
+            72.0,
+            163.85321100917432,
+            79.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-jpeg-v2",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 5,
+        "sha256": "77e790157035f761c95bdbe28e1ea1eb381cc094d8fd703da11cbdd596354dc8",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 315.89,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 699.96,
+          "correct": true,
+          "suggested": true,
+          "value": "728313",
+          "box": [
+            90.37249283667622,
+            71.85298621745788,
+            138.28080229226362,
+            78.88208269525268
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-wrapped_key-v2",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 5,
+        "sha256": "0e0e8439d6799f612ec2a632daa5d7dcbdd1b0a0783934d8ab4cc0c8c3032146",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 351.98,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 847.99,
+          "correct": true,
+          "suggested": true,
+          "value": "31728384",
+          "box": [
+            89.94495412844037,
+            72.0,
+            156.1834862385321,
+            79.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-empty-v2",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 5,
+        "sha256": "04d7446f71acb5c7dce4d50cbfc050179b0fdc6eb5fbfc01585b782751d12ab4",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 336.01,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 699.94,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-right_cut-v2",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 5,
+        "sha256": "bb9c372ada11eb125b1d906ecf6eb9159c752c21d229ddf739c76367784cc4fc",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 247.91,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 243.89,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-bottom_cut-v2",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 5,
+        "sha256": "c9aa94974822124c47117738f7c2adccd41b76df45aeb6f408512849ffcd6297",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 279.95,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 464.01,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-competing-v2",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 5,
+        "sha256": "f13530800f7d970928c9ef7b7e9f62b4dbdd842d7e0958ebf8ef6e80d2056c73",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 372.19,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 568.09,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-5-jpeg_heavy",
+        "kind": "danfse",
+        "profile": "jpeg_heavy",
+        "layout": 5,
+        "sha256": "e78bea0fb3abb19d2d4520cb04e0b0f7ca859537b56064f522043952627c988c",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 320.0,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 547.92,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-clean-v2",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 6,
+        "sha256": "9d261cb9b6efde33e81c36e7616253db784ddf96b79d0301e906cbaea54be9b3",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 363.75,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 775.94,
+          "correct": true,
+          "suggested": true,
+          "value": "728569",
+          "box": [
+            26.495412844036696,
+            80.5,
+            77.39449541284404,
+            88.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-grouped-v2",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 6,
+        "sha256": "aff8733667c6eefaa28d6a2ef6215cafa4e4ac1643d7c3f7460c46de4044b5b4",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 347.84,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 790.94,
+          "correct": true,
+          "suggested": true,
+          "value": "000728640",
+          "box": [
+            25.798165137614678,
+            80.5,
+            103.88990825688073,
+            88.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-jpeg-v2",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 6,
+        "sha256": "0d4f455cd9fb922e08bcac7b247fc161dcfc53ed1eac26d63e09a7dbafb7cb6c",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 315.95,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 724.01,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-wrapped_key-v2",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 6,
+        "sha256": "37d50cb7bdc2beed554f6f5faf42430527bb6e46abbd14a83e2df77ca4395ff8",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 372.02,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 801.16,
+          "correct": true,
+          "suggested": true,
+          "value": "31728782",
+          "box": [
+            25.798165137614678,
+            80.5,
+            94.8256880733945,
+            88.0
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-empty-v2",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 6,
+        "sha256": "7d9f87eb8d950c2b09babafe2c07ab75a7dbb3438d092439277ada9fa8c567dc",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 355.98,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 675.86,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-right_cut-v2",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 6,
+        "sha256": "50bb6b268b10dcb9cc36d12e70792f28b160e65c8cc6f4c38a50d74b2d6480d1",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 247.92,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 243.89,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-bottom_cut-v2",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 6,
+        "sha256": "e1c37d689f6c8a0f1f754a9a92bda1988827c7d5ee235a67dff4fecae5fbdf6a",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 283.92,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 455.89,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-competing-v2",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 6,
+        "sha256": "fe37fb09a9de5e8c40e8d3c88d547277c5708f6325d8b626f3b6b9f60145e6b9",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 383.96,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 547.88,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "danfse-6-jpeg_heavy",
+        "kind": "danfse",
+        "profile": "jpeg_heavy",
+        "layout": 6,
+        "sha256": "661820fd1f9f8e43a1a827075e7723d3fb2b0c8375078e5e7003b0784d02e980",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 324.0,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 568.08,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "sped-da-danfe",
+        "kind": "danfe",
+        "profile": "public",
+        "layout": "danfe_homologacao",
+        "sha256": "fdeb9ba58f2b632d625b18bdf4a4002501e54ed7a6035370fd58d9e9ff3ccf87",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 483.84,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 995.87,
+          "correct": true,
+          "suggested": true,
+          "value": "992346",
+          "box": [
+            265.923438549362,
+            47.94871794871795,
+            307.7770315648086,
+            56.98955365622032
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "sped-da-danfse",
+        "kind": "danfse",
+        "profile": "public",
+        "layout": "danfse_preview",
+        "sha256": "5574f0cbaff9d0dc93898ba40423ce710420f6f2d56d4ebd3a9dcf7b466c1c36",
+        "expected": true,
+        "before": {
+          "status": 200,
+          "wall_ms": 1243.88,
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 2347.94,
+          "correct": true,
+          "suggested": true,
+          "value": "987654321",
+          "box": [
+            11.946795646916566,
+            44.8974358974359,
+            55.13905683192261,
+            47.94871794871795
+          ],
+          "access_key": false
+        },
+        "new": true,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-inline",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "970bc8ff4fd6b0ba6c9f7ee156e43bcc5034a3fb1d29ee440a9ca4af1343e06f",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 435.98,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91320",
+          "box": [
+            216.0,
+            101.0,
+            322.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 471.92,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91320",
+          "box": [
+            216.0,
+            101.0,
+            322.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-column",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "b96145d986431b587930b9dfa0e5f9a0d8808cc35f93ee9d67458987735d835d",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 471.97,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91321",
+          "box": [
+            352.0,
+            101.0,
+            457.6666666666667,
+            116.0
+          ],
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 452.01,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91321",
+          "box": [
+            352.0,
+            101.0,
+            457.6666666666667,
+            116.0
+          ],
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-near-margin",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "89ba7b7e64f1e62316ee5e5c1cc81c3bfa212f955479d5130e76012a65d1c62d",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 304.15,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91322",
+          "box": [
+            651.0,
+            101.0,
+            756.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 287.99,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-91322",
+          "box": [
+            651.0,
+            101.0,
+            756.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-cut",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "8b4d786ab18717ef181a729b82b4fc85c3c2070d4372c4de3934f97638e307f7",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 320.01,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-9132",
+          "box": [
+            671.0,
+            101.0,
+            760.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 275.99,
+          "correct": false,
+          "suggested": true,
+          "value": "INV-9132",
+          "box": [
+            671.0,
+            101.0,
+            760.0,
+            116.0
+          ],
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-missing",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "75386cfc75224afda169e0e8e3616c4c1bf3590b3bbe54de3ab1bd5e6fdf0357",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 419.75,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 413.61,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      },
+      {
+        "id": "en-competing",
+        "kind": "control",
+        "profile": "english",
+        "layout": "english_pilot",
+        "sha256": "1ea96053dd263a925d291b7a5e79b09a49135935fa798e8bcead5cf6900b69ff",
+        "expected": false,
+        "before": {
+          "status": 200,
+          "wall_ms": 303.91,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "status": 200,
+          "wall_ms": 279.92,
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "new": false,
+        "existing_changed": false,
+        "other_changed": false
+      }
+    ],
+    "gate_failures": []
+  },
+  "pilot_regressions": {
+    "ledger": {
+      "source": "ledger",
+      "revision": "68380c7fc2c5257b40d4b6f2013f0626b11d45f9",
+      "checksum": "7b86f4e4d44bbaace2a43997b46898036a3acf64a42ee267d10745228cd12f21",
+      "documents": [
+        {
+          "id": "ledgerlens-01026",
+          "sha256": "8ff342abd570205f60716073bc44f5e35bfedf401ad02663a0eda266b14a0289",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01953",
+          "sha256": "6e7d6fc1edb891a5bfeb23aae963dac53d888ff1d64f2f19b8c87a7805faec38",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01941",
+          "sha256": "05f1e51598eb54a32c2a9ca9e28a392f9ed91152bb50a1c083dd57cd156fc1d1",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01542",
+          "sha256": "bb3ad2748922e5132e1d85bf4018d81bd72f5f16c9026b77f9c56aac5b778cee",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00579",
+          "sha256": "521e184c31c315c83b0fcc6b4ef7d086842c38d25c77dad94b9dc4605900e9d6",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01325",
+          "sha256": "3eec991e06dbaa041654a4e994532dca890b752cf7b248f94dc7565e566fce95",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00834",
+          "sha256": "92499a460b1b6baba4c7564a50f675d46470fe3f09575e56d1ba945f239aea82",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00888",
+          "sha256": "816394a9665cb410606ef66b625547989207f1434174a3ba231ea0acf0b1c522",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01076",
+          "sha256": "b6ce384395e414178e4f89b41bf9f6551cc2d9b24fb107f19e459d3e77e751fd",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00564",
+          "sha256": "70591f7bb400d5e5b68df42891c2caae43c367d92ebb23d28562601b8ac48191",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01668",
+          "sha256": "2bcd0aac31c03e70f22ff74e99fa7a8c94216bedd90e8daa41af140dbd638b7a",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01848",
+          "sha256": "c039b28e6bc6b33d055aa513174f5ecc15222e95c04e38c276e5d8e30b595783",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01473",
+          "sha256": "1a2cd893644c80aca2df6c2a30007955ff4fe95a33b2aa5cb63d667b61c969cf",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01071",
+          "sha256": "035a27e3757bcbfd94aec214dfc7f65f8617cdcfd966cdcbe0890c94f587e39b",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01951",
+          "sha256": "4d46f45841a76a0b8d7a25bb89d79289647a8250a8e880add63185321c8389b6",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00444",
+          "sha256": "cb16b54443e3d941ead4b78be6501ea8c0e3fb88194507d14c0c33dae4eda693",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01136",
+          "sha256": "8dc6aa2a95f2bb6a1c9a3b3f8331d771ece37cf8001f3be25bd60331e1598f33",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01751",
+          "sha256": "2bf197b9609d4115dc3963795f3e406b83720bb21f1373caecfd2bd85b5f5908",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01604",
+          "sha256": "14dc1bce17048bbf5e3db48e4db16ce54e148d2d92ad22edc7293fff901a12b4",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-01196",
+          "sha256": "792a905433423874ef0fb5df99b12b08479142e4e605a88663e3bd29274718bb",
+          "layout": "a"
+        },
+        {
+          "id": "ledgerlens-00553",
+          "sha256": "52f62bb8bb6f59f715a0a18f3bd02149ad32847e9198043b491c77a25f90e074",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00656",
+          "sha256": "28044e73d5ee2602c7b375b6510937f6be77f5918e1f17a39cde644325104a1c",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01104",
+          "sha256": "1aafbd0da760a9b76522d1b9a27877ed73825b0211235020c60b7b0bd657cb35",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00453",
+          "sha256": "ee6ac718b0302dac60247a23adc415e9ccec88dcb4201e3851386dd78af3a5af",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00804",
+          "sha256": "77fec5b5146c432e8a096048c4d035f635c4603289957f93132672c13572b96e",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00373",
+          "sha256": "1921f0424eb04a9516ea408a023277073f3232fecd79554ab8caa43cc5f8f975",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01423",
+          "sha256": "43e4d60eea6c21412ca28287a93c224109d6c4ffae85d598525821b4dae8e230",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00278",
+          "sha256": "973352c5beaec89abc0ea2166b001e1612598a656c3c47893cc2bc18643d6469",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00005",
+          "sha256": "5ad2595c78ea0fbe07417d7c80a7c86bd8ee65e6aa498fea930aa581a054ae75",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00758",
+          "sha256": "44743a83e3a72553bd9818263b24987038229c44424da84c2b249aa63459e4d2",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01837",
+          "sha256": "37072c1c39e99a46fd99b7f065e04beb4c00258ec80f3eea3134805c9dd5f931",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01045",
+          "sha256": "9982198f0eb486ce50397413dad0434b31e8b9eb0a1a7295ce31857beb3ebdf9",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01859",
+          "sha256": "5381add9ae19e4937e1084f2f7e0dbb6d69ac1241c1512581682f38b73a9c668",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01779",
+          "sha256": "35be21012ce1ab95d155f00d341b30f3a0613fbc50265bb3af4de88d7b60facb",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-01025",
+          "sha256": "ae8f0b206c8c627637f4c664146a1466f927284461491ab9990893ba908e6fc7",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00892",
+          "sha256": "aa97a2b7d1a372661765f28b9c69e8f1cb04012b6bae1167783379989e561910",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00918",
+          "sha256": "b6e722dfc9413fa6804c231ddfeb78639bbf3aa265b53f2bf8f53bf7a17db194",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00802",
+          "sha256": "b868fcd212dc1bd05e4b17f63133fd89d3b1862ede7822adfd3193299b085882",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00483",
+          "sha256": "f4d55206a438c8fdc40a7abe1736a040fefd8ea94b4dad601b8c0ed7a71a50ff",
+          "layout": "b"
+        },
+        {
+          "id": "ledgerlens-00067",
+          "sha256": "d9cbfe0ed66ada08570cd8cfb83d097844fd342bce3f88257678124eb3742261",
+          "layout": "b"
+        }
+      ],
+      "profiles": {
+        "original": {
+          "documents": 40,
+          "gains": 38,
+          "wrong_new": 0,
+          "on_clipped": 0,
+          "changed_existing": 0,
+          "changed_other_fields": 0,
+          "eligible": 38,
+          "new_suggestions": 38,
+          "baseline_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 1444.9834260012722,
+            "successful_wall_ms_p95": 1444.9834260012722,
+            "timeout_count": 0
+          },
+          "trial_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 3159.9078070030373,
+            "successful_wall_ms_p95": 3159.9078070030373,
+            "timeout_count": 0
+          }
+        },
+        "photo-right-74": {
+          "documents": 40,
+          "gains": 0,
+          "wrong_new": 0,
+          "on_clipped": 0,
+          "changed_existing": 0,
+          "changed_other_fields": 0,
+          "eligible": 22,
+          "new_suggestions": 0,
+          "baseline_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 928.8486850018671,
+            "successful_wall_ms_p95": 928.8486850018671,
+            "timeout_count": 0
+          },
+          "trial_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 2111.025913996855,
+            "successful_wall_ms_p95": 2111.025913996855,
+            "timeout_count": 0
+          }
+        }
+      },
+      "regression_failures": []
+    },
+    "fatura": {
+      "source": "fatura",
+      "revision": "bcbb2fbb3c4701b87f5659ecbfbc55ad695aac21",
+      "checksum": "26672c2216cbb9821b391798301bceeeaa3cc570d5ebb1f195f98e602647cd83",
+      "documents": [
+        {
+          "id": "Template19_Instance131.jpg",
+          "sha256": "383604dc9e28494257732de2a62f2503c2b99d8084c55c548d181ddf90c48465",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance191.jpg",
+          "sha256": "9ac03f42a45419f1f91654443e802bb330ca35ecc966f08eadde16cfc814d7d0",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance37.jpg",
+          "sha256": "dff968b4da80004e5d3f23d10979244ef4dc71981ce53e9747d9b0b9c6f526a2",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance122.jpg",
+          "sha256": "c1aa9d8eda0220c546fcbf87d6a716160ebfd96de8ab2a50899e5696aef31adb",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance19.jpg",
+          "sha256": "44f7ec82f93368d6eb2aff8fc97198b476c19872dca1c3c934f1e13fb25e2f2b",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance60.jpg",
+          "sha256": "0dea28c3c3f989b6074416d46a7aed65311b024b77063e904ddcd04585454fb1",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance173.jpg",
+          "sha256": "863f378414f8375c87c7cc445de15bb4771ad34d719bb89f0048a5899224a310",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template19_Instance13.jpg",
+          "sha256": "91e32f59ff945db9f142335e271f94266843753a6754c403cd8d2625056bebde",
+          "layout": "Template19"
+        },
+        {
+          "id": "Template42_Instance66.jpg",
+          "sha256": "7134114263ecdef4f24419de4242f90b8a0e3427d82de19b195f74ade924a70f",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance83.jpg",
+          "sha256": "9f8a9eb2bea04fc209ade4213142c5aeb2cc55f56c37d2ea7b00c0816c0c8a86",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance164.jpg",
+          "sha256": "360bc9d467a69ad96ebf531e41a6a6a8742763975aec87370e6f67c3a8f6b850",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance2.jpg",
+          "sha256": "2e906e760ffac1594513e57665bc3aad53ea15f72cd05311da5900c1c16eef02",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance98.jpg",
+          "sha256": "e4a87238e6b3adf4dbeadd7fb58aa42b54b484af18107df3fb0455d34dde4c8d",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance197.jpg",
+          "sha256": "7e1910f441367a3e5baae9352c1d2f9ae8029dd680bd24b0c616b3b8148de78d",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance165.jpg",
+          "sha256": "7c792e5c0b37072b48d95616c4cfdec87374d7c9b9dc1fc189704e0950cba553",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template42_Instance94.jpg",
+          "sha256": "fc42eb9b23e28e815e6ebef8c8f3c047efe881618f86f3b9dc185240fdeced04",
+          "layout": "Template42"
+        },
+        {
+          "id": "Template24_Instance178.jpg",
+          "sha256": "dde5fe49011e8c5d865a555a5f716e2c141a46e16ff467457183c181da9909c8",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance119.jpg",
+          "sha256": "b5eda435a3f7660eda4a0f740bf4a194fe2e5ab0f2fa54f2a5df8f218e5ce630",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance97.jpg",
+          "sha256": "f841f9d5a4cac95e48e61b50bc0f24d1d669444dbeea3d8ee1b8f304a66bc90a",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance16.jpg",
+          "sha256": "f72da85653a4894a3a5b5399e87bcdb347295ef0b87d9a1c34c54da08c3d8177",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance150.jpg",
+          "sha256": "3c18753a6ea7aa54dda7b6fdd51755706e554a2af8150cd63f42534b28271b48",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance34.jpg",
+          "sha256": "a43f234c9558331a4461c708672879fe7b7c96ebe63192ccf3f2fe6df6ed5988",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance193.jpg",
+          "sha256": "0f975893bcd3ad8e242933f7525a61f47cebcaf05ca4854e6a86759c4052f128",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template24_Instance154.jpg",
+          "sha256": "818a4404bdbb4ae7165812caf3c79e33a832abc332d9b1e1aa5a155e379a4dd0",
+          "layout": "Template24"
+        },
+        {
+          "id": "Template9_Instance46.jpg",
+          "sha256": "a75c63d79467672cc95407008621d0663617ba4705e8ae2ded9a9d5997831004",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance13.jpg",
+          "sha256": "65fae3d59e1b406b75f115c437c67b9b99ab296036f9da8cf576367b418bbdb7",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance69.jpg",
+          "sha256": "3cb6b74c7ae91a121dd23f18fceebff7f5f083fcd4df958aa815ec2f9580a7aa",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance16.jpg",
+          "sha256": "3dd42a983dbe210d45102bb3afe534bf6102bc0cd8b91571b1f269f04cbc8ad6",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance140.jpg",
+          "sha256": "94bf33a6509d53645918bce493f27945f1431cdfe9c6be89c226d3e6117a4c72",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance10.jpg",
+          "sha256": "7617d112b67270014e3de2ce099c885cdad92c13e2df61b2b14873ffe8b27b1d",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance29.jpg",
+          "sha256": "712b0b8586db099a3cb08eb117d956049e791cd559487d62bcf2b287248f02d8",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template9_Instance104.jpg",
+          "sha256": "c5d092907e74fc6704e3343e732febc39b087e2d1c0169a9848b0cf9e41ed928",
+          "layout": "Template9"
+        },
+        {
+          "id": "Template6_Instance195.jpg",
+          "sha256": "3a5749967a08310afcf8e63200bf2fa77a0a22c55aec8fd7346896d3508c9803",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance108.jpg",
+          "sha256": "5b2c7e1cb86d539df4e006480d3067ed0c9ccdd35e1d8116db3a31b9a425521b",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance138.jpg",
+          "sha256": "71902cb0ba36800230d2b85c7f6acec9a6762628b746ea7a45125a69dcddbb50",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance185.jpg",
+          "sha256": "bb3648f5f130d7b233be6eec9800139c5cedb294a2453ee00ec64d31bd9ad4f5",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance20.jpg",
+          "sha256": "59314592ebd8baa3cc2340eb778ebfe568b142208d782b835ae9fd6f80abbd4f",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance22.jpg",
+          "sha256": "17a96f9540190600ab29f7025b42f31724584964bd6187ee5623ac8c6841e07f",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance194.jpg",
+          "sha256": "af33f5c8b0df9dcd78821e309ed970736c78b002b1de9af853fdbf310fd1bb66",
+          "layout": "Template6"
+        },
+        {
+          "id": "Template6_Instance56.jpg",
+          "sha256": "957d57b907ca1f4f52a4997915e0699d4d2eb9e4851b84476481449326a47de6",
+          "layout": "Template6"
+        }
+      ],
+      "profiles": {
+        "original": {
+          "documents": 40,
+          "gains": 20,
+          "wrong_new": 0,
+          "on_clipped": 0,
+          "changed_existing": 0,
+          "changed_other_fields": 0,
+          "eligible": 21,
+          "new_suggestions": 20,
+          "baseline_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 377.3998990000109,
+            "successful_wall_ms_p95": 377.3998990000109,
+            "timeout_count": 0
+          },
+          "trial_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 694.6714290024829,
+            "successful_wall_ms_p95": 694.6714290024829,
+            "timeout_count": 0
+          }
+        },
+        "crop-right": {
+          "documents": 40,
+          "gains": 3,
+          "wrong_new": 0,
+          "on_clipped": 0,
+          "changed_existing": 0,
+          "changed_other_fields": 0,
+          "eligible": 4,
+          "new_suggestions": 3,
+          "baseline_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 362.9059339982632,
+            "successful_wall_ms_p95": 362.9059339982632,
+            "timeout_count": 0
+          },
+          "trial_runtime": {
+            "attempts": 40,
+            "statuses": {
+              "ok": 40
+            },
+            "wall_ms_p95": 543.780694999441,
+            "successful_wall_ms_p95": 543.780694999441,
+            "timeout_count": 0
+          }
+        }
+      },
+      "regression_failures": []
+    }
+  },
+  "jpeg_debug_observations": [
+    {
+      "id": "danfe-4-jpeg-v2",
+      "profile": "jpeg",
+      "state": "no_region"
+    },
+    {
+      "id": "danfe-4-jpeg_heavy",
+      "profile": "jpeg_heavy",
+      "state": "unconfirmed_exact_value"
+    },
+    {
+      "id": "danfe-5-jpeg-v2",
+      "profile": "jpeg",
+      "state": "unconfirmed_exact_value"
+    },
+    {
+      "id": "danfe-5-jpeg_heavy",
+      "profile": "jpeg_heavy",
+      "state": "unconfirmed_exact_value"
+    },
+    {
+      "id": "danfe-6-jpeg-v2",
+      "profile": "jpeg",
+      "state": "unconfirmed_exact_value"
+    },
+    {
+      "id": "danfe-6-jpeg_heavy",
+      "profile": "jpeg_heavy",
+      "state": "unconfirmed_exact_value"
+    },
+    {
+      "id": "danfse-4-jpeg-v2",
+      "profile": "jpeg",
+      "state": "no_region"
+    },
+    {
+      "id": "danfse-4-jpeg_heavy",
+      "profile": "jpeg_heavy",
+      "state": "unconfirmed_exact_value"
+    },
+    {
+      "id": "danfse-5-jpeg-v2",
+      "profile": "jpeg",
+      "state": "recovered"
+    },
+    {
+      "id": "danfse-5-jpeg_heavy",
+      "profile": "jpeg_heavy",
+      "state": "no_region"
+    },
+    {
+      "id": "danfse-6-jpeg-v2",
+      "profile": "jpeg",
+      "state": "unconfirmed_exact_value"
+    },
+    {
+      "id": "danfse-6-jpeg_heavy",
+      "profile": "jpeg_heavy",
+      "state": "no_isolated_word"
+    }
+  ],
+  "tests": {
+    "lean_python_passed": 36,
+    "playwright_passed": 9,
+    "compose_flag_verified": true
+  }
+}
