@@ -1,0 +1,184 @@
+"""Experimental DANFE and DANFSe invoice-number regions and corroborated OCR."""
+import re
+from math import ceil
+from pathlib import Path
+from subprocess import SubprocessError
+from tempfile import TemporaryDirectory
+from time import perf_counter
+
+import cv2
+import numpy as np
+from PIL import Image, ImageOps
+
+from operia.dataset import SIZE
+from operia.invoice_io import canonical, canonical_box
+from operia.number_edge_guard import RIGHT_MARGIN
+from operia.number_localized import fold
+from operia.ocr import recognize
+from operia.pilot import overlap
+from operia.public_invoice_benchmark import evidence, located_rows
+
+TITLE = re.compile(r"(?<!\w)danfs-?e\b|(?<!\w)danfe\b")
+DANFE_NUMBER = re.compile(r"(?<!\w)(?:numero(?:\s+da\s+nf-?e)?|numerl)(?!\w)")
+SERVICE_NUMBER = re.compile(r"(?<!\w)(?:numero\s+(?:da\s+)?|n[.o]+\s+da\s+)nfs-?e(?!\w)")
+SERIES = re.compile(r"(?<!\w)serie(?!\w)")
+SERVICE_NEIGHBOR = re.compile(r"(?<!\w)(?:competencia|data\s+e\s+hora)(?!\w)")
+SERVICE_BELOW = re.compile(r"(?<!\w)(?:numero\s+da\s+dps|emitente\s+da\s+nfs-?e)(?!\w)")
+ACCESS_KEY = re.compile(r"(?<!\w)chave\s+de\s+acesso(?!\w)")
+BUDGET_SECONDS = 5
+BORDER = 16
+SCALE = 3
+
+
+def matches(text, spans, pattern):
+    return [evidence(spans, *match.span()) for match in pattern.finditer(text)]
+
+
+def horizontal_cell(anchor, neighbor):
+    _, top, right, bottom = anchor
+    height = bottom - top
+    if neighbor[0] <= right + 2 * height:
+        return None
+    return [right + .5 * height, top - .27 * height, neighbor[0] - .6 * height, bottom + .25 * height]
+
+
+def vertical_cell(anchor, neighbor, below):
+    left, _, right, bottom = anchor
+    height = bottom - anchor[1]
+    if neighbor[0] <= right or not .8 * height <= below[1] - bottom <= 8 * height:
+        return None
+    return [left - .6 * height, bottom + .22 * height, min(left + 26 * height, neighbor[0] - height),
+            min(below[1] - .55 * height, bottom + 3.4 * height)]
+
+
+def inspect_header(tokens):
+    rows = [(fold(text), spans) for text, spans in located_rows(tokens)]
+    titles = [(match[0].replace("-", ""), evidence(spans, *match.span()))
+              for text, spans in rows for match in TITLE.finditer(text)]
+    formats = {kind for kind, box in titles if box[1] < .15 * SIZE[1]}
+    if len(formats) != 1:
+        return len(formats) > 1, None
+    kind = formats.pop()
+    access = [box for text, spans in rows for box in matches(text, spans, ACCESS_KEY)]
+    pattern = DANFE_NUMBER if kind == "danfe" else SERVICE_NUMBER
+    anchors = [(index, box) for index, (text, spans) in enumerate(rows) for box in matches(text, spans, pattern)
+               if box[1] < .265 * SIZE[1]]
+    if len(anchors) != 1 or not access:
+        return len(anchors) > 1, None
+    index, anchor = anchors[0]
+    text, spans = rows[index]
+    region = None
+    if kind == "danfe":
+        neighbors = [box for box in matches(text, spans, SERIES) if box[0] > anchor[2]]
+        if len(neighbors) == 1:
+            region = horizontal_cell(anchor, neighbors[0])
+    elif any(box[3] < anchor[1] for box in access):
+        neighbors = [box for box in matches(text, spans, SERVICE_NEIGHBOR) if box[0] > anchor[2]]
+        following = [box for next_text, next_spans in rows[index + 1:]
+                     for box in matches(next_text, next_spans, SERVICE_BELOW)
+                     if abs(box[0] - anchor[0]) <= 2 * (anchor[3] - anchor[1])]
+        if neighbors and following:
+            region = vertical_cell(anchor, min(neighbors), min(following, key=lambda box: box[1]))
+    if region is None:
+        return False, None
+    left, top, right, bottom = region
+    if 0 < left < right < SIZE[0] - RIGHT_MARGIN and 0 < top < bottom < SIZE[1]:
+        return False, (kind, region)
+    return False, None
+
+
+def locate_number_region(tokens):
+    return inspect_header(tokens)[1]
+
+
+def isolate_word(raster, region):
+    left, top, right, bottom = [
+        round(coordinate * pixels / canonical_size)
+        for coordinate, pixels, canonical_size in zip(region, raster.size * 2, SIZE * 2, strict=True)
+    ]
+    roi = np.asarray(raster.crop((left, top, right, bottom)).convert("L")).copy()
+    if min(roi.shape) < 5:
+        return None
+    # Table rules span almost the entire cell height or width. Remove them before reading.
+    ink = (roi < 160).astype(np.uint8)
+    vertical = cv2.morphologyEx(ink, cv2.MORPH_OPEN, np.ones((max(3, ceil(.91 * roi.shape[0])), 1), np.uint8))
+    horizontal = cv2.morphologyEx(ink, cv2.MORPH_OPEN, np.ones((1, max(3, ceil(.86 * roi.shape[1]))), np.uint8))
+    roi[(vertical | horizontal) != 0] = 255
+    ys, xs = np.nonzero(roi < 160)
+    if not len(xs):
+        return None
+    x0, x1, y0, y1 = int(xs.min()), int(xs.max()) + 1, int(ys.min()), int(ys.max()) + 1
+    # A word touching a crop boundary may be incomplete.
+    if x0 < 2 or x1 > roi.shape[1] - 2 or y0 == 0 or y1 == roi.shape[0]:
+        return None
+    word = Image.fromarray(roi[y0:y1, x0:x1])
+    padded = ImageOps.expand(word.resize((word.width * SCALE, word.height * SCALE), Image.Resampling.LANCZOS),
+                             border=BORDER, fill=255)
+    return padded, (left + x0, top + y0)
+
+
+def digit_word(tokens, kind, confidence, *, confirming=False):
+    if len(tokens) != 1 or tokens[0]["confidence"] < confidence:
+        return None
+    text = tokens[0]["text"]
+    if confirming:
+        text = text.rstrip(".,;")
+    if kind == "danfe" and re.fullmatch(r"[0-9]{1,3}(?:\.[0-9]{3}){1,2}", text):
+        text = text.replace(".", "")
+    maximum = 9 if kind == "danfe" else 13
+    return text if re.fullmatch(rf"[0-9]{{1,{maximum}}}", text) else None
+
+
+def reread_region(raster, kind, region, read):
+    isolated = isolate_word(raster, region)
+    if isolated is None:
+        return None
+    word, origin = isolated
+    first = read(word, 7)
+    number = digit_word(first, kind, 55)
+    if number is None:
+        return None
+    second = read(word, 8)
+    if digit_word(second, kind, 25, confirming=True) != number:
+        return None
+
+    def projected(token):
+        return canonical_box([origin[i % 2] + (coord - BORDER) / SCALE for i, coord in enumerate(token["box"])],
+                             *raster.size)
+
+    a, b = projected(first[0]), projected(second[0])
+    if a and b and overlap(a, b) and SIZE[0] - a[2] > RIGHT_MARGIN:
+        return {"value": number, "box": a}
+    return None
+
+
+def locate_and_read(raster):
+    """Use header labels, not page-OCR number tokens, to choose a reread region."""
+    deadline = perf_counter() + BUDGET_SECONDS
+    try:
+        with TemporaryDirectory() as folder:
+            path = Path(folder) / "region.png"
+
+            def read(image, psm):
+                image.save(path)
+                return recognize(path, psm=psm, dpi=300, timeout=max(0, deadline - perf_counter()))["tokens"]
+
+            clipped = raster.crop((0, 0, raster.width, ceil(.285 * raster.height)))
+            enlarged = clipped.resize((clipped.width * 2, clipped.height * 2), Image.Resampling.LANCZOS)
+            regions = []
+            for psm in (11, 6):
+                tokens = canonical(read(enlarged, psm), raster.width * 2, raster.height * 2)
+                ambiguous, location = inspect_header(tokens)
+                if ambiguous:
+                    return None
+                if location is not None and location not in regions:
+                    regions.append(location)
+            if len({kind for kind, _ in regions}) > 1:
+                return None
+            for location in regions:
+                candidate = reread_region(raster, *location, read)
+                if candidate is not None:
+                    return candidate
+    except (OSError, SubprocessError):
+        return None
+    return None
