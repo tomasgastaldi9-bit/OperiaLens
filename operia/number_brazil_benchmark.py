@@ -22,6 +22,7 @@ TYPES = ("danfe", "danfse")
 PROFILES = ("clean", "grouped", "jpeg", "wrapped_key", "empty", "right_cut", "bottom_cut", "competing")
 ROOT = Path(__file__).resolve().parents[1]
 SIZE = (1090, 1020)
+FIXTURE_VERSION = 2
 
 
 def fixture(kind, layout, profile):
@@ -31,7 +32,7 @@ def fixture(kind, layout, profile):
     title = ImageFont.truetype(str(sans), 31)
     label_font = ImageFont.truetype(str(sans), (19, 22, 20, 23)[layout])
     value_font = ImageFont.truetype(str(sans), (19, 21, 18, 23)[layout])
-    number = str(625173 + layout * 398 + PROFILES.index(profile) * 71)
+    number = str(726181 + layout * 398 + PROFILES.index(profile) * 71)
     if profile == "grouped":
         number = "000" + number
     if kind == "danfse" and profile == "wrapped_key":
@@ -46,12 +47,24 @@ def fixture(kind, layout, profile):
         return draw.textbbox((x, y), text, font=font)
 
     body_x = (54, 86, 112, 40)[layout]
-    header_y = (99, 106, 115, 83)[layout]
+    header_y = (106, 111, 123, 106)[layout]
     sample = PROFILES.index(profile)
-    put(body_x, 31, f"{'DANFE' if kind == 'danfe' else 'DANFSe'}", title)
-    put(676, 34, f"MODELO SEM VALOR FISCAL {layout}-{sample}")
-    key = "352611230104050009785500" + str(10000000000000000000 + layout * 132384 + sample)
+    put(body_x, 19, "DANFE" if kind == "danfe" else "DANFSe", title)
+    put(645, 23, f"MODELO SEM VALOR FISCAL {layout}-{sample}")
+    key = "352611230104050009785500" + str(70000000000000000000 + layout * 134130 + sample)
     key_boxes = []
+
+    def access_row(y):
+        label_box = put(body_x, y, "CHAVE DE ACESSO")
+        x = label_box[2] + 28
+        chunks = [key[i:i+8] for i in range(0, len(key), 8)] if profile == "wrapped_key" else [key]
+        for chunk in chunks:
+            key_box = put(x, y, chunk, value_font)
+            key_boxes.append(key_box)
+            x = key_box[2] + 13
+        if key_boxes[-1][2] >= SIZE[0] or key_boxes[0][0] <= label_box[2]:
+            raise ValueError("Access key text does not fit its annotated row")
+
     if kind == "danfe":
         x_label, x_value, x_series = body_x, (317, 383, 422, 286)[layout], (625, 697, 743, 617)[layout]
         put(x_label, header_y, "NÚMERO" if layout != 2 else "NÚMERO DA NF-e")
@@ -66,12 +79,7 @@ def fixture(kind, layout, profile):
                 draw.line((body_x - 8, y, 971, y), fill=100, width=2)
         put(body_x, header_y - 35, "TIPO NF")
         put(x_series, header_y - 35, "EMISSÃO")
-        put(body_x, header_y + 47, "CHAVE DE ACESSO")
-        if profile == "wrapped_key":
-            for i in range(0, len(key), 8):
-                key_boxes.append(put(293 + 109 * (i//8), header_y + 48, key[i:i+8], value_font))
-        else:
-            key_boxes.append(put(293, header_y + 48, key, value_font))
+        access_row(header_y + 48)
         put(body_x, header_y + 87, "PROTOCOLO")
         put(x_value, header_y + 87, "53462479484")
         if profile == "competing":
@@ -80,12 +88,7 @@ def fixture(kind, layout, profile):
             put(x_series, header_y + 124, "SÉRIE")
     else:
         x_value, x_neighbor = body_x, (425, 492, 381, 476)[layout]
-        put(body_x, header_y - 40, "CHAVE DE ACESSO")
-        if profile == "wrapped_key":
-            for i in range(0, len(key), 8):
-                key_boxes.append(put(286 + 108 * (i//8), header_y - 40, key[i:i+8], value_font))
-        else:
-            key_boxes.append(put(286, header_y - 40, key, value_font))
+        access_row(header_y - 40)
         put(x_value, header_y, "NÚMERO DA NFS-e")
         put(x_neighbor, header_y, "COMPETÊNCIA" if layout != 2 else "DATA E HORA")
         put(x_neighbor, header_y + 24, "15/11/2026", value_font)
@@ -116,7 +119,7 @@ def fixture(kind, layout, profile):
         data = output.getvalue()
     else:
         data = png(raster)
-    return data, dict(id=f"{kind}-{layout}-{profile}", kind=kind, profile=profile, layout=layout,
+    return data, dict(id=f"{kind}-{layout}-{profile}-v{FIXTURE_VERSION}", kind=kind, profile=profile, layout=layout,
                       number=known, box=canonical_box(box, *SIZE) if known is not None else None,
                       access=[canonical_box(b, *crop) for b in key_boxes])
 
