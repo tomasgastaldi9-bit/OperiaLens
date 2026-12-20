@@ -24,6 +24,8 @@ Open `http://127.0.0.1:3001/review` and sign in as `reviewer` with the web passw
 
 Start Compose with `OPERIA_REVIEW_NUMBER_LABEL=1 OPERIA_REVIEW_NUMBER_HEADER=1 docker compose up --build --wait` and open `http://127.0.0.1:3001/review?numberEdgeReview=1`. The workspace has synthetic examples for a recoverable number, a crop, and a complete number near the edge. The [demo and regression runbook](reports/ml_v4/invoice_number_demo.md) includes automatic checks that use the real OCR worker.
 
+Enable the opt-in DANFE and DANFSe pilot with `OPERIA_REVIEW_NUMBER_BRAZIL=1 docker compose up --build --wait`. The API exposes the active setting as `number_brazil_recovery` on `/ready`. A recovered value carries image evidence and requires review in the existing invoice-number field. See the [Brazilian pilot validation](reports/ml_v4/invoice_number_brazil_worker.md).
+
 ## Architecture
 
 ```mermaid

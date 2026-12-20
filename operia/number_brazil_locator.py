@@ -25,7 +25,9 @@ SERIES = re.compile(r"(?<!\w)serie(?!\w)")
 SERVICE_NEIGHBOR = re.compile(r"(?<!\w)(?:competencia|data\s+e\s+hora)(?!\w)")
 SERVICE_BELOW = re.compile(r"(?<!\w)(?:numero\s+da\s+dps|emitente\s+da\s+nfs-?e)(?!\w)")
 ACCESS_KEY = re.compile(r"(?<!\w)chave\s+de\s+acesso(?!\w)")
+HEADER_HINT = re.compile(r"(?<![a-z])(?:danfs?-?e\b|nfs-?e\b|numerl|chave\s+de\s+acesso\b)")
 BUDGET_SECONDS = 5
+EXTRACTION_CUTOFF = 22
 BORDER = 16
 SCALE = 3
 
@@ -152,9 +154,18 @@ def reread_region(raster, kind, region, read):
     return None
 
 
-def locate_and_read(raster):
+def brazil_header_hint(tokens):
+    header = [token for token in tokens if token["image_box"][1] < .27 * SIZE[1]]
+    return any(HEADER_HINT.search(fold(text)) for text, _ in located_rows(header))
+
+
+def locate_and_read(raster, *, extraction_started=None):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
+    if extraction_started is not None:
+        deadline = min(deadline, extraction_started + EXTRACTION_CUTOFF)
+    if perf_counter() >= deadline:
+        return None
     try:
         with TemporaryDirectory() as folder:
             path = Path(folder) / "region.png"
@@ -177,7 +188,7 @@ def locate_and_read(raster):
                 return None
             for location in regions:
                 candidate = reread_region(raster, *location, read)
-                if candidate is not None:
+                if candidate is not None and perf_counter() < deadline:
                     return candidate
     except (OSError, SubprocessError):
         return None

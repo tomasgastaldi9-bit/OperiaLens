@@ -1,4 +1,11 @@
-from operia.number_brazil_locator import digit_word, locate_number_region
+from time import perf_counter
+
+from fastapi.testclient import TestClient
+
+from operia.number_brazil_benchmark import fixture
+from operia.number_brazil_locator import brazil_header_hint, digit_word, locate_and_read, locate_number_region
+from operia.pilot import overlap
+from operia.serving.api import create_app
 
 
 def token(text, x, y, width, height=8):
@@ -40,3 +47,41 @@ def test_tax_key_and_disjoint_digit_chunks_cannot_be_invoice_numbers():
     for kind in ("danfe", "danfse"):
         assert digit_word([token("9" * 44, 20, 30, 210)], kind, 55) is None
         assert digit_word([token("625", 20, 30, 35), token("173", 60, 30, 35)], kind, 55) is None
+
+
+def test_brazil_hint_and_elapsed_budget_gate_reread():
+    assert brazil_header_hint([token("_NUMERLi", 25, 35, 110)])
+    assert brazil_header_hint([token("DANFSe", 25, 35, 100)])
+    assert not brazil_header_hint([token("Invoice number:", 25, 35, 100)])
+    assert not brazil_header_hint([token("DANFE", 25, 200, 100)])
+    assert locate_and_read(None, extraction_started=perf_counter()-23) is None
+
+
+def test_brazil_pilot_is_opt_in_and_fills_only_the_number(monkeypatch):
+    auth = "brazil-synthetic-integration-token"
+    monkeypatch.setenv("OPERIA_API_TOKEN", auth)
+    monkeypatch.setenv("OPERIA_WORKERS", "1")
+    samples = [fixture(kind, 0, "clean") for kind in ("danfe", "danfse")]
+    headers = {"Authorization": f"Bearer {auth}", "Content-Type": "image/png"}
+    baseline = []
+    monkeypatch.delenv("OPERIA_REVIEW_NUMBER_BRAZIL", raising=False)
+    with TestClient(create_app()) as client:
+        assert client.get("/ready").json()["number_brazil_recovery"] is False
+        for image, _ in samples:
+            response = client.post("/v1/extract?route=ocr", content=image, headers=headers)
+            assert response.status_code == 200
+            fields = response.json()["fields"]
+            assert fields["invoice_number"]["value"] is None
+            baseline.append(fields)
+
+    monkeypatch.setenv("OPERIA_REVIEW_NUMBER_BRAZIL", "1")
+    with TestClient(create_app()) as client:
+        assert client.get("/ready").json()["number_brazil_recovery"] is True
+        for (image, truth), previous in zip(samples, baseline, strict=True):
+            response = client.post("/v1/extract?route=ocr", content=image, headers=headers)
+            assert response.status_code == 200
+            fields = response.json()["fields"]
+            number = fields["invoice_number"]
+            assert number["value"] == truth["number"] and overlap(number["evidence_box"], truth["box"])
+            assert number["state"] == "review_required"
+            assert all(fields[name] == value for name, value in previous.items() if name != "invoice_number")

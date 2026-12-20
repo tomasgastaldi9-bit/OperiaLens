@@ -78,7 +78,7 @@ def shadow(raster):
 
 def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,date_reread=False,
               number_agreement=False,number_label_review=False,number_header_review=False,number_role_guard=True,
-              number_reference_guard=True,number_locale_rules=True):
+              number_reference_guard=True,number_locale_rules=True,number_brazil_review=False):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
@@ -170,6 +170,14 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
                                                   number_role_guard=number_role_guard,
                                                   number_reference_guard=number_reference_guard,
                                                   number_locale_rules=number_locale_rules)
+            if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
+                number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
+                                    decision_source="rule", state="review_required", abstention_reason=None)
+    if number_brazil_review and doc["engine"] == "tesseract" and number_field["value"] is None:
+        from operia.number_brazil_locator import brazil_header_hint, locate_and_read
+
+        if brazil_header_hint(tokens):
+            suggestion = locate_and_read(doc["raster"], extraction_started=start)
             if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
                                     decision_source="rule", state="review_required", abstention_reason=None)

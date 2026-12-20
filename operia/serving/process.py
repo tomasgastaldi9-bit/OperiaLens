@@ -26,6 +26,7 @@ class Slot:
             key: os.environ[key] for key in (
                 "PATH", "LD_LIBRARY_PATH", "TESSDATA_PREFIX", "LANG", "OPERIA_REVIEW_DATE_REREAD",
                 "OPERIA_REVIEW_NUMBER_AGREEMENT", "OPERIA_REVIEW_NUMBER_LABEL", "OPERIA_REVIEW_NUMBER_HEADER",
+                "OPERIA_REVIEW_NUMBER_BRAZIL",
             )
             if key in os.environ
         }

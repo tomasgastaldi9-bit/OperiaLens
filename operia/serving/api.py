@@ -147,7 +147,8 @@ def create_app():
     async def ready():
         count = sum(slot.ready for slot in slots)
         return JSONResponse({"status": "ready" if count else "unavailable", "workers": count,
-                             "number_recovery": os.getenv("OPERIA_REVIEW_NUMBER_HEADER") == "1"},
+                             "number_recovery": os.getenv("OPERIA_REVIEW_NUMBER_HEADER") == "1",
+                             "number_brazil_recovery": os.getenv("OPERIA_REVIEW_NUMBER_BRAZIL") == "1"},
                             status_code=200 if count else 503)
 
     @app.get("/v1/models", dependencies=[Depends(authenticate)])
