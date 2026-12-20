@@ -82,7 +82,7 @@ def rows(tokens):
     return [sorted(group, key=lambda t: t["box"][0]) for group in result]
 
 
-def read(path, config):
+def read(path, config, *, recognize_page=recognize):
     gray = cv2.imread(str(path), cv2.IMREAD_GRAYSCALE)
     if gray is None:
         raise ValueError(path)
@@ -98,7 +98,7 @@ def read(path, config):
     with tempfile.TemporaryDirectory() as tmp:
         prepared = Path(tmp) / "page.png"
         cv2.imwrite(str(prepared), gray)
-        output = recognize(prepared, psm=config.psm, dpi=config.dpi)
+        output = recognize_page(prepared, psm=config.psm, dpi=config.dpi)
     normalized = []
     for token in output["tokens"]:
         box = [value / config.scale for value in token["box"]]

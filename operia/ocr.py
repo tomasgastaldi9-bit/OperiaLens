@@ -26,7 +26,7 @@ def distance(left, right):
     return row[-1]
 
 
-def recognize(path, method="original", *, psm=3, dpi=None, timeout=None):
+def recognize(path, method="original", *, psm=3, dpi=None, timeout=None, language="eng", tessdata=None):
     start = perf_counter()
     encoded = path.read_bytes()
     if method != "original":
@@ -36,10 +36,14 @@ def recognize(path, method="original", *, psm=3, dpi=None, timeout=None):
         elif method == "clahe":
             gray = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8)).apply(gray)
         encoded = cv2.imencode(".png", gray)[1].tobytes()
-    options = ["-l", "eng", "--oem", "1", "--psm", str(psm)]
+    options = ["-l", language, "--oem", "1", "--psm", str(psm)]
+    if tessdata is not None:
+        options.extend(["--tessdata-dir", str(tessdata), "-c", "tessedit_create_tsv=1"])
     if dpi is not None:
         options.extend(["--dpi", str(dpi)])
-    data = subprocess.run(["tesseract", "stdin", "stdout", *options, "tsv"], input=encoded,
+    if tessdata is None:
+        options.append("tsv")
+    data = subprocess.run(["tesseract", "stdin", "stdout", *options], input=encoded,
                           capture_output=True, check=True, timeout=timeout,
                           env={**os.environ, "OMP_THREAD_LIMIT": "1"})
     tokens, lines = parse_tsv(data.stdout)
