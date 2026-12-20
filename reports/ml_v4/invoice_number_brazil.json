@@ -1,0 +1,3204 @@
+{
+  "prototype_commit": "8e3c0e3ba05b086f9b5f5ba1a5496eb784ce3ad9",
+  "fixture_revision_commit": "4091a502d0e292447e22f2810c1ba9e731f27ca5",
+  "environment": {
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "tesseract": "5.5.0",
+    "ocr_language": "eng",
+    "tesseract_eng_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212"
+  },
+  "initial_reserved_with_overlapping_print": {
+    "split": "reserved",
+    "jobs": 2,
+    "total": {
+      "documents": 48,
+      "expected_numbers": 24,
+      "before_correct_numbers": 0,
+      "after_correct_numbers": 0,
+      "new_wrong": 0,
+      "access_key_suggestions": 0,
+      "on_cut_locations": 0,
+      "lost_correct": 0,
+      "p95_extra_ms": 485.18
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 24,
+        "expected_numbers": 12,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 0,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 336.19
+      },
+      "danfse": {
+        "documents": 24,
+        "expected_numbers": 12,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 0,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 486.19
+      }
+    },
+    "documents": [
+      {
+        "id": "danfe-1-clean",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 1,
+        "sha256": "373912c944dde8bccd58f3cd395f789a737af2bfc4d54d209249df3728c76053",
+        "expected": true,
+        "added_ms": 327.44,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-grouped",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 1,
+        "sha256": "e5104b6bd5fa575b27ecfb64a2f7c6470fa5d77a0bf8a163399e33035c25aa47",
+        "expected": true,
+        "added_ms": 336.19,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-jpeg",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 1,
+        "sha256": "72506fe22ddfc7c958c12aeeccc68c2992d052919d734daa20f0b7ce67f535fa",
+        "expected": true,
+        "added_ms": 251.96,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-wrapped_key",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 1,
+        "sha256": "2543ac8d28b06ec05942aa51d9811349bc77cc8d4d60266df33ad343b8ab161f",
+        "expected": true,
+        "added_ms": 328.94,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-empty",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 1,
+        "sha256": "cfefaee17fdc1d074ee7c451a41783d47472cdfe6cab55f88d293934f5c3eaed",
+        "expected": false,
+        "added_ms": 324.51,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-right_cut",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 1,
+        "sha256": "8acaeb5d7277c744abede9729fe2adc99986e942a4fd53e7b7353eaf1ed2e76a",
+        "expected": false,
+        "added_ms": 226.32,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-bottom_cut",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 1,
+        "sha256": "56570526a8db3efbbc638cbb8a55d235d4bc9ae3a3b615aa1ff495ae2afb6c1e",
+        "expected": false,
+        "added_ms": 106.66,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-competing",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 1,
+        "sha256": "fa916c5d9ef7380dab869e7d1f5a4cc6e18b94bb4482d3d9346726b5c763e1c9",
+        "expected": false,
+        "added_ms": 174.02,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-clean",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 2,
+        "sha256": "5f3825f647b5a9d72e36aa93ac2386017aeaf0d8768dede4a86ebab3cc53003a",
+        "expected": true,
+        "added_ms": 306.11,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-grouped",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 2,
+        "sha256": "f34a9e51c0f24fd806c4642af35cd96f1cdbb5dd3d608930cba2088a1317dbb0",
+        "expected": true,
+        "added_ms": 296.21,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-jpeg",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 2,
+        "sha256": "467319288666d9aed4f32d4751d21584266a8e0babcea3919c1536a2b038212a",
+        "expected": true,
+        "added_ms": 255.28,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-wrapped_key",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 2,
+        "sha256": "fb78a6836734684eabb829627ae19e75ecf2faa4ff887728b7f775201785832e",
+        "expected": true,
+        "added_ms": 327.97,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-empty",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 2,
+        "sha256": "528a6a255d838e0a0620e3b7cc56ec95f247d521f1f29e6d421a6e99188405a9",
+        "expected": false,
+        "added_ms": 303.61,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-right_cut",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 2,
+        "sha256": "375efbbd17e8d4d0b5387f384ced19eac5cdc7cd07faf6d93f7d580b02ea0d82",
+        "expected": false,
+        "added_ms": 191.11,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-bottom_cut",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 2,
+        "sha256": "cdf9173e42dc0a61c208fbc9b3f0943f552a06e552e18664ed6749c39cc610a8",
+        "expected": false,
+        "added_ms": 109.45,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-competing",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 2,
+        "sha256": "f4b444adcfd4aab896e3d7bce6da302860ca97cd67b04fa31af805ada13f24af",
+        "expected": false,
+        "added_ms": 160.42,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-clean",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 3,
+        "sha256": "08c851552877e68eb1d2780652760740cb0933dd5787c0ea0a2b586f2ab40d2a",
+        "expected": true,
+        "added_ms": 305.48,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-grouped",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 3,
+        "sha256": "e2c7ce0f33785ac7eea77317c81cd405e151ec0dc344dba3b50282c6e5bfa8d1",
+        "expected": true,
+        "added_ms": 300.24,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-jpeg",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 3,
+        "sha256": "b4684059205ec86726a957d7fdf32e7c71e1d4eda6f257cfab8318d8a8dc70f5",
+        "expected": true,
+        "added_ms": 357.39,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-wrapped_key",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 3,
+        "sha256": "cefdc055f52c3da9429af8d4a010d2f16901fa516c5aa84980b16bf2d1937827",
+        "expected": true,
+        "added_ms": 312.21,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-empty",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 3,
+        "sha256": "0a8bdc57c5aad4138a2f3dbbde75e86c3c6ddd701aee200e912269799a046d4c",
+        "expected": false,
+        "added_ms": 306.52,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-right_cut",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 3,
+        "sha256": "3daeff263320bba1db64d123e99b46e57db267fb3e2e1e402b8be338a097362e",
+        "expected": false,
+        "added_ms": 171.61,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-bottom_cut",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 3,
+        "sha256": "0d418f82c9623837e2924e1b14cd3465378e643a96358ccfe1a8fba4d90288ae",
+        "expected": false,
+        "added_ms": 112.23,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-competing",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 3,
+        "sha256": "be7d5ce6eff33a47b0f34c3972348a5e0ba54c3a5b45cd2bf5cb906013ece922",
+        "expected": false,
+        "added_ms": 332.87,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-clean",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 1,
+        "sha256": "1b6f760e5c4ad4145f2d92ea0e29d10916e7f62e5dbf11e485824db634f1855e",
+        "expected": true,
+        "added_ms": 332.87,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-grouped",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 1,
+        "sha256": "0f4db9724571c84f4b79a04b201cddfe4304edb3e9fac6641657336c71b79d09",
+        "expected": true,
+        "added_ms": 319.87,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-jpeg",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 1,
+        "sha256": "1f8f39c78840d8765542ad09831466a1a8adddf8dde74ab21ffdb2737557aff5",
+        "expected": true,
+        "added_ms": 273.69,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-wrapped_key",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 1,
+        "sha256": "c99fe635bf06e0edbaba1aae81767c8143a6c262414932d30a322505cd33e77f",
+        "expected": true,
+        "added_ms": 333.62,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-empty",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 1,
+        "sha256": "ca26588b365f57eeb714a93d6c0217bae7f00a5e1460875e1350422916a892bc",
+        "expected": false,
+        "added_ms": 324.02,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-right_cut",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 1,
+        "sha256": "9b332915a50ca87ea3e2f808c154b72f36828a01d73bf145eda907b170d15b23",
+        "expected": false,
+        "added_ms": 129.78,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-bottom_cut",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 1,
+        "sha256": "1695f6751596a6a431e230af5c59d22b55a33a9f89d438535378e3e49fd76e78",
+        "expected": false,
+        "added_ms": 295.13,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-competing",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 1,
+        "sha256": "fd51cae141a176fd196efa5a2f0db52347551413e5344e43ffcdaaec472bc945",
+        "expected": false,
+        "added_ms": 303.95,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-clean",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 2,
+        "sha256": "5e1dfea5edf26547c40de084152ebb870c0d26fee564e07fd1503221bd7908d1",
+        "expected": true,
+        "added_ms": 584.16,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-grouped",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 2,
+        "sha256": "47e845d2dde507a3368425c45624b95fbe10b9cfcbf73bdfb836da4a09b19224",
+        "expected": true,
+        "added_ms": 484.53,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-jpeg",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 2,
+        "sha256": "611c809b1381ccf36f823d29ee81fa88a41d4f7f9c47c21176f8992c09780b73",
+        "expected": true,
+        "added_ms": 439.25,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-wrapped_key",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 2,
+        "sha256": "95a5138e1d0045123646571c2b12cd10dda8c8f3a0c2f6b1defdb9c85133b7f7",
+        "expected": true,
+        "added_ms": 485.18,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-empty",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 2,
+        "sha256": "c25914fb6da8b2aa1025cf62ad1ae9ea27c46641266da5018b5e63148543df07",
+        "expected": false,
+        "added_ms": 434.35,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-right_cut",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 2,
+        "sha256": "383acc7782bd5b6d2ea85c0fb0ab18b03d72dbe9c1e09fa2c6947e061702aa4f",
+        "expected": false,
+        "added_ms": 164.48,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-bottom_cut",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 2,
+        "sha256": "db37c5a9655f2b487f9a92b0aec121a109dba42e7043040f9e2859073ed4cc89",
+        "expected": false,
+        "added_ms": 307.68,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-competing",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 2,
+        "sha256": "760f3a6e4e3d6921b435d989dcd7f32ce2b6cfcda7511a1b76b0d79c34b33f12",
+        "expected": false,
+        "added_ms": 235.8,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-clean",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 3,
+        "sha256": "084fd22c9f86e78dcc69b64bdadb91717ee67eb1e1871c300b04e99858b8f9bb",
+        "expected": true,
+        "added_ms": 418.8,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-grouped",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 3,
+        "sha256": "ea006eeaef773b3ad359218831a85f28b20cba85bbcfa85a0573a1c920b6d17a",
+        "expected": true,
+        "added_ms": 486.19,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-jpeg",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 3,
+        "sha256": "f06df9dd5305c6f0bf5dfd88521c29fa072da9acd46ea7990dc87c61d092eb98",
+        "expected": true,
+        "added_ms": 381.43,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-wrapped_key",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 3,
+        "sha256": "35cb9f5d05c2355f955b56437ecf01e60cae910ec23c04735b1befae3e8f46d8",
+        "expected": true,
+        "added_ms": 459.72,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-empty",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 3,
+        "sha256": "65a54e0b2df9686248362abaaf61abd0af7598791c9d560d6af3e7dfce598cf3",
+        "expected": false,
+        "added_ms": 419.77,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-right_cut",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 3,
+        "sha256": "8f0a18605def83362ba6a2d46b6d2ac2690ce1bcb38f651fbb2d3594e760daff",
+        "expected": false,
+        "added_ms": 193.66,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-bottom_cut",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 3,
+        "sha256": "a18024bca093fedc95f5439a7aa468aa3095d0a7bdfe11fe59c671bb8426f645",
+        "expected": false,
+        "added_ms": 178.88,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-competing",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 3,
+        "sha256": "9e9217ec539f07cc0ae27b0906e643ec22145eb076364cdf3ec54d3b6c2c1fc1",
+        "expected": false,
+        "added_ms": 366.96,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      }
+    ],
+    "public": {
+      "total": {
+        "documents": 2,
+        "expected_numbers": 2,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 2,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 1141.82
+      },
+      "documents": [
+        {
+          "id": "sped-da-danfe",
+          "kind": "danfe",
+          "profile": "public",
+          "layout": "danfe_homologacao",
+          "sha256": "7648f4f8362a8be843b00720b5a4fd5f1059b985e9fd50222c6abb7888a9ea1c",
+          "expected": true,
+          "added_ms": 465.24,
+          "tried": true,
+          "before": {
+            "correct": false,
+            "suggested": false,
+            "value": null,
+            "box": null,
+            "access_key": false
+          },
+          "after": {
+            "correct": true,
+            "suggested": true,
+            "value": "992346",
+            "box": [
+              265.923438549362,
+              47.94871794871795,
+              307.7770315648086,
+              56.98955365622032
+            ],
+            "access_key": false
+          }
+        },
+        {
+          "id": "sped-da-danfse",
+          "kind": "danfse",
+          "profile": "public",
+          "layout": "danfse_preview",
+          "sha256": "5574f0cbaff9d0dc93898ba40423ce710420f6f2d56d4ebd3a9dcf7b466c1c36",
+          "expected": true,
+          "added_ms": 1141.82,
+          "tried": true,
+          "before": {
+            "correct": false,
+            "suggested": false,
+            "value": null,
+            "box": null,
+            "access_key": false
+          },
+          "after": {
+            "correct": true,
+            "suggested": true,
+            "value": "987654321",
+            "box": [
+              11.946795646916566,
+              44.8974358974359,
+              55.13905683192261,
+              47.94871794871795
+            ],
+            "access_key": false
+          }
+        }
+      ]
+    },
+    "passes": false
+  },
+  "development": {
+    "split": "development",
+    "jobs": 2,
+    "total": {
+      "documents": 16,
+      "expected_numbers": 8,
+      "before_correct_numbers": 0,
+      "after_correct_numbers": 8,
+      "new_wrong": 0,
+      "access_key_suggestions": 0,
+      "on_cut_locations": 0,
+      "lost_correct": 0,
+      "p95_extra_ms": 979.52
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 8,
+        "expected_numbers": 4,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 4,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 979.52
+      },
+      "danfse": {
+        "documents": 8,
+        "expected_numbers": 4,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 4,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 881.49
+      }
+    },
+    "documents": [
+      {
+        "id": "danfe-0-clean-v2",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 0,
+        "sha256": "4ace0b00c415930c0c5b086876837b9a1dc98269d97c90689a42bd8cd6e72c82",
+        "expected": true,
+        "added_ms": 626.24,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726181",
+          "box": [
+            221.95718654434248,
+            55.0,
+            269.8348623853211,
+            62.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-0-grouped-v2",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 0,
+        "sha256": "3788ace927b60ea2d5eec9a227a439caae2931e81378e871d79fae0c04b7559d",
+        "expected": true,
+        "added_ms": 979.52,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "000726252",
+          "box": [
+            221.72477064220183,
+            55.0,
+            304.0,
+            62.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-0-jpeg-v2",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 0,
+        "sha256": "56801ee48b16564fc596cdf62bb93ec7c94af32f1f0a7948269d00c84c1caf3c",
+        "expected": true,
+        "added_ms": 737.75,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726323",
+          "box": [
+            222.12034383954153,
+            54.67075038284839,
+            270.02865329512895,
+            62.480857580398165
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-0-wrapped_key-v2",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 0,
+        "sha256": "849afd89fb7f12439a81632c510ab3aad7036d55185011010576d655cc3d0a72",
+        "expected": true,
+        "added_ms": 887.4,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726394",
+          "box": [
+            221.95718654434248,
+            55.0,
+            270.5321100917431,
+            62.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-0-empty-v2",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 0,
+        "sha256": "e1a7b656c1e1f8325676d1b80e24203cc124dc6a5e446f17efe8f1df019036e6",
+        "expected": false,
+        "added_ms": 389.61,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-0-right_cut-v2",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 0,
+        "sha256": "a9556e81896632bde2109f01811fbcf0b2205982b454174d7bab8962cbce66e2",
+        "expected": false,
+        "added_ms": 240.29,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-0-bottom_cut-v2",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 0,
+        "sha256": "7016774cfcd608c6ebea41bbac4a7116fbf1809758f02dc6fa449d3bc8731e31",
+        "expected": false,
+        "added_ms": 268.08,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-0-competing-v2",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 0,
+        "sha256": "df364dedbfafd87d91d3d9a6208a9594d7b4cec09d404cff9691507b3d2fa7f2",
+        "expected": false,
+        "added_ms": 287.34,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-0-clean-v2",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 0,
+        "sha256": "f36bfeaabd8ce8f848a94d98e27c289b73c799abb941ce5889e0215ed7c5933f",
+        "expected": true,
+        "added_ms": 789.84,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726181",
+          "box": [
+            38.58103975535168,
+            67.0,
+            86.45871559633028,
+            74.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-0-grouped-v2",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 0,
+        "sha256": "ccde51ca53c10b626ba3baa3cb52b5fe9237d89a61ac95b6b7c2aad254ff13b9",
+        "expected": true,
+        "added_ms": 881.49,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "000726252",
+          "box": [
+            38.34862385321101,
+            67.0,
+            112.25688073394495,
+            74.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-0-jpeg-v2",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 0,
+        "sha256": "ffbd78c9e81040b79a6534fa157652d571ba6c7d75cfc8aebe818988dffbfb8c",
+        "expected": true,
+        "added_ms": 595.38,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726323",
+          "box": [
+            38.108882521489974,
+            67.16692189892802,
+            87.10601719197707,
+            74.19601837672282
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-0-wrapped_key-v2",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 0,
+        "sha256": "e3609a5fd6da612d19a2cae23d8b836636bdb7a91cc68bb0b0d0f4379db3ae0d",
+        "expected": true,
+        "added_ms": 815.73,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "31726394",
+          "box": [
+            38.34862385321101,
+            67.0,
+            104.58715596330275,
+            74.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-0-empty-v2",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 0,
+        "sha256": "bcdab58d84abb9e993194ef2a62322cb7eaed3b14edaa31e1583cb3d58e45e50",
+        "expected": false,
+        "added_ms": 667.52,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-0-right_cut-v2",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 0,
+        "sha256": "3088b8f2a62409cc6b8aefdb3ac1ef8e41e8cc68f414d863cdd555ecb3af19c2",
+        "expected": false,
+        "added_ms": 339.88,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-0-bottom_cut-v2",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 0,
+        "sha256": "8c018783030729c339f22024d9b4eec2968e76994509fc42a1d9f7a820745851",
+        "expected": false,
+        "added_ms": 225.0,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-0-competing-v2",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 0,
+        "sha256": "7b1297d45dcf6211d47ae2db6e33f322b1f9acd6a6b69c9f9387244e978bd716",
+        "expected": false,
+        "added_ms": 267.13,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      }
+    ],
+    "public": {
+      "total": {
+        "documents": 2,
+        "expected_numbers": 2,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 2,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 1687.53
+      },
+      "documents": [
+        {
+          "id": "sped-da-danfe",
+          "kind": "danfe",
+          "profile": "public",
+          "layout": "danfe_homologacao",
+          "sha256": "7648f4f8362a8be843b00720b5a4fd5f1059b985e9fd50222c6abb7888a9ea1c",
+          "expected": true,
+          "added_ms": 1177.77,
+          "tried": true,
+          "before": {
+            "correct": false,
+            "suggested": false,
+            "value": null,
+            "box": null,
+            "access_key": false
+          },
+          "after": {
+            "correct": true,
+            "suggested": true,
+            "value": "992346",
+            "box": [
+              265.923438549362,
+              47.94871794871795,
+              307.7770315648086,
+              56.98955365622032
+            ],
+            "access_key": false
+          }
+        },
+        {
+          "id": "sped-da-danfse",
+          "kind": "danfse",
+          "profile": "public",
+          "layout": "danfse_preview",
+          "sha256": "5574f0cbaff9d0dc93898ba40423ce710420f6f2d56d4ebd3a9dcf7b466c1c36",
+          "expected": true,
+          "added_ms": 1687.53,
+          "tried": true,
+          "before": {
+            "correct": false,
+            "suggested": false,
+            "value": null,
+            "box": null,
+            "access_key": false
+          },
+          "after": {
+            "correct": true,
+            "suggested": true,
+            "value": "987654321",
+            "box": [
+              11.946795646916566,
+              44.8974358974359,
+              55.13905683192261,
+              47.94871794871795
+            ],
+            "access_key": false
+          }
+        }
+      ]
+    },
+    "passes": true
+  },
+  "reserved": {
+    "split": "reserved",
+    "jobs": 2,
+    "total": {
+      "documents": 48,
+      "expected_numbers": 24,
+      "before_correct_numbers": 0,
+      "after_correct_numbers": 20,
+      "new_wrong": 0,
+      "access_key_suggestions": 0,
+      "on_cut_locations": 0,
+      "lost_correct": 0,
+      "p95_extra_ms": 960.28
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 24,
+        "expected_numbers": 12,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 9,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 1008.07
+      },
+      "danfse": {
+        "documents": 24,
+        "expected_numbers": 12,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 11,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 458.08
+      }
+    },
+    "documents": [
+      {
+        "id": "danfe-1-clean-v2",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 1,
+        "sha256": "86f72222dd067d0db12f7e692d7a944f6ab54e4e505b8033cf0253d4d1524b27",
+        "expected": true,
+        "added_ms": 926.44,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726579",
+          "box": [
+            268.4403669724771,
+            58.0,
+            322.1284403669725,
+            65.5
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-grouped-v2",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 1,
+        "sha256": "1ac5eff6cec6ca71e2bc876e732ac2bb67f18d12e441dfcf3c2dd6d6e2b0cee6",
+        "expected": true,
+        "added_ms": 1203.86,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "000726650",
+          "box": [
+            267.74311926605503,
+            58.0,
+            359.08256880733944,
+            65.5
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-jpeg-v2",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 1,
+        "sha256": "3be763c1e743beed9c776fd666d84894823c43398d87ee050d81622faa70c0cf",
+        "expected": true,
+        "added_ms": 683.54,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-wrapped_key-v2",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 1,
+        "sha256": "130566f8dabae4727378948b8a98f95c20b7999aeba8b0defec2852ac165a67b",
+        "expected": true,
+        "added_ms": 1008.07,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726792",
+          "box": [
+            268.4403669724771,
+            58.0,
+            321.43119266055044,
+            65.5
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-empty-v2",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 1,
+        "sha256": "52d1825433c3f8bd2bd55f894aca12e0268419f386bcde0134ba37b100223f2f",
+        "expected": false,
+        "added_ms": 767.22,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-right_cut-v2",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 1,
+        "sha256": "23317c01c45fd7ecd7fc234ba7c5bce2d27f83ad3be1249774bd78968ecab955",
+        "expected": false,
+        "added_ms": 291.65,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-bottom_cut-v2",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 1,
+        "sha256": "04143d53d2bd5e3a7fe839d322cb5376527a25e9a92dc5efeddfa39a4323bfa7",
+        "expected": false,
+        "added_ms": 414.28,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-1-competing-v2",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 1,
+        "sha256": "6f4e10e9c31aab13eea9f0d7595c6e01c6e0052135ffa274aac17f14a51cc563",
+        "expected": false,
+        "added_ms": 414.25,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-clean-v2",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 2,
+        "sha256": "d691fdb4e5c802a4792c97fd3aa81c541b65f72b330a94937d8eda9bbbc783fd",
+        "expected": true,
+        "added_ms": 943.77,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726977",
+          "box": [
+            294.9357798165138,
+            63.5,
+            340.95412844036696,
+            70.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-grouped-v2",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 2,
+        "sha256": "36a3a82e3f45e7545891f3a487473c83b1e6293fe48e0d550e011842ae8078d9",
+        "expected": true,
+        "added_ms": 739.82,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "000727048",
+          "box": [
+            294.9357798165138,
+            63.5,
+            373.0275229357798,
+            70.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-jpeg-v2",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 2,
+        "sha256": "9ffdcfbdff8a05b93545f51db6ec0d5cf45148b2d058921503bc9b0093cdcd2f",
+        "expected": true,
+        "added_ms": 785.34,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-wrapped_key-v2",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 2,
+        "sha256": "6decabf29a102fa0060e588b0951abe0428deaf5feeee3f5b706723081b3e0bb",
+        "expected": true,
+        "added_ms": 733.36,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "727190",
+          "box": [
+            294.9357798165138,
+            63.5,
+            340.95412844036696,
+            70.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-empty-v2",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 2,
+        "sha256": "c98c82a6b876f6d68701039c402a8d93c9ba0c61e088a5b5436c50af69e985f5",
+        "expected": false,
+        "added_ms": 561.43,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-right_cut-v2",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 2,
+        "sha256": "4a6714ac2524b4e5cfb187d1f985314b7dd67d8ff289c45b57f0918961ea7e93",
+        "expected": false,
+        "added_ms": 299.16,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-bottom_cut-v2",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 2,
+        "sha256": "659f7486bafd6736f71e417c6f9fd7dc9adb27c118dccba5d1b8de5bd769a9a2",
+        "expected": false,
+        "added_ms": 305.21,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-2-competing-v2",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 2,
+        "sha256": "521fa6f5a775858a6f91e25d2c6cbf826cd36d7d14faadaf5783d7ca82a9e53f",
+        "expected": false,
+        "added_ms": 257.1,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-clean-v2",
+        "kind": "danfe",
+        "profile": "clean",
+        "layout": 3,
+        "sha256": "672669306d6cb3f5f5937400beb256ec3a22f02d67dfcb5ce68b35d75ec21433",
+        "expected": true,
+        "added_ms": 960.28,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "727375",
+          "box": [
+            200.80733944954127,
+            55.5,
+            259.3761467889908,
+            64.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-grouped-v2",
+        "kind": "danfe",
+        "profile": "grouped",
+        "layout": 3,
+        "sha256": "a792a49d4b24345581cf7d1d01113738db720722b9ccc74054122aa0f33ac7d1",
+        "expected": true,
+        "added_ms": 892.7,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "000727446",
+          "box": [
+            200.34250764525993,
+            55.5,
+            300.51376146788994,
+            64.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-jpeg-v2",
+        "kind": "danfe",
+        "profile": "jpeg",
+        "layout": 3,
+        "sha256": "7279b1e55555b16c02bf8138e3d0e9f712f925dd75313b8744b5c317bb7efda0",
+        "expected": true,
+        "added_ms": 497.39,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-wrapped_key-v2",
+        "kind": "danfe",
+        "profile": "wrapped_key",
+        "layout": 3,
+        "sha256": "1533ebc4625dac01d2d083835f2627677497e1abe55aaa6e4a60e598d5bd62c9",
+        "expected": true,
+        "added_ms": 660.87,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "727588",
+          "box": [
+            200.80733944954127,
+            55.5,
+            259.3761467889908,
+            64.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-empty-v2",
+        "kind": "danfe",
+        "profile": "empty",
+        "layout": 3,
+        "sha256": "cfa3e9fcc1b65c97dc3047b196330dcde159a13eb0e1f590ef2633a224ea7ac0",
+        "expected": false,
+        "added_ms": 491.11,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-right_cut-v2",
+        "kind": "danfe",
+        "profile": "right_cut",
+        "layout": 3,
+        "sha256": "a14e39f9ceccf99f175b3aca6dcca6e7b89138fdd616d4ec8bcde419a0f05e9b",
+        "expected": false,
+        "added_ms": 270.35,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-bottom_cut-v2",
+        "kind": "danfe",
+        "profile": "bottom_cut",
+        "layout": 3,
+        "sha256": "b163bc388a25aff7c56e5d45a62a63cf35a6720e0ab2c0d6f2618bd068614b8f",
+        "expected": false,
+        "added_ms": 266.91,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfe-3-competing-v2",
+        "kind": "danfe",
+        "profile": "competing",
+        "layout": 3,
+        "sha256": "3051f9a282ddbf5e995fb307dd7881a0e7582a16e88a31d76ea542899e0fb07b",
+        "expected": false,
+        "added_ms": 203.26,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-clean-v2",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 1,
+        "sha256": "2ac87a5fd6f1621827e84beacbefd125377df1cfb4d7ee65f1e958c44db75b2e",
+        "expected": true,
+        "added_ms": 443.28,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726579",
+          "box": [
+            61.357798165137616,
+            70.0,
+            115.04587155963303,
+            77.5
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-grouped-v2",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 1,
+        "sha256": "d1dd9e5eb1d2de03a6d258d401761a1a46d3539069f437fe6689e4db137939c9",
+        "expected": true,
+        "added_ms": 439.44,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "000726650",
+          "box": [
+            60.6605504587156,
+            70.0,
+            142.93577981651376,
+            77.5
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-jpeg-v2",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 1,
+        "sha256": "89b0ec617d5c9219dbcaa8f90c1977f1b715cfd19f31ed37265b48d0575181e3",
+        "expected": true,
+        "added_ms": 400.96,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726721",
+          "box": [
+            60.97421203438395,
+            69.50995405819296,
+            113.2378223495702,
+            77.32006125574273
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-wrapped_key-v2",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 1,
+        "sha256": "a976594934e7838b5c06d32c4d1ddb870df89c561b3a017f751b6ef1c437292f",
+        "expected": true,
+        "added_ms": 451.84,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "31726792",
+          "box": [
+            61.357798165137616,
+            70.0,
+            133.1743119266055,
+            77.5
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-empty-v2",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 1,
+        "sha256": "318d9d32d6c8d497b31443d61189b82b93e59c34564540607f079373e97f74c4",
+        "expected": false,
+        "added_ms": 326.59,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-right_cut-v2",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 1,
+        "sha256": "dc8ed513c8f3ded230e2b3edfda5ef881b9138ece624c9d55049ec9b311abe3e",
+        "expected": false,
+        "added_ms": 126.54,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-bottom_cut-v2",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 1,
+        "sha256": "a71f6d58dfd2c04b362a6520f1d5c04fe89a075e62345160d613d8a9a8250aef",
+        "expected": false,
+        "added_ms": 172.64,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-1-competing-v2",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 1,
+        "sha256": "3eff2dc915476a36385b41e36310801fe83c2832d4c93f374d5ccae559bc4255",
+        "expected": false,
+        "added_ms": 189.77,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-clean-v2",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 2,
+        "sha256": "f8287d79b0678036bc2b241d7592be4f1c853dc0c34fd9e4ba1fd6a4b878b7bd",
+        "expected": true,
+        "added_ms": 433.13,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "726977",
+          "box": [
+            78.78899082568807,
+            75.5,
+            124.80733944954129,
+            82.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-grouped-v2",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 2,
+        "sha256": "40401ba22ded78e4cbf5977ac6cbf608345cfca54f9b90803272317fffd35ab3",
+        "expected": true,
+        "added_ms": 425.05,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "000727048",
+          "box": [
+            78.78899082568807,
+            75.5,
+            149.21100917431193,
+            82.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-jpeg-v2",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 2,
+        "sha256": "80dde73ff07f28790ac75582a7dfde6f4dfd216385571279303a38a0d735aca9",
+        "expected": true,
+        "added_ms": 394.57,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "727119",
+          "box": [
+            79.48424068767908,
+            74.97702909647779,
+            125.21489971346705,
+            82.00612557427259
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-wrapped_key-v2",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 2,
+        "sha256": "316efce4db57c1c74dccebb440f0fb7dfad2094a725dd2e6343a373933cbff9c",
+        "expected": true,
+        "added_ms": 443.5,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "31727190",
+          "box": [
+            78.78899082568807,
+            75.5,
+            140.8440366972477,
+            82.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-empty-v2",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 2,
+        "sha256": "85bbf3327204555e3f2490ae0774dd42d8761282f451dea747d159dc97907a37",
+        "expected": false,
+        "added_ms": 305.56,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-right_cut-v2",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 2,
+        "sha256": "ad79a92b9ceb684dca7aeb94448025191ca703371097e4febb39f20c3aaed88d",
+        "expected": false,
+        "added_ms": 126.98,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-bottom_cut-v2",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 2,
+        "sha256": "68f6e4cf607d0ab91445e6970cd156eac2535365e3fde85477f40897af8207e1",
+        "expected": false,
+        "added_ms": 161.15,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-2-competing-v2",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 2,
+        "sha256": "4048efe1ccfd861d6f449e2eaf53ce964472970a32cdcd75d887bc4dfc601428",
+        "expected": false,
+        "added_ms": 191.86,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-clean-v2",
+        "kind": "danfse",
+        "profile": "clean",
+        "layout": 3,
+        "sha256": "eb6f94738dcca152b9cf423393784105b0d04f9b48c4b3e858e29884342c4287",
+        "expected": true,
+        "added_ms": 464.91,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "727375",
+          "box": [
+            29.28440366972477,
+            67.5,
+            87.85321100917432,
+            76.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-grouped-v2",
+        "kind": "danfse",
+        "profile": "grouped",
+        "layout": 3,
+        "sha256": "af7308adb84d89e462d7166895300cdfef0b28c866926f22067491edb661b42c",
+        "expected": true,
+        "added_ms": 456.67,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "000727446",
+          "box": [
+            28.81957186544343,
+            67.5,
+            118.53211009174312,
+            76.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-jpeg-v2",
+        "kind": "danfse",
+        "profile": "jpeg",
+        "layout": 3,
+        "sha256": "652c2ce5a9b40467bac7e4708e677661c4be6137a97cfa4bb3c2cbf640ce62fa",
+        "expected": true,
+        "added_ms": 337.18,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-wrapped_key-v2",
+        "kind": "danfse",
+        "profile": "wrapped_key",
+        "layout": 3,
+        "sha256": "eddc59053b4b4994f6c76ff34c385749722a03f0c3e27286a8622ca2f4118056",
+        "expected": true,
+        "added_ms": 458.08,
+        "tried": true,
+        "before": {
+          "correct": false,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": true,
+          "value": "31727588",
+          "box": [
+            29.28440366972477,
+            67.5,
+            108.07339449541284,
+            76.0
+          ],
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-empty-v2",
+        "kind": "danfse",
+        "profile": "empty",
+        "layout": 3,
+        "sha256": "f5c8b65349d21c618930f58c6c640dea4ceeb254bd51a783b459351966c82236",
+        "expected": false,
+        "added_ms": 325.96,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-right_cut-v2",
+        "kind": "danfse",
+        "profile": "right_cut",
+        "layout": 3,
+        "sha256": "146e9ef4a34ef7afda13be0bfe3e3dad0a6b69323dcddb1f86451b3db4e461e5",
+        "expected": false,
+        "added_ms": 130.03,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-bottom_cut-v2",
+        "kind": "danfse",
+        "profile": "bottom_cut",
+        "layout": 3,
+        "sha256": "a2904dc1f178daedc2939851e09e76c6275749cdee174cc20a77311ec47301ce",
+        "expected": false,
+        "added_ms": 176.74,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      },
+      {
+        "id": "danfse-3-competing-v2",
+        "kind": "danfse",
+        "profile": "competing",
+        "layout": 3,
+        "sha256": "f558ca138627d60c76e79a7e1b2cb86873c793b41a1782c4b8d602cec95d3066",
+        "expected": false,
+        "added_ms": 187.54,
+        "tried": true,
+        "before": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        },
+        "after": {
+          "correct": true,
+          "suggested": false,
+          "value": null,
+          "box": null,
+          "access_key": false
+        }
+      }
+    ],
+    "public": {
+      "total": {
+        "documents": 2,
+        "expected_numbers": 2,
+        "before_correct_numbers": 0,
+        "after_correct_numbers": 2,
+        "new_wrong": 0,
+        "access_key_suggestions": 0,
+        "on_cut_locations": 0,
+        "lost_correct": 0,
+        "p95_extra_ms": 1082.89
+      },
+      "documents": [
+        {
+          "id": "sped-da-danfe",
+          "kind": "danfe",
+          "profile": "public",
+          "layout": "danfe_homologacao",
+          "sha256": "7648f4f8362a8be843b00720b5a4fd5f1059b985e9fd50222c6abb7888a9ea1c",
+          "expected": true,
+          "added_ms": 495.94,
+          "tried": true,
+          "before": {
+            "correct": false,
+            "suggested": false,
+            "value": null,
+            "box": null,
+            "access_key": false
+          },
+          "after": {
+            "correct": true,
+            "suggested": true,
+            "value": "992346",
+            "box": [
+              265.923438549362,
+              47.94871794871795,
+              307.7770315648086,
+              56.98955365622032
+            ],
+            "access_key": false
+          }
+        },
+        {
+          "id": "sped-da-danfse",
+          "kind": "danfse",
+          "profile": "public",
+          "layout": "danfse_preview",
+          "sha256": "5574f0cbaff9d0dc93898ba40423ce710420f6f2d56d4ebd3a9dcf7b466c1c36",
+          "expected": true,
+          "added_ms": 1082.89,
+          "tried": true,
+          "before": {
+            "correct": false,
+            "suggested": false,
+            "value": null,
+            "box": null,
+            "access_key": false
+          },
+          "after": {
+            "correct": true,
+            "suggested": true,
+            "value": "987654321",
+            "box": [
+              11.946795646916566,
+              44.8974358974359,
+              55.13905683192261,
+              47.94871794871795
+            ],
+            "access_key": false
+          }
+        }
+      ]
+    },
+    "passes": true
+  },
+  "verification": {
+    "pytest_passed": 34,
+    "non_brazilian_abstentions": {
+      "en-inline-0": true,
+      "en-inline-1": true,
+      "en-column-0": true,
+      "en-column-1": true,
+      "en-near-margin-0": true,
+      "en-near-margin-1": true,
+      "en-cut-0": true,
+      "en-cut-1": true,
+      "en-missing-0": true,
+      "en-missing-1": true,
+      "en-competing-0": true,
+      "en-competing-1": true,
+      "es-verifactu-credit-note.adjustment.es": true,
+      "es-ticketbai-credit-note.adjustment.es": true
+    }
+  }
+}
