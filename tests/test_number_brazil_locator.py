@@ -1,7 +1,9 @@
 from time import perf_counter
 
 from fastapi.testclient import TestClient
+from PIL import Image
 
+from operia import number_brazil_locator
 from operia.number_brazil_benchmark import fixture
 from operia.number_brazil_locator import brazil_header_hint, digit_word, locate_and_read, locate_number_region
 from operia.pilot import overlap
@@ -55,6 +57,25 @@ def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert not brazil_header_hint([token("Invoice number:", 25, 35, 100)])
     assert not brazil_header_hint([token("DANFE", 25, 200, 100)])
     assert locate_and_read(None, extraction_started=perf_counter()-23) is None
+
+
+def test_jpeg_confirmation_requires_agreement_and_keeps_the_original_box(monkeypatch):
+    raster = Image.new("L", (760, 510), 255)
+    word = Image.new("L", (185, 55), 244)
+    monkeypatch.setattr(number_brazil_locator, "isolate_word", lambda *_: (word, (150, 70)))
+    first = token("625173", 16, 16, 80, 22)
+    reads = {7: [first], 8: [token("'625173", 16, 16, 80, 22)], 10: [first]}
+
+    def read(image, psm):
+        if psm == 10:
+            assert set(image.getextrema()) <= {0, 255}
+        return reads[psm]
+
+    assert number_brazil_locator.reread_region(raster, "danfe", None, read) is None
+    result = number_brazil_locator.reread_region(raster, "danfe", None, read, jpeg_confirmation=True)
+    assert result["value"] == "625173" and result["box"][:2] == [150, 70]
+    reads[8] = [token("625179", 16, 16, 80, 22)]
+    assert number_brazil_locator.reread_region(raster, "danfe", None, read, jpeg_confirmation=True) is None
 
 
 def test_brazil_pilot_is_opt_in_and_fills_only_the_number(monkeypatch):

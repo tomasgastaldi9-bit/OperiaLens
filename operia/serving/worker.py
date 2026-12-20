@@ -47,7 +47,8 @@ def execute(role, mode, data, version):
                            number_agreement=os.environ.get("OPERIA_REVIEW_NUMBER_AGREEMENT") == "1",
                            number_label_review=os.environ.get("OPERIA_REVIEW_NUMBER_LABEL") == "1",
                            number_header_review=os.environ.get("OPERIA_REVIEW_NUMBER_HEADER") == "1",
-                           number_brazil_review=os.environ.get("OPERIA_REVIEW_NUMBER_BRAZIL") == "1")
+                           number_brazil_review=os.environ.get("OPERIA_REVIEW_NUMBER_BRAZIL") == "1",
+                           number_brazil_jpeg_confirmation=os.environ.get("OPERIA_REVIEW_NUMBER_BRAZIL_JPEG", "1") == "1")
     except DocumentError:
         return {"status": "unavailable" if role == "shadow" else "invalid"}
     if result["route"] is None:

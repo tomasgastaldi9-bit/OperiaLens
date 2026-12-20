@@ -131,7 +131,7 @@ def digit_word(tokens, kind, confidence, *, confirming=False):
     return text if re.fullmatch(rf"[0-9]{{1,{maximum}}}", text) else None
 
 
-def reread_region(raster, kind, region, read):
+def reread_region(raster, kind, region, read, *, jpeg_confirmation=False):
     isolated = isolate_word(raster, region)
     if isolated is None:
         return None
@@ -141,7 +141,12 @@ def reread_region(raster, kind, region, read):
     if number is None:
         return None
     second = read(word, 8)
-    if digit_word(second, kind, 25, confirming=True) != number:
+    confirmed = digit_word(second, kind, 25, confirming=True)
+    if confirmed is None and jpeg_confirmation and first[0]["confidence"] >= 70:
+        _, binary = cv2.threshold(np.asarray(word), 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
+        second = read(Image.fromarray(binary), 10)
+        confirmed = digit_word(second, kind, 55, confirming=True)
+    if confirmed != number:
         return None
 
     def projected(token):
@@ -159,7 +164,7 @@ def brazil_header_hint(tokens):
     return any(HEADER_HINT.search(fold(text)) for text, _ in located_rows(header))
 
 
-def locate_and_read(raster, *, extraction_started=None):
+def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
@@ -190,6 +195,14 @@ def locate_and_read(raster, *, extraction_started=None):
                 candidate = reread_region(raster, *location, read)
                 if candidate is not None and perf_counter() < deadline:
                     return candidate
+            if jpeg_confirmation:
+                alternatives = [candidate for location in regions
+                                if (candidate := reread_region(raster, *location, read, jpeg_confirmation=True))]
+                if alternatives and perf_counter() < deadline:
+                    first = alternatives[0]
+                    if all(item["value"] == first["value"] and overlap(item["box"], first["box"])
+                           for item in alternatives[1:]):
+                        return first
     except (OSError, SubprocessError):
         return None
     return None

@@ -25,11 +25,11 @@ from operia.number_pilot_cases import SCENARIOS, make_image
 LIMIT_MS = 25000
 
 
-def extra_jpeg(data):
+def extra_jpeg(data, *, scale=.53, quality=32):
     with Image.open(BytesIO(data)) as image:
-        small = image.resize(tuple(round(edge * .53) for edge in image.size), Image.Resampling.LANCZOS)
+        small = image.resize(tuple(round(edge * scale) for edge in image.size), Image.Resampling.LANCZOS)
         output = BytesIO()
-        small.save(output, format="JPEG", quality=32)
+        small.save(output, format="JPEG", quality=quality)
         return output.getvalue()
 
 
@@ -60,13 +60,14 @@ def samples(public_root, layouts):
 
 
 @contextmanager
-def server(enabled):
+def server(enabled, *, jpeg_confirmation=False):
     token = secrets.token_urlsafe(24)
     env = {
         **os.environ, "OPERIA_API_TOKEN": token, "OPERIA_WORKERS": "2", "OPERIA_SHADOW": "0",
         "OPERIA_REVIEW_DATE_REREAD": "0", "OPERIA_REVIEW_NUMBER_AGREEMENT": "0",
         "OPERIA_REVIEW_NUMBER_LABEL": "1", "OPERIA_REVIEW_NUMBER_HEADER": "1",
         "OPERIA_REVIEW_NUMBER_BRAZIL": str(int(enabled)),
+        "OPERIA_REVIEW_NUMBER_BRAZIL_JPEG": str(int(jpeg_confirmation)),
     }
     with socket.socket() as listener, TemporaryFile(mode="w+t") as log:
         listener.bind(("127.0.0.1", 0))

@@ -30,8 +30,8 @@ def fixture(kind, layout, profile):
     draw = ImageDraw.Draw(raster)
     sans = FONT_DIR / ("DejaVuSans.ttf" if layout % 2 == 0 else "DejaVuSerif.ttf")
     title = ImageFont.truetype(str(sans), 31)
-    label_font = ImageFont.truetype(str(sans), (19, 22, 20, 23, 20, 21, 22)[layout])
-    value_font = ImageFont.truetype(str(sans), (19, 21, 18, 23, 22, 19, 20)[layout])
+    label_font = ImageFont.truetype(str(sans), (19, 22, 20, 23, 20, 21, 22, 19, 20, 21)[layout])
+    value_font = ImageFont.truetype(str(sans), (19, 21, 18, 23, 22, 19, 20, 20, 22, 21)[layout])
     number = str(726181 + layout * 398 + PROFILES.index(profile) * 71)
     if profile == "grouped":
         number = "000" + number
@@ -46,8 +46,8 @@ def fixture(kind, layout, profile):
         draw.text((x, y), text, fill=24, font=font)
         return draw.textbbox((x, y), text, font=font)
 
-    body_x = (54, 86, 112, 40, 67, 128, 36)[layout]
-    header_y = (106, 111, 123, 106, 129, 116, 133)[layout]
+    body_x = (54, 86, 112, 40, 67, 128, 36, 77, 101, 49)[layout]
+    header_y = (106, 111, 123, 106, 129, 116, 133, 104, 127, 114)[layout]
     sample = PROFILES.index(profile)
     put(body_x, 19, "DANFE" if kind == "danfe" else "DANFSe", title)
     put(645, 23, f"MODELO SEM VALOR FISCAL {layout}-{sample}")
@@ -66,13 +66,13 @@ def fixture(kind, layout, profile):
             raise ValueError("Access key text does not fit its annotated row")
 
     if kind == "danfe":
-        x_value = (317, 383, 422, 286, 339, 438, 359)[layout]
-        x_series = (625, 697, 743, 617, 716, 779, 679)[layout]
-        put(body_x, header_y, "NÚMERO DA NF-e" if layout in (2, 5) else "NÚMERO")
+        x_value = (317, 383, 422, 286, 339, 438, 359, 304, 449, 386)[layout]
+        x_series = (625, 697, 743, 617, 716, 779, 679, 653, 739, 708)[layout]
+        put(body_x, header_y, "NÚMERO DA NF-e" if layout in (2, 5, 8) else "NÚMERO")
         box = put(x_value, header_y, shown, value_font)
         put(x_series, header_y, "SÉRIE")
         put(x_series + 128, header_y, "10", value_font)
-        if layout not in (2, 4):
+        if layout not in (2, 4, 8):
             left_line = x_value - 42
             for x in (left_line, x_series - 37):
                 draw.line((x, header_y - 7, x, header_y + 35), fill=100, width=2)
@@ -88,10 +88,10 @@ def fixture(kind, layout, profile):
             put(x_value, header_y + 124, "810729")
             put(x_series, header_y + 124, "SÉRIE")
     else:
-        x_value, x_neighbor = body_x, (425, 492, 381, 476, 453, 519, 400)[layout]
+        x_value, x_neighbor = body_x, (425, 492, 381, 476, 453, 519, 400, 461, 425, 529)[layout]
         access_row(header_y - 40)
         put(x_value, header_y, "NÚMERO DA NFS-e")
-        put(x_neighbor, header_y, "DATA E HORA" if layout in (2, 4, 6) else "COMPETÊNCIA")
+        put(x_neighbor, header_y, "DATA E HORA" if layout in (2, 4, 6, 8) else "COMPETÊNCIA")
         put(x_neighbor, header_y + 24, "15/11/2026", value_font)
         box = put(x_value, header_y + 24, shown, value_font)
         put(x_value, header_y + 65, "NÚMERO DA DPS")

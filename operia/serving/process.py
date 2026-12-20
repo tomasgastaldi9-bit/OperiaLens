@@ -27,6 +27,7 @@ class Slot:
                 "PATH", "LD_LIBRARY_PATH", "TESSDATA_PREFIX", "LANG", "OPERIA_REVIEW_DATE_REREAD",
                 "OPERIA_REVIEW_NUMBER_AGREEMENT", "OPERIA_REVIEW_NUMBER_LABEL", "OPERIA_REVIEW_NUMBER_HEADER",
                 "OPERIA_REVIEW_NUMBER_BRAZIL",
+                "OPERIA_REVIEW_NUMBER_BRAZIL_JPEG",
             )
             if key in os.environ
         }
