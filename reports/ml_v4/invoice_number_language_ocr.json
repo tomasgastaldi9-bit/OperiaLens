@@ -1,0 +1,4391 @@
+{
+  "language_model_revision": "87416418657359cb625c412a48b6e1d6d41c29bd",
+  "tessdata_sha256": {
+    "eng": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2",
+    "spa": "6f2e04d02774a18f01bed44b1111f2cd7f3ba7ac9dc4373cd3f898a40ea6b464",
+    "por": "c4932b937207a9514b7514d518b931a99938c02a28a5a5a553f8599ed58b7deb"
+  },
+  "jobs": 2,
+  "synthetic": {
+    "total": {
+      "documents": 128,
+      "expected": 80,
+      "eng": {
+        "exact_reads": 56,
+        "outcomes": {
+          "correct": 30,
+          "abstained": 48,
+          "correct_blank": 46,
+          "incorrect": 4
+        },
+        "elapsed_p95_ms": 294.21,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "page_p95_ms": 285.16
+      },
+      "locale": {
+        "exact_reads": 53,
+        "outcomes": {
+          "correct": 29,
+          "abstained": 47,
+          "correct_blank": 43,
+          "incorrect": 9
+        },
+        "elapsed_p95_ms": 294.79,
+        "lost_correct": 16,
+        "new_incorrect": 8,
+        "page_p95_ms": 277.19
+      },
+      "locale_crop": {
+        "exact_reads": 53,
+        "outcomes": {
+          "correct": 30,
+          "abstained": 46,
+          "correct_blank": 43,
+          "incorrect": 9
+        },
+        "elapsed_p95_ms": 338.14,
+        "lost_correct": 16,
+        "new_incorrect": 8,
+        "crop_attempts": 9,
+        "crop_p95_ms": 215.91
+      },
+      "oracle": {
+        "eng": 76,
+        "locale": 67
+      }
+    },
+    "by_language": {
+      "es": {
+        "documents": 64,
+        "expected": 40,
+        "eng": {
+          "exact_reads": 29,
+          "outcomes": {
+            "correct": 14,
+            "abstained": 25,
+            "correct_blank": 23,
+            "incorrect": 2
+          },
+          "elapsed_p95_ms": 325.22,
+          "lost_correct": 0,
+          "new_incorrect": 0,
+          "page_p95_ms": 316.56
+        },
+        "locale": {
+          "exact_reads": 31,
+          "outcomes": {
+            "correct": 13,
+            "abstained": 25,
+            "correct_blank": 19,
+            "incorrect": 7
+          },
+          "elapsed_p95_ms": 340.57,
+          "lost_correct": 9,
+          "new_incorrect": 6,
+          "page_p95_ms": 329.93
+        },
+        "locale_crop": {
+          "exact_reads": 31,
+          "outcomes": {
+            "correct": 13,
+            "abstained": 25,
+            "correct_blank": 19,
+            "incorrect": 7
+          },
+          "elapsed_p95_ms": 344.77,
+          "lost_correct": 9,
+          "new_incorrect": 6,
+          "crop_attempts": 1,
+          "crop_p95_ms": 179.46
+        },
+        "oracle": {
+          "eng": 38,
+          "locale": 35
+        }
+      },
+      "pt": {
+        "documents": 64,
+        "expected": 40,
+        "eng": {
+          "exact_reads": 27,
+          "outcomes": {
+            "incorrect": 2,
+            "correct": 16,
+            "abstained": 23,
+            "correct_blank": 23
+          },
+          "elapsed_p95_ms": 233.27,
+          "lost_correct": 0,
+          "new_incorrect": 0,
+          "page_p95_ms": 225.4
+        },
+        "locale": {
+          "exact_reads": 22,
+          "outcomes": {
+            "correct": 16,
+            "abstained": 22,
+            "correct_blank": 24,
+            "incorrect": 2
+          },
+          "elapsed_p95_ms": 258.85,
+          "lost_correct": 7,
+          "new_incorrect": 2,
+          "page_p95_ms": 247.85
+        },
+        "locale_crop": {
+          "exact_reads": 22,
+          "outcomes": {
+            "correct": 17,
+            "abstained": 21,
+            "correct_blank": 24,
+            "incorrect": 2
+          },
+          "elapsed_p95_ms": 297.36,
+          "lost_correct": 7,
+          "new_incorrect": 2,
+          "crop_attempts": 8,
+          "crop_p95_ms": 215.91
+        },
+        "oracle": {
+          "eng": 38,
+          "locale": 32
+        }
+      }
+    },
+    "by_profile": {
+      "jpeg_55": {
+        "documents": 64,
+        "expected": 40,
+        "eng": {
+          "exact_reads": 23,
+          "outcomes": {
+            "correct": 11,
+            "abstained": 27,
+            "correct_blank": 23,
+            "incorrect": 3
+          },
+          "elapsed_p95_ms": 258.0,
+          "lost_correct": 0,
+          "new_incorrect": 0,
+          "page_p95_ms": 218.51
+        },
+        "locale": {
+          "exact_reads": 26,
+          "outcomes": {
+            "correct": 13,
+            "abstained": 27,
+            "correct_blank": 22,
+            "incorrect": 2
+          },
+          "elapsed_p95_ms": 239.46,
+          "lost_correct": 6,
+          "new_incorrect": 2,
+          "page_p95_ms": 218.8
+        },
+        "locale_crop": {
+          "exact_reads": 26,
+          "outcomes": {
+            "correct": 13,
+            "abstained": 27,
+            "correct_blank": 22,
+            "incorrect": 2
+          },
+          "elapsed_p95_ms": 300.34,
+          "lost_correct": 6,
+          "new_incorrect": 2,
+          "crop_attempts": 5,
+          "crop_p95_ms": 215.91
+        },
+        "oracle": {
+          "eng": 38,
+          "locale": 36
+        }
+      },
+      "blur": {
+        "documents": 64,
+        "expected": 40,
+        "eng": {
+          "exact_reads": 33,
+          "outcomes": {
+            "correct": 19,
+            "abstained": 21,
+            "correct_blank": 23,
+            "incorrect": 1
+          },
+          "elapsed_p95_ms": 325.22,
+          "lost_correct": 0,
+          "new_incorrect": 0,
+          "page_p95_ms": 316.56
+        },
+        "locale": {
+          "exact_reads": 27,
+          "outcomes": {
+            "correct": 16,
+            "abstained": 20,
+            "correct_blank": 21,
+            "incorrect": 7
+          },
+          "elapsed_p95_ms": 297.21,
+          "lost_correct": 10,
+          "new_incorrect": 6,
+          "page_p95_ms": 290.16
+        },
+        "locale_crop": {
+          "exact_reads": 27,
+          "outcomes": {
+            "correct": 17,
+            "abstained": 19,
+            "correct_blank": 21,
+            "incorrect": 7
+          },
+          "elapsed_p95_ms": 340.57,
+          "lost_correct": 10,
+          "new_incorrect": 6,
+          "crop_attempts": 4,
+          "crop_p95_ms": 153.42
+        },
+        "oracle": {
+          "eng": 38,
+          "locale": 31
+        }
+      }
+    },
+    "documents": [
+      {
+        "id": "es-divided_header-serial",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "c1772f7664f3a87bf5e1a85fe7ecc9df4829188cad00fdeff85f6bf921392385",
+        "original_sha256": "5de55161e6610a4f1d5630e96614dafe35dd516dd9fc3ba73b2259c36d458ea9",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 242.01,
+          "elapsed_ms": 276.8
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 194.27,
+          "elapsed_ms": 202.72
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 202.72,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-serial",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "881492905af49b02536dd8ddd0f03fd0dadd1643341524bc109ea6846b7b9c30",
+        "original_sha256": "5de55161e6610a4f1d5630e96614dafe35dd516dd9fc3ba73b2259c36d458ea9",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 326.56,
+          "elapsed_ms": 360.49
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 277.19,
+          "elapsed_ms": 285.5
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 285.5,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-number",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "4df6cc7e548d7afddb0a02990c631ff592c95e8a266602c8f25b2415669b034f",
+        "original_sha256": "b034f49c7a1823f1519faa2e1317768f17a66902e8a3f3b37b48c0d1e78ad21e",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 173.07,
+          "elapsed_ms": 181.72
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 171.81,
+          "elapsed_ms": 180.15
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 180.15,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-number",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "ab832aacecd68e8870c1210e88f4609c76ce4c6c71098cac683d14142a3589ee",
+        "original_sha256": "b034f49c7a1823f1519faa2e1317768f17a66902e8a3f3b37b48c0d1e78ad21e",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 228.42,
+          "elapsed_ms": 268.16
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 218.49,
+          "elapsed_ms": 226.55
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 226.55,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-series",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "23940d57d91bc5779159892c9f87db2790c8fc5e7b0cd9caec66d41f8db10e87",
+        "original_sha256": "ae3e66fb8eedd139a025f4e23ed1963aa0ee64e5d823d68f39afd3d83443c9da",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 142.33,
+          "elapsed_ms": 150.06
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 170.69,
+          "elapsed_ms": 178.65
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 178.65,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-series",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "50c305631afa88d019d3a5f47b0f45291550b638102af550522e02e476f534a5",
+        "original_sha256": "ae3e66fb8eedd139a025f4e23ed1963aa0ee64e5d823d68f39afd3d83443c9da",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 270.57,
+          "elapsed_ms": 278.3
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 222.59,
+          "elapsed_ms": 230.3
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 230.3,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-slash",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "7cbda97434a96c4cde9219fb4bdacd051b63456ab05efd797666c2a4ad5cf638",
+        "original_sha256": "4e613d26fbbc934238e9298c97f213c40b88e40cd43de15fe02f8bf3ccf34a23",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 211.62,
+          "elapsed_ms": 219.13
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 175.94,
+          "elapsed_ms": 183.5
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 183.5,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-slash",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "d7015cef97c373f29b2b0644bdcc471fed073fe32dbecfca97064e673862470e",
+        "original_sha256": "4e613d26fbbc934238e9298c97f213c40b88e40cd43de15fe02f8bf3ccf34a23",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 249.82,
+          "elapsed_ms": 257.49
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 221.69,
+          "elapsed_ms": 229.36
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 229.36,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-same_as_order",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "ac76d5df42edd20f2d4102e4f2554fe8de8d8c868c8fdce1aaea9c97a1218f43",
+        "original_sha256": "80ab31bc2e152dcfd48abdf81ec97389dfbe056928e2eb1db190fc99e7acd392",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 260.65,
+          "elapsed_ms": 270.46
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 178.66,
+          "elapsed_ms": 187.14
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 187.14,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-same_as_order",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "e783181a336db779f175a6e1b6a9504e8be1a3f77d9230d84d65a3eaa588863d",
+        "original_sha256": "80ab31bc2e152dcfd48abdf81ec97389dfbe056928e2eb1db190fc99e7acd392",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 245.2,
+          "elapsed_ms": 254.26
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 209.79,
+          "elapsed_ms": 218.05
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 218.05,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-blank",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "93ebf1722997706f7d8fbed93cc008c72024641d2689f3d5c3d1989ea33d2183",
+        "original_sha256": "f3840fd0165065e0bbf1011a03ff6979133e62aec169201493e7ae3bd521db83",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 154.55,
+          "elapsed_ms": 162.9
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 178.48,
+          "elapsed_ms": 187.22
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 187.22,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-blank",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "fbd535883df24b9cd6430902d5b3563b447ab7ecd8ca472cae46a03ea4af8422",
+        "original_sha256": "f3840fd0165065e0bbf1011a03ff6979133e62aec169201493e7ae3bd521db83",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 212.5,
+          "elapsed_ms": 221.61
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 216.79,
+          "elapsed_ms": 225.03
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 225.03,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-competing_numbers",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "c4114a3b57730ab3581ec4a326cffe1f7114ce4b67b1e5eb4f09b5ad9a360ee9",
+        "original_sha256": "c0e4074e68fa12c7775433d1ad58106303211f60978cddab0e83f73e7e497339",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 186.76,
+          "elapsed_ms": 196.44
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 179.38,
+          "elapsed_ms": 188.9
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 188.9,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-competing_numbers",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "6c719e37e9eb53b07b970d04c592af22ba5e5d3c02b94ac22b4497d9fbd74114",
+        "original_sha256": "c0e4074e68fa12c7775433d1ad58106303211f60978cddab0e83f73e7e497339",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 230.88,
+          "elapsed_ms": 240.95
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 272.21,
+          "elapsed_ms": 281.94
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 281.94,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-foreign_id",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "557cbd32650259497e058d46def3dfc402ec46a50dcd1a884eb78f06bb9008cf",
+        "original_sha256": "54802dcc94c6f632493b34610c19da010ba48de377f5fc64d8019f84caaa19d4",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 187.33,
+          "elapsed_ms": 195.86
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 214.03,
+          "elapsed_ms": 227.29
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 227.29,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-divided_header-foreign_id",
+        "language": "es",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "a6b8131ca015674e850f53c00666c4610e90da478e677d96c0a7758861e5a55c",
+        "original_sha256": "54802dcc94c6f632493b34610c19da010ba48de377f5fc64d8019f84caaa19d4",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 272.75,
+          "elapsed_ms": 281.3
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 228.88,
+          "elapsed_ms": 267.3
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 267.3,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-serial",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "0435a1fae065e43b1327090942a8d1bfb2d1b4cecc7503a7d3878ce0f61bdbff",
+        "original_sha256": "520d17118b4c4c00cf3b73b07858d5932af96b11d1a0e6478d3c56ecebd903f1",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 218.51,
+          "elapsed_ms": 228.52
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 186.58,
+          "elapsed_ms": 197.94
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 197.94,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-serial",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "a2bdea57fb77b6481563301e9ea71f12517f5ee41056d89b946b3d6ea3aab7ec",
+        "original_sha256": "520d17118b4c4c00cf3b73b07858d5932af96b11d1a0e6478d3c56ecebd903f1",
+        "oracle": {
+          "eng": false,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 221.03,
+          "elapsed_ms": 227.61
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 259.99,
+          "elapsed_ms": 266.89
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 266.89,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-number",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "dd129eeee6cd01e60017877c3b9487c528964140619bf7f0eada416ec0d5bc1a",
+        "original_sha256": "b0edf02f42c57dcd816c684c0cb6df0c855bb39aa491ec6bed59b8570a609df5",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 164.19,
+          "elapsed_ms": 198.74
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 164.18,
+          "elapsed_ms": 203.53
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 203.53,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-number",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "dcd5e741506b0f4c81930cc71b9224ffc34ce578fa357bfd42452bb58bd09f3d",
+        "original_sha256": "b0edf02f42c57dcd816c684c0cb6df0c855bb39aa491ec6bed59b8570a609df5",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 254.12,
+          "elapsed_ms": 261.07
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 224.42,
+          "elapsed_ms": 231.03
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 231.03,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-series",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "795718691033b9ed9ffa2eb9a3b5746b7dc2585a678147d24efcd0025b2b67f9",
+        "original_sha256": "ab807a96fd565d0139638f3e6c63199eea7cca8f7e6ad1c5c5abe206766d2862",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 177.04,
+          "elapsed_ms": 182.12
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 141.84,
+          "elapsed_ms": 146.88
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 146.88,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-series",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "0dd4b375dc45f63a70e1250dabf432b33ff5666580705ec30334aaa64e09c671",
+        "original_sha256": "ab807a96fd565d0139638f3e6c63199eea7cca8f7e6ad1c5c5abe206766d2862",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 257.78,
+          "elapsed_ms": 264.06
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 230.44,
+          "elapsed_ms": 236.69
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 236.69,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-slash",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "c1142739d032dd24de6ee3d1edb2ee568d73e3233eea6a8f82bbca3facf703b5",
+        "original_sha256": "11a54d84195491df37b0191b52adeedb749c4ed0e37f38abfbe1e21fb2c01cfa",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 192.97,
+          "elapsed_ms": 199.77
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 184.06,
+          "elapsed_ms": 196.77
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 376.23,
+          "attempted": true,
+          "crop_ms": 179.46
+        }
+      },
+      {
+        "id": "es-side_panel-slash",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "4f3a302251a8aae3c215a51f671b1fe7123843b5ee7b5c716e7de8481becdf38",
+        "original_sha256": "11a54d84195491df37b0191b52adeedb749c4ed0e37f38abfbe1e21fb2c01cfa",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 230.99,
+          "elapsed_ms": 237.98
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 247.57,
+          "elapsed_ms": 254.32
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 254.32,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-same_as_order",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "534289d08ca332424520817a3e798e85a07d1c328fe308b22822c30a96f59a25",
+        "original_sha256": "538271ee8aeb9d389d6f712255992b6fe401610357d7af6f8ab53e7b5300e3a4",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 176.99,
+          "elapsed_ms": 186.66
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 175.36,
+          "elapsed_ms": 182.24
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 182.24,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-same_as_order",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "6028f5776f3be4319982421eedd9e1c5ffd99131c067479059d83d4f452f851c",
+        "original_sha256": "538271ee8aeb9d389d6f712255992b6fe401610357d7af6f8ab53e7b5300e3a4",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 208.23,
+          "elapsed_ms": 214.71
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 251.08,
+          "elapsed_ms": 257.62
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 257.62,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-blank",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "e282fe1c0d0aff8c7d96b51513f1ea7f71b135003f26e36df98f594a0bf2827f",
+        "original_sha256": "9a0d93c6b6f5c47d2c7ed0c3a0a275fc02bddaab2f8071604f325e1cc25866e9",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 135.83,
+          "elapsed_ms": 174.22
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 143.9,
+          "elapsed_ms": 150.58
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 150.58,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-blank",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "25b9585e36d086e9169f4ff39cee29ac6032c4072611cf658596386f282b6a90",
+        "original_sha256": "9a0d93c6b6f5c47d2c7ed0c3a0a275fc02bddaab2f8071604f325e1cc25866e9",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 197.21,
+          "elapsed_ms": 203.72
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 329.93,
+          "elapsed_ms": 344.77
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 344.77,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-competing_numbers",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "98c253b32c7c7b0f8cd5f1c32f450b8849fc25bb8489f717a43022a026d7db8e",
+        "original_sha256": "90de8e2488e9a485ebf929bf861f6f6ebb6e43e26c44370417d0464cd9eb0cad",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 194.92,
+          "elapsed_ms": 239.22
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 260.68,
+          "elapsed_ms": 269.14
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 269.14,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-competing_numbers",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "fc2065cc90feda9681057afcbcc1860ba753330286cc110b84ac2389a2cb9cbb",
+        "original_sha256": "90de8e2488e9a485ebf929bf861f6f6ebb6e43e26c44370417d0464cd9eb0cad",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 503.06,
+          "elapsed_ms": 518.51
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 374.2,
+          "elapsed_ms": 382.76
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 382.76,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-foreign_id",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "0d95bfad6f670cea64cc58ac33dce4f76514555325ddbf1d0d5a84418fb307ce",
+        "original_sha256": "7951f9e84db6a358402b556ab62a472ef529dce071a737dac5a4e0fcf4fd8474",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 188.89,
+          "elapsed_ms": 196.25
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 152.94,
+          "elapsed_ms": 200.79
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 200.79,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-side_panel-foreign_id",
+        "language": "es",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "9043177c12b44c2a84475e10936a7265fc28ecb5b145f6fadff886200e54eead",
+        "original_sha256": "7951f9e84db6a358402b556ab62a472ef529dce071a737dac5a4e0fcf4fd8474",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 403.11,
+          "elapsed_ms": 414.66
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 290.16,
+          "elapsed_ms": 297.21
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 297.21,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-serial",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "1af2d1c47e1d5c5b416c78e5bc8c9971dd8ba20c222fd44e6de1960a63c77490",
+        "original_sha256": "1e94146dff9927be238b8e7cc27f477348b0220604aef78c5aa90d481820bdde",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 210.08,
+          "elapsed_ms": 258.0
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 336.06,
+          "elapsed_ms": 352.01
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 352.01,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-serial",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "5dc012484ac5ff9f5f2f7dc66d0c3d3d2ef2241b5d7555c7ef761a3f65020fb6",
+        "original_sha256": "1e94146dff9927be238b8e7cc27f477348b0220604aef78c5aa90d481820bdde",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 209.55,
+          "elapsed_ms": 291.11
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 255.57,
+          "elapsed_ms": 294.79
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 294.79,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-number",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "63b293f67b491cf10f47c9a711c7e5073f051f5c12c3a93d9da9dbc8e9607d49",
+        "original_sha256": "387bb488cefcf5f0adf38e2b557a5adbe1d581a80cdffa985852f8e2dcf2163a",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 310.9,
+          "elapsed_ms": 318.51
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 173.56,
+          "elapsed_ms": 182.33
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 182.33,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-number",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "a577f9e0cea1a74af4a1543b69514a673525e773c50447b3606a77e37a34a7e6",
+        "original_sha256": "387bb488cefcf5f0adf38e2b557a5adbe1d581a80cdffa985852f8e2dcf2163a",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 205.04,
+          "elapsed_ms": 212.61
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 200.86,
+          "elapsed_ms": 208.59
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 208.59,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-series",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "fa08b0c745c616ab6aa5982362dedd33dd8212debebfea8e840f81141bc2f31f",
+        "original_sha256": "8ee48cdbac91481ddf84b94fb0769953bc865703d7f0722c8f92354bf82676b0",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 176.19,
+          "elapsed_ms": 185.27
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 143.04,
+          "elapsed_ms": 300.34
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 300.34,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-series",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "7932fec65fdbcf7df46c8a64a2b35fab1d2a094a9018e0d68a3d1111fdbd9c3d",
+        "original_sha256": "8ee48cdbac91481ddf84b94fb0769953bc865703d7f0722c8f92354bf82676b0",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 285.16,
+          "elapsed_ms": 294.21
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 215.35,
+          "elapsed_ms": 232.5
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 232.5,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-slash",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "83342f2fe554cc7892187ff5beb1b1e1b171d68fdde9a93cf62131ff8171f2db",
+        "original_sha256": "d919b10436b309bb68b0ed7f604149ee9cfa938b7dd3bbc4f8e7cea7b8e6e007",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 181.57,
+          "elapsed_ms": 190.08
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 172.81,
+          "elapsed_ms": 181.64
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 181.64,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-slash",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "46bfee6996b11ae0370555f9e0574c4b2675017735ba7d56ffa424a1b62944f5",
+        "original_sha256": "d919b10436b309bb68b0ed7f604149ee9cfa938b7dd3bbc4f8e7cea7b8e6e007",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 316.07,
+          "elapsed_ms": 325.22
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 256.96,
+          "elapsed_ms": 265.85
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 265.85,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-same_as_order",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "18c68b8836d716e614feaecaedc5835d11fd2953fbd20e68f75310ff073cec74",
+        "original_sha256": "1db09abea6b56c158d0fda7aecd2adfdc01e9b8661738778077d2f0d055c1a33",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 141.61,
+          "elapsed_ms": 149.37
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 187.02,
+          "elapsed_ms": 194.82
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 194.82,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-same_as_order",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "2252edc671ecb321591851286702f193a4465e936dd82f326e80c0bf57d4294f",
+        "original_sha256": "1db09abea6b56c158d0fda7aecd2adfdc01e9b8661738778077d2f0d055c1a33",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 208.71,
+          "elapsed_ms": 216.73
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 239.85,
+          "elapsed_ms": 247.68
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 247.68,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-blank",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "89367ce8f8a27941ccc555cdb1f07e5f5741018734195698dd8f393de57f9574",
+        "original_sha256": "a907b0edbeddce4ffff5d032e1bc19a670e7e80d9df16fef31a2c262ab497b4e",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 132.35,
+          "elapsed_ms": 139.95
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 178.83,
+          "elapsed_ms": 191.52
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 191.52,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-blank",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "df4d00d7b044eafc4ba5a056894c0b3c567854df5bb440dcd0c1fab27a9b89a5",
+        "original_sha256": "a907b0edbeddce4ffff5d032e1bc19a670e7e80d9df16fef31a2c262ab497b4e",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 235.19,
+          "elapsed_ms": 242.68
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 208.44,
+          "elapsed_ms": 216.68
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 216.68,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-competing_numbers",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "f1a90ab92d27fb5db923cfee07fc9a0dee4cea659da70b3d3cc11e8c8f151eab",
+        "original_sha256": "530378fb94acc287c7d8595484829a543d60898775a23f262d3579d2f94fb2bb",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 180.8,
+          "elapsed_ms": 191.9
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 141.26,
+          "elapsed_ms": 183.73
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 183.73,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-competing_numbers",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "36c12052682f66c2404d05730501894cb04fb4839db26cd11a09c9ee855d96a6",
+        "original_sha256": "530378fb94acc287c7d8595484829a543d60898775a23f262d3579d2f94fb2bb",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 222.77,
+          "elapsed_ms": 233.93
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 256.98,
+          "elapsed_ms": 267.93
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 267.93,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-foreign_id",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "6ba80c6e66a8f976956229372e232ef4966d5c4ab227df03453de1f170ce7a2f",
+        "original_sha256": "12091b4133dca5dd3d1435947470bc639bc0fbbabea611588f24afa515aa0fff",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 151.74,
+          "elapsed_ms": 188.74
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 225.66,
+          "elapsed_ms": 235.62
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 235.62,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-bordered_cells-foreign_id",
+        "language": "es",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "02ff43eae130affe4b501d1a60d11ac5a15fdc35be229d7eb327819d2175b14f",
+        "original_sha256": "12091b4133dca5dd3d1435947470bc639bc0fbbabea611588f24afa515aa0fff",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 259.29,
+          "elapsed_ms": 268.91
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 222.38,
+          "elapsed_ms": 231.92
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 231.92,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-serial",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "26839786f93e94ff80074b51d054e8fb771f27758d61dd9ebad433391d7294a0",
+        "original_sha256": "785bea2f254346daf882775c75f8a6b83458595840209af43389e6f9935b5cdd",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 172.27,
+          "elapsed_ms": 178.94
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 174.93,
+          "elapsed_ms": 181.78
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 181.78,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-serial",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "74153f5fa055be212fc09bff7b63e9c03e112f49163f598b645d3472159d4d5f",
+        "original_sha256": "785bea2f254346daf882775c75f8a6b83458595840209af43389e6f9935b5cdd",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 316.56,
+          "elapsed_ms": 322.83
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 333.98,
+          "elapsed_ms": 340.57
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 340.57,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-number",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "435f23e86458671c1ce84cde38354bf3b3a78b83b301271aa3d1d2672cdbce65",
+        "original_sha256": "6a21a11fda54c0d680622ffe45af572e983327bf0932fd360b4c7b1ec37fbbc5",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 198.8,
+          "elapsed_ms": 206.26
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 218.8,
+          "elapsed_ms": 229.7
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 229.7,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-number",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "d0bca06ec9f3864c1f451839197d6033015985cd629df792150db8e972ed1305",
+        "original_sha256": "6a21a11fda54c0d680622ffe45af572e983327bf0932fd360b4c7b1ec37fbbc5",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 217.26,
+          "elapsed_ms": 233.34
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 243.3,
+          "elapsed_ms": 250.85
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 250.85,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-series",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "b8b31c2f09b82eb4812ade478d66d0701dc9c34e0c9e1a2593a029a8ac65638a",
+        "original_sha256": "e8f079f79163a5172c2c6c61e28aaa85c47bb9f4e7bdc5fa0a20cf7f9b333578",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 156.48,
+          "elapsed_ms": 164.94
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 174.63,
+          "elapsed_ms": 182.36
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 182.36,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-series",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "5ac300a7f65036bd4f3fc85c774439072ba1dae9db4d96a2b3ae12b1c180a58f",
+        "original_sha256": "e8f079f79163a5172c2c6c61e28aaa85c47bb9f4e7bdc5fa0a20cf7f9b333578",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 215.59,
+          "elapsed_ms": 223.02
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 214.66,
+          "elapsed_ms": 249.86
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 249.86,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-slash",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "d8631b3f45de5d54697c1b8ec9799e511ca982227c14e1ff1b1e617629947b7b",
+        "original_sha256": "41d750f9a68be346f55d73873ef33c932264213659efafe0ad2776303cabe6c5",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 170.06,
+          "elapsed_ms": 177.26
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 141.48,
+          "elapsed_ms": 183.46
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 183.46,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-slash",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "1039a3d52d8b6bde2c9f5e732fcfddca2749249506a214670928dc2a58df2ec8",
+        "original_sha256": "41d750f9a68be346f55d73873ef33c932264213659efafe0ad2776303cabe6c5",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 249.56,
+          "elapsed_ms": 259.28
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 261.74,
+          "elapsed_ms": 268.6
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 268.6,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-same_as_order",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "edbba50781980077d50dc66efa5d65149fbeb85c8bc98f72c45ebdf9b1d89f3c",
+        "original_sha256": "f74b1fc63ccbac1046967ae64f773756a41925a55e48c024c7846b0769d409ab",
+        "oracle": {
+          "eng": false,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 171.23,
+          "elapsed_ms": 177.18
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 174.81,
+          "elapsed_ms": 181.5
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 181.5,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-same_as_order",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "fadebc6316f0dffdc86023be818866dcdd11bd3d7f6867458baf48214c22d766",
+        "original_sha256": "f74b1fc63ccbac1046967ae64f773756a41925a55e48c024c7846b0769d409ab",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 229.65,
+          "elapsed_ms": 264.12
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 219.33,
+          "elapsed_ms": 226.16
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 226.16,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-blank",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "ee39a55c26e9fdd716cda63dcfa0cbc6e51f0c09cbab1d72e472969345ffc4e9",
+        "original_sha256": "5443d2419ca1c931f7f3667547bf2f0a5b51c29e9f75681b1b6d733ef86f8338",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 190.75,
+          "elapsed_ms": 198.52
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 184.1,
+          "elapsed_ms": 192.3
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 192.3,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-blank",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "93e7fbbada100502ab515f6a6e869d8a55097587ab4a60e20d4357f67da6ada0",
+        "original_sha256": "5443d2419ca1c931f7f3667547bf2f0a5b51c29e9f75681b1b6d733ef86f8338",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 251.91,
+          "elapsed_ms": 291.03
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 218.8,
+          "elapsed_ms": 227.71
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 227.71,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-competing_numbers",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "cb4d165f15bb203d9a87cc3a7ef489b59f92773d55938381cd90a4828e409a98",
+        "original_sha256": "14c6581e2d7c2ce8a68fc03d7cb9af88bde03c437f638aa2552d8808cebecec2",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 194.61,
+          "elapsed_ms": 207.05
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 181.07,
+          "elapsed_ms": 191.68
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 191.68,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-competing_numbers",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "8df2d1792f9cf39b3251ba5ff583237a348012c17d99efefc7470081482a42fc",
+        "original_sha256": "14c6581e2d7c2ce8a68fc03d7cb9af88bde03c437f638aa2552d8808cebecec2",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 272.66,
+          "elapsed_ms": 282.38
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 223.04,
+          "elapsed_ms": 232.6
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 232.6,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-foreign_id",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "a7d7793706d7f30a966a185cd851da8dc72d0a6b6943a19e1ff7c556edb71a35",
+        "original_sha256": "46b113f0ba03a7ec3b3c561df9c52bda0ebabdd7607f5a41ef33097851741023",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 169.48,
+          "elapsed_ms": 178.01
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 185.48,
+          "elapsed_ms": 193.64
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 193.64,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-document_grid-foreign_id",
+        "language": "es",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "e550d683fb060cd24ec9bc21d5881bfee0b95bd31284ace40b2203b0c84a45b8",
+        "original_sha256": "46b113f0ba03a7ec3b3c561df9c52bda0ebabdd7607f5a41ef33097851741023",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 281.54,
+          "elapsed_ms": 289.52
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 229.02,
+          "elapsed_ms": 237.13
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 237.13,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-serial",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "3495c5f7608dd49317fec929a90fb1cf261a64534c44cccad03dc8d9b42b5802",
+        "original_sha256": "875d5dff97dd7d8273c918605a2cbc7b960dcb0202b15dd31cc4477bebcd6a3a",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 148.4,
+          "elapsed_ms": 192.08
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 141.69,
+          "elapsed_ms": 149.54
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 149.54,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-serial",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "7a4504c9741a162dd9107aa8c27336075916ae88c5a6b9ad8aadbd97f4623a1a",
+        "original_sha256": "875d5dff97dd7d8273c918605a2cbc7b960dcb0202b15dd31cc4477bebcd6a3a",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 225.4,
+          "elapsed_ms": 233.27
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 255.79,
+          "elapsed_ms": 263.89
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 263.89,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-number",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "6282f96205aa3ca3e9d560c7ef320a60c3942d740fe81478c5ae0e958ecdd63a",
+        "original_sha256": "1a5572c1e6a8633a956525a801a94b274bdb0648127e601aca6e4f64450bfd11",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 167.58,
+          "elapsed_ms": 176.8
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 137.15,
+          "elapsed_ms": 180.34
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 180.34,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-number",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "a8be4e79dda30c8da70451f1df2d8e2afbcfc2fe38ea98cf29d97e97679091fa",
+        "original_sha256": "1a5572c1e6a8633a956525a801a94b274bdb0648127e601aca6e4f64450bfd11",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 218.36,
+          "elapsed_ms": 225.8
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 201.57,
+          "elapsed_ms": 209.45
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 209.45,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-series",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "c5b28685a35452f836db71391a00fc338e7f234af5cc5ef93123d6c3cd73bb33",
+        "original_sha256": "4317b4562d157f8d8674cf8b9d0d43bd4a61040a6c14804cb937cee70119db2b",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 137.63,
+          "elapsed_ms": 145.24
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 140.91,
+          "elapsed_ms": 148.19
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 148.19,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-series",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "dfd5b3f015f1f525ef9b896f95f90091307befe0b8175742441fe4c8cc93a7ea",
+        "original_sha256": "4317b4562d157f8d8674cf8b9d0d43bd4a61040a6c14804cb937cee70119db2b",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 141.04,
+          "elapsed_ms": 148.31
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 157.39,
+          "elapsed_ms": 165.51
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 297.36,
+          "attempted": true,
+          "crop_ms": 131.85
+        }
+      },
+      {
+        "id": "pt-divided_header-slash",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "60b75979d35ce39d18c04ccea54e4f55e3c466cc6261f6da1790524a901f5286",
+        "original_sha256": "fd69de1be53e49600ed683cdb78c63e1fe5f99c7c28ad652861a07a70135dc75",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 109.59,
+          "elapsed_ms": 119.03
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 128.18,
+          "elapsed_ms": 137.16
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 137.16,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-slash",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "ac3a117bf8486f2ce402fa05fbaececa229d8c47db16bfa68c5c475cd9bf35ad",
+        "original_sha256": "fd69de1be53e49600ed683cdb78c63e1fe5f99c7c28ad652861a07a70135dc75",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 158.58,
+          "elapsed_ms": 167.18
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 209.35,
+          "elapsed_ms": 218.23
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 218.23,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-same_as_order",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "392c93bba09242f4259ddfc72e05ec576e7451c10aebda6adfe2bd81277c3124",
+        "original_sha256": "f7d38c53d24db2d0a4dfa2b229db0a7d072b3b7e3c12b388115fdd2aac3b415a",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 162.45,
+          "elapsed_ms": 175.75
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 114.08,
+          "elapsed_ms": 121.87
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 237.52,
+          "attempted": true,
+          "crop_ms": 115.65
+        }
+      },
+      {
+        "id": "pt-divided_header-same_as_order",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "651b56e16d263f117ab184e4d420ac0c10dfa6a73ec6574fd7f50ed4299bf96c",
+        "original_sha256": "f7d38c53d24db2d0a4dfa2b229db0a7d072b3b7e3c12b388115fdd2aac3b415a",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 158.53,
+          "elapsed_ms": 166.67
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 158.39,
+          "elapsed_ms": 166.08
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 166.08,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-blank",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "3d0d2b14c177ab7ba55b994d93544872386ee08b02124adb32dfc394e8bec51d",
+        "original_sha256": "b8aa2e62d7d5837fc54549e2398abe0eb068d6f4eb5a08a90c9a1a69fa64c90f",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 107.33,
+          "elapsed_ms": 114.87
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 109.68,
+          "elapsed_ms": 117.23
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 117.23,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-blank",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "0eba161bf9649ce5bca78e1c1eed85c5c62b305d846385bad91ae442aaad2924",
+        "original_sha256": "b8aa2e62d7d5837fc54549e2398abe0eb068d6f4eb5a08a90c9a1a69fa64c90f",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 146.41,
+          "elapsed_ms": 153.88
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 146.02,
+          "elapsed_ms": 153.77
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 153.77,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-competing_numbers",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "90f35ce2f6ec04c83712bf84e93eb1a938f2974041d8affa446cae146ff423c4",
+        "original_sha256": "85fc75c666af7930804ce6711bd5a63a5e1601a632bff38b9206f28aee1992be",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 114.22,
+          "elapsed_ms": 123.76
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 127.43,
+          "elapsed_ms": 136.55
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 136.55,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-competing_numbers",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "bab5b76f77fbb397530c09eb85352851c5c4316cc5e4bc4ebab1be46d6b413b6",
+        "original_sha256": "85fc75c666af7930804ce6711bd5a63a5e1601a632bff38b9206f28aee1992be",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 176.84,
+          "elapsed_ms": 186.48
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 197.19,
+          "elapsed_ms": 206.52
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 206.52,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-foreign_id",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "c7e00a5704425b3aee769494c248375a3c9c3eac762dbaff54b3af1d17dd125c",
+        "original_sha256": "6e98e1156d93ad3d9bc9e12c7ff8eccfc69337610f089c9f9349b04bba210c41",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 120.18,
+          "elapsed_ms": 133.58
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 155.11,
+          "elapsed_ms": 165.02
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 165.02,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-divided_header-foreign_id",
+        "language": "pt",
+        "layout": "divided_header",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "8ce692bbca6c8d1dec1ba697655c912469aa1519b9fa99a288dc40a9d2da4507",
+        "original_sha256": "6e98e1156d93ad3d9bc9e12c7ff8eccfc69337610f089c9f9349b04bba210c41",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 171.58,
+          "elapsed_ms": 181.49
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 168.1,
+          "elapsed_ms": 178.14
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 178.14,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-serial",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "72250ab729ee00f71fa4391c453e844941d18643eedea63629dda291a9498a7c",
+        "original_sha256": "b725b831216e99946328ee0c635917367d8495182d98e78b6cba60d6ce2508ad",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 118.45,
+          "elapsed_ms": 126.1
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 105.37,
+          "elapsed_ms": 113.2
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 113.2,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-serial",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "42806ce286879b34a8d3a967436b3f962d4ff5b3e4bceeb1606754acd0b5455a",
+        "original_sha256": "b725b831216e99946328ee0c635917367d8495182d98e78b6cba60d6ce2508ad",
+        "oracle": {
+          "eng": false,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 184.77,
+          "elapsed_ms": 192.59
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 181.44,
+          "elapsed_ms": 189.37
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 189.37,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-number",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "4ee8fea2ba06f673ad764fd2bbde1c3b0dd15523605de3a71f648f5965190dac",
+        "original_sha256": "3eb0b79aef893553a016245ba1f853773c0f95bc730dd49b47300027a4d25485",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 123.18,
+          "elapsed_ms": 129.39
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 141.91,
+          "elapsed_ms": 150.85
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 150.85,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-number",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "c11eba3b9561beea7352fcb2188400fb3a928eda2952e474610484ab5ac5eb75",
+        "original_sha256": "3eb0b79aef893553a016245ba1f853773c0f95bc730dd49b47300027a4d25485",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 150.47,
+          "elapsed_ms": 158.37
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 159.45,
+          "elapsed_ms": 167.46
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 167.46,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-series",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "c294572fa5897452836917222aa157b36851ddd59f391003b53500af3dec7279",
+        "original_sha256": "267418b900d2344ecdada6cdc936e22d6a98da8704ab01fc0ea0cead45de799d",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 110.72,
+          "elapsed_ms": 118.6
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 112.26,
+          "elapsed_ms": 122.81
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 122.81,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-series",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "02beab683f7d0758015f0dd52660a61050acefcc032d59e5b5b361b94bcc19e6",
+        "original_sha256": "267418b900d2344ecdada6cdc936e22d6a98da8704ab01fc0ea0cead45de799d",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 162.86,
+          "elapsed_ms": 171.08
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 163.89,
+          "elapsed_ms": 171.89
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 171.89,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-slash",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "20622f485d2cc7a330ebbfc0b68c953b8dc070a0caefca3e90bb7f24a605853f",
+        "original_sha256": "adec2aef4cb8ae32915921b4f85cc192730a93e3d5776131e9334debcfc1954d",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 127.97,
+          "elapsed_ms": 135.96
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 119.07,
+          "elapsed_ms": 127.21
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 267.29,
+          "attempted": true,
+          "crop_ms": 140.08
+        }
+      },
+      {
+        "id": "pt-side_panel-slash",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "28c62a2bc8e0e4ccd7b5eece8ec3428544475af85ed76d4902af668d839d980a",
+        "original_sha256": "adec2aef4cb8ae32915921b4f85cc192730a93e3d5776131e9334debcfc1954d",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 154.1,
+          "elapsed_ms": 162.45
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 150.67,
+          "elapsed_ms": 158.62
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 280.29,
+          "attempted": true,
+          "crop_ms": 121.67
+        }
+      },
+      {
+        "id": "pt-side_panel-same_as_order",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "3990f0aebf7a1887ba0833f62d14bd1b1dd69bdaf83b0de8538da49c1e3f4487",
+        "original_sha256": "e91e5989ed4c1e7e0f4cf9626d9a1e194030ef650cbe7251f2e47ed2b21f0c4a",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 111.86,
+          "elapsed_ms": 124.03
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 111.68,
+          "elapsed_ms": 119.9
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 119.9,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-same_as_order",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "e5a251c93a038449172729629596b143971025a87707a557937904af9909b8aa",
+        "original_sha256": "e91e5989ed4c1e7e0f4cf9626d9a1e194030ef650cbe7251f2e47ed2b21f0c4a",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 164.48,
+          "elapsed_ms": 172.95
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 160.74,
+          "elapsed_ms": 168.91
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 304.47,
+          "attempted": true,
+          "crop_ms": 135.56
+        }
+      },
+      {
+        "id": "pt-side_panel-blank",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "be7b38f30bff0d52a1874c46bea4352ff08e34266bde7e58509ea9f11c699e25",
+        "original_sha256": "35a13b64ed4790b711252d3d9d150c996a8426dbc8e0d48cc42df03551494f3a",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 125.44,
+          "elapsed_ms": 131.66
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 120.22,
+          "elapsed_ms": 126.21
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 126.21,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-blank",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "d0d68c21f9ebe7ed47db46d5bd44c99cfa060565c9f9c00a3dd8eb0bef846581",
+        "original_sha256": "35a13b64ed4790b711252d3d9d150c996a8426dbc8e0d48cc42df03551494f3a",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 164.21,
+          "elapsed_ms": 172.32
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 142.89,
+          "elapsed_ms": 150.89
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 150.89,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-competing_numbers",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "81a5c8607192943ff6f5f4b8661489a9c45ed817b7c063220227a1c5299830cc",
+        "original_sha256": "d766a5354acddb23854b6da0989678f758eae7649993ba4f51f361142ccd2810",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 122.95,
+          "elapsed_ms": 137.53
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 126.21,
+          "elapsed_ms": 136.23
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 136.23,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-competing_numbers",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "04b17a5a021117c894b05591bfc2e8c14e8c3b435fed59c3e38a91f9de0cf611",
+        "original_sha256": "d766a5354acddb23854b6da0989678f758eae7649993ba4f51f361142ccd2810",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 182.0,
+          "elapsed_ms": 196.46
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 166.5,
+          "elapsed_ms": 177.43
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 177.43,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-foreign_id",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "55353b6f062e9239aa3e62c8bc957d8787e8183ce424ed5a8c5560b1fad06f10",
+        "original_sha256": "2829269d7a9152d3c81a7b40ace696412779fcd06574033b877729e24e386d65",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 116.41,
+          "elapsed_ms": 125.28
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 125.31,
+          "elapsed_ms": 138.8
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 138.8,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-side_panel-foreign_id",
+        "language": "pt",
+        "layout": "side_panel",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "b404c182bc85996625471b076a828213d2b8e557e0b9812f12b4618ca5fa41e6",
+        "original_sha256": "2829269d7a9152d3c81a7b40ace696412779fcd06574033b877729e24e386d65",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 174.39,
+          "elapsed_ms": 183.26
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 186.14,
+          "elapsed_ms": 195.0
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 195.0,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-serial",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "d20051bef8170a093fa1d77d84f32125efd1962bae5f30c8a4079e6bfff3a984",
+        "original_sha256": "628b6539e62796e72bc09d69b8a5a66e506e5cdf94552d732a18fd9fd1e404e2",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 115.88,
+          "elapsed_ms": 123.33
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 111.84,
+          "elapsed_ms": 119.02
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 119.02,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-serial",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "e6430dd7d3083f40e0c522f454ccd7050d3042ce99294d6eabaeac568f43444c",
+        "original_sha256": "628b6539e62796e72bc09d69b8a5a66e506e5cdf94552d732a18fd9fd1e404e2",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 139.42,
+          "elapsed_ms": 147.25
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 147.59,
+          "elapsed_ms": 159.65
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 159.65,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-number",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "37ea0fef247e8c714341c96669c4ae36864ff91b5832e02f54c904621f24df85",
+        "original_sha256": "61f88c3eab2f99ec7c6d9a1080531a569a32df95e6491c47545418d4d0327138",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 108.66,
+          "elapsed_ms": 117.88
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 114.1,
+          "elapsed_ms": 128.64
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 128.64,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-number",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "865500a2845926ca4e3c583be909e8d0f52458b786c1d6dac3da216a8fe616f1",
+        "original_sha256": "61f88c3eab2f99ec7c6d9a1080531a569a32df95e6491c47545418d4d0327138",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 148.48,
+          "elapsed_ms": 158.47
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 151.36,
+          "elapsed_ms": 160.45
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 160.45,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-series",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "36ef01ac0c5e8dbd3aaf2a8b502226c2e7482a55234e408c45356c6b27a60eb9",
+        "original_sha256": "f2351ba3fc2ef47f781ad276b03541b77091c793c6bb4f2946a4ba4ec15e0c67",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 112.94,
+          "elapsed_ms": 125.16
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 105.76,
+          "elapsed_ms": 117.75
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 238.91,
+          "attempted": true,
+          "crop_ms": 121.16
+        }
+      },
+      {
+        "id": "pt-bordered_cells-series",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "7d1aa0ae44d11572db174c54cfa3203409a0fd0d79322a2791ab5347156255e9",
+        "original_sha256": "f2351ba3fc2ef47f781ad276b03541b77091c793c6bb4f2946a4ba4ec15e0c67",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 162.25,
+          "elapsed_ms": 170.68
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 143.34,
+          "elapsed_ms": 156.54
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 156.54,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-slash",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "be14af306f236c7da27ed381cbfd120fc235a98162c66ec2f72472a3b0721111",
+        "original_sha256": "8e30eb16e49606c9a5ff36533feecc3395c29cf91549428b11849972f0dd0f91",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 133.26,
+          "elapsed_ms": 142.03
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 110.52,
+          "elapsed_ms": 122.23
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 338.14,
+          "attempted": true,
+          "crop_ms": 215.91
+        }
+      },
+      {
+        "id": "pt-bordered_cells-slash",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "5193846c6c58e3d1eb044edc9564b17a02e32af53803f9435fb0e0236977acad",
+        "original_sha256": "8e30eb16e49606c9a5ff36533feecc3395c29cf91549428b11849972f0dd0f91",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 227.58,
+          "elapsed_ms": 276.27
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 215.13,
+          "elapsed_ms": 223.18
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 223.18,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-same_as_order",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "a912bb379928cf8b443420606050a9300311dd16d78737a7bc8f917b43a76d7c",
+        "original_sha256": "d55de68afa0ad876d9c181249ccaff8cb6aeb7c6a3d862f9b625f1877c0709f8",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 205.06,
+          "elapsed_ms": 217.25
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 166.38,
+          "elapsed_ms": 174.1
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 174.1,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-same_as_order",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "fc6f3cb681cbb66b68e4e998b90a293c649f61d3e24c5d66619b75ff61345ca3",
+        "original_sha256": "d55de68afa0ad876d9c181249ccaff8cb6aeb7c6a3d862f9b625f1877c0709f8",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 269.9,
+          "elapsed_ms": 281.57
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 282.01,
+          "elapsed_ms": 289.66
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 443.08,
+          "attempted": true,
+          "crop_ms": 153.42
+        }
+      },
+      {
+        "id": "pt-bordered_cells-blank",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "f8045dc7f74dc9d94e07789a2f19165e4d9c6ba09ce5454c5606ea52760921b9",
+        "original_sha256": "96a11030691dea499da17d73cbd7916c7e0452554c2c253b8a408b7f317f8feb",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 138.54,
+          "elapsed_ms": 148.08
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 210.03,
+          "elapsed_ms": 239.46
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 239.46,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-blank",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "8b842a0538bd2adf3d8eacfb81d52eac9be55331b82201e938eeb4f03424bf39",
+        "original_sha256": "96a11030691dea499da17d73cbd7916c7e0452554c2c253b8a408b7f317f8feb",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 213.15,
+          "elapsed_ms": 222.26
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 255.0,
+          "elapsed_ms": 269.46
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 269.46,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-competing_numbers",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "e0ad931de603c5fb3932e609eb33c509ccaba84f4dd7a750eb5a1129ed956561",
+        "original_sha256": "3ba3b327e5d15f99530e36d454ac1145afbadb13a07a8aa76ac5d6a17574336b",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 199.86,
+          "elapsed_ms": 210.8
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 205.11,
+          "elapsed_ms": 222.68
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 222.68,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-competing_numbers",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "9c06f15553fb270d953bbb0e69daf56eec7a0f4a3cf8be8a71fa9852e23c03c6",
+        "original_sha256": "3ba3b327e5d15f99530e36d454ac1145afbadb13a07a8aa76ac5d6a17574336b",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 260.63,
+          "elapsed_ms": 271.66
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 247.85,
+          "elapsed_ms": 258.85
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 258.85,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-foreign_id",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "5d4200e1264a6746693c9966d8defef09b89f48ff487760ff63da165ee7d45ac",
+        "original_sha256": "563bbe8a9e0711bae633f584cae191861671d363ef157775057d93e00c3843fb",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 183.85,
+          "elapsed_ms": 193.49
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 160.19,
+          "elapsed_ms": 169.89
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 169.89,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-bordered_cells-foreign_id",
+        "language": "pt",
+        "layout": "bordered_cells",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "f15a9116f9b50d97b1e158562da6ab4ce6e60f95bf7abbed2d76c8d2aff8bf93",
+        "original_sha256": "563bbe8a9e0711bae633f584cae191861671d363ef157775057d93e00c3843fb",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 213.29,
+          "elapsed_ms": 223.62
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 163.13,
+          "elapsed_ms": 172.9
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 172.9,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-serial",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "765d7357a69643b7ad07acf43ed1e041617624da47920c73820ca9bc3564973c",
+        "original_sha256": "749ed01bc83d8cbc3555b23e2acc9ab2d1011ed2e2e8439dfbbaa252d187dbd2",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 106.59,
+          "elapsed_ms": 118.31
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 110.25,
+          "elapsed_ms": 118.1
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 118.1,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-serial",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "cac2ac89cca9181f2d1e61794350416604f021c30dad6f9f1d41e5a3a856b639",
+        "original_sha256": "749ed01bc83d8cbc3555b23e2acc9ab2d1011ed2e2e8439dfbbaa252d187dbd2",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 148.96,
+          "elapsed_ms": 159.52
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 153.1,
+          "elapsed_ms": 163.46
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 163.46,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-number",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "6a7db961d591a24c36f6d985c9f800c894753560afe3444827f69784637b9228",
+        "original_sha256": "9ba086f93ab473ed7450d575ef77e7c20cbeb9dba52828dd5f8eff99ebd2ba9a",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 107.97,
+          "elapsed_ms": 115.22
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 108.47,
+          "elapsed_ms": 115.54
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 115.54,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-number",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "80b82fe1486a7e8aafb9b43052497485a7ef08facf5302088c9d01543b62db52",
+        "original_sha256": "9ba086f93ab473ed7450d575ef77e7c20cbeb9dba52828dd5f8eff99ebd2ba9a",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 161.63,
+          "elapsed_ms": 169.14
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 152.95,
+          "elapsed_ms": 160.08
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "correct",
+          "elapsed_ms": 160.08,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-series",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "3f6cbeb123d6c2305dc19dadb8e4d8d440f4f53ec77207f6c999c85bd4a59db6",
+        "original_sha256": "cbf31019fc8869d0d774c01b784e7da86e43d1658f9b7dab018bca270b8bc389",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 108.1,
+          "elapsed_ms": 115.18
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 106.19,
+          "elapsed_ms": 113.07
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 113.07,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-series",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "3f8dd18a729b41bd5cd2cd2d56acb10645a0b3dae410f7d8744d12e5b2fb7f41",
+        "original_sha256": "cbf31019fc8869d0d774c01b784e7da86e43d1658f9b7dab018bca270b8bc389",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 151.95,
+          "elapsed_ms": 158.96
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "page_ms": 146.09,
+          "elapsed_ms": 153.42
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "incorrect",
+          "elapsed_ms": 153.42,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-slash",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "d6bb6537cd8953d257aa2c032ddbff2d3f0092ddba04678280847bcfb1c47207",
+        "original_sha256": "c6a0673cf130ddfc485befb0a47035328e30e9a81b903ed3947acc5657873e6d",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 105.55,
+          "elapsed_ms": 111.21
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 106.32,
+          "elapsed_ms": 112.32
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 112.32,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-slash",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "e11286ca9b40b72ab1a3735cbfd617378e06e3a07bad315eca72071ce2d0dab6",
+        "original_sha256": "c6a0673cf130ddfc485befb0a47035328e30e9a81b903ed3947acc5657873e6d",
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 157.49,
+          "elapsed_ms": 164.22
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 146.62,
+          "elapsed_ms": 153.38
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 153.38,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-same_as_order",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": true,
+        "sha256": "5970f9f64801b4632aa2615865d59cf35e08197414b06f6044cb031d9e3153d4",
+        "original_sha256": "01e8e96f690e099cbbd80b7b8f3ec4a9358004847a5eae28fd828913369ea29c",
+        "oracle": {
+          "eng": false,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 105.43,
+          "elapsed_ms": 112.49
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 111.68,
+          "elapsed_ms": 118.61
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 118.61,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-same_as_order",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": true,
+        "sha256": "02d76d666beb05579bf72878ce573a0691dd46b1d14cfce26b555bc7289dc234",
+        "original_sha256": "01e8e96f690e099cbbd80b7b8f3ec4a9358004847a5eae28fd828913369ea29c",
+        "oracle": {
+          "eng": true,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "correct",
+          "page_ms": 150.88,
+          "elapsed_ms": 159.55
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 170.8,
+          "elapsed_ms": 178.54
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 178.54,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-blank",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "465d08ca6e39c27bfa69305ad9722026775d756de9b1d64fb9298d63ff1e031f",
+        "original_sha256": "496a96725c18873e3fe6813b1861e56a283f0af51e7cc0e205417a76c20c43bd",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 109.97,
+          "elapsed_ms": 115.52
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 108.07,
+          "elapsed_ms": 117.53
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 117.53,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-blank",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "bcbfce3133f2a6745d83ed93b5015208baeeddcdc7e732057a666add37f2c295",
+        "original_sha256": "496a96725c18873e3fe6813b1861e56a283f0af51e7cc0e205417a76c20c43bd",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 144.46,
+          "elapsed_ms": 155.97
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 143.57,
+          "elapsed_ms": 150.8
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 150.8,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-competing_numbers",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "5604421b19c07efff99e3d96e82d0081f356b71951a708f4f677d6e39a429bc8",
+        "original_sha256": "9cea5d21cfcd35f239b7398805311005552d1c5ae97611c8f9ba9e6297ce6fdb",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 120.26,
+          "elapsed_ms": 129.58
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 115.53,
+          "elapsed_ms": 125.1
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 125.1,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-competing_numbers",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "e5efd971f7f792852283a3b97665f08ca753e64f2e849502eb6c935c6afc8f37",
+        "original_sha256": "9cea5d21cfcd35f239b7398805311005552d1c5ae97611c8f9ba9e6297ce6fdb",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 167.55,
+          "elapsed_ms": 177.05
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 155.1,
+          "elapsed_ms": 165.2
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 165.2,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-foreign_id",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "jpeg_55",
+        "expected_number": false,
+        "sha256": "6f79220e4ac3b1bf04e4f19f9a1d80a585a139168d77cf2004ef8c95b06a176d",
+        "original_sha256": "ebda27faef635f59033f41d41d571475d4a38e2e87f33f8c6bec0921e128b3c1",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 111.17,
+          "elapsed_ms": 118.41
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 111.94,
+          "elapsed_ms": 119.09
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 119.09,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "pt-document_grid-foreign_id",
+        "language": "pt",
+        "layout": "document_grid",
+        "profile": "blur",
+        "expected_number": false,
+        "sha256": "fae4196ca0d9e3391cd8c3378ad749b0c1e0bfbe5bde6ee513a63c1654aae8f7",
+        "original_sha256": "ebda27faef635f59033f41d41d571475d4a38e2e87f33f8c6bec0921e128b3c1",
+        "oracle": {},
+        "eng": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 162.47,
+          "elapsed_ms": 175.93
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "page_ms": 153.17,
+          "elapsed_ms": 161.11
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "correct_blank",
+          "elapsed_ms": 161.11,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      }
+    ]
+  },
+  "public": {
+    "total": {
+      "documents": 4,
+      "expected": 4,
+      "eng": {
+        "exact_reads": 1,
+        "outcomes": {
+          "abstained": 4
+        },
+        "elapsed_p95_ms": 1041.96,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "page_p95_ms": 899.13
+      },
+      "locale": {
+        "exact_reads": 1,
+        "outcomes": {
+          "abstained": 4
+        },
+        "elapsed_p95_ms": 969.21,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "page_p95_ms": 871.03
+      },
+      "locale_crop": {
+        "exact_reads": 1,
+        "outcomes": {
+          "abstained": 4
+        },
+        "elapsed_p95_ms": 969.21,
+        "lost_correct": 0,
+        "new_incorrect": 0,
+        "crop_attempts": 0,
+        "crop_p95_ms": null
+      },
+      "oracle": {
+        "eng": 3,
+        "locale": 3
+      }
+    },
+    "documents": [
+      {
+        "id": "es-ticketbai-credit-note.adjustment.es",
+        "language": "es",
+        "layout": "gobl_credit_note",
+        "profile": "public",
+        "expected_number": true,
+        "sha256": "a7d7f396a1729fb998ea31bcd155248f1971e220376c77c83041ab19a43a7596",
+        "original_sha256": null,
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 267.12,
+          "elapsed_ms": 278.14
+        },
+        "locale": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "page_ms": 278.08,
+          "elapsed_ms": 287.37
+        },
+        "locale_crop": {
+          "exact_read": true,
+          "outcome": "abstained",
+          "elapsed_ms": 287.37,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "es-verifactu-credit-note.adjustment.es",
+        "language": "es",
+        "layout": "gobl_credit_note",
+        "profile": "public",
+        "expected_number": true,
+        "sha256": "862831bceb3a77298c01b2dd009158c2c439c8700700158c36f84465187d3e43",
+        "original_sha256": null,
+        "oracle": {
+          "eng": false,
+          "locale": false
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 234.73,
+          "elapsed_ms": 245.88
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 234.76,
+          "elapsed_ms": 244.67
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 244.67,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "sped-da-danfe",
+        "language": "pt",
+        "layout": "danfe_homologacao",
+        "profile": "public",
+        "expected_number": true,
+        "sha256": "7648f4f8362a8be843b00720b5a4fd5f1059b985e9fd50222c6abb7888a9ea1c",
+        "original_sha256": null,
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 304.47,
+          "elapsed_ms": 315.01
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 357.03,
+          "elapsed_ms": 371.52
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 371.52,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      },
+      {
+        "id": "sped-da-danfse",
+        "language": "pt",
+        "layout": "danfse_preview",
+        "profile": "public",
+        "expected_number": true,
+        "sha256": "5574f0cbaff9d0dc93898ba40423ce710420f6f2d56d4ebd3a9dcf7b466c1c36",
+        "original_sha256": null,
+        "oracle": {
+          "eng": true,
+          "locale": true
+        },
+        "eng": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 899.13,
+          "elapsed_ms": 1041.96
+        },
+        "locale": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "page_ms": 871.03,
+          "elapsed_ms": 969.21
+        },
+        "locale_crop": {
+          "exact_read": false,
+          "outcome": "abstained",
+          "elapsed_ms": 969.21,
+          "attempted": false,
+          "crop_ms": 0.0
+        }
+      }
+    ]
+  },
+  "protocol_commit": "14c93d85f54d7b306a51e62c789de8d64e9320e0",
+  "environment": {
+    "python": "3.12.14",
+    "pillow": "13.0.0",
+    "tesseract": "5.5.0",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212"
+  },
+  "verification": {
+    "serving_tests_passed": 31,
+    "english_worker_token_parity": 6
+  }
+}
