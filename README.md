@@ -26,6 +26,8 @@ Start Compose with `OPERIA_REVIEW_NUMBER_LABEL=1 OPERIA_REVIEW_NUMBER_HEADER=1 d
 
 Enable the opt-in DANFE and DANFSe pilot with `OPERIA_REVIEW_NUMBER_BRAZIL=1 docker compose up --build --wait`. The API exposes the active setting as `number_brazil_recovery` on `/ready`. A recovered value carries image evidence and requires review in the existing invoice-number field. See the [Brazilian pilot validation](reports/ml_v4/invoice_number_brazil_worker.md).
 
+The Brazilian pilot includes a second confirmation for degraded JPEGs. Set `OPERIA_REVIEW_NUMBER_BRAZIL_JPEG=0` to compare against the earlier pilot behavior. [JPEG validation](reports/ml_v4/invoice_number_brazil_jpeg.md)
+
 ## Architecture
 
 ```mermaid
