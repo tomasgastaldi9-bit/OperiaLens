@@ -46,6 +46,26 @@ def test_danfe_vertical_block_uses_main_header_instead_of_receipt():
     assert locate_number_region(receipt + main[:2]) is None
 
 
+def test_danfe_unlabeled_block_requires_series_and_key_in_expected_columns():
+    receipt = [
+        token("000.000.042", 650, 21, 58, 4),
+        token("Série", 650, 28, 30, 4),
+    ]
+    main = [
+        token("DANFE", 352, 51, 43, 4),
+        token("CHAVE DE ACESSO", 440, 72, 40, 4),
+        token("000.000.042", 346, 101, 57, 4),
+        token("Série", 348, 107, 33, 4),
+    ]
+    kind, box = locate_number_region(receipt + main)
+    assert kind == "danfe"
+    assert box[0] < 346 < 403 < box[2] < 440
+    assert box[1] < 101 < 105 < box[3] < 107
+    assert locate_number_region(receipt + main[:-1]) is None
+    assert locate_number_region(receipt + main[:1] + main[2:]) is None
+    assert locate_number_region(receipt + main + [token("000.000.092", 345, 95, 57, 4)]) is None
+
+
 def test_danfse_uses_service_invoice_label_and_next_row_stop():
     labels = [
         token("DANFSe", 130, 13, 68),

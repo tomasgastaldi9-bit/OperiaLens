@@ -21,6 +21,7 @@ from operia.public_invoice_benchmark import evidence, located_rows
 TITLE = re.compile(r"(?<!\w)danfs-?e\b|(?<!\w)danfe\b")
 DANFE_NUMBER = re.compile(r"(?<!\w)(?:numero(?:\s+da\s+nf-?e)?|numerl)(?!\w)")
 DANFE_SHORT_NUMBER = re.compile(r"n\.?o[.:]?")
+DANFE_GROUPED_NUMBER = re.compile(r"[0-9]{3}(?:\.[0-9]{3}){2}")
 SERVICE_NUMBER = re.compile(r"(?<!\w)(?:numero\s+(?:da\s+)?|n[.o]+\s+da\s+)nfs-?e(?!\w)")
 SERIES = re.compile(r"(?<!\w)serie(?!\w)")
 SERVICE_NEIGHBOR = re.compile(r"(?<!\w)(?:competencia|data\s+e\s+hora)(?!\w)")
@@ -86,6 +87,32 @@ def danfe_vertical_regions(rows, titles, access):
     return regions
 
 
+def danfe_unlabeled_regions(rows, titles, access):
+    series_labels = [box for text, spans in rows for box in matches(text, spans, SERIES)]
+    regions = []
+    for _, spans in rows:
+        words = [word for _, _, word in spans]
+        for index, word in enumerate(words):
+            if word["confidence"] < 70 or not DANFE_GROUPED_NUMBER.fullmatch(word["text"]):
+                continue
+            left, top, right, bottom = word["image_box"]
+            height = max(1, bottom - top)
+            if index and left - words[index - 1]["image_box"][2] <= 2 * height:
+                continue
+            # Require the main title and the column to its right, since the receipt can also print Série.
+            if not any(title[3] < top <= title[3] + 14 * height
+                       and left <= (title[0] + title[2]) / 2 <= right
+                       and any(key[0] > right and title[1] <= key[1] <= bottom for key in access)
+                       for title in titles):
+                continue
+            stops = [series[1] for series in series_labels
+                     if abs(series[0] - left) <= 2 * height and 0 < series[1] - bottom <= 4 * height]
+            if len(stops) == 1:
+                regions.append([left - .6 * height, top - .4 * height,
+                                right + .7 * height, min(bottom + .4 * height, stops[0] - .12 * height)])
+    return regions
+
+
 def inspect_header(tokens):
     rows = [(fold(text), spans) for text, spans in located_rows(tokens)]
     titles = [(match[0].replace("-", ""), evidence(spans, *match.span()))
@@ -99,7 +126,8 @@ def inspect_header(tokens):
     anchors = [(index, box) for index, (text, spans) in enumerate(rows) for box in matches(text, spans, pattern)
                if box[1] < .265 * SIZE[1]]
     if kind == "danfe" and not anchors and access:
-        regions = danfe_vertical_regions(rows, [box for label, box in titles if label == kind], access)
+        main_titles = [box for label, box in titles if label == kind and box[1] < .15 * SIZE[1]]
+        regions = danfe_vertical_regions(rows, main_titles, access) or danfe_unlabeled_regions(rows, main_titles, access)
         if len(regions) == 1:
             left, top, right, bottom = regions[0]
             if 0 < left < right < SIZE[0] - RIGHT_MARGIN and 0 < top < bottom < SIZE[1]:
