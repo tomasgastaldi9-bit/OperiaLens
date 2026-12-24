@@ -175,12 +175,14 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
                                     decision_source="rule", state="review_required", abstention_reason=None)
     if number_brazil_review and doc["engine"] == "tesseract" and number_field["value"] is None:
-        from operia.number_brazil_locator import brazil_header_hint, locate_and_read
+        from operia.number_brazil_locator import brazil_header_hint, danfe_jpeg_hint, locate_and_read
 
-        if brazil_header_hint(tokens):
+        jpeg = number_brazil_jpeg_confirmation and content.startswith(b"\xff\xd8\xff")
+        header_hint = brazil_header_hint(tokens)
+        if header_hint or (jpeg and danfe_jpeg_hint(tokens)):
             suggestion = locate_and_read(
                 doc["raster"], extraction_started=start,
-                jpeg_confirmation=number_brazil_jpeg_confirmation and content.startswith(b"\xff\xd8\xff"),
+                jpeg_confirmation=jpeg, focused_only=not header_hint,
             )
             if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],

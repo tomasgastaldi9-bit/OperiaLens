@@ -66,6 +66,21 @@ def test_danfe_unlabeled_block_requires_series_and_key_in_expected_columns():
     assert locate_number_region(receipt + main + [token("000.000.092", 345, 95, 57, 4)]) is None
 
 
+def test_focused_danfe_requires_neighboring_notice_and_domain():
+    main = [
+        token("DANFE", 352, 51, 43, 4), token("000.000.042", 346, 101, 57, 4),
+        token("Série", 348, 107, 33, 4), token("Consulta de autenticidade", 439, 101, 112, 4),
+        token("www.nfe.fazenda.gov.br", 439, 107, 90, 4),
+    ]
+    assert number_brazil_locator.danfe_jpeg_hint(main)
+    box = number_brazil_locator.focused_danfe_region(main)
+    assert box[0] < 346 < 403 < box[2] < 439
+    assert number_brazil_locator.focused_danfe_region(main[:-1]) is None
+    assert number_brazil_locator.focused_danfe_region(main[:2] + main[3:]) is None
+    unrelated = main[:-1] + [token("www.nfe.fazenda.gov.br", 620, 107, 90, 4)]
+    assert number_brazil_locator.focused_danfe_region(unrelated) is None
+
+
 def test_danfse_uses_service_invoice_label_and_next_row_stop():
     labels = [
         token("DANFSe", 130, 13, 68),

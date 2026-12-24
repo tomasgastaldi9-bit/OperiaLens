@@ -28,6 +28,8 @@ SERVICE_NEIGHBOR = re.compile(r"(?<!\w)(?:competencia|data\s+e\s+hora)(?!\w)")
 SERVICE_BELOW = re.compile(r"(?<!\w)(?:numero\s+da\s+dps|emitente\s+da\s+nfs-?e)(?!\w)")
 ACCESS_KEY = re.compile(r"(?<!\w)chave\s+de\s+acesso(?!\w)")
 HEADER_HINT = re.compile(r"(?<![a-z])(?:danfs?-?e\b|nfs-?e\b|numerl|chave\s+de\s+acesso(?![a-z]))")
+AUTHENTICITY = re.compile(r"\bconsulta\s+de\s+autenticidade\b")
+FISCAL_DOMAIN = re.compile(r"\bnfe[.,]\s*fazenda[.,]\s*gov[.,]\s*br\b")
 BUDGET_SECONDS = 5
 EXTRACTION_CUTOFF = 22
 BORDER = 16
@@ -232,7 +234,54 @@ def brazil_header_hint(tokens):
     return any(HEADER_HINT.search(fold(text)) for text, _ in located_rows(header))
 
 
-def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False):
+def danfe_jpeg_hint(tokens):
+    header = [token for token in tokens if token["image_box"][1] < .27 * SIZE[1]]
+    text = " ".join(fold(row) for row, _ in located_rows(header))
+    return bool(
+        (AUTHENTICITY.search(text) and FISCAL_DOMAIN.search(text))
+        or (SERIES.search(text) and any(DANFE_GROUPED_NUMBER.fullmatch(token["text"]) for token in header))
+    )
+
+
+def focused_danfe_tokens(raster, read):
+    # Keep the main column and the neighboring verification text, excluding the upper receipt.
+    box = [round(fraction * raster.size[i % 2]) for i, fraction in enumerate((.32, .065, .90, .245))]
+    crop = raster.crop(box)
+    scale = 3
+    enlarged = crop.resize((crop.width * scale, crop.height * scale), Image.Resampling.LANCZOS)
+    tokens = read(enlarged, 11)
+    for token in tokens:
+        token["box"] = [coordinate + scale * box[i % 2] for i, coordinate in enumerate(token["box"])]
+    return canonical(tokens, raster.width * scale, raster.height * scale)
+
+
+def focused_danfe_region(tokens):
+    rows = [(fold(text), spans) for text, spans in located_rows(tokens)]
+    titles = [(m[0].replace("-", ""), evidence(spans, *m.span())) for text, spans in rows for m in TITLE.finditer(text)]
+    if {kind for kind, _ in titles} != {"danfe"}:
+        return None
+    notices = [box for text, spans in rows for box in matches(text, spans, AUTHENTICITY)]
+    domains = [box for text, spans in rows for box in matches(text, spans, FISCAL_DOMAIN)]
+    neighbors = [notice for notice in notices if any(
+        notice[0] - (notice[3] - notice[1]) <= domain[0] <= notice[2] + (notice[3] - notice[1])
+        and 0 < domain[1] - notice[1] <= 4 * (notice[3] - notice[1]) for domain in domains
+    )]
+    regions = danfe_unlabeled_regions(rows, [box for _, box in titles], neighbors)
+    if len(regions) == 1:
+        left, top, right, bottom = regions[0]
+        if 0 < left < right < SIZE[0] - RIGHT_MARGIN and 0 < top < bottom < SIZE[1]:
+            return regions[0]
+    return None
+
+
+def reread_focused_danfe(raster, read):
+    if not 1.25 <= raster.height / raster.width <= 1.65:
+        return None
+    region = focused_danfe_region(focused_danfe_tokens(raster, read))
+    return reread_region(raster, "danfe", region, read, jpeg_confirmation=True) if region is not None else None
+
+
+def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
@@ -246,6 +295,10 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False)
             def read(image, psm):
                 image.save(path)
                 return recognize(path, psm=psm, dpi=300, timeout=max(0, deadline - perf_counter()))["tokens"]
+
+            if focused_only:
+                candidate = reread_focused_danfe(raster, read)
+                return candidate if perf_counter() < deadline else None
 
             clipped = raster.crop((0, 0, raster.width, ceil(.285 * raster.height)))
             enlarged = clipped.resize((clipped.width * 2, clipped.height * 2), Image.Resampling.LANCZOS)
@@ -271,6 +324,9 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False)
                     if all(item["value"] == first["value"] and overlap(item["box"], first["box"])
                            for item in alternatives[1:]):
                         return first
+                candidate = reread_focused_danfe(raster, read)
+                if candidate is not None and perf_counter() < deadline:
+                    return candidate
     except (OSError, SubprocessError):
         return None
     return None
