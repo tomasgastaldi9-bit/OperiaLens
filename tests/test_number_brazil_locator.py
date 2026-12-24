@@ -28,6 +28,24 @@ def test_danfe_locates_cell_without_reading_number():
     assert locate_number_region([label for label in labels if label["text"] != "SÉRIE"]) is None
 
 
+def test_danfe_vertical_block_uses_main_header_instead_of_receipt():
+    receipt = [
+        token("Nº", 657, 13, 12), token("000.000.042", 674, 13, 54),
+        token("Série", 657, 22, 28),
+    ]
+    main = [
+        token("DANFE", 330, 42, 54), token("CHAVE DE ACESSO", 450, 59, 100),
+        token("N°", 311, 76, 12), token("000.000.042", 329, 76, 61),
+        token("Série", 311, 87, 30),
+    ]
+    kind, box = locate_number_region(receipt + main)
+    assert kind == "danfe"
+    assert box[0] <= 329 < 390 <= box[2] < 450
+    assert box[1] <= 76 < 84 <= box[3] < 87
+    assert locate_number_region(receipt + main[:-1]) is None
+    assert locate_number_region(receipt + main[:2]) is None
+
+
 def test_danfse_uses_service_invoice_label_and_next_row_stop():
     labels = [
         token("DANFSe", 130, 13, 68),
@@ -54,6 +72,7 @@ def test_tax_key_and_disjoint_digit_chunks_cannot_be_invoice_numbers():
 def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert brazil_header_hint([token("_NUMERLi", 25, 35, 110)])
     assert brazil_header_hint([token("DANFSe", 25, 35, 100)])
+    assert brazil_header_hint([token("CHAVE DE ACESSO_", 25, 35, 110)])
     assert not brazil_header_hint([token("Invoice number:", 25, 35, 100)])
     assert not brazil_header_hint([token("DANFE", 25, 200, 100)])
     assert locate_and_read(None, extraction_started=perf_counter()-23) is None

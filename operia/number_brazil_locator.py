@@ -20,12 +20,13 @@ from operia.public_invoice_benchmark import evidence, located_rows
 
 TITLE = re.compile(r"(?<!\w)danfs-?e\b|(?<!\w)danfe\b")
 DANFE_NUMBER = re.compile(r"(?<!\w)(?:numero(?:\s+da\s+nf-?e)?|numerl)(?!\w)")
+DANFE_SHORT_NUMBER = re.compile(r"n\.?o[.:]?")
 SERVICE_NUMBER = re.compile(r"(?<!\w)(?:numero\s+(?:da\s+)?|n[.o]+\s+da\s+)nfs-?e(?!\w)")
 SERIES = re.compile(r"(?<!\w)serie(?!\w)")
 SERVICE_NEIGHBOR = re.compile(r"(?<!\w)(?:competencia|data\s+e\s+hora)(?!\w)")
 SERVICE_BELOW = re.compile(r"(?<!\w)(?:numero\s+da\s+dps|emitente\s+da\s+nfs-?e)(?!\w)")
 ACCESS_KEY = re.compile(r"(?<!\w)chave\s+de\s+acesso(?!\w)")
-HEADER_HINT = re.compile(r"(?<![a-z])(?:danfs?-?e\b|nfs-?e\b|numerl|chave\s+de\s+acesso\b)")
+HEADER_HINT = re.compile(r"(?<![a-z])(?:danfs?-?e\b|nfs-?e\b|numerl|chave\s+de\s+acesso(?![a-z]))")
 BUDGET_SECONDS = 5
 EXTRACTION_CUTOFF = 22
 BORDER = 16
@@ -53,6 +54,38 @@ def vertical_cell(anchor, neighbor, below):
             min(below[1] - .55 * height, bottom + 3.4 * height)]
 
 
+def danfe_vertical_regions(rows, titles, access):
+    series_labels = [box for text, spans in rows for box in matches(text, spans, SERIES)]
+    regions = []
+    for _, spans in rows:
+        words = [word for _, _, word in spans]
+        for index, marker in enumerate(words[:-1]):
+            if not DANFE_SHORT_NUMBER.fullmatch(fold(marker["text"])):
+                continue
+            following = words[index + 1:index + 3]
+            if fold(following[0]["text"]) == "o":
+                following = following[1:]
+            if not digit_word(following[:1], "danfe", 55):
+                continue
+            marker_left, _, marker_right, _ = marker["image_box"]
+            left, top, right, bottom = following[0]["image_box"]
+            height = max(1, bottom - top)
+            if not 0 <= left - marker_right <= 3 * height:
+                continue
+            # The printed receipt can have its own Nº and Série above the DANFE title.
+            if not any(title[3] < top <= title[3] + 14 * height
+                       and left - 2 * height <= (title[0] + title[2]) / 2 <= right + 2 * height
+                       and any(key[0] > right and title[1] <= key[1] <= bottom + 2 * height for key in access)
+                       for title in titles):
+                continue
+            stops = [series[1] for series in series_labels
+                     if abs(series[0] - marker_left) <= 2 * height and 0 < series[1] - bottom <= 4 * height]
+            if len(stops) == 1:
+                regions.append([max(marker_right, left - .6 * height), top - .4 * height,
+                                right + .7 * height, min(bottom + .4 * height, stops[0] - .12 * height)])
+    return regions
+
+
 def inspect_header(tokens):
     rows = [(fold(text), spans) for text, spans in located_rows(tokens)]
     titles = [(match[0].replace("-", ""), evidence(spans, *match.span()))
@@ -65,6 +98,13 @@ def inspect_header(tokens):
     pattern = DANFE_NUMBER if kind == "danfe" else SERVICE_NUMBER
     anchors = [(index, box) for index, (text, spans) in enumerate(rows) for box in matches(text, spans, pattern)
                if box[1] < .265 * SIZE[1]]
+    if kind == "danfe" and not anchors and access:
+        regions = danfe_vertical_regions(rows, [box for label, box in titles if label == kind], access)
+        if len(regions) == 1:
+            left, top, right, bottom = regions[0]
+            if 0 < left < right < SIZE[0] - RIGHT_MARGIN and 0 < top < bottom < SIZE[1]:
+                return False, (kind, regions[0])
+        return len(regions) > 1, None
     if len(anchors) != 1 or not access:
         return len(anchors) > 1, None
     index, anchor = anchors[0]
