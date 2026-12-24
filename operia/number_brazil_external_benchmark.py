@@ -28,6 +28,8 @@ def checked_bytes(root, path, expected_sha256):
 def variants(data, truth):
     with pdf_page(data, inspect_text=False) as (raster, _, _):
         original = png(raster)
+        if "raster_sha256" in truth and hashlib.sha256(original).hexdigest() != truth["raster_sha256"]:
+            raise ValueError(f"Unexpected rendered page for {truth['id']}")
         top, bottom = (round(truth[key] * raster.height / SIZE[1]) for key in ("crop_top", "crop_bottom"))
         partial_image = raster.crop((0, top, raster.width, bottom))
     for name, content in (("pdf", data), ("jpeg_64", extra_jpeg(original, scale=.64, quality=42)),
@@ -50,16 +52,18 @@ def variants(data, truth):
     )
 
 
-def load(root):
-    manifest = json.loads(MANIFEST.read_text())
+def load(root, manifest_path=MANIFEST):
+    manifest = json.loads(manifest_path.read_text())
     sources = set()
     tasks = []
     for truth in manifest:
-        data = checked_bytes(root, truth["path"], truth["sha256"])
+        data = ((root / truth["path"]).read_bytes() if "raster_sha256" in truth
+                else checked_bytes(root, truth["path"], truth["sha256"]))
         checked_bytes(root, truth["reference_path"], truth["reference_sha256"])
-        if truth["sha256"] in sources:
+        fingerprint = truth.get("raster_sha256", truth.get("sha256"))
+        if fingerprint in sources:
             raise ValueError("Repeated source PDF")
-        sources.add(truth["sha256"])
+        sources.add(fingerprint)
         tasks.extend(variants(data, truth))
     if len({hashlib.sha256(data).hexdigest() for data, _ in tasks}) != len(tasks):
         raise ValueError("Repeated benchmark input")
@@ -130,8 +134,8 @@ def summarize(rows):
     return dict(documents=len(rows), complete=sum(row["profile"] in COMPLETE for row in rows), **steps)
 
 
-def run(root):
-    tasks = load(root)
+def run(root, manifest_path=MANIFEST):
+    tasks = load(root, manifest_path)
     runs = []
     for enabled, jpeg_confirmation in ((False, False), (True, False), (True, True)):
         with server(enabled, jpeg_confirmation=jpeg_confirmation) as client, ThreadPoolExecutor(max_workers=2) as pool:
@@ -140,7 +144,8 @@ def run(root):
     total = summarize(rows)
     profiles = {profile: summarize([row for row in rows if row["profile"] == profile])
                 for profile in COMPLETE + ("partial",)}
-    kinds = {kind: summarize([row for row in rows if row["kind"] == kind]) for kind in ("danfe", "danfse")}
+    kinds = {kind: summarize([row for row in rows if row["kind"] == kind])
+             for kind in dict.fromkeys(row["kind"] for row in rows)}
     candidate = total["pilot_jpeg"]
     failures = [field for field in ("new_incorrect", "access_keys", "failed_requests", "request_over_limit",
                                    "replaced", "other_changed") if candidate[field]]
@@ -159,10 +164,11 @@ def run(root):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", required=True, type=Path)
+    parser.add_argument("--manifest", type=Path, default=MANIFEST)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--check", action="store_true")
     args = parser.parse_args()
-    report = run(args.root)
+    report = run(args.root, args.manifest)
     args.output.write_text(json.dumps(report, indent=2) + "\n")
     if args.check and report["activation_gate_failures"]:
         raise SystemExit(", ".join(report["activation_gate_failures"]))

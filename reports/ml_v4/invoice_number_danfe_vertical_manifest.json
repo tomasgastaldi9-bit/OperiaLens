@@ -1,0 +1,113 @@
+[
+  {
+    "id": "erp-pe",
+    "kind": "danfe",
+    "jurisdiction": "PE",
+    "generator": "erpbrasil/erpbrasil.edoc.pdf",
+    "revision": "d9118ff1b947a9c0bf899efc5f56b9a6904cc255",
+    "path": "erp-26.pdf",
+    "raster_sha256": "afcab61a921f5918dd8d919fc8b44d6a4079cf4f367e5a40cc6d894afec9af76",
+    "number": "000001687",
+    "box": [
+      346.03836,
+      99.60948,
+      403.48801,
+      105.64486
+    ],
+    "other_number_boxes": [
+      [
+        648.65884,
+        22.00906,
+        706.10848,
+        28.04444
+      ]
+    ],
+    "access": [
+      [
+        490.04547,
+        78.78458,
+        676.81044,
+        82.80817
+      ]
+    ],
+    "crop_top": 53.41451,
+    "crop_bottom": 102.62717,
+    "reference_path": "erp/tests/xml/26180812984794000154550010000016871192213339-nfe.xml",
+    "reference_sha256": "4bf18b498ef52a6beb7e012b9515467800415bd61e3fe7fa6b8287c85ea22562",
+    "reference_url": "https://github.com/erpbrasil/erpbrasil.edoc.pdf/blob/d9118ff1b947a9c0bf899efc5f56b9a6904cc255/tests/xml/26180812984794000154550010000016871192213339-nfe.xml"
+  },
+  {
+    "id": "erp-sp",
+    "kind": "danfe",
+    "jurisdiction": "SP",
+    "generator": "erpbrasil/erpbrasil.edoc.pdf",
+    "revision": "d9118ff1b947a9c0bf899efc5f56b9a6904cc255",
+    "path": "erp-35.pdf",
+    "raster_sha256": "0eabae19a83fdc74c4d069d1bf869d4e4f49b294d27e5baa1080d9dfa4098f32",
+    "number": "000047428",
+    "box": [
+      346.03836,
+      99.60948,
+      403.48801,
+      105.64486
+    ],
+    "other_number_boxes": [
+      [
+        648.65884,
+        22.00906,
+        706.10848,
+        28.04444
+      ]
+    ],
+    "access": [
+      [
+        489.59864,
+        78.78458,
+        677.26748,
+        82.80817
+      ]
+    ],
+    "crop_top": 53.41451,
+    "crop_bottom": 102.62717,
+    "reference_path": "erp/tests/xml/35180803102452000172550010000474281920007498-nfe.xml",
+    "reference_sha256": "ea59031e0d90b70da481f96e426eed94da5002b308e7ec6275a30fc4fadf4251",
+    "reference_url": "https://github.com/erpbrasil/erpbrasil.edoc.pdf/blob/d9118ff1b947a9c0bf899efc5f56b9a6904cc255/tests/xml/35180803102452000172550010000474281920007498-nfe.xml"
+  },
+  {
+    "id": "erp-pr",
+    "kind": "danfe",
+    "jurisdiction": "PR",
+    "generator": "erpbrasil/erpbrasil.edoc.pdf",
+    "revision": "d9118ff1b947a9c0bf899efc5f56b9a6904cc255",
+    "path": "erp-41.pdf",
+    "raster_sha256": "18fa289a14299095cadbaee95c621564ecc2aa229f26631eaf101ce1e73cc793",
+    "number": "000046320",
+    "box": [
+      346.03836,
+      99.60948,
+      403.48801,
+      105.64486
+    ],
+    "other_number_boxes": [
+      [
+        648.65884,
+        22.00906,
+        706.10848,
+        28.04444
+      ]
+    ],
+    "access": [
+      [
+        490.04547,
+        78.78458,
+        676.81044,
+        82.80817
+      ]
+    ],
+    "crop_top": 53.41451,
+    "crop_bottom": 102.62717,
+    "reference_path": "erp/tests/xml/41170706117473000150550010000463201612756527-procNFe.xml",
+    "reference_sha256": "eb80bfd86c58283d606f3d742a3d2964e792f55c861e9ae50d1a454427762e9f",
+    "reference_url": "https://github.com/erpbrasil/erpbrasil.edoc.pdf/blob/d9118ff1b947a9c0bf899efc5f56b9a6904cc255/tests/xml/41170706117473000150550010000463201612756527-procNFe.xml"
+  }
+]
