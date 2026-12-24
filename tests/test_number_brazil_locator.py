@@ -10,9 +10,9 @@ from operia.pilot import overlap
 from operia.serving.api import create_app
 
 
-def token(text, x, y, width, height=8):
+def token(text, x, y, width, height=8, *, confidence=94):
     box = [x, y, x+width, y+height]
-    return {"text": text, "box": box, "image_box": box, "confidence": 94}
+    return {"text": text, "box": box, "image_box": box, "confidence": confidence}
 
 
 def test_danfe_locates_cell_without_reading_number():
@@ -130,6 +130,27 @@ def test_jpeg_confirmation_requires_agreement_and_keeps_the_original_box(monkeyp
     assert result["value"] == "625173" and result["box"][:2] == [150, 70]
     reads[8] = [token("625179", 16, 16, 80, 22)]
     assert number_brazil_locator.reread_region(raster, "danfe", None, read, jpeg_confirmation=True) is None
+
+
+def test_focused_jpeg_requires_two_overlapping_rereads_without_a_conflicting_number(monkeypatch):
+    raster = Image.new("L", (760, 510), 255)
+    word = Image.new("L", (185, 55), 244)
+    monkeypatch.setattr(number_brazil_locator, "isolate_word", lambda *_: (word, (150, 70)))
+    weak = token("000.047,012", 16, 16, 80, 22, confidence=46)
+    good = token("000.047.012", 16, 16, 80, 22, confidence=88)
+    conflict = token("000.047.019", 16, 16, 80, 22, confidence=88)
+
+    def reread(tokens):
+        reads = iter(tokens)
+        return number_brazil_locator.reread_region(
+            raster, "danfe", None, lambda *_: next(reads), jpeg_confirmation=True, focused_danfe=True,
+        )
+
+    result = reread([[weak], [], [good], [good]])
+    assert result["value"] == "000047012" and result["box"][:2] == [150, 70]
+    assert reread([[weak], [], [good], [conflict]]) is None
+    assert reread([[weak], [conflict], [good], [good]]) is None
+    assert reread([[weak], [], [good], [token("000.047.012", 104, 16, 52, 22)]]) is None
 
 
 def test_brazil_pilot_is_opt_in_and_fills_only_the_number(monkeypatch):

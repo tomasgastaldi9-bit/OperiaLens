@@ -1,0 +1,150 @@
+[
+  {
+    "id": "moc70-danfe_default",
+    "kind": "danfe",
+    "generator": "Engenere/BrazilFiscalReport",
+    "revision": "280fe4be5568138961852ae6756c3cc8d00a2d89",
+    "path": "sources/fiscalreport/tests/generated/danfe_moc_7_0/danfe_default.pdf",
+    "sha256": "38fef0962227ac4c6e759a2646eeffb6ef5a8e25acc6c5b6a588aa1f3df6381c",
+    "number": "000000002",
+    "box": [
+      327.85916,
+      76.05566,
+      391.69466,
+      81.50768
+    ],
+    "other_number_boxes": [
+      [
+        648.99006,
+        18.3309,
+        726.25655,
+        23.78292
+      ]
+    ],
+    "access": [
+      [
+        473.18707,
+        64.14542,
+        692.14286,
+        67.96184
+      ]
+    ],
+    "crop_top": 43.96417,
+    "crop_bottom": 78.78167,
+    "reference_path": "sources/fiscalreport/tests/fixtures/danfe/nfe_test_1.xml",
+    "reference_sha256": "e809240b86082ed19405e691fe2d79cf0d598985e0cc78158ae9ae42b261bfe4",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfe/nfe_test_1.xml",
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/generated/danfe_moc_7_0/danfe_default.pdf"
+  },
+  {
+    "id": "moc70-danfe_mei",
+    "kind": "danfe",
+    "generator": "Engenere/BrazilFiscalReport",
+    "revision": "280fe4be5568138961852ae6756c3cc8d00a2d89",
+    "path": "sources/fiscalreport/tests/generated/danfe_moc_7_0/danfe_mei.pdf",
+    "sha256": "0fec54ac6183c2f1d6ed120c04c44d25edd4e7efc74a7bdad825e6d5a29a39a5",
+    "number": "000000046",
+    "box": [
+      338.72396,
+      70.90047,
+      402.55947,
+      76.35249
+    ],
+    "other_number_boxes": [
+      [
+        659.84209,
+        13.18177,
+        737.10859,
+        18.63379
+      ]
+    ],
+    "access": [
+      [
+        445.72504,
+        58.42483,
+        741.31535,
+        63.57699
+      ]
+    ],
+    "crop_top": 38.52931,
+    "crop_bottom": 73.62648,
+    "reference_path": "sources/fiscalreport/tests/fixtures/danfe/nfe_mei.xml",
+    "reference_sha256": "78fda0c90d1be6a75bb755c81cff657ad046158888aaa9a94a9eefb96a922922",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfe/nfe_mei.xml",
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/generated/danfe_moc_7_0/danfe_mei.pdf"
+  },
+  {
+    "id": "moc70-danfe_reforma_tributaria",
+    "kind": "danfe",
+    "generator": "Engenere/BrazilFiscalReport",
+    "revision": "280fe4be5568138961852ae6756c3cc8d00a2d89",
+    "path": "sources/fiscalreport/tests/generated/danfe_moc_7_0/danfe_reforma_tributaria.pdf",
+    "sha256": "775a42967b36a8dba8370472f40867246362c59a54359fd87cc979726a9495e3",
+    "number": "000664350",
+    "box": [
+      327.85916,
+      76.05566,
+      391.69466,
+      81.50768
+    ],
+    "other_number_boxes": [
+      [
+        648.99006,
+        18.3309,
+        726.25655,
+        23.78292
+      ]
+    ],
+    "access": [
+      [
+        473.18707,
+        64.14542,
+        692.14286,
+        67.96184
+      ]
+    ],
+    "crop_top": 43.96417,
+    "crop_bottom": 78.78167,
+    "reference_path": "sources/fiscalreport/tests/fixtures/danfe/nfe_reforma_tributaria.xml",
+    "reference_sha256": "aaa830e2f44d4937ec53229d02e8d64a3f18e565588ca17f9775e98c7b79d9ba",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfe/nfe_reforma_tributaria.xml",
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/generated/danfe_moc_7_0/danfe_reforma_tributaria.pdf"
+  },
+  {
+    "id": "moc70-danfe_retirada",
+    "kind": "danfe",
+    "generator": "Engenere/BrazilFiscalReport",
+    "revision": "280fe4be5568138961852ae6756c3cc8d00a2d89",
+    "path": "sources/fiscalreport/tests/generated/danfe_moc_7_0/danfe_retirada.pdf",
+    "sha256": "76d853456dcdad37ac22d3b282561b03f013df27570931aefa3f3189ea422d4a",
+    "number": "000000002",
+    "box": [
+      327.85916,
+      76.05566,
+      391.69466,
+      81.50768
+    ],
+    "other_number_boxes": [
+      [
+        648.99006,
+        18.3309,
+        726.25655,
+        23.78292
+      ]
+    ],
+    "access": [
+      [
+        473.18707,
+        64.14542,
+        692.14286,
+        67.96184
+      ]
+    ],
+    "crop_top": 43.96417,
+    "crop_bottom": 78.78167,
+    "reference_path": "sources/fiscalreport/tests/fixtures/danfe/nfe_retirada.xml",
+    "reference_sha256": "88b36861b41a833d4b8c6eb6c7265dfa5bf23f55e20773633fec422022c87c98",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfe/nfe_retirada.xml",
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/generated/danfe_moc_7_0/danfe_retirada.pdf"
+  }
+]

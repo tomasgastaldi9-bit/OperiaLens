@@ -201,29 +201,52 @@ def digit_word(tokens, kind, confidence, *, confirming=False):
     return text if re.fullmatch(rf"[0-9]{{1,{maximum}}}", text) else None
 
 
-def reread_region(raster, kind, region, read, *, jpeg_confirmation=False):
+def binarize_word(word):
+    _, binary = cv2.threshold(np.asarray(word), 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
+    return Image.fromarray(binary)
+
+
+def confirm_focused_digits(word, read, first, second, binary_read):
+    binary = binary_read if binary_read is not None else read(binarize_word(word), 10)
+    number = digit_word(binary, "danfe", 55)
+    if not number or len(number) != 9:
+        return None
+    previous = (digit_word(tokens, "danfe", 25, confirming=True) for tokens in (first, second))
+    if any(value and len(value) == 9 and value != number for value in previous):
+        return None
+    # Dilating the light background trims faint edges from the enlarged dark glyphs.
+    thinned = Image.fromarray(cv2.dilate(np.asarray(word), np.ones((2, 2), np.uint8)))
+    thin = read(thinned, 7)
+    return (number, binary, thin) if digit_word(thin, "danfe", 55) == number else None
+
+
+def reread_region(raster, kind, region, read, *, jpeg_confirmation=False, focused_danfe=False):
     isolated = isolate_word(raster, region)
     if isolated is None:
         return None
     word, origin = isolated
     first = read(word, 7)
     number = digit_word(first, kind, 55)
-    if number is None:
+    if number is None and not focused_danfe:
         return None
     second = read(word, 8)
     confirmed = digit_word(second, kind, 25, confirming=True)
-    if confirmed is None and jpeg_confirmation and first[0]["confidence"] >= 70:
-        _, binary = cv2.threshold(np.asarray(word), 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)
-        second = read(Image.fromarray(binary), 10)
-        confirmed = digit_word(second, kind, 55, confirming=True)
-    if confirmed != number:
-        return None
+    binary = None
+    corroboration = second
+    if number and confirmed is None and jpeg_confirmation and first[0]["confidence"] >= 70:
+        binary = corroboration = read(binarize_word(word), 10)
+        confirmed = digit_word(binary, kind, 55, confirming=True)
+    if number is None or confirmed != number:
+        pair = confirm_focused_digits(word, read, first, second, binary) if focused_danfe else None
+        if pair is None:
+            return None
+        number, first, corroboration = pair
 
     def projected(token):
         return canonical_box([origin[i % 2] + (coord - BORDER) / SCALE for i, coord in enumerate(token["box"])],
                              *raster.size)
 
-    a, b = projected(first[0]), projected(second[0])
+    a, b = projected(first[0]), projected(corroboration[0])
     if a and b and overlap(a, b) and SIZE[0] - a[2] > RIGHT_MARGIN:
         return {"value": number, "box": a}
     return None
@@ -278,7 +301,9 @@ def reread_focused_danfe(raster, read):
     if not 1.25 <= raster.height / raster.width <= 1.65:
         return None
     region = focused_danfe_region(focused_danfe_tokens(raster, read))
-    return reread_region(raster, "danfe", region, read, jpeg_confirmation=True) if region is not None else None
+    if region is None:
+        return None
+    return reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
 
 
 def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False):
