@@ -1,0 +1,4295 @@
+{
+  "protocol_commit": "41f481df7d8ea562fefe89c71b6e7cf4aa6f8451",
+  "comparison_report_commit": "28fa19d",
+  "runtime": {
+    "python": "3.12.14",
+    "tesseract": "5.5.0",
+    "pillow": "13.0.0",
+    "workers": 2,
+    "erp_python": "3.10.22",
+    "erp_reportlab": "3.6.13",
+    "erp_pillow": "12.3.0",
+    "erp_libreoffice": "26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212",
+    "opencv": "5.1.0",
+    "omp_thread_limit": 1,
+    "omp_num_threads": 1,
+    "openblas_num_threads": 1,
+    "mkl_num_threads": 1
+  },
+  "tests": {
+    "lean_python_passed": 40,
+    "http_requests": 204,
+    "prior_erp_successes_preserved": true,
+    "prior_other_layout_successes_preserved": true
+  },
+  "development_localization": {
+    "documents": [
+      {
+        "id": "erp-pe",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "8d5ea424cf3e51609c99d9a059058a82e0e115c843cef532bb49db75f594e4e5",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-pe",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "f4097c681039c76bab09ecf8877bd5a407213128a70a5024d6631cfee4c04936",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-pe",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "6ddfd45a77b918468028d46cb5a277d127aab575d0665584c1cb789a30c575ae",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "3f79349d26dfcdefeaea0a0252ed9523feb352384754c08f1611eebba15519bd",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "0953d5b169e629cc9bf429ba6d1c60752a344af371b40e337a6b4a21c485bb56",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "f1b66be99ff67bc266374a41152d8e377ccd1cf9ec0de00bde966dcb194924cb",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-pr",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "b78fb17b836d949b92b5e1254654e676e954e0002688cee2e915bae9dd621f54",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-pr",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "6a2bbc137b13dfc881671e10bdb46b919cffb71f044ee9c54c99b845ca31abba",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-pr",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "6aaf122b72d406372ef2201e8d3b224cdaf965be7a3fc9f1b4e7f19be281ac09",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      }
+    ],
+    "expected": 6,
+    "methods": {
+      "full_gray": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "full_contrast": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "full_otsu": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "focused_explicit": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "focused_notice": {
+        "localized": 6,
+        "correct": 4,
+        "incorrect": 0
+      }
+    }
+  },
+  "held_localization": {
+    "documents": [
+      {
+        "id": "erp-sp-header-1",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "584f5ad5e6a0814c7dbd894d11c49c63ec7054e1d98e409e22c0f2e9666b227d",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-1",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "3635ae13579dbdeacd22b0d6c474a3e703ba76bd6438fe854f25240b30ecbb02",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-1",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "898cf3ffefb4e7ae5f92824cfe57306ee973d6bf0ccc2b2d18c3cf3dd9f9f361",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "6780db69b98f6e3192b61855689920f7f4e8a0c268346bc795d55754b02bdace",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "c06f9d335ba1462343b4fc318d9037c15bafdb1583de5e53aa4753dc58705da7",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "af89c4e603404b689afc6fdb2b54ce841e2cd3df111e7c60e4f65181c6fd1a70",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "b4e3668c466dbadfd36fd705a42995b6313b13e07ca77d1d091a4ebaac53818c",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "662174fd9759149648177abe844a4143aa6dc4b694d9d1af24f902759c78a95a",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "ca562682c7efd92849a078f19ada475ceadd873dadc1779ca42dc3afdd4ae40b",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "d00793f35c1ea31db01889bce779c8f8ea9fef2052802a47361379dc0886d781",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "8ce23670ef33d5c9452f11a3b342aee5545e83fcb01c96f5c7442cc6fcda3f10",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "34dced584a5622bab0f82cca94f383aff44eeb019f57b328bb9b50456fe3d55f",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      }
+    ],
+    "expected": 8,
+    "methods": {
+      "full_gray": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "full_contrast": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "full_otsu": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "focused_explicit": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "focused_notice": {
+        "localized": 8,
+        "correct": 6,
+        "incorrect": 0
+      }
+    }
+  },
+  "held_out": {
+    "total": {
+      "documents": 16,
+      "complete": 12,
+      "baseline": {
+        "correct_numbers": 0,
+        "correct_blanks": 4,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 2372.01,
+        "max_ms": 2372.01
+      },
+      "pilot": {
+        "correct_numbers": 4,
+        "correct_blanks": 4,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 3418.96,
+        "max_ms": 3418.96,
+        "replaced": 0,
+        "other_changed": 0
+      },
+      "pilot_jpeg": {
+        "correct_numbers": 10,
+        "correct_blanks": 4,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 3396.0,
+        "max_ms": 3396.0,
+        "replaced": 0,
+        "other_changed": 0
+      }
+    },
+    "by_profile": {
+      "pdf": {
+        "documents": 4,
+        "complete": 4,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2372.01,
+          "max_ms": 2372.01
+        },
+        "pilot": {
+          "correct_numbers": 4,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3418.96,
+          "max_ms": 3418.96,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 4,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3392.08,
+          "max_ms": 3392.08,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_64": {
+        "documents": 4,
+        "complete": 4,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2047.96,
+          "max_ms": 2047.96
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2767.73,
+          "max_ms": 2767.73,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 4,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3396.0,
+          "max_ms": 3396.0,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_53": {
+        "documents": 4,
+        "complete": 4,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1355.95,
+          "max_ms": 1355.95
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1363.96,
+          "max_ms": 1363.96,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 2,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1871.89,
+          "max_ms": 1871.89,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "partial": {
+        "documents": 4,
+        "complete": 0,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 347.86,
+          "max_ms": 347.86
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 332.06,
+          "max_ms": 332.06,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 376.08,
+          "max_ms": 376.08,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 16,
+        "complete": 12,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2372.01,
+          "max_ms": 2372.01
+        },
+        "pilot": {
+          "correct_numbers": 4,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3418.96,
+          "max_ms": 3418.96,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 10,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3396.0,
+          "max_ms": 3396.0,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "activation_gate_failures": [],
+    "documents": [
+      {
+        "id": "erp-sp-header-1",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "783d39fafa0f455263f9b2300776f220c0024c0df1891d62eb3600edead9c7a7",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1869.08,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2833.44,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2848.61,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-1",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "584f5ad5e6a0814c7dbd894d11c49c63ec7054e1d98e409e22c0f2e9666b227d",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1433.47,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2273.16,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2758.26,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-1",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "3635ae13579dbdeacd22b0d6c474a3e703ba76bd6438fe854f25240b30ecbb02",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1191.16,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1091.75,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1489.78,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-1",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "898cf3ffefb4e7ae5f92824cfe57306ee973d6bf0ccc2b2d18c3cf3dd9f9f361",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 288.19,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 327.88,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 319.89,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "5aa2af66b7635b2f5d9eeb60f594906a39f65f5c37082e49b5162708d4b53f0c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 927.66,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2275.97,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2295.99,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "6780db69b98f6e3192b61855689920f7f4e8a0c268346bc795d55754b02bdace",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 719.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1775.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2331.91,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "c06f9d335ba1462343b4fc318d9037c15bafdb1583de5e53aa4753dc58705da7",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 663.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 599.85,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1007.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "af89c4e603404b689afc6fdb2b54ce841e2cd3df111e7c60e4f65181c6fd1a70",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 323.9,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 295.96,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 292.07,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "f326021c508b5c1c594ce21bea65e84a5b0b7b106ac1d3ebc960dc37ddc955a5",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1100.1,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2236.08,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2171.91,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "b4e3668c466dbadfd36fd705a42995b6313b13e07ca77d1d091a4ebaac53818c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 743.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 724.06,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1215.9,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "662174fd9759149648177abe844a4143aa6dc4b694d9d1af24f902759c78a95a",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 672.01,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 547.86,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1083.82,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "ca562682c7efd92849a078f19ada475ceadd873dadc1779ca42dc3afdd4ae40b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 307.82,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 301.06,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 303.95,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "68c56e3ea5d5d9c670937943f828c9b92e971c095f0e90923da1699ec8db469b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2372.01,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3418.96,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3392.08,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "d00793f35c1ea31db01889bce779c8f8ea9fef2052802a47361379dc0886d781",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2047.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2767.73,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3396.0,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "8ce23670ef33d5c9452f11a3b342aee5545e83fcb01c96f5c7442cc6fcda3f10",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1355.95,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1363.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1871.89,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "34dced584a5622bab0f82cca94f383aff44eeb019f57b328bb9b50456fe3d55f",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 347.86,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 332.06,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 376.08,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      }
+    ]
+  },
+  "previous_erp_replay": {
+    "total": {
+      "documents": 20,
+      "complete": 15,
+      "baseline": {
+        "correct_numbers": 0,
+        "correct_blanks": 5,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 1943.83,
+        "max_ms": 1998.55
+      },
+      "pilot": {
+        "correct_numbers": 5,
+        "correct_blanks": 5,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 2844.28,
+        "max_ms": 2949.83,
+        "replaced": 0,
+        "other_changed": 0
+      },
+      "pilot_jpeg": {
+        "correct_numbers": 11,
+        "correct_blanks": 5,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 2926.69,
+        "max_ms": 2959.95,
+        "replaced": 0,
+        "other_changed": 0
+      }
+    },
+    "by_profile": {
+      "pdf": {
+        "documents": 5,
+        "complete": 5,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1998.55,
+          "max_ms": 1998.55
+        },
+        "pilot": {
+          "correct_numbers": 5,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2949.83,
+          "max_ms": 2949.83,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 5,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2959.95,
+          "max_ms": 2959.95,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_64": {
+        "documents": 5,
+        "complete": 5,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1442.74,
+          "max_ms": 1442.74
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2256.0,
+          "max_ms": 2256.0,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 5,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2739.65,
+          "max_ms": 2739.65,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_53": {
+        "documents": 5,
+        "complete": 5,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1136.01,
+          "max_ms": 1136.01
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1064.05,
+          "max_ms": 1064.05,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 1,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1512.02,
+          "max_ms": 1512.02,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "partial": {
+        "documents": 5,
+        "complete": 0,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 5,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 383.98,
+          "max_ms": 383.98
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 5,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 319.61,
+          "max_ms": 319.61,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 5,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 335.97,
+          "max_ms": 335.97,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 20,
+        "complete": 15,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 5,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1943.83,
+          "max_ms": 1998.55
+        },
+        "pilot": {
+          "correct_numbers": 5,
+          "correct_blanks": 5,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2844.28,
+          "max_ms": 2949.83,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 11,
+          "correct_blanks": 5,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2926.69,
+          "max_ms": 2959.95,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "activation_gate_failures": [],
+    "documents": [
+      {
+        "id": "erp-sp-reserved-1",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "2151aa6d56c4807bab33603a7ddcbc3cfdf3db920cf9033b7025d1d745d5adce",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1998.55,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2949.83,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2926.69,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-1",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "56424e21da9ba26ac9ec620d1fc0c00150a6f66a88e9e11fa5a1146233162708",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1442.74,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2196.28,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2739.65,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-1",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "1244f6082983c3d56fe620b30124e5337ec5404f3d4fe37b9496fca46819f5ef",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1079.46,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 968.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1430.63,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-1",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "efc534b783034308515380d60574161866c83ec7575ddedbb2e8bbc3cacbf0aa",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 383.98,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 283.93,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 299.99,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-2",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "8d9f2aae00e7ad4e3a6852de310177b1aa44924c3d9eb6fc75793306b748b9c4",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1795.9,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2844.28,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2959.95,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-2",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "c919bbcd1651295907bd0585490e6755bd592a4f15efac8ed9b425fe0943c9d4",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1359.81,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2256.0,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2663.88,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-2",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "439699febf66911824a3b66ab5670ff65189d19b31795388804a743f6550c0e4",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1136.01,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1064.05,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1512.02,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-2",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "8a164cab1ec94e114f94f4044e8350e2b96a190ba419c141c73ff8886edf14ae",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 308.03,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 319.61,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 294.59,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-3",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "c121158a995591733278e273fcdc81fab410af3e87044438b5d29099047dda32",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1943.83,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2832.04,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2869.21,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-3",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "34a62947e3e91874919ff2f458690b8e2ec1a2c96698ba8df468797156d15727",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1391.91,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2131.87,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2643.89,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-3",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "b18b449bd6cf6ac0deaa2c234f24af4b0c3f7b71c03352f80e7be8d6fdaf33b8",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 955.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 952.03,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 932.05,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-3",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "5a83c00533639d161f39f4827cd0ebac3fd3aa8a157003781b5064974510b95c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 296.05,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 267.88,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 288.05,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-4",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "cd3bac757d170adf75746087030b0e68e2b6ed67072c621124f8a29f91487a76",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1111.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2368.07,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2307.94,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-4",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "dfcd1cb5508bfa18780dbb1fc2200fcd8c60fd59bd0603546fec4a747a18a5e4",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 767.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 731.93,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1283.97,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-4",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "158f053263e3cd36842fc4a8335c8522503c9ab94776a4d57cdc672178e246de",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 679.99,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 699.85,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1119.92,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-4",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "5cd9d420a1f03d1f687bc8c26dd5105546015f546f50b264aea1304b27956c44",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 315.99,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 299.97,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 335.97,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-5",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "88a77239b1dca62f72eb70bea360364b8e5f655997bd626534dad4414aa907da",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 903.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2284.16,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2251.89,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-5",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "715ed111a3968d206c17f1ff8e857700a35a02a75264544693c69048d5c4b36c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 619.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1603.94,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2140.06,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-5",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "fba9ce32db4375d35e05259205ccab66021bd480ff2789a87f86c2ef7ff9f607",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 551.8,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 575.88,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 523.78,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "erp-sp-reserved-5",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "erpbrasil/erpbrasil.edoc.pdf",
+        "sha256": "eb7d0b547ee230bb2d560b5834b94450ae1953762b8d382624c2cf0523379207",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 291.86,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 299.87,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 283.93,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      }
+    ]
+  },
+  "prior_layout_regression": {
+    "total": {
+      "documents": 32,
+      "complete": 24,
+      "baseline": {
+        "correct_numbers": 0,
+        "correct_blanks": 8,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 2048.02,
+        "max_ms": 2059.93
+      },
+      "pilot": {
+        "correct_numbers": 8,
+        "correct_blanks": 8,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 3830.12,
+        "max_ms": 3843.93,
+        "replaced": 0,
+        "other_changed": 0
+      },
+      "pilot_jpeg": {
+        "correct_numbers": 12,
+        "correct_blanks": 8,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 3896.01,
+        "max_ms": 3915.99,
+        "replaced": 0,
+        "other_changed": 0
+      }
+    },
+    "by_profile": {
+      "pdf": {
+        "documents": 8,
+        "complete": 8,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2059.93,
+          "max_ms": 2059.93
+        },
+        "pilot": {
+          "correct_numbers": 6,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3843.93,
+          "max_ms": 3843.93,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 6,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3896.01,
+          "max_ms": 3896.01,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_64": {
+        "documents": 8,
+        "complete": 8,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1724.0,
+          "max_ms": 1724.0
+        },
+        "pilot": {
+          "correct_numbers": 2,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3159.96,
+          "max_ms": 3159.96,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 6,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3515.98,
+          "max_ms": 3515.98,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_53": {
+        "documents": 8,
+        "complete": 8,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1683.97,
+          "max_ms": 1683.97
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3016.05,
+          "max_ms": 3016.05,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3915.99,
+          "max_ms": 3915.99,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "partial": {
+        "documents": 8,
+        "complete": 0,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 8,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 399.83,
+          "max_ms": 399.83
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 8,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 611.93,
+          "max_ms": 611.93,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 8,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 693.43,
+          "max_ms": 693.43,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 16,
+        "complete": 12,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1683.99,
+          "max_ms": 1683.99
+        },
+        "pilot": {
+          "correct_numbers": 4,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3472.14,
+          "max_ms": 3472.14,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 7,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3496.09,
+          "max_ms": 3496.09,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "danfse": {
+        "documents": 16,
+        "complete": 12,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2059.93,
+          "max_ms": 2059.93
+        },
+        "pilot": {
+          "correct_numbers": 4,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3843.93,
+          "max_ms": 3843.93,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 5,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3915.99,
+          "max_ms": 3915.99,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "activation_gate_failures": [
+      "danfse_under_half_coverage"
+    ],
+    "documents": [
+      {
+        "id": "danfe_default",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "3e6dd29059a2528320b77dbdbaf62c9e950d306de38cd61189f146bbb4db0ae0",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1153.3,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2818.78,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2784.85,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_default",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "ef4056c27d41de59f93d14ecd307c3e1a69fca228d5c066e5580e2c368135d38",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 937.48,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2229.14,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2404.3,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_default",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "8d005abc1c432147000b0a90fbf4ff9d9149a5a0ee2235c0475901de94582327",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 814.75,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 817.18,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 843.89,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_default",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "84f743f5e41da69f58041971ff8bd663bb5b2f3e8c42ab899336736270a5ec3b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 319.72,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 340.04,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 335.9,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_mei",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "2e44076eb517e4d81d1cdca2751fd7ec3b2e8ad9cdaa89d6b66391ebad6af01d",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1312.01,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3195.94,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3392.01,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_mei",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "410c1d0ffa77475d960df719460baae75a23e0c7ee0a7e90f0169340473e1ddc",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1147.92,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1191.99,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1240.03,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_mei",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "6a8064d33e1d2bf974d6c647f8507104d1c3801adedf10f563a70728d6a47176",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1019.91,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1027.85,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1007.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_mei",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "2ed9f482c23d540c8049465b04952bf2766aa5110d39ec10d560bd56c6844554",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 367.98,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 316.13,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 371.98,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_reforma_tributaria",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "fd46c097f5484c7760a520e68d6d405b6d4bf9528a2eb77954beaf398ae94e73",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1547.99,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3047.95,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3315.92,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_reforma_tributaria",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "3d31da7bce49a923211d7bc6bc49c635f3132c6f4434d81d0540d1fc0424b8d8",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 567.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1784.12,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2116.0,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_reforma_tributaria",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "de739ed6f1b7a9719594fd3702b11fcbc9dff971b1ebcc03497c716d33cbc611",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 684.01,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1739.85,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2143.9,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_reforma_tributaria",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "d86c9cad8ba092cb321d79f19834d6aee2a66d5e0eb4c9a5c71123ba750db41a",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 375.94,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 351.84,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 395.89,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_rtc",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "03499988bcf55ebec71f9db8f6775263f92b9ee37ddf843faf0c5bf0ddc9567c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1683.99,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3472.14,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3496.09,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_rtc",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "b352ec25c178c99ca5b6e85d71104fe6849bf97273f9d03a613c448eaeb7a71b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1407.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2916.18,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3307.95,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_rtc",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "92bfcf60ca5b4073e50e61350e2e2322c832130ebe3c80ebde160d4f79966928",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 920.0,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1115.95,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1404.29,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfe_rtc",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "16ae7aadcec1c4809034586a9c7b9806ce45c8d2a17aefda256bcbf74619c482",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 331.92,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 417.61,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 399.9,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_default_hom",
+        "profile": "pdf",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "17f82b6a6b432a765904fd5314034bbb8da8e05f641a9984eae9244bc453e343",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2019.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3830.12,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3852.0,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_default_hom",
+        "profile": "jpeg_64",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "73933af5564b049a5da304ea463be8d167e9eed8eeffa639c8ef53b6e1d26575",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1440.99,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3119.79,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3343.54,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_default_hom",
+        "profile": "jpeg_53",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "003180b187e4820889e85c6c34763bc9c3bbaab576c6af82fe8a4bdf261ec1ff",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1410.82,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2492.0,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2932.03,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_default_hom",
+        "profile": "partial",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 395.96,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 611.93,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 693.43,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_minimal",
+        "profile": "pdf",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "1ca577949fc64639a14012d69212907dc680b03e841c2b0ef6d35b08a6b4b936",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1276.0,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2903.97,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3083.16,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_minimal",
+        "profile": "jpeg_64",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "b8e77024c80b2a00bbf3116879523cb0032cdeb8d2ff56c8145172029c3da633",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1143.86,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2408.05,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2495.96,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_minimal",
+        "profile": "jpeg_53",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "5f48107641d7c71bf180d4ea4a89097c253d8e1adc4aa1c91ea119b1b6f24e8b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1107.87,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2056.01,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2675.33,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_minimal",
+        "profile": "partial",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "745b8762d20f22e9eb684006d35628199115c67d9ef505b3d9fc3bfc5364b496",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 344.02,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 547.83,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 655.99,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_rtc_valid",
+        "profile": "pdf",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "1ade50491d8d96f55b43b24f8fd583c2cdb1fc35d6c3c28e6ed817dd97900d69",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2048.02,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3748.0,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3859.92,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_rtc_valid",
+        "profile": "jpeg_64",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "61b5351f8166cbed3383fd9768a95653cef81f9684a0103270ad4831e0a5c2a6",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1724.0,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3087.91,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3515.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_rtc_valid",
+        "profile": "jpeg_53",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "9acaf0c56b8db4119f790c6bf0ae5b48181ab71b553e3c7c7411a9f27fadccf1",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1683.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2799.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3263.94,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "danfse_rtc_valid",
+        "profile": "partial",
+        "kind": "danfse",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 335.89,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 535.98,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 575.9,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "abricio-manaus",
+        "profile": "pdf",
+        "kind": "danfse",
+        "generator": "abriciof/danfse",
+        "sha256": "d581aa3afddd322e02bd2374eadfa5f28668d6b8356529e8b989193f9281a7d8",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2059.93,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3843.93,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3896.01,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "abricio-manaus",
+        "profile": "jpeg_64",
+        "kind": "danfse",
+        "generator": "abriciof/danfse",
+        "sha256": "33fcd64dbe0d889903809189654ba6c72e0b8e03a571f02ab9b85ff4b64d4449",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1688.07,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3159.96,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3359.93,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "abricio-manaus",
+        "profile": "jpeg_53",
+        "kind": "danfse",
+        "generator": "abriciof/danfse",
+        "sha256": "97792dd6a0283b68281babb6ba836403bffe2f64b659bd92c814b9903a421d56",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1555.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3016.05,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3915.99,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "abricio-manaus",
+        "profile": "partial",
+        "kind": "danfse",
+        "generator": "abriciof/danfse",
+        "sha256": "018fcb489fb0b74e6f230d42a3c83d0a6145eceac04e047722d5b4c9389a716b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 399.83,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 604.02,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 659.94,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      }
+    ]
+  }
+}
