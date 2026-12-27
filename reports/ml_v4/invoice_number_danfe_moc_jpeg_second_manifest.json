@@ -34,7 +34,8 @@
     "reference_path": "brazil-external/sources/fiscalreport/tests/fixtures/danfe/nfe_multiple_volumes.xml",
     "reference_sha256": "0f29694a6d96c660737083a760e3e9321b905f5939d0e9b455c1595acda5ab98",
     "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfe/nfe_multiple_volumes.xml",
-    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py"
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py",
+    "raster_sha256": "6bf9a6eca06c188743cee4ee5e2b4cc2560de81980f74ead3508fba8d7e6c6b6"
   },
   {
     "id": "moc70-second-2",
@@ -71,7 +72,8 @@
     "reference_path": "brazil-external/sources/fiscalreport/tests/fixtures/danfe/nfe_additional_info_continuation_multipage_products.xml",
     "reference_sha256": "6ab5d6dda0ee57914c7e2deb39d9f7f534110880678912ffb3f3d17f7f63b723",
     "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfe/nfe_additional_info_continuation_multipage_products.xml",
-    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py"
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py",
+    "raster_sha256": "8a17cadd02f6e261564419876677550c963220da06950b9bf58b3c70039519a5"
   },
   {
     "id": "moc70-second-3",
@@ -108,7 +110,8 @@
     "reference_path": "brazil-external/sources/core/Danfe.NFe.Core.Tests/Xml/NFe/v4.00/v4_ComLocalEntrega.xml",
     "reference_sha256": "56dd67787e530c24acd8b7296d4dd8be08cfbfbb8e35ffed9c7806250049cf18",
     "reference_url": "https://github.com/bsmoreno2910/Danfe.NFe.Core/blob/d24b27840838c3fa4880f11d97b814d892bd1f8e/Danfe.NFe.Core.Tests/Xml/NFe/v4.00/v4_ComLocalEntrega.xml",
-    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py"
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py",
+    "raster_sha256": "71b5f6749cbb856728adf505d5e37a9ffc23a5ac9748623e2d8b793396444aec"
   },
   {
     "id": "moc70-second-4",
@@ -145,7 +148,8 @@
     "reference_path": "brazil-external/sources/core/Danfe.NFe.Core.Tests/Xml/NFe/v3.10/v3.10_Retrato.xml",
     "reference_sha256": "8c1974756a486d987f118f6077c05c7c390e7601f7423f08bb67ffce65dba56b",
     "reference_url": "https://github.com/bsmoreno2910/Danfe.NFe.Core/blob/d24b27840838c3fa4880f11d97b814d892bd1f8e/Danfe.NFe.Core.Tests/Xml/NFe/v3.10/v3.10_Retrato.xml",
-    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py"
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py",
+    "raster_sha256": "5e53110254698cde8cbdc068888106f5ad8691e8f7999f4d2fa162699aca0405"
   },
   {
     "id": "moc70-second-5",
@@ -182,6 +186,7 @@
     "reference_path": "brazil-external/sources/core/Danfe.NFe.Core.Tests/Xml/NFe/v2.00/v2_Retrato.xml",
     "reference_sha256": "d0f0b366a8f1eea15c3fbf8ea3aa01b238f4c321c99d008442ae7b86b9e0e90a",
     "reference_url": "https://github.com/bsmoreno2910/Danfe.NFe.Core/blob/d24b27840838c3fa4880f11d97b814d892bd1f8e/Danfe.NFe.Core.Tests/Xml/NFe/v2.00/v2_Retrato.xml",
-    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py"
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/brazilfiscalreport/danfe/danfe_moc_7_0.py",
+    "raster_sha256": "244fe4cac5b4aeea57333f5c53a976eed4a6a2a916d2129561093612d60e0e83"
   }
 ]

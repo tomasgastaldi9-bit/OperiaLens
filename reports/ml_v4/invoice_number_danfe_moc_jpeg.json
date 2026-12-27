@@ -1,0 +1,6343 @@
+{
+  "protocol_commit": "39d9bfc278b70019b6f02753ddc031ac566af675",
+  "initial_protocol_commit": "0c4f3f668179a4892d5bd15379274d771953db52",
+  "comparison_commit": "882488b",
+  "runtime": {
+    "python": "3.12.14",
+    "tesseract": "5.5.0",
+    "pillow": "13.0.0",
+    "workers": 2,
+    "erp_python": "3.10.22",
+    "erp_reportlab": "3.6.13",
+    "erp_pillow": "12.3.0",
+    "erp_libreoffice": "26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212",
+    "opencv": "5.1.0",
+    "omp_thread_limit": 1,
+    "omp_num_threads": 1,
+    "openblas_num_threads": 1,
+    "mkl_num_threads": 1,
+    "poppler": "25.03.0"
+  },
+  "renderer": {
+    "python": "3.12.14",
+    "brazilfiscalreport": "1.5.1",
+    "fpdf2": "2.8.7",
+    "pillow": "13.0.0",
+    "creation_date": "2026-01-01T00:00:00Z"
+  },
+  "verification": {
+    "lean_python_passed": 37,
+    "http_final_comparison_requests": 128,
+    "deltas": {
+      "first": {
+        "gained": [
+          [
+            "moc70-moc-2",
+            "jpeg_53"
+          ],
+          [
+            "moc70-moc-2",
+            "jpeg_64"
+          ],
+          [
+            "moc70-moc-3",
+            "jpeg_64"
+          ],
+          [
+            "moc70-moc-4",
+            "jpeg_53"
+          ],
+          [
+            "moc70-moc-4",
+            "jpeg_64"
+          ],
+          [
+            "moc70-moc-5",
+            "jpeg_64"
+          ],
+          [
+            "moc70-moc-6",
+            "jpeg_64"
+          ]
+        ],
+        "lost": []
+      },
+      "second": {
+        "gained": [
+          [
+            "moc70-second-2",
+            "jpeg_53"
+          ],
+          [
+            "moc70-second-2",
+            "jpeg_64"
+          ],
+          [
+            "moc70-second-3",
+            "jpeg_64"
+          ],
+          [
+            "moc70-second-4",
+            "jpeg_53"
+          ],
+          [
+            "moc70-second-4",
+            "jpeg_64"
+          ]
+        ],
+        "lost": []
+      },
+      "development": {
+        "gained": [
+          [
+            "moc70-danfe_reforma_tributaria",
+            "jpeg_53"
+          ],
+          [
+            "moc70-danfe_retirada",
+            "jpeg_53"
+          ]
+        ],
+        "lost": []
+      },
+      "other_layouts": {
+        "gained": [
+          [
+            "danfe_default",
+            "jpeg_53"
+          ],
+          [
+            "danfe_reforma_tributaria",
+            "jpeg_53"
+          ]
+        ],
+        "lost": []
+      },
+      "erp": {
+        "gained": [],
+        "lost": []
+      }
+    }
+  },
+  "first_cohort_previous": {
+    "total": {
+      "documents": 24,
+      "complete": 18,
+      "baseline": {
+        "correct_numbers": 0,
+        "correct_blanks": 6,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 3915.86,
+        "max_ms": 4555.97
+      },
+      "pilot": {
+        "correct_numbers": 7,
+        "correct_blanks": 6,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 6855.73,
+        "max_ms": 7023.98,
+        "replaced": 0,
+        "other_changed": 0
+      },
+      "pilot_jpeg": {
+        "correct_numbers": 7,
+        "correct_blanks": 6,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 5375.1,
+        "max_ms": 5823.97,
+        "replaced": 0,
+        "other_changed": 0
+      }
+    },
+    "by_profile": {
+      "pdf": {
+        "documents": 6,
+        "complete": 6,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2220.06,
+          "max_ms": 2220.06
+        },
+        "pilot": {
+          "correct_numbers": 6,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6855.73,
+          "max_ms": 6855.73,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 6,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 5375.1,
+          "max_ms": 5375.1,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_64": {
+        "documents": 6,
+        "complete": 6,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 4555.97,
+          "max_ms": 4555.97
+        },
+        "pilot": {
+          "correct_numbers": 1,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 7023.98,
+          "max_ms": 7023.98,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 1,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 5823.97,
+          "max_ms": 5823.97,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_53": {
+        "documents": 6,
+        "complete": 6,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3915.86,
+          "max_ms": 3915.86
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 5216.42,
+          "max_ms": 5216.42,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 4703.9,
+          "max_ms": 4703.9,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "partial": {
+        "documents": 6,
+        "complete": 0,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 512.01,
+          "max_ms": 512.01
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 863.95,
+          "max_ms": 863.95,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 788.0,
+          "max_ms": 788.0,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 24,
+        "complete": 18,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3915.86,
+          "max_ms": 4555.97
+        },
+        "pilot": {
+          "correct_numbers": 7,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6855.73,
+          "max_ms": 7023.98,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 7,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 5375.1,
+          "max_ms": 5823.97,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "activation_gate_failures": [
+      "p95",
+      "danfe_under_half_coverage"
+    ],
+    "documents": [
+      {
+        "id": "moc70-moc-1",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "6a5e1536a1be58d6014c7757ff3a269694d64df952ad67a4122841361507b4f5",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2171.49,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5294.42,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4655.56,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "283e8b64009d412161e7e7a4e3ff0e2e3a5b6fa096f2f80ecb8207a68cec88cb",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1199.6,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3088.5,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2892.01,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "96c8c797a0be7c1b4953f8048cab5d80c923a85db737f1f6523db84d564e8a36",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1281.13,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1961.42,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1734.14,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "a48be6f7f4025e9c02c915b5236acdabbf79af97f1126d55583a01b014c1e624",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 439.31,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 807.81,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 788.0,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "f18eeb4d8bc8cd4d83ed3b4508f8154cdbefdf436afd653956083ad30f75aa64",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1776.03,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 6855.73,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 5375.1,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "eac5732f7237a8278ac142928df523f6a1ff2a20236d2f0659711ed1077ac6a3",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1396.02,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2115.76,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2831.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "a0e1e2ba1e101ccf29c3382a21af6d69e94deddedf2bfa82cdc2750cd28cfb9f",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1259.93,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1927.79,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1335.9,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "c1192ae4d415b589f3410f8c74ee0716e885776537c54e98187170cec71488f1",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 455.94,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 863.95,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 492.12,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "ed2993f3ae9a738b9432597a76a6b4102ccd37b48810d0019f6493074c31d896",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1891.88,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5899.92,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3756.02,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "383c5ff3e6d209c630c6f73fcdb4b7e8f84218eebd23689c37868f701e1badb7",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1959.94,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5138.26,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3813.77,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "c6e961a22c09f4ccbfc8368810cae77411d33c98b78d54b28d78ccf8d34d8820",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2043.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2922.17,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1839.77,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "cb2015d58bc9976b376715de7b94b7d70330217707848299b0022ace31863084",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 508.06,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 799.92,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 377.99,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "0bd31f6b3f64d3818f387e0de5a2e6a18d2172da3b39edf8fad51be8a165d1be",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1731.87,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5449.75,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3236.11,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "27ba40a0eb91c112adf886fb6ac7dadcbf5227e24a44a9bcd7561edc3d2086e7",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1095.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3645.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2548.04,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "a82714bab1ca2b3bab5995160c38497eeb6500f8cec90de2ec47a4dd93aad1f0",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1175.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1455.81,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 883.9,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "cc5b5b3dedf93c10ba762ffa99eec445b8c36703372419896beedee64fd355d9",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 467.93,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 704.26,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 455.94,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "fd3b87bf24da6a39d96c56b0b732d1887bb8404414afdc97d59d563725df5ace",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1551.95,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 4651.55,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3611.91,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "33076cd33b11dcf00c42c308864d23947cb5a3b974d8921688b6189435d09c5c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 995.95,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3040.03,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3051.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "577027105dffae3070eaa03fc49480fed15a46501168920da1581513c7470d84",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1299.92,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1519.8,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 987.87,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "76094d4c54b0b6f9ab7b10ba99b970c0ac6c3ff96ee84431d77e1dcb27dba095",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 499.99,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 640.02,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 496.02,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "00214962eae1e8a2c41e47d0e7560e8b08fa0304f2f1efb2df15678c81250412",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2220.06,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 4888.01,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3799.8,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "7b516cd2afbdd58c325ea57c240a380319d997c35e2841e7fdedaf1dfb496ccc",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 4555.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 7023.98,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 5823.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "401a09db4ca268f58bd375e3835ab8c378adf1fd76e2cd9a58e961426738eb56",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 3915.86,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5216.42,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4703.9,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "548978946ddb99923b48cfe090d69e8f3ec7d5c0cd8efd3a2dce14bd2e0e1d2b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 512.01,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 603.94,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 443.92,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      }
+    ]
+  },
+  "first_cohort_prototype": {
+    "total": {
+      "documents": 24,
+      "complete": 18,
+      "baseline": {
+        "correct_numbers": 0,
+        "correct_blanks": 6,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 3563.99,
+        "max_ms": 4040.25
+      },
+      "pilot": {
+        "correct_numbers": 7,
+        "correct_blanks": 6,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 4791.64,
+        "max_ms": 5776.01,
+        "replaced": 0,
+        "other_changed": 0
+      },
+      "pilot_jpeg": {
+        "correct_numbers": 12,
+        "correct_blanks": 6,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 6476.28,
+        "max_ms": 7111.29,
+        "replaced": 0,
+        "other_changed": 0
+      }
+    },
+    "by_profile": {
+      "pdf": {
+        "documents": 6,
+        "complete": 6,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 2183.52,
+          "max_ms": 2183.52
+        },
+        "pilot": {
+          "correct_numbers": 6,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 4040.09,
+          "max_ms": 4040.09,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 6,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 4447.06,
+          "max_ms": 4447.06,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_64": {
+        "documents": 6,
+        "complete": 6,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 4040.25,
+          "max_ms": 4040.25
+        },
+        "pilot": {
+          "correct_numbers": 1,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 5776.01,
+          "max_ms": 5776.01,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 6,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 7111.29,
+          "max_ms": 7111.29,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_53": {
+        "documents": 6,
+        "complete": 6,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3563.99,
+          "max_ms": 3563.99
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 4791.64,
+          "max_ms": 4791.64,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6476.28,
+          "max_ms": 6476.28,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "partial": {
+        "documents": 6,
+        "complete": 0,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 531.94,
+          "max_ms": 531.94
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 547.91,
+          "max_ms": 547.91,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 681.84,
+          "max_ms": 681.84,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 24,
+        "complete": 18,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3563.99,
+          "max_ms": 4040.25
+        },
+        "pilot": {
+          "correct_numbers": 7,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 4791.64,
+          "max_ms": 5776.01,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 12,
+          "correct_blanks": 6,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6476.28,
+          "max_ms": 7111.29,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "activation_gate_failures": [
+      "p95"
+    ],
+    "documents": [
+      {
+        "id": "moc70-moc-1",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "6a5e1536a1be58d6014c7757ff3a269694d64df952ad67a4122841361507b4f5",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 2183.52,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3848.65,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4447.06,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "283e8b64009d412161e7e7a4e3ff0e2e3a5b6fa096f2f80ecb8207a68cec88cb",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1288.5,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2449.94,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3048.67,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "96c8c797a0be7c1b4953f8048cab5d80c923a85db737f1f6523db84d564e8a36",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1255.63,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1234.15,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2545.62,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "a48be6f7f4025e9c02c915b5236acdabbf79af97f1126d55583a01b014c1e624",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 531.94,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 503.93,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 479.89,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "f18eeb4d8bc8cd4d83ed3b4508f8154cdbefdf436afd653956083ad30f75aa64",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1746.4,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3999.95,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4300.36,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "eac5732f7237a8278ac142928df523f6a1ff2a20236d2f0659711ed1077ac6a3",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1407.93,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1325.09,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2683.92,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "a0e1e2ba1e101ccf29c3382a21af6d69e94deddedf2bfa82cdc2750cd28cfb9f",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1200.16,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1286.81,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1263.85,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "c1192ae4d415b589f3410f8c74ee0716e885776537c54e98187170cec71488f1",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 521.47,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 455.94,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 447.42,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "ed2993f3ae9a738b9432597a76a6b4102ccd37b48810d0019f6493074c31d896",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1788.35,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3956.15,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4108.52,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "383c5ff3e6d209c630c6f73fcdb4b7e8f84218eebd23689c37868f701e1badb7",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1979.57,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3275.79,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 5063.94,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "c6e961a22c09f4ccbfc8368810cae77411d33c98b78d54b28d78ccf8d34d8820",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1887.28,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1796.02,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2311.37,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "cb2015d58bc9976b376715de7b94b7d70330217707848299b0022ace31863084",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 519.9,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 547.91,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 556.08,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "0bd31f6b3f64d3818f387e0de5a2e6a18d2172da3b39edf8fad51be8a165d1be",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1643.89,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3759.84,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4368.03,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "27ba40a0eb91c112adf886fb6ac7dadcbf5227e24a44a9bcd7561edc3d2086e7",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1060.04,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2460.0,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4459.86,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "a82714bab1ca2b3bab5995160c38497eeb6500f8cec90de2ec47a4dd93aad1f0",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1124.35,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1228.08,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1167.74,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "cc5b5b3dedf93c10ba762ffa99eec445b8c36703372419896beedee64fd355d9",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 512.22,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 532.06,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 419.84,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "fd3b87bf24da6a39d96c56b0b732d1887bb8404414afdc97d59d563725df5ace",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1311.56,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 3631.82,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3519.97,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "33076cd33b11dcf00c42c308864d23947cb5a3b974d8921688b6189435d09c5c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 863.42,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2423.79,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3729.1,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "577027105dffae3070eaa03fc49480fed15a46501168920da1581513c7470d84",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 911.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 999.9,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1102.91,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "76094d4c54b0b6f9ab7b10ba99b970c0ac6c3ff96ee84431d77e1dcb27dba095",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 440.01,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 507.87,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 432.18,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "00214962eae1e8a2c41e47d0e7560e8b08fa0304f2f1efb2df15678c81250412",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1655.9,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 4040.09,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4110.6,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "7b516cd2afbdd58c325ea57c240a380319d997c35e2841e7fdedaf1dfb496ccc",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 4040.25,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5776.01,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 7111.29,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "401a09db4ca268f58bd375e3835ab8c378adf1fd76e2cd9a58e961426738eb56",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 3563.99,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 4791.64,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 6476.28,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "548978946ddb99923b48cfe090d69e8f3ec7d5c0cd8efd3a2dce14bd2e0e1d2b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 467.81,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 503.66,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 681.84,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      }
+    ]
+  },
+  "development_prototype": {
+    "total": {
+      "documents": 16,
+      "complete": 12,
+      "baseline": {
+        "correct_numbers": 0,
+        "correct_blanks": 4,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 1559.93,
+        "max_ms": 1559.93
+      },
+      "pilot": {
+        "correct_numbers": 4,
+        "correct_blanks": 4,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 6383.88,
+        "max_ms": 6383.88,
+        "replaced": 0,
+        "other_changed": 0
+      },
+      "pilot_jpeg": {
+        "correct_numbers": 8,
+        "correct_blanks": 4,
+        "incorrect_suggestions": 0,
+        "new_incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0,
+        "failed_requests": 0,
+        "request_over_limit": 0,
+        "p95_ms": 6813.8,
+        "max_ms": 6813.8,
+        "replaced": 0,
+        "other_changed": 0
+      }
+    },
+    "by_profile": {
+      "pdf": {
+        "documents": 4,
+        "complete": 4,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1559.93,
+          "max_ms": 1559.93
+        },
+        "pilot": {
+          "correct_numbers": 4,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6383.88,
+          "max_ms": 6383.88,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 4,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6813.8,
+          "max_ms": 6813.8,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_64": {
+        "documents": 4,
+        "complete": 4,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1171.3,
+          "max_ms": 1171.3
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 4525.92,
+          "max_ms": 4525.92,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 3,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6798.18,
+          "max_ms": 6798.18,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "jpeg_53": {
+        "documents": 4,
+        "complete": 4,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1043.99,
+          "max_ms": 1043.99
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1951.97,
+          "max_ms": 1951.97,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 1,
+          "correct_blanks": 0,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 3687.32,
+          "max_ms": 3687.32,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      },
+      "partial": {
+        "documents": 4,
+        "complete": 0,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 412.08,
+          "max_ms": 412.08
+        },
+        "pilot": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 748.1,
+          "max_ms": 748.1,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1299.95,
+          "max_ms": 1299.95,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "by_kind": {
+      "danfe": {
+        "documents": 16,
+        "complete": 12,
+        "baseline": {
+          "correct_numbers": 0,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 1559.93,
+          "max_ms": 1559.93
+        },
+        "pilot": {
+          "correct_numbers": 4,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6383.88,
+          "max_ms": 6383.88,
+          "replaced": 0,
+          "other_changed": 0
+        },
+        "pilot_jpeg": {
+          "correct_numbers": 8,
+          "correct_blanks": 4,
+          "incorrect_suggestions": 0,
+          "new_incorrect": 0,
+          "access_keys": 0,
+          "number_copies": 0,
+          "failed_requests": 0,
+          "request_over_limit": 0,
+          "p95_ms": 6813.8,
+          "max_ms": 6813.8,
+          "replaced": 0,
+          "other_changed": 0
+        }
+      }
+    },
+    "activation_gate_failures": [
+      "p95"
+    ],
+    "documents": [
+      {
+        "id": "moc70-danfe_default",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "38fef0962227ac4c6e759a2646eeffb6ef5a8e25acc6c5b6a588aa1f3df6381c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1387.82,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5707.22,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 6428.57,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_default",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "526244e6e410d7d113cfeea1e18bfc4a2847a97ad6cfe8c7cafe2409cd6350c4",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1011.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 4043.32,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 5367.31,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_default",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "1385c1c9b6e15c2a0e4d09b2a463d32651996eeb8a8f03fd73008c04eed9329c",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 940.01,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1495.25,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1744.52,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_default",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "84f743f5e41da69f58041971ff8bd663bb5b2f3e8c42ab899336736270a5ec3b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 367.7,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 498.37,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 692.0,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_mei",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "0fec54ac6183c2f1d6ed120c04c44d25edd4e7efc74a7bdad825e6d5a29a39a5",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1219.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 6383.88,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 5854.17,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_mei",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "04c5f0b0dab2aabb58a694d30f46abdb8a061ab8440fca8cf9d8020f79664df9",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1171.3,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 2153.59,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3703.94,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_mei",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "83442bb8d790c6bf8fefaed18456be9bab5cd500655215d87d2fd19c8af2be91",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1043.99,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1951.97,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1796.88,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_mei",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "2ed9f482c23d540c8049465b04952bf2766aa5110d39ec10d560bd56c6844554",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 375.64,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 748.1,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 639.06,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_reforma_tributaria",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "775a42967b36a8dba8370472f40867246362c59a54359fd87cc979726a9495e3",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1559.93,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5995.73,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 5899.93,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_reforma_tributaria",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "3c541fbb25b5707547af538bc540094c3e484c3e88ae4a88f1796899f2984183",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 891.96,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 4356.06,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 4706.64,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_reforma_tributaria",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "224ab116a491da47c68de87366b3f3ef17fa70576688fccb33f558aec78df70b",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 931.86,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1642.22,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 2301.18,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_reforma_tributaria",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "d86c9cad8ba092cb321d79f19834d6aee2a66d5e0eb4c9a5c71123ba750db41a",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 412.08,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 744.06,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1299.95,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_retirada",
+        "profile": "pdf",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "76d853456dcdad37ac22d3b282561b03f013df27570931aefa3f3189ea422d4a",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1315.9,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 5806.13,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 6813.8,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_retirada",
+        "profile": "jpeg_64",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "2692c6fbbbce675aec384691ee46e88e28e25352faa577659a8ac67038ca6072",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 955.94,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 4525.92,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 6798.18,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_retirada",
+        "profile": "jpeg_53",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "72d22cbde9e034ee453061a18707f0f78d929479ba1d889d6a1e97731088d533",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 1012.03,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 1799.38,
+          "outcome": "abstained",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 3687.32,
+          "outcome": "correct_number",
+          "access_key": false,
+          "number_copy": false
+        }
+      },
+      {
+        "id": "moc70-danfe_retirada",
+        "profile": "partial",
+        "kind": "danfe",
+        "generator": "Engenere/BrazilFiscalReport",
+        "sha256": "a3d4f3874945b825ba9d1522cb9fdd8039580ccc616d73f0f5b26a806d126c31",
+        "differences": {
+          "pilot": {
+            "replaced": false,
+            "other_changed": false
+          },
+          "pilot_jpeg": {
+            "replaced": false,
+            "other_changed": false
+          }
+        },
+        "baseline": {
+          "status": 200,
+          "wall_ms": 400.07,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot": {
+          "status": 200,
+          "wall_ms": 653.24,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        },
+        "pilot_jpeg": {
+          "status": 200,
+          "wall_ms": 1199.97,
+          "outcome": "correct_blank",
+          "access_key": false,
+          "number_copy": false
+        }
+      }
+    ]
+  },
+  "comparison": {
+    "first-replay": [
+      {
+        "id": "moc70-moc-1",
+        "profile": "pdf",
+        "sha256": "6a5e1536a1be58d6014c7757ff3a269694d64df952ad67a4122841361507b4f5",
+        "status": 200,
+        "wall_ms": 4541.55,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "jpeg_64",
+        "sha256": "283e8b64009d412161e7e7a4e3ff0e2e3a5b6fa096f2f80ecb8207a68cec88cb",
+        "status": 200,
+        "wall_ms": 3069.2,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "jpeg_53",
+        "sha256": "96c8c797a0be7c1b4953f8048cab5d80c923a85db737f1f6523db84d564e8a36",
+        "status": 200,
+        "wall_ms": 2391.7,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "partial",
+        "sha256": "a48be6f7f4025e9c02c915b5236acdabbf79af97f1126d55583a01b014c1e624",
+        "status": 200,
+        "wall_ms": 543.95,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "pdf",
+        "sha256": "f18eeb4d8bc8cd4d83ed3b4508f8154cdbefdf436afd653956083ad30f75aa64",
+        "status": 200,
+        "wall_ms": 3831.89,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "jpeg_64",
+        "sha256": "eac5732f7237a8278ac142928df523f6a1ff2a20236d2f0659711ed1077ac6a3",
+        "status": 200,
+        "wall_ms": 2315.97,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "jpeg_53",
+        "sha256": "a0e1e2ba1e101ccf29c3382a21af6d69e94deddedf2bfa82cdc2750cd28cfb9f",
+        "status": 200,
+        "wall_ms": 2044.05,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "partial",
+        "sha256": "c1192ae4d415b589f3410f8c74ee0716e885776537c54e98187170cec71488f1",
+        "status": 200,
+        "wall_ms": 500.02,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "pdf",
+        "sha256": "ed2993f3ae9a738b9432597a76a6b4102ccd37b48810d0019f6493074c31d896",
+        "status": 200,
+        "wall_ms": 4191.9,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "jpeg_64",
+        "sha256": "383c5ff3e6d209c630c6f73fcdb4b7e8f84218eebd23689c37868f701e1badb7",
+        "status": 200,
+        "wall_ms": 4840.35,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "jpeg_53",
+        "sha256": "c6e961a22c09f4ccbfc8368810cae77411d33c98b78d54b28d78ccf8d34d8820",
+        "status": 200,
+        "wall_ms": 2751.95,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "partial",
+        "sha256": "cb2015d58bc9976b376715de7b94b7d70330217707848299b0022ace31863084",
+        "status": 200,
+        "wall_ms": 447.47,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "pdf",
+        "sha256": "0bd31f6b3f64d3818f387e0de5a2e6a18d2172da3b39edf8fad51be8a165d1be",
+        "status": 200,
+        "wall_ms": 3365.68,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "jpeg_64",
+        "sha256": "27ba40a0eb91c112adf886fb6ac7dadcbf5227e24a44a9bcd7561edc3d2086e7",
+        "status": 200,
+        "wall_ms": 3944.4,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "jpeg_53",
+        "sha256": "a82714bab1ca2b3bab5995160c38497eeb6500f8cec90de2ec47a4dd93aad1f0",
+        "status": 200,
+        "wall_ms": 2294.25,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "partial",
+        "sha256": "cc5b5b3dedf93c10ba762ffa99eec445b8c36703372419896beedee64fd355d9",
+        "status": 200,
+        "wall_ms": 672.23,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "pdf",
+        "sha256": "fd3b87bf24da6a39d96c56b0b732d1887bb8404414afdc97d59d563725df5ace",
+        "status": 200,
+        "wall_ms": 4420.02,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "jpeg_64",
+        "sha256": "33076cd33b11dcf00c42c308864d23947cb5a3b974d8921688b6189435d09c5c",
+        "status": 200,
+        "wall_ms": 4571.31,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "jpeg_53",
+        "sha256": "577027105dffae3070eaa03fc49480fed15a46501168920da1581513c7470d84",
+        "status": 200,
+        "wall_ms": 2399.74,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "partial",
+        "sha256": "76094d4c54b0b6f9ab7b10ba99b970c0ac6c3ff96ee84431d77e1dcb27dba095",
+        "status": 200,
+        "wall_ms": 535.99,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "pdf",
+        "sha256": "00214962eae1e8a2c41e47d0e7560e8b08fa0304f2f1efb2df15678c81250412",
+        "status": 200,
+        "wall_ms": 4023.94,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "jpeg_64",
+        "sha256": "7b516cd2afbdd58c325ea57c240a380319d997c35e2841e7fdedaf1dfb496ccc",
+        "status": 200,
+        "wall_ms": 6995.93,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "jpeg_53",
+        "sha256": "401a09db4ca268f58bd375e3835ab8c378adf1fd76e2cd9a58e961426738eb56",
+        "status": 200,
+        "wall_ms": 6035.23,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "partial",
+        "sha256": "548978946ddb99923b48cfe090d69e8f3ec7d5c0cd8efd3a2dce14bd2e0e1d2b",
+        "status": 200,
+        "wall_ms": 527.92,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      }
+    ],
+    "second": [
+      {
+        "id": "moc70-second-1",
+        "profile": "pdf",
+        "sha256": "404c754c409180f2e3d439369a18ae2e5428531fb58288c2a0e65a5b615e30bb",
+        "status": 200,
+        "wall_ms": 3856.04,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-1",
+        "profile": "jpeg_64",
+        "sha256": "6f5f84ff9ae95f1af1239b7179baac8ab3c5a10bbe41d089bdc29988f879c1b1",
+        "status": 200,
+        "wall_ms": 3418.14,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-1",
+        "profile": "jpeg_53",
+        "sha256": "b1deaa7fc558f4d157e8546b16ac94075e2f3f5c99c52c678a1662efa9f94a26",
+        "status": 200,
+        "wall_ms": 2213.19,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-1",
+        "profile": "partial",
+        "sha256": "46f1300119adb49d46bfbcaacd898dc58ab6ab8b9563110b24c7ddfa79575df1",
+        "status": 200,
+        "wall_ms": 475.92,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "pdf",
+        "sha256": "1d3bc441801a606749fe70a3a038e7109c71971607c0e11bcd86b125d203d26b",
+        "status": 200,
+        "wall_ms": 5404.09,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "jpeg_64",
+        "sha256": "5fb700f6cf9a3e17362dd173ba2b0719ca933f0ecf771902a4c66540f31a9a47",
+        "status": 200,
+        "wall_ms": 1947.86,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "jpeg_53",
+        "sha256": "df70794fdceabaa107d96276b1fb480f6d6decad3ef2f823e55a11f837abad27",
+        "status": 200,
+        "wall_ms": 2191.83,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "partial",
+        "sha256": "c02718a34367a535875358c115568b7058fa5422e91d6012e106db615c205976",
+        "status": 200,
+        "wall_ms": 511.81,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "pdf",
+        "sha256": "36c44e88050227157dcdaf4cb281836958bacf1e95fb0c4df0fd370439c160eb",
+        "status": 200,
+        "wall_ms": 4041.83,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "jpeg_64",
+        "sha256": "0e36984ce5c15d2dc85c76d290dafe01a7f7e615253dbecc28b0528a0ba955ee",
+        "status": 200,
+        "wall_ms": 4108.02,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "jpeg_53",
+        "sha256": "214b794e188b6fe4e430da7981911e355773b5a560a22901f25c62f66ba40516",
+        "status": 200,
+        "wall_ms": 1978.04,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "partial",
+        "sha256": "9a6345cf05ad5390a7cf31b20c129d57a9cb14fb87b61577da97fe48eb0e4a3a",
+        "status": 200,
+        "wall_ms": 415.92,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "pdf",
+        "sha256": "7fc8e3001ef918b3c5514ae416f3429b73b18c29b053a7be89c5cf2fbd475d48",
+        "status": 200,
+        "wall_ms": 3572.03,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "jpeg_64",
+        "sha256": "82e6dbed8c8c9e98f1e9b8529d2c97a5b96b996f62a2e06537074bdeb9892f82",
+        "status": 200,
+        "wall_ms": 3560.03,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "jpeg_53",
+        "sha256": "7abd0fd544a26052a4a5bc4cb726978889fbf7e08087560c94b626229858ab1a",
+        "status": 200,
+        "wall_ms": 1459.83,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "partial",
+        "sha256": "b02c3a4d3e8a1c4f8dc2548a276651f7830fa3e6b8d22bdc589aeee592e1b59f",
+        "status": 200,
+        "wall_ms": 491.89,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "pdf",
+        "sha256": "1f2c816fb4f6c4f4e783b315f9badcfde164b99b0749395fd5149a4da5252eb0",
+        "status": 200,
+        "wall_ms": 3975.96,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "jpeg_64",
+        "sha256": "c4765a3df69f26df2b37236a4db42b7a696c6d5bfa23b1f98570f83850bc7fcf",
+        "status": 200,
+        "wall_ms": 3848.18,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "jpeg_53",
+        "sha256": "01eda459aa0515b6780ad149a4b37d4199c381104d6f4921bb8415c675db1005",
+        "status": 200,
+        "wall_ms": 2779.84,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "partial",
+        "sha256": "f0d7c68b43719b866b6f61033cb61dffccf7aba8d17138bd17f662ca91d5a78e",
+        "status": 200,
+        "wall_ms": 507.68,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      }
+    ],
+    "second-prior": [
+      {
+        "id": "moc70-second-1",
+        "profile": "pdf",
+        "sha256": "404c754c409180f2e3d439369a18ae2e5428531fb58288c2a0e65a5b615e30bb",
+        "status": 200,
+        "wall_ms": 3635.92,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-1",
+        "profile": "jpeg_64",
+        "sha256": "6f5f84ff9ae95f1af1239b7179baac8ab3c5a10bbe41d089bdc29988f879c1b1",
+        "status": 200,
+        "wall_ms": 3123.68,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-1",
+        "profile": "jpeg_53",
+        "sha256": "b1deaa7fc558f4d157e8546b16ac94075e2f3f5c99c52c678a1662efa9f94a26",
+        "status": 200,
+        "wall_ms": 1035.55,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-1",
+        "profile": "partial",
+        "sha256": "46f1300119adb49d46bfbcaacd898dc58ab6ab8b9563110b24c7ddfa79575df1",
+        "status": 200,
+        "wall_ms": 415.91,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "pdf",
+        "sha256": "1d3bc441801a606749fe70a3a038e7109c71971607c0e11bcd86b125d203d26b",
+        "status": 200,
+        "wall_ms": 5015.98,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "jpeg_64",
+        "sha256": "5fb700f6cf9a3e17362dd173ba2b0719ca933f0ecf771902a4c66540f31a9a47",
+        "status": 200,
+        "wall_ms": 1812.3,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "jpeg_53",
+        "sha256": "df70794fdceabaa107d96276b1fb480f6d6decad3ef2f823e55a11f837abad27",
+        "status": 200,
+        "wall_ms": 1832.03,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "partial",
+        "sha256": "c02718a34367a535875358c115568b7058fa5422e91d6012e106db615c205976",
+        "status": 200,
+        "wall_ms": 427.86,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "pdf",
+        "sha256": "36c44e88050227157dcdaf4cb281836958bacf1e95fb0c4df0fd370439c160eb",
+        "status": 200,
+        "wall_ms": 3656.09,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "jpeg_64",
+        "sha256": "0e36984ce5c15d2dc85c76d290dafe01a7f7e615253dbecc28b0528a0ba955ee",
+        "status": 200,
+        "wall_ms": 3083.89,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "jpeg_53",
+        "sha256": "214b794e188b6fe4e430da7981911e355773b5a560a22901f25c62f66ba40516",
+        "status": 200,
+        "wall_ms": 1163.87,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "partial",
+        "sha256": "9a6345cf05ad5390a7cf31b20c129d57a9cb14fb87b61577da97fe48eb0e4a3a",
+        "status": 200,
+        "wall_ms": 501.11,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "pdf",
+        "sha256": "7fc8e3001ef918b3c5514ae416f3429b73b18c29b053a7be89c5cf2fbd475d48",
+        "status": 200,
+        "wall_ms": 3554.75,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "jpeg_64",
+        "sha256": "82e6dbed8c8c9e98f1e9b8529d2c97a5b96b996f62a2e06537074bdeb9892f82",
+        "status": 200,
+        "wall_ms": 2979.98,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "jpeg_53",
+        "sha256": "7abd0fd544a26052a4a5bc4cb726978889fbf7e08087560c94b626229858ab1a",
+        "status": 200,
+        "wall_ms": 767.92,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "partial",
+        "sha256": "b02c3a4d3e8a1c4f8dc2548a276651f7830fa3e6b8d22bdc589aeee592e1b59f",
+        "status": 200,
+        "wall_ms": 388.0,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "pdf",
+        "sha256": "1f2c816fb4f6c4f4e783b315f9badcfde164b99b0749395fd5149a4da5252eb0",
+        "status": 200,
+        "wall_ms": 3387.99,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "jpeg_64",
+        "sha256": "c4765a3df69f26df2b37236a4db42b7a696c6d5bfa23b1f98570f83850bc7fcf",
+        "status": 200,
+        "wall_ms": 2947.96,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "jpeg_53",
+        "sha256": "01eda459aa0515b6780ad149a4b37d4199c381104d6f4921bb8415c675db1005",
+        "status": 200,
+        "wall_ms": 2272.32,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "partial",
+        "sha256": "f0d7c68b43719b866b6f61033cb61dffccf7aba8d17138bd17f662ca91d5a78e",
+        "status": 200,
+        "wall_ms": 424.01,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      }
+    ],
+    "development-final": [
+      {
+        "id": "moc70-danfe_default",
+        "profile": "pdf",
+        "sha256": "38fef0962227ac4c6e759a2646eeffb6ef5a8e25acc6c5b6a588aa1f3df6381c",
+        "status": 200,
+        "wall_ms": 3854.93,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_default",
+        "profile": "jpeg_64",
+        "sha256": "526244e6e410d7d113cfeea1e18bfc4a2847a97ad6cfe8c7cafe2409cd6350c4",
+        "status": 200,
+        "wall_ms": 3022.67,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_default",
+        "profile": "jpeg_53",
+        "sha256": "1385c1c9b6e15c2a0e4d09b2a463d32651996eeb8a8f03fd73008c04eed9329c",
+        "status": 200,
+        "wall_ms": 1372.12,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_default",
+        "profile": "partial",
+        "sha256": "84f743f5e41da69f58041971ff8bd663bb5b2f3e8c42ab899336736270a5ec3b",
+        "status": 200,
+        "wall_ms": 663.43,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_mei",
+        "profile": "pdf",
+        "sha256": "0fec54ac6183c2f1d6ed120c04c44d25edd4e7efc74a7bdad825e6d5a29a39a5",
+        "status": 200,
+        "wall_ms": 5046.95,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_mei",
+        "profile": "jpeg_64",
+        "sha256": "04c5f0b0dab2aabb58a694d30f46abdb8a061ab8440fca8cf9d8020f79664df9",
+        "status": 200,
+        "wall_ms": 3178.68,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_mei",
+        "profile": "jpeg_53",
+        "sha256": "83442bb8d790c6bf8fefaed18456be9bab5cd500655215d87d2fd19c8af2be91",
+        "status": 200,
+        "wall_ms": 2697.19,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_mei",
+        "profile": "partial",
+        "sha256": "2ed9f482c23d540c8049465b04952bf2766aa5110d39ec10d560bd56c6844554",
+        "status": 200,
+        "wall_ms": 579.86,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_reforma_tributaria",
+        "profile": "pdf",
+        "sha256": "775a42967b36a8dba8370472f40867246362c59a54359fd87cc979726a9495e3",
+        "status": 200,
+        "wall_ms": 4063.98,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_reforma_tributaria",
+        "profile": "jpeg_64",
+        "sha256": "3c541fbb25b5707547af538bc540094c3e484c3e88ae4a88f1796899f2984183",
+        "status": 200,
+        "wall_ms": 3207.99,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_reforma_tributaria",
+        "profile": "jpeg_53",
+        "sha256": "224ab116a491da47c68de87366b3f3ef17fa70576688fccb33f558aec78df70b",
+        "status": 200,
+        "wall_ms": 1751.83,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_reforma_tributaria",
+        "profile": "partial",
+        "sha256": "d86c9cad8ba092cb321d79f19834d6aee2a66d5e0eb4c9a5c71123ba750db41a",
+        "status": 200,
+        "wall_ms": 423.95,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_retirada",
+        "profile": "pdf",
+        "sha256": "76d853456dcdad37ac22d3b282561b03f013df27570931aefa3f3189ea422d4a",
+        "status": 200,
+        "wall_ms": 3531.93,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_retirada",
+        "profile": "jpeg_64",
+        "sha256": "2692c6fbbbce675aec384691ee46e88e28e25352faa577659a8ac67038ca6072",
+        "status": 200,
+        "wall_ms": 2979.98,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_retirada",
+        "profile": "jpeg_53",
+        "sha256": "72d22cbde9e034ee453061a18707f0f78d929479ba1d889d6a1e97731088d533",
+        "status": 200,
+        "wall_ms": 1607.86,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "moc70-danfe_retirada",
+        "profile": "partial",
+        "sha256": "a3d4f3874945b825ba9d1522cb9fdd8039580ccc616d73f0f5b26a806d126c31",
+        "status": 200,
+        "wall_ms": 391.87,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      }
+    ],
+    "regression-final": [
+      {
+        "id": "danfe_default",
+        "profile": "pdf",
+        "sha256": "3e6dd29059a2528320b77dbdbaf62c9e950d306de38cd61189f146bbb4db0ae0",
+        "status": 200,
+        "wall_ms": 3943.66,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_default",
+        "profile": "jpeg_64",
+        "sha256": "ef4056c27d41de59f93d14ecd307c3e1a69fca228d5c066e5580e2c368135d38",
+        "status": 200,
+        "wall_ms": 3350.66,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_default",
+        "profile": "jpeg_53",
+        "sha256": "8d005abc1c432147000b0a90fbf4ff9d9149a5a0ee2235c0475901de94582327",
+        "status": 200,
+        "wall_ms": 1828.26,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_default",
+        "profile": "partial",
+        "sha256": "84f743f5e41da69f58041971ff8bd663bb5b2f3e8c42ab899336736270a5ec3b",
+        "status": 200,
+        "wall_ms": 439.79,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_mei",
+        "profile": "pdf",
+        "sha256": "2e44076eb517e4d81d1cdca2751fd7ec3b2e8ad9cdaa89d6b66391ebad6af01d",
+        "status": 200,
+        "wall_ms": 5044.04,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_mei",
+        "profile": "jpeg_64",
+        "sha256": "410c1d0ffa77475d960df719460baae75a23e0c7ee0a7e90f0169340473e1ddc",
+        "status": 200,
+        "wall_ms": 3140.07,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_mei",
+        "profile": "jpeg_53",
+        "sha256": "6a8064d33e1d2bf974d6c647f8507104d1c3801adedf10f563a70728d6a47176",
+        "status": 200,
+        "wall_ms": 2951.93,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_mei",
+        "profile": "partial",
+        "sha256": "2ed9f482c23d540c8049465b04952bf2766aa5110d39ec10d560bd56c6844554",
+        "status": 200,
+        "wall_ms": 432.13,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_reforma_tributaria",
+        "profile": "pdf",
+        "sha256": "fd46c097f5484c7760a520e68d6d405b6d4bf9528a2eb77954beaf398ae94e73",
+        "status": 200,
+        "wall_ms": 4883.75,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_reforma_tributaria",
+        "profile": "jpeg_64",
+        "sha256": "3d31da7bce49a923211d7bc6bc49c635f3132c6f4434d81d0540d1fc0424b8d8",
+        "status": 200,
+        "wall_ms": 3027.76,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_reforma_tributaria",
+        "profile": "jpeg_53",
+        "sha256": "de739ed6f1b7a9719594fd3702b11fcbc9dff971b1ebcc03497c716d33cbc611",
+        "status": 200,
+        "wall_ms": 2959.96,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_reforma_tributaria",
+        "profile": "partial",
+        "sha256": "d86c9cad8ba092cb321d79f19834d6aee2a66d5e0eb4c9a5c71123ba750db41a",
+        "status": 200,
+        "wall_ms": 435.85,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_rtc",
+        "profile": "pdf",
+        "sha256": "03499988bcf55ebec71f9db8f6775263f92b9ee37ddf843faf0c5bf0ddc9567c",
+        "status": 200,
+        "wall_ms": 3616.06,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_rtc",
+        "profile": "jpeg_64",
+        "sha256": "b352ec25c178c99ca5b6e85d71104fe6849bf97273f9d03a613c448eaeb7a71b",
+        "status": 200,
+        "wall_ms": 3455.91,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_rtc",
+        "profile": "jpeg_53",
+        "sha256": "92bfcf60ca5b4073e50e61350e2e2322c832130ebe3c80ebde160d4f79966928",
+        "status": 200,
+        "wall_ms": 1756.06,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfe_rtc",
+        "profile": "partial",
+        "sha256": "16ae7aadcec1c4809034586a9c7b9806ce45c8d2a17aefda256bcbf74619c482",
+        "status": 200,
+        "wall_ms": 415.81,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_default_hom",
+        "profile": "pdf",
+        "sha256": "17f82b6a6b432a765904fd5314034bbb8da8e05f641a9984eae9244bc453e343",
+        "status": 200,
+        "wall_ms": 4467.98,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_default_hom",
+        "profile": "jpeg_64",
+        "sha256": "73933af5564b049a5da304ea463be8d167e9eed8eeffa639c8ef53b6e1d26575",
+        "status": 200,
+        "wall_ms": 3903.9,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_default_hom",
+        "profile": "jpeg_53",
+        "sha256": "003180b187e4820889e85c6c34763bc9c3bbaab576c6af82fe8a4bdf261ec1ff",
+        "status": 200,
+        "wall_ms": 3720.09,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_default_hom",
+        "profile": "partial",
+        "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+        "status": 200,
+        "wall_ms": 700.02,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_minimal",
+        "profile": "pdf",
+        "sha256": "1ca577949fc64639a14012d69212907dc680b03e841c2b0ef6d35b08a6b4b936",
+        "status": 200,
+        "wall_ms": 3451.94,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_minimal",
+        "profile": "jpeg_64",
+        "sha256": "b8e77024c80b2a00bbf3116879523cb0032cdeb8d2ff56c8145172029c3da633",
+        "status": 200,
+        "wall_ms": 3115.83,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_minimal",
+        "profile": "jpeg_53",
+        "sha256": "5f48107641d7c71bf180d4ea4a89097c253d8e1adc4aa1c91ea119b1b6f24e8b",
+        "status": 200,
+        "wall_ms": 3355.94,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_minimal",
+        "profile": "partial",
+        "sha256": "745b8762d20f22e9eb684006d35628199115c67d9ef505b3d9fc3bfc5364b496",
+        "status": 200,
+        "wall_ms": 700.04,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_rtc_valid",
+        "profile": "pdf",
+        "sha256": "1ade50491d8d96f55b43b24f8fd583c2cdb1fc35d6c3c28e6ed817dd97900d69",
+        "status": 200,
+        "wall_ms": 4511.8,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_rtc_valid",
+        "profile": "jpeg_64",
+        "sha256": "61b5351f8166cbed3383fd9768a95653cef81f9684a0103270ad4831e0a5c2a6",
+        "status": 200,
+        "wall_ms": 4715.99,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_rtc_valid",
+        "profile": "jpeg_53",
+        "sha256": "9acaf0c56b8db4119f790c6bf0ae5b48181ab71b553e3c7c7411a9f27fadccf1",
+        "status": 200,
+        "wall_ms": 4092.07,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "danfse_rtc_valid",
+        "profile": "partial",
+        "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+        "status": 200,
+        "wall_ms": 580.93,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "abricio-manaus",
+        "profile": "pdf",
+        "sha256": "d581aa3afddd322e02bd2374eadfa5f28668d6b8356529e8b989193f9281a7d8",
+        "status": 200,
+        "wall_ms": 4358.94,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "abricio-manaus",
+        "profile": "jpeg_64",
+        "sha256": "33fcd64dbe0d889903809189654ba6c72e0b8e03a571f02ab9b85ff4b64d4449",
+        "status": 200,
+        "wall_ms": 3691.97,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "abricio-manaus",
+        "profile": "jpeg_53",
+        "sha256": "97792dd6a0283b68281babb6ba836403bffe2f64b659bd92c814b9903a421d56",
+        "status": 200,
+        "wall_ms": 4695.93,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "abricio-manaus",
+        "profile": "partial",
+        "sha256": "018fcb489fb0b74e6f230d42a3c83d0a6145eceac04e047722d5b4c9389a716b",
+        "status": 200,
+        "wall_ms": 799.97,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      }
+    ],
+    "erp-final": [
+      {
+        "id": "erp-sp-header-1",
+        "profile": "pdf",
+        "sha256": "783d39fafa0f455263f9b2300776f220c0024c0df1891d62eb3600edead9c7a7",
+        "status": 200,
+        "wall_ms": 3920.83,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-1",
+        "profile": "jpeg_64",
+        "sha256": "584f5ad5e6a0814c7dbd894d11c49c63ec7054e1d98e409e22c0f2e9666b227d",
+        "status": 200,
+        "wall_ms": 3728.39,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-1",
+        "profile": "jpeg_53",
+        "sha256": "3635ae13579dbdeacd22b0d6c474a3e703ba76bd6438fe854f25240b30ecbb02",
+        "status": 200,
+        "wall_ms": 2011.89,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-1",
+        "profile": "partial",
+        "sha256": "898cf3ffefb4e7ae5f92824cfe57306ee973d6bf0ccc2b2d18c3cf3dd9f9f361",
+        "status": 200,
+        "wall_ms": 447.87,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "pdf",
+        "sha256": "5aa2af66b7635b2f5d9eeb60f594906a39f65f5c37082e49b5162708d4b53f0c",
+        "status": 200,
+        "wall_ms": 2668.02,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "jpeg_64",
+        "sha256": "6780db69b98f6e3192b61855689920f7f4e8a0c268346bc795d55754b02bdace",
+        "status": 200,
+        "wall_ms": 2596.07,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "jpeg_53",
+        "sha256": "c06f9d335ba1462343b4fc318d9037c15bafdb1583de5e53aa4753dc58705da7",
+        "status": 200,
+        "wall_ms": 1783.99,
+        "outcome": "abstained",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-2",
+        "profile": "partial",
+        "sha256": "af89c4e603404b689afc6fdb2b54ce841e2cd3df111e7c60e4f65181c6fd1a70",
+        "status": 200,
+        "wall_ms": 371.71,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "pdf",
+        "sha256": "f326021c508b5c1c594ce21bea65e84a5b0b7b106ac1d3ebc960dc37ddc955a5",
+        "status": 200,
+        "wall_ms": 2684.03,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "jpeg_64",
+        "sha256": "b4e3668c466dbadfd36fd705a42995b6313b13e07ca77d1d091a4ebaac53818c",
+        "status": 200,
+        "wall_ms": 2011.87,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "jpeg_53",
+        "sha256": "662174fd9759149648177abe844a4143aa6dc4b694d9d1af24f902759c78a95a",
+        "status": 200,
+        "wall_ms": 1372.03,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-3",
+        "profile": "partial",
+        "sha256": "ca562682c7efd92849a078f19ada475ceadd873dadc1779ca42dc3afdd4ae40b",
+        "status": 200,
+        "wall_ms": 359.84,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "pdf",
+        "sha256": "68c56e3ea5d5d9c670937943f828c9b92e971c095f0e90923da1699ec8db469b",
+        "status": 200,
+        "wall_ms": 4388.02,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "jpeg_64",
+        "sha256": "d00793f35c1ea31db01889bce779c8f8ea9fef2052802a47361379dc0886d781",
+        "status": 200,
+        "wall_ms": 4051.89,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "jpeg_53",
+        "sha256": "8ce23670ef33d5c9452f11a3b342aee5545e83fcb01c96f5c7442cc6fcda3f10",
+        "status": 200,
+        "wall_ms": 2095.94,
+        "outcome": "correct_number",
+        "access_key": false,
+        "number_copy": false
+      },
+      {
+        "id": "erp-sp-header-4",
+        "profile": "partial",
+        "sha256": "34dced584a5622bab0f82cca94f383aff44eeb019f57b328bb9b50456fe3d55f",
+        "status": 200,
+        "wall_ms": 435.92,
+        "outcome": "correct_blank",
+        "access_key": false,
+        "number_copy": false
+      }
+    ]
+  },
+  "first_cohort_localization": {
+    "documents": [
+      {
+        "id": "moc70-moc-1",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "283e8b64009d412161e7e7a4e3ff0e2e3a5b6fa096f2f80ecb8207a68cec88cb",
+        "full_gray": {
+          "regions": 2,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 2,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 2,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "96c8c797a0be7c1b4953f8048cab5d80c923a85db737f1f6523db84d564e8a36",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-1",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "a48be6f7f4025e9c02c915b5236acdabbf79af97f1126d55583a01b014c1e624",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "eac5732f7237a8278ac142928df523f6a1ff2a20236d2f0659711ed1077ac6a3",
+        "full_gray": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "a0e1e2ba1e101ccf29c3382a21af6d69e94deddedf2bfa82cdc2750cd28cfb9f",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-2",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "c1192ae4d415b589f3410f8c74ee0716e885776537c54e98187170cec71488f1",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "383c5ff3e6d209c630c6f73fcdb4b7e8f84218eebd23689c37868f701e1badb7",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "c6e961a22c09f4ccbfc8368810cae77411d33c98b78d54b28d78ccf8d34d8820",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-3",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "cb2015d58bc9976b376715de7b94b7d70330217707848299b0022ace31863084",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "27ba40a0eb91c112adf886fb6ac7dadcbf5227e24a44a9bcd7561edc3d2086e7",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "a82714bab1ca2b3bab5995160c38497eeb6500f8cec90de2ec47a4dd93aad1f0",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-4",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "cc5b5b3dedf93c10ba762ffa99eec445b8c36703372419896beedee64fd355d9",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "33076cd33b11dcf00c42c308864d23947cb5a3b974d8921688b6189435d09c5c",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "577027105dffae3070eaa03fc49480fed15a46501168920da1581513c7470d84",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-5",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "76094d4c54b0b6f9ab7b10ba99b970c0ac6c3ff96ee84431d77e1dcb27dba095",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "7b516cd2afbdd58c325ea57c240a380319d997c35e2841e7fdedaf1dfb496ccc",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "401a09db4ca268f58bd375e3835ab8c378adf1fd76e2cd9a58e961426738eb56",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-moc-6",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "548978946ddb99923b48cfe090d69e8f3ec7d5c0cd8efd3a2dce14bd2e0e1d2b",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      }
+    ],
+    "expected": 12,
+    "methods": {
+      "full_gray": {
+        "localized": 2,
+        "correct": 2,
+        "incorrect": 0
+      },
+      "full_contrast": {
+        "localized": 2,
+        "correct": 2,
+        "incorrect": 0
+      },
+      "full_otsu": {
+        "localized": 6,
+        "correct": 6,
+        "incorrect": 0
+      },
+      "focused_explicit": {
+        "localized": 6,
+        "correct": 6,
+        "incorrect": 0
+      },
+      "focused_notice": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "focused_reconfirmed": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "marked_thin": {
+        "localized": 11,
+        "correct": 8,
+        "incorrect": 0
+      }
+    }
+  },
+  "second_cohort_localization": {
+    "documents": [
+      {
+        "id": "moc70-second-1",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "6f5f84ff9ae95f1af1239b7179baac8ab3c5a10bbe41d089bdc29988f879c1b1",
+        "full_gray": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-1",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "b1deaa7fc558f4d157e8546b16ac94075e2f3f5c99c52c678a1662efa9f94a26",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-1",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "46f1300119adb49d46bfbcaacd898dc58ab6ab8b9563110b24c7ddfa79575df1",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "5fb700f6cf9a3e17362dd173ba2b0719ca933f0ecf771902a4c66540f31a9a47",
+        "full_gray": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "df70794fdceabaa107d96276b1fb480f6d6decad3ef2f823e55a11f837abad27",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-2",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "c02718a34367a535875358c115568b7058fa5422e91d6012e106db615c205976",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "0e36984ce5c15d2dc85c76d290dafe01a7f7e615253dbecc28b0528a0ba955ee",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "214b794e188b6fe4e430da7981911e355773b5a560a22901f25c62f66ba40516",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-3",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "9a6345cf05ad5390a7cf31b20c129d57a9cb14fb87b61577da97fe48eb0e4a3a",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "82e6dbed8c8c9e98f1e9b8529d2c97a5b96b996f62a2e06537074bdeb9892f82",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "7abd0fd544a26052a4a5bc4cb726978889fbf7e08087560c94b626229858ab1a",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-4",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "b02c3a4d3e8a1c4f8dc2548a276651f7830fa3e6b8d22bdc589aeee592e1b59f",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "jpeg_64",
+        "expected": true,
+        "sha256": "c4765a3df69f26df2b37236a4db42b7a696c6d5bfa23b1f98570f83850bc7fcf",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 1,
+          "localized": true,
+          "correct": true,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "jpeg_53",
+        "expected": true,
+        "sha256": "01eda459aa0515b6780ad149a4b37d4199c381104d6f4921bb8415c675db1005",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      },
+      {
+        "id": "moc70-second-5",
+        "profile": "partial",
+        "expected": false,
+        "sha256": "f0d7c68b43719b866b6f61033cb61dffccf7aba8d17138bd17f662ca91d5a78e",
+        "full_gray": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_contrast": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "full_otsu": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_explicit": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_notice": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "focused_reconfirmed": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        },
+        "marked_thin": {
+          "regions": 0,
+          "localized": false,
+          "correct": false,
+          "incorrect": false
+        }
+      }
+    ],
+    "expected": 10,
+    "methods": {
+      "full_gray": {
+        "localized": 2,
+        "correct": 2,
+        "incorrect": 0
+      },
+      "full_contrast": {
+        "localized": 2,
+        "correct": 2,
+        "incorrect": 0
+      },
+      "full_otsu": {
+        "localized": 5,
+        "correct": 5,
+        "incorrect": 0
+      },
+      "focused_explicit": {
+        "localized": 5,
+        "correct": 5,
+        "incorrect": 0
+      },
+      "focused_notice": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "focused_reconfirmed": {
+        "localized": 0,
+        "correct": 0,
+        "incorrect": 0
+      },
+      "marked_thin": {
+        "localized": 6,
+        "correct": 6,
+        "incorrect": 0
+      }
+    }
+  }
+}
