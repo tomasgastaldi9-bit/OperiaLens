@@ -31,19 +31,18 @@ def checked_bytes(root, path, expected_sha256):
 def rotated_jpeg(raster, truth, angle):
     width, height = raster.size
     cosine, sine = cos(radians(angle)), sin(radians(angle))
+    rotated = raster.rotate(angle, resample=Image.Resampling.BICUBIC, expand=True, fillcolor=255)
 
     def rotate_box(box):
         left, top, right, bottom = box
         corners = [(x * width / SIZE[0] - width / 2, y * height / SIZE[1] - height / 2)
                    for x in (left, right) for y in (top, bottom)]
-        xs = [width / 2 + cosine * x + sine * y for x, y in corners]
-        ys = [height / 2 - sine * x + cosine * y for x, y in corners]
-        result = canonical_box((min(xs), min(ys), max(xs), max(ys)), width, height)
-        if result is None:
-            raise ValueError(f"Rotated box outside the page for {truth['id']}")
-        return result
+        xs = [rotated.width / 2 + cosine * x + sine * y for x, y in corners]
+        ys = [rotated.height / 2 - sine * x + cosine * y for x, y in corners]
+        if min(xs) < 0 or max(xs) > rotated.width or min(ys) < 0 or max(ys) > rotated.height:
+            raise ValueError(f"Rotation would clip annotated evidence for {truth['id']}")
+        return canonical_box((min(xs), min(ys), max(xs), max(ys)), *rotated.size)
 
-    rotated = raster.rotate(angle, resample=Image.Resampling.BICUBIC, fillcolor=255)
     return extra_jpeg(png(rotated), scale=.64, quality=42), dict(
         truth, profile=f"jpeg_tilt_{angle:+d}", box=rotate_box(truth["box"]),
         access=[rotate_box(box) for box in truth["access"]],

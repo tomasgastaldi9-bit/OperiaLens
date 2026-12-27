@@ -116,7 +116,9 @@ def profile(root, selected):
                 extraction = inference(content, mode="ocr", inspect_text=False, number_label_review=True,
                                        number_header_review=True, number_brazil_review=True)
             rows.append(dict(id=truth["id"], profile=truth["profile"], route_ms=extraction["route_ms"],
-                             ocr_ms=extraction["ocr_ms"], primary_ms=extraction["primary_latency_ms"], calls=calls))
+                             ocr_ms=extraction["ocr_ms"], primary_ms=extraction["primary_latency_ms"],
+                             returned_number=extraction["fields"]["invoice_number"]["value"] is not None,
+                             calls=calls))
     return rows
 
 
