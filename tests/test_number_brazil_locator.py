@@ -132,6 +132,38 @@ def test_compact_service_header_requires_top_title_without_a_competing_danfe():
     assert not number_brazil_locator.service_header_hint([token("DANFSe", 490, 90, 54)])
 
 
+def test_service_jpeg_skips_second_wide_scan_only_after_corroborating_the_compact_box(monkeypatch):
+    raster = Image.new("L", (760, 1075), 255)
+    compact = [15, 44, 120, 49]
+    wide = [15, 44, 100, 50]
+    calls = []
+    current = None
+
+    def recognize(path, *, psm, **_kwargs):
+        nonlocal current
+        with Image.open(path) as crop:
+            current = ("wide" if crop.height > 500 else "compact", psm)
+        calls.append(current)
+        return {"tokens": []}
+
+    detections = {("compact", 11): ("danfse", compact), ("wide", 6): ("danfse", wide)}
+    candidate = {"value": "888", "box": [16, 45, 32, 49]}
+
+    def reread(_raster, _kind, box, _read, *, jpeg_confirmation=False):
+        return candidate if box is wide and jpeg_confirmation else None
+
+    monkeypatch.setattr(number_brazil_locator, "recognize", recognize)
+    monkeypatch.setattr(number_brazil_locator, "inspect_header", lambda _: (False, detections.get(current)))
+    monkeypatch.setattr(number_brazil_locator, "reread_region", reread)
+    assert locate_and_read(raster, service_header=True, jpeg_confirmation=True) == candidate
+    assert calls == [("compact", 11), ("compact", 6), ("wide", 6)]
+
+    calls.clear()
+    wide[:] = [280, 55, 350, 60]
+    assert locate_and_read(raster, service_header=True, jpeg_confirmation=True) == candidate
+    assert calls == [("compact", 11), ("compact", 6), ("wide", 6), ("wide", 11)]
+
+
 def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert brazil_header_hint([token("_NUMERLi", 25, 35, 110)])
     assert brazil_header_hint([token("DANFSe", 25, 35, 100)])

@@ -9,6 +9,8 @@ from pathlib import Path
 from time import perf_counter
 from unittest.mock import patch
 
+from PIL import Image
+
 from operia.number_brazil_external_benchmark import MANIFEST, assess, load
 from operia.number_brazil_worker_benchmark import ROOT, request, server
 
@@ -97,12 +99,14 @@ def profile(root, selected):
                     key = (psm, hashlib.sha256(path.read_bytes()).hexdigest())
                     duplicate = key in seen
                     seen.add(key)
+                    with Image.open(path) as image:
+                        width, height = image.size
                     start = perf_counter()
                     try:
                         return original(path, psm=psm, **kwargs)
                     finally:
                         calls.append(dict(stage=stage, psm=psm, ms=round((perf_counter() - start) * 1000, 2),
-                                          duplicate=duplicate))
+                                          duplicate=duplicate, width=width, height=height))
                 return recognize
 
             primary = patch.object(number_brazil_locator, "recognize", timed("brazil", number_brazil_locator.recognize))
