@@ -20,9 +20,12 @@ def load_group(root, name):
         "moc_first": (root, REPORTS / "invoice_number_danfe_moc_jpeg_manifest.json"),
         "moc_second": (root, REPORTS / "invoice_number_danfe_moc_jpeg_second_manifest.json"),
         "regression": (root / "brazil-external", MANIFEST),
+        "service_regression": (root / "brazil-external", MANIFEST),
+        "service_holdout": (root / "brazil-external", REPORTS / "invoice_number_danfse_latency_manifest.json"),
         "erp": (root / "danfe-vertical", REPORTS / "invoice_number_danfe_header_manifest.json"),
     }[name]
-    return load(source, manifest)
+    tasks = load(source, manifest)
+    return [task for task in tasks if task[1]["kind"] == "danfse"] if name == "service_regression" else tasks
 
 
 def replay(repository, tasks):
@@ -64,7 +67,7 @@ def run(root, previous, rounds, selected):
     for name in selected:
         tasks = load_group(root, name)
         data = []
-        repetitions = rounds if name.startswith("moc_") else 1
+        repetitions = rounds if name.startswith(("moc_", "service_")) else 1
         for round_index in range(repetitions):
             order = (("before", previous), ("after", ROOT))
             if round_index % 2:
@@ -120,7 +123,8 @@ if __name__ == "__main__":
     mode.add_argument("--profile", action="store_true")
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--rounds", type=int, choices=range(1, 6), default=2)
-    parser.add_argument("--groups", nargs="+", choices=("moc_first", "moc_second", "regression", "erp"),
+    parser.add_argument("--groups", nargs="+",
+                        choices=("moc_first", "moc_second", "regression", "erp", "service_regression", "service_holdout"),
                         default=("moc_first", "moc_second"))
     args = parser.parse_args()
     report = (profile(args.root, args.groups) if args.profile

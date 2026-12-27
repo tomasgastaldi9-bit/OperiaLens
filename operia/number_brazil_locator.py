@@ -261,6 +261,14 @@ def brazil_header_hint(tokens):
     return any(HEADER_HINT.search(fold(text)) for text, _ in located_rows(header))
 
 
+def service_header_hint(tokens):
+    header = [token for token in tokens if token["image_box"][1] < .15 * SIZE[1]]
+    titles = [(match[0].replace("-", ""), evidence(spans, *match.span()))
+              for text, spans in located_rows(header) for match in TITLE.finditer(fold(text))]
+    return ({kind for kind, _ in titles} == {"danfse"}
+            and any(box[1] < .06 * SIZE[1] for _, box in titles))
+
+
 def danfe_jpeg_hint(tokens):
     header = [token for token in tokens if token["image_box"][1] < .27 * SIZE[1]]
     text = " ".join(fold(row) for row, _ in located_rows(header))
@@ -353,7 +361,7 @@ def locate_marked_jpeg(raster, read):
 
 
 def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False,
-                    page_location=None):
+                    page_location=None, service_header=False):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
@@ -380,42 +388,53 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False,
                 candidate = reread_focused_danfe(raster, read, marked_first=marked_first)
                 return candidate if perf_counter() < deadline else None
 
-            marked_tried = (jpeg_confirmation and marked_first and page_location is None
+            marked_tried = (jpeg_confirmation and marked_first and not service_header and page_location is None
                             and 1.25 <= raster.height / raster.width <= 1.65)
             if marked_tried:
                 candidate = reread_marked_danfe(raster, read)
                 if candidate is not None and perf_counter() < deadline:
                     return candidate
 
-            clipped = raster.crop((0, 0, raster.width, ceil(.285 * raster.height)))
-            enlarged = clipped.resize((clipped.width * 2, clipped.height * 2), Image.Resampling.LANCZOS)
-            regions = []
-            for psm in (11, 6):
-                tokens = canonical(read(enlarged, psm), raster.width * 2, raster.height * 2)
-                ambiguous, location = inspect_header(tokens)
-                if ambiguous:
+            # A recognized DANFSe title at the top identifies the compact national header.
+            compact = service_header and 1.25 <= raster.height / raster.width <= 1.65
+            scans = (.182, .285) if compact else (.285,)
+            for fraction in scans:
+                clipped = raster.crop((0, 0, raster.width, ceil(fraction * raster.height)))
+                enlarged = clipped.resize((clipped.width * 2, clipped.height * 2), Image.Resampling.LANCZOS)
+                detections = []
+                for psm in (11, 6):
+                    tokens = canonical(read(enlarged, psm), raster.width * 2, raster.height * 2)
+                    ambiguous, location = inspect_header(tokens)
+                    if ambiguous:
+                        return None
+                    if location is not None:
+                        detections.append(location)
+                    if psm == 11 and page_location and location and location[0] == "danfe" and overlap(location[1], page_location):
+                        candidate = reread_region(raster, *location, read)
+                        if (candidate and len(candidate["value"]) == 9 and overlap(candidate["box"], page_location)
+                                and perf_counter() < deadline):
+                            return candidate
+                kinds = {kind for kind, _ in detections}
+                if len(kinds) > 1:
                     return None
-                if location is not None and location not in regions:
-                    regions.append(location)
-                if psm == 11 and page_location and location and location[0] == "danfe" and overlap(location[1], page_location):
+                if fraction < .285 and kinds - {"danfse"}:
+                    continue
+                regions = [item for index, item in enumerate(detections) if item not in detections[:index]]
+                for location in regions:
                     candidate = reread_region(raster, *location, read)
-                    if (candidate and len(candidate["value"]) == 9 and overlap(candidate["box"], page_location)
-                            and perf_counter() < deadline):
+                    if candidate is not None and perf_counter() < deadline:
                         return candidate
-            if len({kind for kind, _ in regions}) > 1:
-                return None
-            for location in regions:
-                candidate = reread_region(raster, *location, read)
-                if candidate is not None and perf_counter() < deadline:
-                    return candidate
-            if jpeg_confirmation:
-                alternatives = [candidate for location in regions
-                                if (candidate := reread_region(raster, *location, read, jpeg_confirmation=True))]
-                if alternatives and perf_counter() < deadline:
-                    first = alternatives[0]
-                    if all(item["value"] == first["value"] and overlap(item["box"], first["box"])
-                           for item in alternatives[1:]):
-                        return first
+                if jpeg_confirmation:
+                    alternatives = [candidate for location in regions
+                                    if (candidate := reread_region(raster, *location, read, jpeg_confirmation=True))]
+                    if alternatives and perf_counter() < deadline:
+                        first = alternatives[0]
+                        if all(item["value"] == first["value"] and overlap(item["box"], first["box"])
+                               for item in alternatives[1:]):
+                            return first
+                if fraction < .285 and len(detections) == 2 and overlap(detections[0][1], detections[1][1]):
+                    return None
+            if jpeg_confirmation and not service_header:
                 candidate = reread_focused_danfe(raster, read, marked_tried=marked_tried)
                 if candidate is not None and perf_counter() < deadline:
                     return candidate

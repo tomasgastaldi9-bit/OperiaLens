@@ -1,0 +1,126 @@
+[
+  {
+    "id": "danfse_default_prod",
+    "kind": "danfse",
+    "jurisdiction": "example",
+    "generator": "Engenere/BrazilFiscalReport",
+    "revision": "280fe4be5568138961852ae6756c3cc8d00a2d89",
+    "path": "sources/fiscalreport/tests/generated/danfse/danfse_default_prod.pdf",
+    "sha256": "034089fb0e5ee07a58c4d3c45c907cb5a4fafe2b55dad168f7b81858c7d250d6",
+    "number": "999",
+    "box": [
+      17.37602,
+      45.44803,
+      32.28289,
+      49.37045
+    ],
+    "other_number_boxes": [],
+    "access": [
+      [
+        17.37602,
+        32.22991,
+        265.82381,
+        36.15234
+      ]
+    ],
+    "crop_top": 0,
+    "crop_bottom": 47.40924,
+    "reference_path": "sources/fiscalreport/tests/fixtures/danfse/nfse_test_prod.xml",
+    "reference_sha256": "32080157299b47915b3e23f32ee551082d0b4de5a3a22f345779462b98c14225",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfse/nfse_test_prod.xml",
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/generated/danfse/danfse_default_prod.pdf"
+  },
+  {
+    "id": "danfse_intermediary",
+    "kind": "danfse",
+    "jurisdiction": "example",
+    "generator": "Engenere/BrazilFiscalReport",
+    "revision": "280fe4be5568138961852ae6756c3cc8d00a2d89",
+    "path": "sources/fiscalreport/tests/generated/danfse/danfse_intermediary.pdf",
+    "sha256": "5dc4356f578a57cb5d3d9aec24c0d465545f3ca00953c5fed3888f44521ae9da",
+    "number": "777",
+    "box": [
+      17.37602,
+      45.44803,
+      32.28289,
+      49.37045
+    ],
+    "other_number_boxes": [],
+    "access": [
+      [
+        17.37602,
+        32.22991,
+        265.82381,
+        36.15234
+      ]
+    ],
+    "crop_top": 0,
+    "crop_bottom": 47.40924,
+    "reference_path": "sources/fiscalreport/tests/fixtures/danfse/nfse_test_interm.xml",
+    "reference_sha256": "24a7330f4806dff877a7b2049ae0dfd79e68cf1d69241e94fc869d33fe4bc0f4",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfse/nfse_test_interm.xml",
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/generated/danfse/danfse_intermediary.pdf"
+  },
+  {
+    "id": "danfse_rtc",
+    "kind": "danfse",
+    "jurisdiction": "example",
+    "generator": "Engenere/BrazilFiscalReport",
+    "revision": "280fe4be5568138961852ae6756c3cc8d00a2d89",
+    "path": "sources/fiscalreport/tests/generated/danfse/danfse_rtc.pdf",
+    "sha256": "c5cc0364b2db22ed2f95800db88e5d6695bcff3101a82a0ee8e7226f75a16ac4",
+    "number": "555",
+    "box": [
+      17.37602,
+      45.44803,
+      32.28289,
+      49.37045
+    ],
+    "other_number_boxes": [],
+    "access": [
+      [
+        17.37602,
+        32.22991,
+        265.82381,
+        36.15234
+      ]
+    ],
+    "crop_top": 0,
+    "crop_bottom": 47.40924,
+    "reference_path": "sources/fiscalreport/tests/fixtures/danfse/nfse_test_rtc.xml",
+    "reference_sha256": "2b632cb438dce1edfaef7e9e39d23b101122e7c06a28cf4b3cdf24868f1dd309",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfse/nfse_test_rtc.xml",
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/generated/danfse/danfse_rtc.pdf"
+  },
+  {
+    "id": "danfse_cnpj_alfanumerico",
+    "kind": "danfse",
+    "jurisdiction": "example",
+    "generator": "Engenere/BrazilFiscalReport",
+    "revision": "280fe4be5568138961852ae6756c3cc8d00a2d89",
+    "path": "sources/fiscalreport/tests/generated/danfse/danfse_cnpj_alfanumerico.pdf",
+    "sha256": "8690bff871c8e76e3af40ffb95d93bac3b3f0d213a722179e26f52f00c7ff6ba",
+    "number": "888",
+    "box": [
+      17.37602,
+      45.44803,
+      32.28289,
+      49.37045
+    ],
+    "other_number_boxes": [],
+    "access": [
+      [
+        17.37602,
+        32.22991,
+        265.82381,
+        36.15234
+      ]
+    ],
+    "crop_top": 0,
+    "crop_bottom": 47.40924,
+    "reference_path": "sources/fiscalreport/tests/fixtures/danfse/nfse_test_cnpj_alfanumerico.xml",
+    "reference_sha256": "51ba15223af043c2e14c81a057317b79208fba60b6d514933a2409b3e50893ca",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfse/nfse_test_cnpj_alfanumerico.xml",
+    "source_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/generated/danfse/danfse_cnpj_alfanumerico.pdf"
+  }
+]

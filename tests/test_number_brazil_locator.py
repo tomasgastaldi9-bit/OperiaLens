@@ -124,6 +124,14 @@ def test_tax_key_and_disjoint_digit_chunks_cannot_be_invoice_numbers():
         assert digit_word([token("625", 20, 30, 35), token("173", 60, 30, 35)], kind, 55) is None
 
 
+def test_compact_service_header_requires_top_title_without_a_competing_danfe():
+    service = token("DANFSe", 490, 12, 54)
+    danfe = token("DANFE", 355, 41, 49)
+    assert number_brazil_locator.service_header_hint([service])
+    assert not number_brazil_locator.service_header_hint([service, danfe])
+    assert not number_brazil_locator.service_header_hint([token("DANFSe", 490, 90, 54)])
+
+
 def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert brazil_header_hint([token("_NUMERLi", 25, 35, 110)])
     assert brazil_header_hint([token("DANFSe", 25, 35, 100)])
