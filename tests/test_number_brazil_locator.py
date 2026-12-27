@@ -96,6 +96,9 @@ def test_marked_danfe_requires_main_title_and_portal_column():
     assert locate(receipt + header + number + portal[:1], marked=True) is None
     assert locate(receipt + header + number[:1] + number[2:] + portal, marked=True) is None
     assert number_brazil_locator.danfe_jpeg_hint(portal[:1])
+    assert number_brazil_locator.danfe_portal_hint([token("no portal", 480, 75, 45, 4)])
+    assert not number_brazil_locator.danfe_portal_hint([token("no portal", 100, 75, 45, 4)])
+    assert not number_brazil_locator.danfe_portal_hint([token("no portal", 480, 180, 45, 4)])
 
 
 def test_danfse_uses_service_invoice_label_and_next_row_stop():

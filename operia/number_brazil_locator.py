@@ -31,6 +31,7 @@ HEADER_HINT = re.compile(r"(?<![a-z])(?:danfs?-?e\b|nfs-?e\b|numerl|chave\s+de\s
 AUTHENTICITY = re.compile(r"\bconsulta\s+de\s+autenticidade\b")
 PORTAL_NOTICE = re.compile(r"\bconsulta\s+de\s+autenticidade\s+no\s+portal\s+nacional\b")
 PORTAL_NAME = re.compile(r"\bportal\s+nacional\b")
+PORTAL_HEADER_HINT = re.compile(r"\bno\s+portal\b|\bou\s+no\s+site\s+da\s+sefaz\b")
 DANFE_SUBTITLE = re.compile(r"\bdocumento\s+auxiliar\b")
 FISCAL_DOMAIN = re.compile(r"\bnfe[.,]\s*fazenda[.,]\s*gov[.,]\s*br\b")
 BUDGET_SECONDS = 5
@@ -269,6 +270,12 @@ def danfe_jpeg_hint(tokens):
     )
 
 
+def danfe_portal_hint(tokens):
+    right_header = [token for token in tokens if token["image_box"][0] > .55 * SIZE[0]
+                    and .10 * SIZE[1] < token["image_box"][1] < .20 * SIZE[1]]
+    return any(PORTAL_HEADER_HINT.search(fold(text)) for text, _ in located_rows(right_header))
+
+
 def focused_danfe_tokens(raster, read, *, fractions=(.32, .065, .90, .245), thin=False):
     # Keep the main column and the neighboring verification text, excluding the upper receipt.
     box = [round(fraction * raster.size[i % 2]) for i, fraction in enumerate(fractions)]
@@ -314,19 +321,15 @@ def focused_danfe_region(tokens, *, marked=False):
     return None
 
 
-def reread_focused_danfe(raster, read):
+def reread_focused_danfe(raster, read, *, marked_first=False):
     if not 1.25 <= raster.height / raster.width <= 1.65:
         return None
-    region = focused_danfe_region(focused_danfe_tokens(raster, read))
-    if region is not None:
-        candidate = reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
-        if candidate is not None:
-            return candidate
-    region = locate_marked_jpeg(raster, read)
-    if region is not None:
-        candidate = reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
-        if candidate and len(candidate["value"]) == 9:
-            return candidate
+    for marked in ((True, False) if marked_first else (False, True)):
+        region = locate_marked_jpeg(raster, read) if marked else focused_danfe_region(focused_danfe_tokens(raster, read))
+        if region is not None:
+            candidate = reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
+            if candidate and (not marked or len(candidate["value"]) == 9):
+                return candidate
     return None
 
 
@@ -335,7 +338,7 @@ def locate_marked_jpeg(raster, read):
     return focused_danfe_region(tokens, marked=True)
 
 
-def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False):
+def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
@@ -351,7 +354,7 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False,
                 return recognize(path, psm=psm, dpi=300, timeout=max(0, deadline - perf_counter()))["tokens"]
 
             if focused_only:
-                candidate = reread_focused_danfe(raster, read)
+                candidate = reread_focused_danfe(raster, read, marked_first=marked_first)
                 return candidate if perf_counter() < deadline else None
 
             clipped = raster.crop((0, 0, raster.width, ceil(.285 * raster.height)))
