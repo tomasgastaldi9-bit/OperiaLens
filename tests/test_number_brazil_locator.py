@@ -152,6 +152,32 @@ def test_jpeg_confirmation_requires_agreement_and_keeps_the_original_box(monkeyp
     assert number_brazil_locator.reread_region(raster, "danfe", None, read, jpeg_confirmation=True) is None
 
 
+def test_agreeing_header_skips_only_the_extra_search_and_reuses_word_reads(monkeypatch):
+    raster = Image.new("L", (760, 1075), 255)
+    word = Image.new("L", (185, 55), 244)
+    region = [146, 32, 180, 38]
+    good = token("000.047.012", 16, 16, 80, 22)
+    monkeypatch.setattr(number_brazil_locator, "inspect_header", lambda _: (False, ("danfe", region)))
+    monkeypatch.setattr(number_brazil_locator, "isolate_word", lambda *_: (word, (150, 70)))
+    calls = []
+    reads = {11: [], 6: [], 7: [good], 8: [good], 10: [good]}
+
+    def read(_path, *, psm, **_kwargs):
+        calls.append(psm)
+        return {"tokens": reads[psm]}
+
+    monkeypatch.setattr(number_brazil_locator, "recognize", read)
+    result = locate_and_read(raster, jpeg_confirmation=True, page_location=region)
+    assert result["value"] == "000047012"
+    assert calls == [11, 7, 8]
+
+    calls.clear()
+    reads[8] = []
+    result = locate_and_read(raster, jpeg_confirmation=True, page_location=region)
+    assert result["value"] == "000047012"
+    assert calls == [11, 7, 8, 6, 10]
+
+
 def test_focused_jpeg_requires_two_overlapping_rereads_without_a_conflicting_number(monkeypatch):
     raster = Image.new("L", (760, 510), 255)
     word = Image.new("L", (185, 55), 244)

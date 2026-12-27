@@ -51,8 +51,11 @@ def flatten(gray):
 
 
 def rotation(gray):
-    height, width = gray.shape
-    ink = 255 - flatten(gray)
+    return ink_rotation(255 - flatten(gray))
+
+
+def ink_rotation(ink):
+    height, width = ink.shape
     if not np.any(ink):
         return 0.0, np.eye(3)
     scores = []
@@ -86,11 +89,15 @@ def read(path, config, *, recognize_page=recognize):
     gray = cv2.imread(str(path), cv2.IMREAD_GRAYSCALE)
     if gray is None:
         raise ValueError(path)
-    angle, matrix = rotation(gray) if config.deskew else (0., np.eye(3))
+    flattened = flatten(gray) if config.deskew and config.method == "flatten" else None
+    if flattened is not None:
+        angle, matrix = ink_rotation(255 - flattened)
+    else:
+        angle, matrix = rotation(gray) if config.deskew else (0., np.eye(3))
     if angle:
         gray = cv2.warpPerspective(gray, matrix, gray.shape[::-1], borderValue=255)
     if config.method == "flatten":
-        gray = flatten(gray)
+        gray = flattened if flattened is not None and not angle else flatten(gray)
     if config.method == "otsu":
         gray = cv2.threshold(gray, 0, 255, cv2.THRESH_BINARY | cv2.THRESH_OTSU)[1]
     if config.scale != 1:

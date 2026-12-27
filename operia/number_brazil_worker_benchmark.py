@@ -60,7 +60,7 @@ def samples(public_root, layouts):
 
 
 @contextmanager
-def server(enabled, *, jpeg_confirmation=False):
+def server(enabled, *, jpeg_confirmation=False, root=ROOT):
     token = secrets.token_urlsafe(24)
     env = {
         **os.environ, "OPERIA_API_TOKEN": token, "OPERIA_WORKERS": "2", "OPERIA_SHADOW": "0",
@@ -77,7 +77,7 @@ def server(enabled, *, jpeg_confirmation=False):
         process = subprocess.Popen(
             [sys.executable, "-m", "uvicorn", "operia.serving.api:app", "--fd", str(fd),
              "--log-level", "warning", "--no-access-log"],
-            cwd=ROOT, env=env, pass_fds=(fd,), stdout=log, stderr=log,
+            cwd=root, env=env, pass_fds=(fd,), stdout=log, stderr=log,
         )
         try:
             with httpx.Client(base_url=f"http://127.0.0.1:{port}", timeout=28, trust_env=False,

@@ -285,9 +285,9 @@ def focused_danfe_tokens(raster, read, *, fractions=(.32, .065, .90, .245), thin
     if thin:
         enlarged = Image.fromarray(cv2.dilate(np.asarray(enlarged), np.ones((2, 2), np.uint8)))
     tokens = read(enlarged, 11)
-    for token in tokens:
-        token["box"] = [coordinate + scale * box[i % 2] for i, coordinate in enumerate(token["box"])]
-    return canonical(tokens, raster.width * scale, raster.height * scale)
+    projected = [{**token, "box": [coordinate + scale * box[i % 2] for i, coordinate in enumerate(token["box"])]}
+                 for token in tokens]
+    return canonical(projected, raster.width * scale, raster.height * scale)
 
 
 def danfe_fiscal_neighbors(rows, pattern):
@@ -321,15 +321,29 @@ def focused_danfe_region(tokens, *, marked=False):
     return None
 
 
-def reread_focused_danfe(raster, read, *, marked_first=False):
+def reread_marked_danfe(raster, read):
+    region = locate_marked_jpeg(raster, read)
+    if region is not None:
+        candidate = reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
+        if candidate and len(candidate["value"]) == 9:
+            return candidate
+    return None
+
+
+def reread_focused_danfe(raster, read, *, marked_first=False, marked_tried=False):
     if not 1.25 <= raster.height / raster.width <= 1.65:
         return None
-    for marked in ((True, False) if marked_first else (False, True)):
-        region = locate_marked_jpeg(raster, read) if marked else focused_danfe_region(focused_danfe_tokens(raster, read))
-        if region is not None:
-            candidate = reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
-            if candidate and (not marked or len(candidate["value"]) == 9):
-                return candidate
+    if marked_first:
+        candidate = reread_marked_danfe(raster, read)
+        if candidate is not None:
+            return candidate
+    region = focused_danfe_region(focused_danfe_tokens(raster, read))
+    if region is not None:
+        candidate = reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
+        if candidate is not None:
+            return candidate
+    if not marked_first and not marked_tried:
+        return reread_marked_danfe(raster, read)
     return None
 
 
@@ -338,7 +352,8 @@ def locate_marked_jpeg(raster, read):
     return focused_danfe_region(tokens, marked=True)
 
 
-def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False):
+def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False,
+                    page_location=None):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
@@ -348,14 +363,29 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False,
     try:
         with TemporaryDirectory() as folder:
             path = Path(folder) / "region.png"
+            word_reads = {}
 
             def read(image, psm):
+                # The ordinary and JPEG confirmation paths can request the same isolated word.
+                key = (psm, image.mode, image.size, image.tobytes()) if psm in (7, 8, 10) else None
+                if key in word_reads:
+                    return word_reads[key]
                 image.save(path)
-                return recognize(path, psm=psm, dpi=300, timeout=max(0, deadline - perf_counter()))["tokens"]
+                tokens = recognize(path, psm=psm, dpi=300, timeout=max(0, deadline - perf_counter()))["tokens"]
+                if key is not None:
+                    word_reads[key] = tokens
+                return tokens
 
             if focused_only:
                 candidate = reread_focused_danfe(raster, read, marked_first=marked_first)
                 return candidate if perf_counter() < deadline else None
+
+            marked_tried = (jpeg_confirmation and marked_first and page_location is None
+                            and 1.25 <= raster.height / raster.width <= 1.65)
+            if marked_tried:
+                candidate = reread_marked_danfe(raster, read)
+                if candidate is not None and perf_counter() < deadline:
+                    return candidate
 
             clipped = raster.crop((0, 0, raster.width, ceil(.285 * raster.height)))
             enlarged = clipped.resize((clipped.width * 2, clipped.height * 2), Image.Resampling.LANCZOS)
@@ -367,6 +397,11 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False,
                     return None
                 if location is not None and location not in regions:
                     regions.append(location)
+                if psm == 11 and page_location and location and location[0] == "danfe" and overlap(location[1], page_location):
+                    candidate = reread_region(raster, *location, read)
+                    if (candidate and len(candidate["value"]) == 9 and overlap(candidate["box"], page_location)
+                            and perf_counter() < deadline):
+                        return candidate
             if len({kind for kind, _ in regions}) > 1:
                 return None
             for location in regions:
@@ -381,7 +416,7 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False,
                     if all(item["value"] == first["value"] and overlap(item["box"], first["box"])
                            for item in alternatives[1:]):
                         return first
-                candidate = reread_focused_danfe(raster, read)
+                candidate = reread_focused_danfe(raster, read, marked_tried=marked_tried)
                 if candidate is not None and perf_counter() < deadline:
                     return candidate
     except (OSError, SubprocessError):
