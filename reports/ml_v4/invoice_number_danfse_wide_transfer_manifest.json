@@ -1,0 +1,159 @@
+[
+  {
+    "id": "helvio-nfse_exemplo",
+    "kind": "danfse",
+    "generator": "helviojunior/danfse",
+    "revision": "bcb60f5ea1b3f972360d4f15819ebd5d823812d8",
+    "path": "danfse-transfer/helvio/nfse_exemplo.pdf",
+    "raster_sha256": "b860432295328629430eafd9d4c5b5e131640f00ae5717eacc1ca6cedf624d19",
+    "number": "1091",
+    "box": [
+      14.04392,
+      42.21225,
+      33.91919,
+      46.94868
+    ],
+    "access": [
+      [
+        14.04392,
+        27.89153,
+        261.82419,
+        32.62796
+      ]
+    ],
+    "other_number_boxes": [],
+    "crop_top": 0,
+    "crop_bottom": 44.58047,
+    "reference_path": "brazil-external/sources/helvio/tests/fixtures/nfse_exemplo.xml",
+    "reference_sha256": "89a4c676ba585c2b93945f869c96c7df73726937097c0638a0cb89ad70e4d352",
+    "reference_url": "https://github.com/helviojunior/danfse/blob/bcb60f5ea1b3f972360d4f15819ebd5d823812d8/tests/fixtures/nfse_exemplo.xml",
+    "source_url": "https://github.com/helviojunior/danfse/tree/bcb60f5ea1b3f972360d4f15819ebd5d823812d8"
+  },
+  {
+    "id": "helvio-nfse_sem_tomador",
+    "kind": "danfse",
+    "generator": "helviojunior/danfse",
+    "revision": "bcb60f5ea1b3f972360d4f15819ebd5d823812d8",
+    "path": "danfse-transfer/helvio/nfse_sem_tomador.pdf",
+    "raster_sha256": "cca2d22e8f4f6ece376486ca6a84038687b5c5972997ae37d1ac8c8316f45812",
+    "number": "1093",
+    "box": [
+      14.04392,
+      42.21225,
+      33.91919,
+      46.94868
+    ],
+    "access": [
+      [
+        14.04392,
+        27.89153,
+        261.82419,
+        32.62796
+      ]
+    ],
+    "other_number_boxes": [],
+    "crop_top": 0,
+    "crop_bottom": 44.58047,
+    "reference_path": "brazil-external/sources/helvio/tests/fixtures/nfse_sem_tomador.xml",
+    "reference_sha256": "916b5de4e05b0db0953d92c66e5ca20e3d4358a623f4712b05743672d909a54d",
+    "reference_url": "https://github.com/helviojunior/danfse/blob/bcb60f5ea1b3f972360d4f15819ebd5d823812d8/tests/fixtures/nfse_sem_tomador.xml",
+    "source_url": "https://github.com/helviojunior/danfse/tree/bcb60f5ea1b3f972360d4f15819ebd5d823812d8"
+  },
+  {
+    "id": "helvio-nfse_tomador_cpf",
+    "kind": "danfse",
+    "generator": "helviojunior/danfse",
+    "revision": "bcb60f5ea1b3f972360d4f15819ebd5d823812d8",
+    "path": "danfse-transfer/helvio/nfse_tomador_cpf.pdf",
+    "raster_sha256": "72374deda8b975f69c9df94fdbc13d727d35a0d5c31913e0a35e4afd71e3f9b8",
+    "number": "1092",
+    "box": [
+      14.04392,
+      42.21225,
+      33.91919,
+      46.94868
+    ],
+    "access": [
+      [
+        14.04392,
+        27.89153,
+        261.82419,
+        32.62796
+      ]
+    ],
+    "other_number_boxes": [],
+    "crop_top": 0,
+    "crop_bottom": 44.58047,
+    "reference_path": "brazil-external/sources/helvio/tests/fixtures/nfse_tomador_cpf.xml",
+    "reference_sha256": "580a392f28cd53fc97427719ff183114c2c0f8a53c1a1f216121ca78e9554da7",
+    "reference_url": "https://github.com/helviojunior/danfse/blob/bcb60f5ea1b3f972360d4f15819ebd5d823812d8/tests/fixtures/nfse_tomador_cpf.xml",
+    "source_url": "https://github.com/helviojunior/danfse/tree/bcb60f5ea1b3f972360d4f15819ebd5d823812d8"
+  },
+  {
+    "id": "helvio-nfse_test_hom",
+    "kind": "danfse",
+    "generator": "helviojunior/danfse",
+    "revision": "bcb60f5ea1b3f972360d4f15819ebd5d823812d8",
+    "path": "danfse-transfer/helvio/nfse_test_hom.pdf",
+    "raster_sha256": "8b20b358eaccc4782db8df25d6a3a2b0a06264edc0ce83b30ff210d244e20b85",
+    "number": "888",
+    "box": [
+      14.04392,
+      43.69273,
+      28.95037,
+      48.42916
+    ],
+    "access": [
+      [
+        14.04392,
+        29.37201,
+        262.48488,
+        34.10844
+      ]
+    ],
+    "other_number_boxes": [],
+    "crop_top": 0,
+    "crop_bottom": 46.06095,
+    "reference_path": "brazil-external/sources/fiscalreport/tests/fixtures/danfse/nfse_test_hom.xml",
+    "reference_sha256": "6c1ea56a93c24c93bc6712237782aafb08975ed3343e31401f91abf14fbe40d6",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfse/nfse_test_hom.xml",
+    "source_url": "https://github.com/helviojunior/danfse/tree/bcb60f5ea1b3f972360d4f15819ebd5d823812d8"
+  },
+  {
+    "id": "helvio-nfse_rtc_valid",
+    "kind": "danfse",
+    "generator": "helviojunior/danfse",
+    "revision": "bcb60f5ea1b3f972360d4f15819ebd5d823812d8",
+    "path": "danfse-transfer/helvio/nfse_rtc_valid.pdf",
+    "raster_sha256": "94938c72ffef1b6d6f1cc49e2676e7206f4eb7347acc4cef1caebfde58ca5d0d",
+    "number": "555",
+    "box": [
+      14.04392,
+      42.21225,
+      28.95037,
+      46.94868
+    ],
+    "access": [
+      [
+        14.04392,
+        27.89153,
+        262.48488,
+        32.62796
+      ]
+    ],
+    "other_number_boxes": [
+      [
+        14.04392,
+        54.10985,
+        28.95037,
+        58.84628
+      ]
+    ],
+    "crop_top": 0,
+    "crop_bottom": 44.58047,
+    "reference_path": "brazil-external/sources/fiscalreport/tests/fixtures/danfse/nfse_rtc_valid.xml",
+    "reference_sha256": "179a4c7966f782c825c34f60e58ca637a013d412f0ea93514928314f49f92a58",
+    "reference_url": "https://github.com/Engenere/BrazilFiscalReport/blob/280fe4be5568138961852ae6756c3cc8d00a2d89/tests/fixtures/danfse/nfse_rtc_valid.xml",
+    "source_url": "https://github.com/helviojunior/danfse/tree/bcb60f5ea1b3f972360d4f15819ebd5d823812d8"
+  }
+]

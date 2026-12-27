@@ -4,7 +4,10 @@ import hashlib
 import json
 from concurrent.futures import ThreadPoolExecutor
 from functools import partial
+from math import cos, radians, sin
 from pathlib import Path
+
+from PIL import Image
 
 from operia.dataset import SIZE
 from operia.external_header_benchmark import inside_region
@@ -25,7 +28,30 @@ def checked_bytes(root, path, expected_sha256):
     return data
 
 
-def variants(data, truth):
+def rotated_jpeg(raster, truth, angle):
+    width, height = raster.size
+    cosine, sine = cos(radians(angle)), sin(radians(angle))
+
+    def rotate_box(box):
+        left, top, right, bottom = box
+        corners = [(x * width / SIZE[0] - width / 2, y * height / SIZE[1] - height / 2)
+                   for x in (left, right) for y in (top, bottom)]
+        xs = [width / 2 + cosine * x + sine * y for x, y in corners]
+        ys = [height / 2 - sine * x + cosine * y for x, y in corners]
+        result = canonical_box((min(xs), min(ys), max(xs), max(ys)), width, height)
+        if result is None:
+            raise ValueError(f"Rotated box outside the page for {truth['id']}")
+        return result
+
+    rotated = raster.rotate(angle, resample=Image.Resampling.BICUBIC, fillcolor=255)
+    return extra_jpeg(png(rotated), scale=.64, quality=42), dict(
+        truth, profile=f"jpeg_tilt_{angle:+d}", box=rotate_box(truth["box"]),
+        access=[rotate_box(box) for box in truth["access"]],
+        other_number_boxes=[rotate_box(box) for box in truth["other_number_boxes"]],
+    )
+
+
+def variants(data, truth, *, angles=()):
     with pdf_page(data, inspect_text=False) as (raster, _, _):
         original = png(raster)
         if "raster_sha256" in truth and hashlib.sha256(original).hexdigest() != truth["raster_sha256"]:
@@ -35,6 +61,8 @@ def variants(data, truth):
     for name, content in (("pdf", data), ("jpeg_64", extra_jpeg(original, scale=.64, quality=42)),
                           ("jpeg_53", extra_jpeg(original))):
         yield content, dict(truth, profile=name)
+    for angle in angles:
+        yield rotated_jpeg(raster, truth, angle)
 
     def adjusted(box):
         pixels = [(coordinate * raster.size[i % 2] / SIZE[i % 2]) - (top if i % 2 else 0)
@@ -52,7 +80,7 @@ def variants(data, truth):
     )
 
 
-def load(root, manifest_path=MANIFEST):
+def load(root, manifest_path=MANIFEST, *, angles=()):
     manifest = json.loads(manifest_path.read_text())
     sources = set()
     tasks = []
@@ -64,7 +92,7 @@ def load(root, manifest_path=MANIFEST):
         if fingerprint in sources:
             raise ValueError("Repeated source PDF")
         sources.add(fingerprint)
-        tasks.extend(variants(data, truth))
+        tasks.extend(variants(data, truth, angles=angles))
     if len({hashlib.sha256(data).hexdigest() for data, _ in tasks}) != len(tasks):
         raise ValueError("Repeated benchmark input")
     return tasks
