@@ -1,5 +1,6 @@
 from time import perf_counter
 
+import pytest
 from fastapi.testclient import TestClient
 from PIL import Image
 
@@ -101,19 +102,20 @@ def test_marked_danfe_requires_main_title_and_portal_column():
     assert not number_brazil_locator.danfe_portal_hint([token("no portal", 480, 180, 45, 4)])
 
 
-def test_danfse_uses_service_invoice_label_and_next_row_stop():
+@pytest.mark.parametrize("stop", ("NÚMERO DA DPS", "NÚMERO DO DPS"))
+def test_danfse_uses_service_invoice_label_and_next_row_stop(stop):
     labels = [
         token("DANFSe", 130, 13, 68),
         token("CHAVE DE ACESSO", 48, 37, 145),
         token("NÚMERO DA NFS-e", 48, 62, 145),
         token("COMPETÊNCIA", 280, 62, 100),
-        token("NÚMERO DA DPS", 48, 92, 122),
+        token(stop, 48, 92, 122),
     ]
     kind, region = locate_number_region(labels)
     assert kind == "danfse"
     assert 70 <= region[1] < region[3] < 92
     assert locate_number_region(labels[:-1]) is None
-    labels[2]["text"] = "NÚMERO DA DPS"
+    labels[2]["text"] = stop
     assert locate_number_region(labels) is None
 
 
