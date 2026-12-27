@@ -6,6 +6,8 @@ from concurrent.futures import ThreadPoolExecutor
 from functools import partial
 from math import ceil
 from pathlib import Path
+from time import perf_counter
+from unittest.mock import patch
 
 from operia.number_brazil_external_benchmark import MANIFEST, assess, load
 from operia.number_brazil_worker_benchmark import ROOT, request, server
@@ -13,13 +15,14 @@ from operia.number_brazil_worker_benchmark import ROOT, request, server
 REPORTS = ROOT / "reports/ml_v4"
 
 
-def datasets(root):
-    return {
-        "moc_first": load(root, REPORTS / "invoice_number_danfe_moc_jpeg_manifest.json"),
-        "moc_second": load(root, REPORTS / "invoice_number_danfe_moc_jpeg_second_manifest.json"),
-        "regression": load(root / "brazil-external", MANIFEST),
-        "erp": load(root / "danfe-vertical", REPORTS / "invoice_number_danfe_header_manifest.json"),
-    }
+def load_group(root, name):
+    source, manifest = {
+        "moc_first": (root, REPORTS / "invoice_number_danfe_moc_jpeg_manifest.json"),
+        "moc_second": (root, REPORTS / "invoice_number_danfe_moc_jpeg_second_manifest.json"),
+        "regression": (root / "brazil-external", MANIFEST),
+        "erp": (root / "danfe-vertical", REPORTS / "invoice_number_danfe_header_manifest.json"),
+    }[name]
+    return load(source, manifest)
 
 
 def replay(repository, tasks):
@@ -57,10 +60,9 @@ def summarize(rows, mode):
 
 
 def run(root, previous, rounds, selected):
-    cases = datasets(root)
     reports = {}
     for name in selected:
-        tasks = cases[name]
+        tasks = load_group(root, name)
         data = []
         repetitions = rounds if name.startswith("moc_") else 1
         for round_index in range(repetitions):
@@ -76,13 +78,51 @@ def run(root, previous, rounds, selected):
     return reports
 
 
+def profile(root, selected):
+    from operia import number_brazil_locator, number_header_review
+    from operia.invoice_inference import artifacts, inference
+
+    artifacts("logistic")
+    rows = []
+    for group in selected:
+        for content, truth in load_group(root, group):
+            calls = []
+            seen = set()
+
+            def timed(stage, original):
+                def recognize(path, *, psm, **kwargs):
+                    key = (psm, hashlib.sha256(path.read_bytes()).hexdigest())
+                    duplicate = key in seen
+                    seen.add(key)
+                    start = perf_counter()
+                    try:
+                        return original(path, psm=psm, **kwargs)
+                    finally:
+                        calls.append(dict(stage=stage, psm=psm, ms=round((perf_counter() - start) * 1000, 2),
+                                          duplicate=duplicate))
+                return recognize
+
+            primary = patch.object(number_brazil_locator, "recognize", timed("brazil", number_brazil_locator.recognize))
+            generic = patch.object(number_header_review, "recognize", timed("generic_header", number_header_review.recognize))
+            with primary, generic:
+                extraction = inference(content, mode="ocr", inspect_text=False, number_label_review=True,
+                                       number_header_review=True, number_brazil_review=True)
+            rows.append(dict(id=truth["id"], profile=truth["profile"], route_ms=extraction["route_ms"],
+                             ocr_ms=extraction["ocr_ms"], primary_ms=extraction["primary_latency_ms"], calls=calls))
+    return rows
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", required=True, type=Path)
-    parser.add_argument("--before", required=True, type=Path)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--before", type=Path)
+    mode.add_argument("--profile", action="store_true")
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--rounds", type=int, choices=range(1, 6), default=2)
     parser.add_argument("--groups", nargs="+", choices=("moc_first", "moc_second", "regression", "erp"),
-                        default=("moc_first", "moc_second", "regression", "erp"))
+                        default=("moc_first", "moc_second"))
     args = parser.parse_args()
-    args.output.write_text(json.dumps(run(args.root, args.before.resolve(), args.rounds, args.groups), indent=2) + "\n")
+    report = (profile(args.root, args.groups) if args.profile
+              else run(args.root, args.before.resolve(), args.rounds, args.groups))
+    args.output.write_text(json.dumps(report, indent=2) + "\n")
