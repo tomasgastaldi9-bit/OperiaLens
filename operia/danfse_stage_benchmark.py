@@ -10,9 +10,15 @@ from subprocess import SubprocessError
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
 
+import cv2
+import numpy as np
+from PIL import Image
+
 from operia import invoice_inference, number_brazil_locator as locator
-from operia.dataset import SIZE
+from operia.audit_ocr import rotation
+from operia.dataset import SIZE, transform
 from operia.external_header_benchmark import inside_region
+from operia.invoice_io import canonical_box, image_page
 from operia.number_brazil_external_benchmark import assess
 from operia.number_brazil_latency_benchmark import load_group
 
@@ -181,10 +187,50 @@ def run(root, groups):
     return report
 
 
+def orientation_probe(root):
+    """Compare only locator inputs on tilted pages of the known DANFSe layout."""
+    result = []
+    inspect = locator.inspect_header
+    for content, truth in load_group(root, "service_transfer"):
+        if not truth["profile"].startswith("jpeg_tilt"):
+            continue
+        raster = image_page(content)
+        angle, matrix = rotation(np.asarray(raster))
+        corrected = Image.fromarray(cv2.warpPerspective(np.asarray(raster), matrix, raster.size, borderValue=255))
+
+        def measure(image, inverse=None):
+            scans = []
+
+            def collect(tokens):
+                ambiguous, result = inspect(tokens)
+                scans.append(dict(region=result is not None, **labels(tokens)))
+                return ambiguous, result
+
+            with patch.object(locator, "inspect_header", collect):
+                candidate = locator.locate_and_read(image, service_header=True, jpeg_confirmation=True)
+            evidence = None
+            if candidate is not None:
+                evidence = candidate["box"]
+                if inverse is not None:
+                    pixel_box = [value * dim / axis for value, dim, axis in zip(
+                        evidence, raster.size * 2, SIZE * 2, strict=True
+                    )]
+                    evidence = canonical_box(transform([{"box": pixel_box}], inverse)[0]["box"], *raster.size)
+            return dict(full_signature=any(scan["complete_signature"] for scan in scans),
+                        region=any(scan["region"] for scan in scans),
+                        outcome=outcome(dict(value=candidate["value"] if candidate else None, evidence_box=evidence), truth))
+
+        result.append(dict(id=truth["id"], profile=truth["profile"], angle=angle,
+                           original=measure(raster), corrected=measure(corrected, np.linalg.inv(matrix))))
+    return result
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--groups", nargs="+", choices=GROUPS, default=GROUPS)
+    parser.add_argument("--orientation-probe", action="store_true")
     args = parser.parse_args()
-    args.output.write_text(json.dumps(run(args.root, args.groups), indent=2) + "\n")
+    report = orientation_probe(args.root) if args.orientation_probe else run(args.root, args.groups)
+    args.output.write_text(json.dumps(report, indent=2) + "\n")

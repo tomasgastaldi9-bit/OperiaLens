@@ -1,0 +1,3394 @@
+{
+  "inference_commit": "4b52035",
+  "benchmark_commit": "5066b680a2d758f81e33d431e4a6e4dbccc308b8",
+  "runtime": {
+    "python": "3.12.14",
+    "tesseract": "5.5.0",
+    "pillow": "13.0.0",
+    "workers": 2,
+    "erp_python": "3.10.22",
+    "erp_reportlab": "3.6.13",
+    "erp_pillow": "12.3.0",
+    "erp_libreoffice": "26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212",
+    "opencv": "5.1.0",
+    "omp_thread_limit": 1,
+    "omp_num_threads": 1,
+    "openblas_num_threads": 1,
+    "mkl_num_threads": 1,
+    "poppler": "25.03.0",
+    "cpu_quota": 2
+  },
+  "verification": {
+    "lean_python_passed": 56,
+    "http_comparison": {
+      "service_transfer": [],
+      "service_regression": []
+    }
+  },
+  "weasyprint_jpeg": {
+    "stages": {
+      "isolation": 3,
+      "missing_labels": 15,
+      "correct_number": 1,
+      "confirmation": 1
+    },
+    "reference_probe": {
+      "abstained": 19
+    }
+  },
+  "trace": {
+    "service_transfer": {
+      "rows": [
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "pdf",
+          "sha256": "7a338560e1c4b7863aa64b5ac2435718c0518271c9015ddb9f42bd878c82fa46",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": true
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "jpeg_64",
+          "sha256": "e41600bcf0f65ed4b5a746b1bfc9c405d1782cdf1106227ef3b0191dd58db502",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "isolation",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "jpeg_53",
+          "sha256": "f7e022a2d38b081c15ee2ac7fac1c80285e295fec7f48f1f0665b4ca5dc7d526",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "isolation",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "jpeg_tilt_-3",
+          "sha256": "4ba1907f8c4dc884eb43d37660755cc8abdbd249b221bd86f5c76b4711050e5c",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "jpeg_tilt_+3",
+          "sha256": "58abbc3094a5cfbb387f9c7537dc168e392fab4764000017089104958e25f1c5",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "partial",
+          "sha256": "66fd128e0e654fadf4b270e4e4f5ebf0f12b191262fab0107a4861f70695e904",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "pdf",
+          "sha256": "ec3db8792d9d0c2241f3d9a4311aecb5741946007a14967549a0e1917dd2718b",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "jpeg_64",
+          "sha256": "df6c853ee704226b980957668d4fefd7062a5686d85603dc439351dfbab3c581",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "jpeg_53",
+          "sha256": "62703fb0e6b22eb4c43ca7fcc4fe368bf2b652a44c5a62a05bafc3b4dcb2ee7a",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "jpeg_tilt_-3",
+          "sha256": "f0f5aabccb080cd9d2c99430deffbee82822c53696688bfc16a9d1eb0a0868a2",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "jpeg_tilt_+3",
+          "sha256": "798b4bdc413259f8f82f851d032fb3e6d3fde04eac23902577455b36b21db24c",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "partial",
+          "sha256": "ebd5db9663eaad444121229c267e44b335bad07d1a40b41ac88ab5c80064e974",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "pdf",
+          "sha256": "308d7fe0076133ecbd8d43875b7e91f0505b83c2b59ad4e1bfa94233abf40597",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "jpeg_64",
+          "sha256": "b4fd64add161228592acff9b802c072f3b2d63e0a4112b3de9beaf528c84c658",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "jpeg_53",
+          "sha256": "eb4b9ee9ff21744b7de46522eeeb7286fe38c16760cc453fbea119d29a1ed025",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "jpeg_tilt_-3",
+          "sha256": "2255750657cf05733b44a45eacac2410775fd57b6dbbfa5480dc7817f40323e5",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "jpeg_tilt_+3",
+          "sha256": "c05d61c56e2fca96d2d547f6a97111778e34b86fc3275c3addba6487b0189e30",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": false,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "partial",
+          "sha256": "be79f3258c47b80ae22ad248b84873fa13a7ed01ae8d39253f86fea86329b71f",
+          "page_hint": false,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_test_hom",
+          "profile": "pdf",
+          "sha256": "7ee4b4bcfa5df20220372dc2798f06904b34415e9ff7c37b298b975d62080679",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": true
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_test_hom",
+          "profile": "jpeg_64",
+          "sha256": "e07b648d2104bef4155ec0dc6c5136e7795a390293e0d98f91825ec32287cbcc",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_test_hom",
+          "profile": "jpeg_53",
+          "sha256": "74d95246f6d2a311a481b4743cf5b42b376d1d7778d5e5e6a2a0e6b16d5ca92a",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "confirmation",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_test_hom",
+          "profile": "jpeg_tilt_-3",
+          "sha256": "492f6d5b94e76a09f03e2345a12b4431a43020eacb08ed34650283823017b21b",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": false,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_test_hom",
+          "profile": "jpeg_tilt_+3",
+          "sha256": "6a33466316c020981bc3802896689fd3d8f47d7af7a01ef00a06537d8bfd369d",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_test_hom",
+          "profile": "partial",
+          "sha256": "f6f3e202f38276f7e6954175a6be5973b300a9f50754534c49badbd735f9297a",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "pdf",
+          "sha256": "275a754932ffd1cee97bc3a0a56ee1c034feeb63a0fbed67f440abf89da3a209",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_64",
+          "sha256": "7f5e1f198bc225c815cc061212dcf5e223d49f2b85da9fd48dceec7730a7325f",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_53",
+          "sha256": "ef28c7790254052021342508b07c4e15cb3e6a5133e80b90ac5a9838dc9e5bb5",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "isolation",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_tilt_-3",
+          "sha256": "7901512148ceb8805a7e6ab8dae6d0b59a02c091143f61da435769cd99903ece",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_tilt_+3",
+          "sha256": "041adf91805e09281605cebce7171c47a3e52c3eba47444ce79e740173250ae4",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": false,
+            "neighbor": true,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "partial",
+          "sha256": "66dbb3c1d66590b117964a8c155423e7e2c649a811e2ed102401a140a2a514ca",
+          "page_hint": false,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [],
+          "reference_probe": null
+        }
+      ],
+      "summary": {
+        "jpeg_53": {
+          "isolation": 2,
+          "missing_labels": 2,
+          "confirmation": 1
+        },
+        "jpeg_64": {
+          "isolation": 1,
+          "missing_labels": 3,
+          "correct_number": 1
+        },
+        "jpeg_tilt_+3": {
+          "missing_labels": 5
+        },
+        "jpeg_tilt_-3": {
+          "missing_labels": 5
+        },
+        "partial": {
+          "correct_blank": 5
+        },
+        "pdf": {
+          "correct_number": 5
+        }
+      }
+    },
+    "service_regression": {
+      "rows": [
+        {
+          "id": "danfse_default_hom",
+          "profile": "pdf",
+          "sha256": "17f82b6a6b432a765904fd5314034bbb8da8e05f641a9984eae9244bc453e343",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": true
+          },
+          "outcome": "abstained",
+          "first_loss": "confirmation",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "danfse_default_hom",
+          "profile": "jpeg_64",
+          "sha256": "73933af5564b049a5da304ea463be8d167e9eed8eeffa639c8ef53b6e1d26575",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_default_hom",
+          "profile": "jpeg_53",
+          "sha256": "003180b187e4820889e85c6c34763bc9c3bbaab576c6af82fe8a4bdf261ec1ff",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "localization",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "danfse_default_hom",
+          "profile": "partial",
+          "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_minimal",
+          "profile": "pdf",
+          "sha256": "1ca577949fc64639a14012d69212907dc680b03e841c2b0ef6d35b08a6b4b936",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": true
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_minimal",
+          "profile": "jpeg_64",
+          "sha256": "b8e77024c80b2a00bbf3116879523cb0032cdeb8d2ff56c8145172029c3da633",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_minimal",
+          "profile": "jpeg_53",
+          "sha256": "5f48107641d7c71bf180d4ea4a89097c253d8e1adc4aa1c91ea119b1b6f24e8b",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "danfse_minimal",
+          "profile": "partial",
+          "sha256": "745b8762d20f22e9eb684006d35628199115c67d9ef505b3d9fc3bfc5364b496",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_rtc_valid",
+          "profile": "pdf",
+          "sha256": "1ade50491d8d96f55b43b24f8fd583c2cdb1fc35d6c3c28e6ed817dd97900d69",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": true
+          },
+          "outcome": "abstained",
+          "first_loss": "localization",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "danfse_rtc_valid",
+          "profile": "jpeg_64",
+          "sha256": "61b5351f8166cbed3383fd9768a95653cef81f9684a0103270ad4831e0a5c2a6",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_rtc_valid",
+          "profile": "jpeg_53",
+          "sha256": "9acaf0c56b8db4119f790c6bf0ae5b48181ab71b553e3c7c7411a9f27fadccf1",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "localization",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "danfse_rtc_valid",
+          "profile": "partial",
+          "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "abricio-manaus",
+          "profile": "pdf",
+          "sha256": "d581aa3afddd322e02bd2374eadfa5f28668d6b8356529e8b989193f9281a7d8",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": true,
+            "access_above": true,
+            "neighbor": true,
+            "lower_label": true,
+            "complete_signature": true
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "abricio-manaus",
+          "profile": "jpeg_64",
+          "sha256": "33fcd64dbe0d889903809189654ba6c72e0b8e03a571f02ab9b85ff4b64d4449",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "abricio-manaus",
+          "profile": "jpeg_53",
+          "sha256": "97792dd6a0283b68281babb6ba836403bffe2f64b659bd92c814b9903a421d56",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "confirmation",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "abricio-manaus",
+          "profile": "partial",
+          "sha256": "018fcb489fb0b74e6f230d42a3c83d0a6145eceac04e047722d5b4c9389a716b",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        }
+      ],
+      "summary": {
+        "jpeg_53": {
+          "localization": 2,
+          "missing_labels": 1,
+          "confirmation": 1
+        },
+        "jpeg_64": {
+          "correct_number": 4
+        },
+        "partial": {
+          "correct_blank": 4
+        },
+        "pdf": {
+          "confirmation": 1,
+          "correct_number": 2,
+          "localization": 1
+        }
+      }
+    }
+  },
+  "orientation_probe": [
+    {
+      "id": "helvio-nfse_exemplo",
+      "profile": "jpeg_tilt_-3",
+      "angle": 3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "correct_number"
+      }
+    },
+    {
+      "id": "helvio-nfse_exemplo",
+      "profile": "jpeg_tilt_+3",
+      "angle": -3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "correct_number"
+      }
+    },
+    {
+      "id": "helvio-nfse_sem_tomador",
+      "profile": "jpeg_tilt_-3",
+      "angle": 3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "correct_number"
+      }
+    },
+    {
+      "id": "helvio-nfse_sem_tomador",
+      "profile": "jpeg_tilt_+3",
+      "angle": -3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "correct_number"
+      }
+    },
+    {
+      "id": "helvio-nfse_tomador_cpf",
+      "profile": "jpeg_tilt_-3",
+      "angle": 3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "correct_number"
+      }
+    },
+    {
+      "id": "helvio-nfse_tomador_cpf",
+      "profile": "jpeg_tilt_+3",
+      "angle": -3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "correct_number"
+      }
+    },
+    {
+      "id": "helvio-nfse_test_hom",
+      "profile": "jpeg_tilt_-3",
+      "angle": 3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "abstained"
+      }
+    },
+    {
+      "id": "helvio-nfse_test_hom",
+      "profile": "jpeg_tilt_+3",
+      "angle": -3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "abstained"
+      }
+    },
+    {
+      "id": "helvio-nfse_rtc_valid",
+      "profile": "jpeg_tilt_-3",
+      "angle": 3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "correct_number"
+      }
+    },
+    {
+      "id": "helvio-nfse_rtc_valid",
+      "profile": "jpeg_tilt_+3",
+      "angle": -3,
+      "original": {
+        "full_signature": false,
+        "region": false,
+        "outcome": "abstained"
+      },
+      "corrected": {
+        "full_signature": true,
+        "region": true,
+        "outcome": "correct_number"
+      }
+    }
+  ]
+}
