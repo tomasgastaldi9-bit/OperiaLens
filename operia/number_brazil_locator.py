@@ -29,6 +29,9 @@ SERVICE_BELOW = re.compile(r"(?<!\w)(?:numero\s+da\s+dps|emitente\s+da\s+nfs-?e)
 ACCESS_KEY = re.compile(r"(?<!\w)chave\s+de\s+acesso(?!\w)")
 HEADER_HINT = re.compile(r"(?<![a-z])(?:danfs?-?e\b|nfs-?e\b|numerl|chave\s+de\s+acesso(?![a-z]))")
 AUTHENTICITY = re.compile(r"\bconsulta\s+de\s+autenticidade\b")
+PORTAL_NOTICE = re.compile(r"\bconsulta\s+de\s+autenticidade\s+no\s+portal\s+nacional\b")
+PORTAL_NAME = re.compile(r"\bportal\s+nacional\b")
+DANFE_SUBTITLE = re.compile(r"\bdocumento\s+auxiliar\b")
 FISCAL_DOMAIN = re.compile(r"\bnfe[.,]\s*fazenda[.,]\s*gov[.,]\s*br\b")
 BUDGET_SECONDS = 5
 EXTRACTION_CUTOFF = 22
@@ -261,35 +264,49 @@ def danfe_jpeg_hint(tokens):
     header = [token for token in tokens if token["image_box"][1] < .27 * SIZE[1]]
     text = " ".join(fold(row) for row, _ in located_rows(header))
     return bool(
-        (AUTHENTICITY.search(text) and FISCAL_DOMAIN.search(text))
+        (AUTHENTICITY.search(text) and (FISCAL_DOMAIN.search(text) or PORTAL_NAME.search(text)))
         or (SERIES.search(text) and any(DANFE_GROUPED_NUMBER.fullmatch(token["text"]) for token in header))
     )
 
 
-def focused_danfe_tokens(raster, read):
+def focused_danfe_tokens(raster, read, *, fractions=(.32, .065, .90, .245), thin=False):
     # Keep the main column and the neighboring verification text, excluding the upper receipt.
-    box = [round(fraction * raster.size[i % 2]) for i, fraction in enumerate((.32, .065, .90, .245))]
+    box = [round(fraction * raster.size[i % 2]) for i, fraction in enumerate(fractions)]
     crop = raster.crop(box)
     scale = 3
     enlarged = crop.resize((crop.width * scale, crop.height * scale), Image.Resampling.LANCZOS)
+    if thin:
+        enlarged = Image.fromarray(cv2.dilate(np.asarray(enlarged), np.ones((2, 2), np.uint8)))
     tokens = read(enlarged, 11)
     for token in tokens:
         token["box"] = [coordinate + scale * box[i % 2] for i, coordinate in enumerate(token["box"])]
     return canonical(tokens, raster.width * scale, raster.height * scale)
 
 
-def focused_danfe_region(tokens):
+def danfe_fiscal_neighbors(rows, pattern):
+    notices = [box for text, spans in rows for box in matches(text, spans, pattern)]
+    domains = [box for text, spans in rows for box in matches(text, spans, FISCAL_DOMAIN)]
+    return [notice for notice in notices if any(
+        notice[0] - (notice[3] - notice[1]) <= domain[0] <= notice[2] + (notice[3] - notice[1])
+        and 0 < domain[1] - notice[1] <= 4 * (notice[3] - notice[1]) for domain in domains
+    )]
+
+
+def focused_danfe_region(tokens, *, marked=False):
     rows = [(fold(text), spans) for text, spans in located_rows(tokens)]
     titles = [(m[0].replace("-", ""), evidence(spans, *m.span())) for text, spans in rows for m in TITLE.finditer(text)]
     if {kind for kind, _ in titles} != {"danfe"}:
         return None
-    notices = [box for text, spans in rows for box in matches(text, spans, AUTHENTICITY)]
-    domains = [box for text, spans in rows for box in matches(text, spans, FISCAL_DOMAIN)]
-    neighbors = [notice for notice in notices if any(
-        notice[0] - (notice[3] - notice[1]) <= domain[0] <= notice[2] + (notice[3] - notice[1])
-        and 0 < domain[1] - notice[1] <= 4 * (notice[3] - notice[1]) for domain in domains
-    )]
-    regions = danfe_unlabeled_regions(rows, [box for _, box in titles], neighbors)
+    anchors = [box for _, box in titles]
+    if marked:
+        subtitles = [box for text, spans in rows for box in matches(text, spans, DANFE_SUBTITLE)]
+        anchors = [title for title in anchors if any(
+            subtitle[0] <= (title[0] + title[2]) / 2 <= subtitle[2]
+            and 0 <= subtitle[1] - title[3] <= 3 * (title[3] - title[1]) for subtitle in subtitles
+        )]
+        regions = danfe_vertical_regions(rows, anchors, danfe_fiscal_neighbors(rows, PORTAL_NOTICE))
+    else:
+        regions = danfe_unlabeled_regions(rows, anchors, danfe_fiscal_neighbors(rows, AUTHENTICITY))
     if len(regions) == 1:
         left, top, right, bottom = regions[0]
         if 0 < left < right < SIZE[0] - RIGHT_MARGIN and 0 < top < bottom < SIZE[1]:
@@ -301,9 +318,21 @@ def reread_focused_danfe(raster, read):
     if not 1.25 <= raster.height / raster.width <= 1.65:
         return None
     region = focused_danfe_region(focused_danfe_tokens(raster, read))
-    if region is None:
-        return None
-    return reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
+    if region is not None:
+        candidate = reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
+        if candidate is not None:
+            return candidate
+    region = locate_marked_jpeg(raster, read)
+    if region is not None:
+        candidate = reread_region(raster, "danfe", region, read, jpeg_confirmation=True, focused_danfe=True)
+        if candidate and len(candidate["value"]) == 9:
+            return candidate
+    return None
+
+
+def locate_marked_jpeg(raster, read):
+    tokens = focused_danfe_tokens(raster, read, fractions=(.32, .079, .99, .225), thin=True)
+    return focused_danfe_region(tokens, marked=True)
 
 
 def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False):

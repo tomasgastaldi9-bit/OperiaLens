@@ -12,12 +12,16 @@ from PIL import Image, ImageOps
 
 from operia.invoice_io import canonical, image_page
 from operia.number_brazil_external_benchmark import load
-from operia.number_brazil_locator import focused_danfe_region, focused_danfe_tokens, inspect_header, reread_region
+from operia.number_brazil_locator import (
+    focused_danfe_region, focused_danfe_tokens, inspect_header, locate_marked_jpeg, reread_region,
+)
 from operia.ocr import recognize
 from operia.pilot import overlap
 
 PROFILES = ("jpeg_64", "jpeg_53", "partial")
-METHODS = ("full_gray", "full_contrast", "full_otsu", "focused_explicit", "focused_notice", "focused_reconfirmed")
+METHODS = (
+    "full_gray", "full_contrast", "full_otsu", "focused_explicit", "focused_notice", "focused_reconfirmed", "marked_thin",
+)
 
 
 def transform(image, method):
@@ -30,6 +34,9 @@ def transform(image, method):
 
 
 def locate(raster, read, method):
+    if method == "marked_thin":
+        region = locate_marked_jpeg(raster, read)
+        return [("danfe", region)] if region is not None else []
     if method.startswith("focused"):
         tokens = focused_danfe_tokens(raster, read)
         if method in ("focused_notice", "focused_reconfirmed"):
@@ -65,8 +72,11 @@ def evaluate(item):
         for method in METHODS:
             regions = locate(raster, read, method)
             candidate = next((value for kind, box in regions if (value := reread_region(
-                raster, kind, box, read, jpeg_confirmation=True, focused_danfe=method == "focused_reconfirmed",
+                raster, kind, box, read, jpeg_confirmation=True,
+                focused_danfe=method in ("focused_reconfirmed", "marked_thin"),
             ))), None)
+            if method == "marked_thin" and candidate and len(candidate["value"]) != 9:
+                candidate = None
             correct = bool(candidate and candidate["value"] == truth["number"] and overlap(candidate["box"], truth["box"]))
             results[method] = dict(regions=len(regions), localized=truth["box"] is not None
                                    and any(overlap(box, truth["box"]) for _, box in regions),

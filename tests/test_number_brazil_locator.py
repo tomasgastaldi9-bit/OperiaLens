@@ -81,6 +81,23 @@ def test_focused_danfe_requires_neighboring_notice_and_domain():
     assert number_brazil_locator.focused_danfe_region(unrelated) is None
 
 
+def test_marked_danfe_requires_main_title_and_portal_column():
+    receipt = [token("Nº", 640, 20, 12, 4), token("000.000.042", 654, 20, 62, 4), token("Série", 640, 26, 21, 4)]
+    header = [token("DANFE", 345, 43, 32, 4), token("DOCUMENTO AUXILIAR", 317, 48, 88, 4)]
+    number = [token("Nº", 310, 76, 14, 4), token("000.000.042", 328, 76, 62, 4), token("Série", 310, 82, 21, 4)]
+    portal = [
+        token("Consulta de autenticidade no portal nacional", 447, 73, 170, 4),
+        token("www.nfe.fazenda.gov.br/portal", 452, 79, 120, 4),
+    ]
+    locate = number_brazil_locator.focused_danfe_region
+    box = locate(receipt + header + number + portal, marked=True)
+    assert box[0] < 328 < 390 < box[2] < 447
+    assert locate(receipt + header[:1] + number + portal, marked=True) is None
+    assert locate(receipt + header + number + portal[:1], marked=True) is None
+    assert locate(receipt + header + number[:1] + number[2:] + portal, marked=True) is None
+    assert number_brazil_locator.danfe_jpeg_hint(portal[:1])
+
+
 def test_danfse_uses_service_invoice_label_and_next_row_stop():
     labels = [
         token("DANFSe", 130, 13, 68),
