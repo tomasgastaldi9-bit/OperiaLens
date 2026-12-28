@@ -1,0 +1,1766 @@
+{
+  "renderer_commit": "e9a915d6243ecdc221cb54ec607c09e237062eb2",
+  "baseline_commit": "67320d44defd41ec95e51147a20f990df8a83cf9",
+  "candidate_commit": "102646177e5ea1f61ef12a29e9fea255f0275e09",
+  "total": {
+    "before": {
+      "requests": 58,
+      "p95_ms": 6104.77,
+      "failed": 0,
+      "correct": 8,
+      "correct_blanks": 18,
+      "incorrect": 0,
+      "access_keys": 0,
+      "number_copies": 0
+    },
+    "after": {
+      "requests": 58,
+      "p95_ms": 7000.09,
+      "failed": 0,
+      "correct": 12,
+      "correct_blanks": 18,
+      "incorrect": 0,
+      "access_keys": 0,
+      "number_copies": 0
+    }
+  },
+  "rounds": [
+    {
+      "rows": [
+        {
+          "id": "mock_danfse",
+          "profile": "pdf",
+          "sha256": "7861aa95f7869384dff3730dcb5e010ab12cdf192018a7442e0d04738fde3183",
+          "before": {
+            "status": 200,
+            "wall_ms": 3471.13,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3447.46,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "jpeg_53",
+          "sha256": "d57b58bc48ea85b619e92929746317d41c8f923c5428ecb8e01701cb4d02a837",
+          "before": {
+            "status": 200,
+            "wall_ms": 3447.81,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4352.5,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "blur",
+          "sha256": "af95d5bdc3df6018af6761ae34b28ff13f44e6462494f82697709d1c9a3ac5b5",
+          "before": {
+            "status": 200,
+            "wall_ms": 3975.14,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4212.43,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "perspective",
+          "sha256": "3defb3500a624fa953f915584bb407975e34f5c14e79c188fdfe68fc83b17faa",
+          "before": {
+            "status": 200,
+            "wall_ms": 3956.73,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4322.72,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "perspective_blur_53",
+          "sha256": "8d3387697c651f81d5e58a6b835a2672b6069e579a9d2ed4ef82566dc10b95e0",
+          "before": {
+            "status": 200,
+            "wall_ms": 3362.97,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3419.59,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "partial",
+          "sha256": "baf37c507826a9d3eb7bb820f750afcf205719bf6208c5d287b5d40822519afd",
+          "before": {
+            "status": 200,
+            "wall_ms": 771.12,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 667.7,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "pdf",
+          "sha256": "bcf7f89fa61deb6f3fff198425d072d5366c4311d182ff0ee262bb06c3173690",
+          "before": {
+            "status": 200,
+            "wall_ms": 4072.41,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4203.97,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "jpeg_53",
+          "sha256": "b269b96ff504fb846c7919d5179d52197ee6f77fda491692e5da423674727e3f",
+          "before": {
+            "status": 200,
+            "wall_ms": 2663.9,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3135.69,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "blur",
+          "sha256": "f6371d28684f59f4d17b78047126f3f07d65165f2ece6b44fb8143024b5d87a1",
+          "before": {
+            "status": 200,
+            "wall_ms": 3139.22,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2908.7,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "perspective",
+          "sha256": "b434724fc0632636782dc5e288541c7ca5ac1a29946bc4d17a40924116678ca1",
+          "before": {
+            "status": 200,
+            "wall_ms": 3328.13,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3383.92,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "perspective_blur_53",
+          "sha256": "562b86c50ef8c63e3ddde92442d49423793596abe75f0a6d381d1d83137862c8",
+          "before": {
+            "status": 200,
+            "wall_ms": 1152.22,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1114.9,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "pdf",
+          "sha256": "1aa3b4cf931df14ba40ac7fb965db2b0f36f04c8827eeb16e8019aa0cfc32233",
+          "before": {
+            "status": 200,
+            "wall_ms": 6283.2,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 7000.09,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "jpeg_53",
+          "sha256": "881e21abf2c1322dd639349a600015d45cedbe5f773bf1ed7fb3884ac56e4d29",
+          "before": {
+            "status": 200,
+            "wall_ms": 4668.31,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 5868.75,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "blur",
+          "sha256": "3ae87969e30dd2164da1a34e5400916a116058c6999a7ead1e256a589b51515b",
+          "before": {
+            "status": 200,
+            "wall_ms": 5827.5,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 7255.47,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "perspective",
+          "sha256": "cad4d6380f61a164d53c45f024306009f933039ed3c1114ef3334feb8a09a337",
+          "before": {
+            "status": 200,
+            "wall_ms": 6148.58,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 7662.75,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "perspective_blur_53",
+          "sha256": "f8c5e0e337398e75ddaa7bfb20fce3a89709ee16761ceda16bde2eeb39a1a6d2",
+          "before": {
+            "status": 200,
+            "wall_ms": 2226.95,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2446.92,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "partial",
+          "sha256": "b66fa9d6f8620d0b8032e3b284232f257b146e981aa1ed177868bb59c371d439",
+          "before": {
+            "status": 200,
+            "wall_ms": 750.92,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 801.06,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "pdf",
+          "sha256": "7ef898b603c10d20b7e285b3583a46169f50d6f97f925be430dc0dc609a4ec4a",
+          "before": {
+            "status": 200,
+            "wall_ms": 4256.02,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4483.59,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "jpeg_53",
+          "sha256": "85833a0fc5a552cea11dc54c889cc8eb661ee44977d381239d73555355b94a1a",
+          "before": {
+            "status": 200,
+            "wall_ms": 3532.56,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2893.17,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "blur",
+          "sha256": "32ce564d47a3640726af5542b5c35337b6afd7a4969b2c9ab7e91919f0af4257",
+          "before": {
+            "status": 200,
+            "wall_ms": 4507.0,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4750.45,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "perspective",
+          "sha256": "92882753121eff0add11d8535c40fc397535d5f7a8212ea34f6c68cd03237c81",
+          "before": {
+            "status": 200,
+            "wall_ms": 5027.88,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 5227.93,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "perspective_blur_53",
+          "sha256": "bf45e7fc70196d6babb3b153f96203591eb9785acb045b443715daed1e0ba441",
+          "before": {
+            "status": 200,
+            "wall_ms": 4135.92,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 5280.56,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "partial",
+          "sha256": "eadfe0f0d956dde1456949fa3953aeca0f69f59f0d2399faabce2ffbbc9ebc7e",
+          "before": {
+            "status": 200,
+            "wall_ms": 599.98,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 712.08,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "pdf",
+          "sha256": "3b875c8badb3635ce5a7faa579ef7182fc489336e59ae6d76c0ed37cf81db9f7",
+          "before": {
+            "status": 200,
+            "wall_ms": 4171.89,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 5095.92,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "jpeg_53",
+          "sha256": "eeb6c411df4da802e24a24df85d6a17bb7162bb68cefcbece7060dbf622c487b",
+          "before": {
+            "status": 200,
+            "wall_ms": 4424.34,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4062.22,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "blur",
+          "sha256": "fec2d8d60b985458de3864cdb6a72dfab513426a0ab31b3bc896a3fc7b3adb13",
+          "before": {
+            "status": 200,
+            "wall_ms": 4787.98,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 5205.5,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "perspective",
+          "sha256": "021bcf1baf488dee4ae236235f52f1a197ec7eb23ab14bdce8572f82a886fa23",
+          "before": {
+            "status": 200,
+            "wall_ms": 4807.37,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 5220.04,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "perspective_blur_53",
+          "sha256": "8ed3f4df53325220e46daec23a94ae76273b16208c8210072d8a801db6aa7757",
+          "before": {
+            "status": 200,
+            "wall_ms": 2467.97,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2586.39,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "partial",
+          "sha256": "8ba885f7fd7f19eebcb1631490f5a38acb0be5ac395e6ffb4f77d3b2ab453dfb",
+          "before": {
+            "status": 200,
+            "wall_ms": 591.97,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 667.82,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        }
+      ],
+      "metrics": {
+        "before": {
+          "requests": {
+            "200": 29
+          },
+          "latency": {
+            "request_ms": {
+              "p50": 3910.804,
+              "p95": 6106.241,
+              "p99": 6239.988
+            },
+            "ocr_ms": {
+              "p50": 1616.712,
+              "p95": 2393.498,
+              "p99": 3017.318
+            },
+            "inference_ms": {
+              "p50": 2088.484,
+              "p95": 3439.049,
+              "p99": 3699.393
+            }
+          },
+          "field_counts": {
+            "abstentions": 190,
+            "covered": 13
+          },
+          "score_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            6
+          ],
+          "peak_worker_rss_kib": 140720,
+          "active": 0,
+          "peak_active": 2,
+          "shadow": {}
+        },
+        "after": {
+          "requests": {
+            "200": 29
+          },
+          "latency": {
+            "request_ms": {
+              "p50": 4156.806,
+              "p95": 7211.993,
+              "p99": 7612.094
+            },
+            "ocr_ms": {
+              "p50": 1614.563,
+              "p95": 3314.608,
+              "p99": 3626.821
+            },
+            "inference_ms": {
+              "p50": 2243.495,
+              "p95": 3964.522,
+              "p99": 4588.905
+            }
+          },
+          "field_counts": {
+            "abstentions": 188,
+            "covered": 15
+          },
+          "score_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            6
+          ],
+          "peak_worker_rss_kib": 138336,
+          "active": 0,
+          "peak_active": 2,
+          "shadow": {}
+        }
+      }
+    },
+    {
+      "rows": [
+        {
+          "id": "mock_danfse",
+          "profile": "pdf",
+          "sha256": "7861aa95f7869384dff3730dcb5e010ab12cdf192018a7442e0d04738fde3183",
+          "before": {
+            "status": 200,
+            "wall_ms": 3289.56,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3421.85,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "jpeg_53",
+          "sha256": "d57b58bc48ea85b619e92929746317d41c8f923c5428ecb8e01701cb4d02a837",
+          "before": {
+            "status": 200,
+            "wall_ms": 3420.68,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4383.59,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "blur",
+          "sha256": "af95d5bdc3df6018af6761ae34b28ff13f44e6462494f82697709d1c9a3ac5b5",
+          "before": {
+            "status": 200,
+            "wall_ms": 3735.06,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3999.22,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "perspective",
+          "sha256": "3defb3500a624fa953f915584bb407975e34f5c14e79c188fdfe68fc83b17faa",
+          "before": {
+            "status": 200,
+            "wall_ms": 3827.6,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3957.29,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "perspective_blur_53",
+          "sha256": "8d3387697c651f81d5e58a6b835a2672b6069e579a9d2ed4ef82566dc10b95e0",
+          "before": {
+            "status": 200,
+            "wall_ms": 3119.97,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3347.92,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse",
+          "profile": "partial",
+          "sha256": "baf37c507826a9d3eb7bb820f750afcf205719bf6208c5d287b5d40822519afd",
+          "before": {
+            "status": 200,
+            "wall_ms": 607.95,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 675.92,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "pdf",
+          "sha256": "bcf7f89fa61deb6f3fff198425d072d5366c4311d182ff0ee262bb06c3173690",
+          "before": {
+            "status": 200,
+            "wall_ms": 3911.96,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4148.66,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "jpeg_53",
+          "sha256": "b269b96ff504fb846c7919d5179d52197ee6f77fda491692e5da423674727e3f",
+          "before": {
+            "status": 200,
+            "wall_ms": 2576.04,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3067.95,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "blur",
+          "sha256": "f6371d28684f59f4d17b78047126f3f07d65165f2ece6b44fb8143024b5d87a1",
+          "before": {
+            "status": 200,
+            "wall_ms": 2875.92,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2876.04,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "perspective",
+          "sha256": "b434724fc0632636782dc5e288541c7ca5ac1a29946bc4d17a40924116678ca1",
+          "before": {
+            "status": 200,
+            "wall_ms": 3071.84,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3364.1,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_minimo",
+          "profile": "perspective_blur_53",
+          "sha256": "562b86c50ef8c63e3ddde92442d49423793596abe75f0a6d381d1d83137862c8",
+          "before": {
+            "status": 200,
+            "wall_ms": 1056.34,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1346.85,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "pdf",
+          "sha256": "1aa3b4cf931df14ba40ac7fb965db2b0f36f04c8827eeb16e8019aa0cfc32233",
+          "before": {
+            "status": 200,
+            "wall_ms": 5903.26,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 6328.56,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "jpeg_53",
+          "sha256": "881e21abf2c1322dd639349a600015d45cedbe5f773bf1ed7fb3884ac56e4d29",
+          "before": {
+            "status": 200,
+            "wall_ms": 4203.99,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 5293.19,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "blur",
+          "sha256": "3ae87969e30dd2164da1a34e5400916a116058c6999a7ead1e256a589b51515b",
+          "before": {
+            "status": 200,
+            "wall_ms": 5516.21,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 5822.06,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "perspective",
+          "sha256": "cad4d6380f61a164d53c45f024306009f933039ed3c1114ef3334feb8a09a337",
+          "before": {
+            "status": 200,
+            "wall_ms": 6104.77,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 6074.58,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "perspective_blur_53",
+          "sha256": "f8c5e0e337398e75ddaa7bfb20fce3a89709ee16761ceda16bde2eeb39a1a6d2",
+          "before": {
+            "status": 200,
+            "wall_ms": 2051.5,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2067.89,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "mock_danfse_textos_longos",
+          "profile": "partial",
+          "sha256": "b66fa9d6f8620d0b8032e3b284232f257b146e981aa1ed177868bb59c371d439",
+          "before": {
+            "status": 200,
+            "wall_ms": 707.9,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 656.02,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "pdf",
+          "sha256": "7ef898b603c10d20b7e285b3583a46169f50d6f97f925be430dc0dc609a4ec4a",
+          "before": {
+            "status": 200,
+            "wall_ms": 4011.12,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4043.98,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "jpeg_53",
+          "sha256": "85833a0fc5a552cea11dc54c889cc8eb661ee44977d381239d73555355b94a1a",
+          "before": {
+            "status": 200,
+            "wall_ms": 3268.09,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2591.93,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "blur",
+          "sha256": "32ce564d47a3640726af5542b5c35337b6afd7a4969b2c9ab7e91919f0af4257",
+          "before": {
+            "status": 200,
+            "wall_ms": 4472.02,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4588.94,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "perspective",
+          "sha256": "92882753121eff0add11d8535c40fc397535d5f7a8212ea34f6c68cd03237c81",
+          "before": {
+            "status": 200,
+            "wall_ms": 4799.96,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4771.93,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "perspective_blur_53",
+          "sha256": "bf45e7fc70196d6babb3b153f96203591eb9785acb045b443715daed1e0ba441",
+          "before": {
+            "status": 200,
+            "wall_ms": 4123.84,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4530.48,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_especial",
+          "profile": "partial",
+          "sha256": "eadfe0f0d956dde1456949fa3953aeca0f69f59f0d2399faabce2ffbbc9ebc7e",
+          "before": {
+            "status": 200,
+            "wall_ms": 624.02,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 635.93,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "pdf",
+          "sha256": "3b875c8badb3635ce5a7faa579ef7182fc489336e59ae6d76c0ed37cf81db9f7",
+          "before": {
+            "status": 200,
+            "wall_ms": 4243.86,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4196.01,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "jpeg_53",
+          "sha256": "eeb6c411df4da802e24a24df85d6a17bb7162bb68cefcbece7060dbf622c487b",
+          "before": {
+            "status": 200,
+            "wall_ms": 4159.96,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 3439.91,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "blur",
+          "sha256": "fec2d8d60b985458de3864cdb6a72dfab513426a0ab31b3bc896a3fc7b3adb13",
+          "before": {
+            "status": 200,
+            "wall_ms": 4367.93,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4587.89,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "perspective",
+          "sha256": "021bcf1baf488dee4ae236235f52f1a197ec7eb23ab14bdce8572f82a886fa23",
+          "before": {
+            "status": 200,
+            "wall_ms": 4607.93,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4548.0,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "perspective_blur_53",
+          "sha256": "8ed3f4df53325220e46daec23a94ae76273b16208c8210072d8a801db6aa7757",
+          "before": {
+            "status": 200,
+            "wall_ms": 2268.02,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2343.98,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        },
+        {
+          "id": "nfse_v102_padrao",
+          "profile": "partial",
+          "sha256": "8ba885f7fd7f19eebcb1631490f5a38acb0be5ac395e6ffb4f77d3b2ab453dfb",
+          "before": {
+            "status": 200,
+            "wall_ms": 600.0,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 679.97,
+            "outcome": "correct_blank",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": true,
+          "same_box": true,
+          "same_other_fields": true
+        }
+      ],
+      "metrics": {
+        "after": {
+          "requests": {
+            "200": 29
+          },
+          "latency": {
+            "request_ms": {
+              "p50": 3912.864,
+              "p95": 6029.08,
+              "p99": 6283.586
+            },
+            "ocr_ms": {
+              "p50": 1647.657,
+              "p95": 2442.182,
+              "p99": 2714.361
+            },
+            "inference_ms": {
+              "p50": 2156.933,
+              "p95": 3524.859,
+              "p99": 3570.119
+            }
+          },
+          "field_counts": {
+            "abstentions": 188,
+            "covered": 15
+          },
+          "score_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            6
+          ],
+          "peak_worker_rss_kib": 138076,
+          "active": 0,
+          "peak_active": 2,
+          "shadow": {}
+        },
+        "before": {
+          "requests": {
+            "200": 29
+          },
+          "latency": {
+            "request_ms": {
+              "p50": 3689.943,
+              "p95": 5859.502,
+              "p99": 6059.448
+            },
+            "ocr_ms": {
+              "p50": 1488.652,
+              "p95": 2499.335,
+              "p99": 2707.024
+            },
+            "inference_ms": {
+              "p50": 2000.74,
+              "p95": 3442.046,
+              "p99": 3543.782
+            }
+          },
+          "field_counts": {
+            "abstentions": 190,
+            "covered": 13
+          },
+          "score_bins": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            6
+          ],
+          "peak_worker_rss_kib": 138308,
+          "active": 0,
+          "peak_active": 2,
+          "shadow": {}
+        }
+      }
+    }
+  ],
+  "by_profile": {
+    "pdf": {
+      "before": {
+        "requests": 10,
+        "p95_ms": 6283.2,
+        "failed": 0,
+        "correct": 8,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 10,
+        "p95_ms": 7000.09,
+        "failed": 0,
+        "correct": 8,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "jpeg_53": {
+      "before": {
+        "requests": 10,
+        "p95_ms": 4668.31,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 10,
+        "p95_ms": 5868.75,
+        "failed": 0,
+        "correct": 4,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "blur": {
+      "before": {
+        "requests": 10,
+        "p95_ms": 5827.5,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 10,
+        "p95_ms": 7255.47,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "perspective": {
+      "before": {
+        "requests": 10,
+        "p95_ms": 6148.58,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 10,
+        "p95_ms": 7662.75,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "perspective_blur_53": {
+      "before": {
+        "requests": 10,
+        "p95_ms": 4135.92,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 10,
+        "p95_ms": 5280.56,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 2,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "partial": {
+      "before": {
+        "requests": 8,
+        "p95_ms": 771.12,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 8,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 8,
+        "p95_ms": 801.06,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 8,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    }
+  },
+  "verification": {
+    "protocol_commit": "a24fc21ab1ef4e2ee68ccf347ae716f6dbebc766",
+    "paired_requests": 116,
+    "unique_inputs": 29,
+    "jpeg_gains": [
+      [
+        "nfse_v102_especial",
+        "jpeg_53"
+      ],
+      [
+        "nfse_v102_padrao",
+        "jpeg_53"
+      ]
+    ],
+    "lost": [],
+    "incorrect": [],
+    "negatives": 18,
+    "blank": 18,
+    "meets": false,
+    "lean_python_passed": 61,
+    "reproduced_annotations": 29,
+    "reproduced_jpeg_hashes": 24
+  },
+  "trace_misses": [
+    {
+      "id": "mock_danfse",
+      "profile": "jpeg_53",
+      "first_loss": "confirmation",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "mock_danfse",
+      "profile": "blur",
+      "first_loss": "localization",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "mock_danfse",
+      "profile": "perspective",
+      "first_loss": "isolation",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "mock_danfse",
+      "profile": "perspective_blur_53",
+      "first_loss": "missing_labels",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "mock_danfse_textos_longos",
+      "profile": "jpeg_53",
+      "first_loss": "confirmation",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "mock_danfse_textos_longos",
+      "profile": "blur",
+      "first_loss": "missing_labels",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "mock_danfse_textos_longos",
+      "profile": "perspective",
+      "first_loss": "isolation",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "mock_danfse_textos_longos",
+      "profile": "perspective_blur_53",
+      "first_loss": "pilot_not_invoked",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": false
+    },
+    {
+      "id": "nfse_v102_especial",
+      "profile": "blur",
+      "first_loss": "localization",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "nfse_v102_especial",
+      "profile": "perspective",
+      "first_loss": "isolation",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "nfse_v102_especial",
+      "profile": "perspective_blur_53",
+      "first_loss": "missing_labels",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "nfse_v102_padrao",
+      "profile": "blur",
+      "first_loss": "localization",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "nfse_v102_padrao",
+      "profile": "perspective",
+      "first_loss": "isolation",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": true
+    },
+    {
+      "id": "nfse_v102_padrao",
+      "profile": "perspective_blur_53",
+      "first_loss": "pilot_not_invoked",
+      "outcome": "abstained",
+      "http": "abstained",
+      "page_hint": false
+    }
+  ],
+  "runtime": {
+    "go": "1.26.0",
+    "python": "3.12.14",
+    "tesseract": "5.5.0",
+    "opencv": "5.1.0",
+    "pillow": "13.0.0",
+    "workers": 2,
+    "concurrent_http": 2,
+    "cgroup_cpu": 2
+  }
+}
