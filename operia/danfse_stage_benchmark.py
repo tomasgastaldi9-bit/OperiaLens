@@ -127,8 +127,8 @@ def trace(content, truth):
             current_run["ocr_failed"] = True
             raise
 
-    def capture_inspect(tokens):
-        ambiguous, location = inspect(tokens)
+    def capture_inspect(tokens, **kwargs):
+        ambiguous, location = inspect(tokens, **kwargs)
         if current_run is not None:
             current_run["scans"].append(dict(psm=last_read, ambiguous=ambiguous,
                                              region=location is not None, **labels(tokens)))

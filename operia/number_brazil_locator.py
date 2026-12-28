@@ -53,13 +53,14 @@ def horizontal_cell(anchor, neighbor):
     return [right + .5 * height, top - .27 * height, neighbor[0] - .6 * height, bottom + .25 * height]
 
 
-def vertical_cell(anchor, neighbor, below):
+def vertical_cell(anchor, neighbor, below, *, restored=False):
     left, _, right, bottom = anchor
     height = bottom - anchor[1]
     if neighbor[0] <= right or not .8 * height <= below[1] - bottom <= 8 * height:
         return None
-    return [left - .6 * height, bottom + .22 * height, min(left + 26 * height, neighbor[0] - height),
-            min(below[1] - .55 * height, bottom + 3.4 * height)]
+    upper_margin, lower_margin = (.10, .25) if restored else (.22, .55)
+    return [left - .6 * height, bottom + upper_margin * height, min(left + 26 * height, neighbor[0] - height),
+            min(below[1] - lower_margin * height, bottom + 3.4 * height)]
 
 
 def danfe_vertical_regions(rows, titles, access):
@@ -120,7 +121,7 @@ def danfe_unlabeled_regions(rows, titles, access):
     return regions
 
 
-def inspect_header(tokens):
+def inspect_header(tokens, *, restored_service=False):
     rows = [(fold(text), spans) for text, spans in located_rows(tokens)]
     titles = [(match[0].replace("-", ""), evidence(spans, *match.span()))
               for text, spans in rows for match in TITLE.finditer(text)]
@@ -155,7 +156,8 @@ def inspect_header(tokens):
                      for box in matches(next_text, next_spans, SERVICE_BELOW)
                      if abs(box[0] - anchor[0]) <= 2 * (anchor[3] - anchor[1])]
         if neighbors and following:
-            region = vertical_cell(anchor, min(neighbors), min(following, key=lambda box: box[1]))
+            region = vertical_cell(anchor, min(neighbors), min(following, key=lambda box: box[1]),
+                                   restored=restored_service)
     if region is None:
         return False, None
     left, top, right, bottom = region
@@ -403,6 +405,17 @@ def locate_marked_jpeg(raster, read):
     return focused_danfe_region(tokens, marked=True)
 
 
+def restore_service_crop(crop, *, iterations=4):
+    """Recover narrow strokes with a bounded Richardson–Lucy update."""
+    ink = (255 - np.asarray(crop, dtype=np.float32)) / 255
+    estimate = np.maximum(ink, .0001)
+    for _ in range(iterations):
+        blurred = cv2.GaussianBlur(estimate, (0, 0), .65)
+        ratio = ink / np.maximum(blurred, .0001)
+        estimate *= cv2.GaussianBlur(ratio, (0, 0), .65)
+    return Image.fromarray(np.rint(255 * (1 - np.clip(estimate, 0, 1))).astype(np.uint8))
+
+
 def reread_small_service_header(raster, read):
     crop = raster.crop((0, 0, raster.width, ceil(.182 * raster.height)))
     for scale in (2, 3):
@@ -415,7 +428,18 @@ def reread_small_service_header(raster, read):
             return None
         if location:
             return reread_region(raster, *location, read, service_band=True)
-    return None
+
+    restored = restore_service_crop(crop)
+    image = restored.resize((crop.width * 3, crop.height * 3), Image.Resampling.LANCZOS)
+    tokens = canonical(read(image, 6), raster.width * 3, raster.height * 3)
+    ambiguous, location = inspect_header(tokens, restored_service=True)
+    if ambiguous or location is None or location[0] != "danfse":
+        return None
+    if location[1][3] > crop.height / raster.height * SIZE[1]:
+        return None
+    enhanced = raster.copy()
+    enhanced.paste(restored, (0, 0))
+    return reread_region(enhanced, *location, read, jpeg_confirmation=True)
 
 
 def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False,
