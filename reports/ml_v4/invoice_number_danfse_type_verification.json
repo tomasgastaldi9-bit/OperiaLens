@@ -1,0 +1,3370 @@
+{
+  "protocol_commit": "d2be0d2ec9d116bf61d7bee3b1221f5a1d18cf2f",
+  "comparison_commit": "a0afbe2",
+  "initial_trial": {
+    "protocol_commit": "4553508a1e941476436cd0a29a544b5e819be4c0",
+    "http": {
+      "before": {
+        "requests": 60,
+        "p95_ms": 3935.91,
+        "failed": 0,
+        "correct": 24,
+        "correct_blanks": 10,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 60,
+        "p95_ms": 5843.96,
+        "failed": 0,
+        "correct": 28,
+        "correct_blanks": 10,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "tesseract": "5.5.0",
+    "pillow": "13.0.0",
+    "workers": 2,
+    "erp_python": "3.10.22",
+    "erp_reportlab": "3.6.13",
+    "erp_pillow": "12.3.0",
+    "erp_libreoffice": "26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212",
+    "opencv": "5.1.0",
+    "omp_thread_limit": 1,
+    "omp_num_threads": 1,
+    "openblas_num_threads": 1,
+    "mkl_num_threads": 1,
+    "poppler": "25.03.0",
+    "cpu_quota": 2
+  },
+  "verification": {
+    "lean_python_passed": 59,
+    "http_requests": 232,
+    "differences": {
+      "service_transfer": [
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "jpeg_tilt_+3",
+          "sha256": "c05d61c56e2fca96d2d547f6a97111778e34b86fc3275c3addba6487b0189e30",
+          "before": {
+            "status": 200,
+            "wall_ms": 3147.96,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2178.07,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_tilt_-3",
+          "sha256": "7901512148ceb8805a7e6ab8dae6d0b59a02c091143f61da435769cd99903ece",
+          "before": {
+            "status": 200,
+            "wall_ms": 3879.97,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4031.93,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "jpeg_tilt_+3",
+          "sha256": "c05d61c56e2fca96d2d547f6a97111778e34b86fc3275c3addba6487b0189e30",
+          "before": {
+            "status": 200,
+            "wall_ms": 3188.03,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2207.85,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_tilt_-3",
+          "sha256": "7901512148ceb8805a7e6ab8dae6d0b59a02c091143f61da435769cd99903ece",
+          "before": {
+            "status": 200,
+            "wall_ms": 3935.95,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 4338.62,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        }
+      ],
+      "goods_tilt": [],
+      "regression": [],
+      "service_holdout": []
+    }
+  },
+  "tilted": {
+    "before": 12,
+    "after": 16,
+    "rounds": [
+      [
+        6,
+        8
+      ],
+      [
+        6,
+        8
+      ]
+    ],
+    "new_captures": [
+      [
+        "helvio-nfse_rtc_valid",
+        "jpeg_tilt_-3"
+      ],
+      [
+        "helvio-nfse_tomador_cpf",
+        "jpeg_tilt_+3"
+      ]
+    ]
+  },
+  "http": {
+    "service_transfer": {
+      "rounds": [
+        {
+          "rows": [
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "pdf",
+              "sha256": "7a338560e1c4b7863aa64b5ac2435718c0518271c9015ddb9f42bd878c82fa46",
+              "before": {
+                "status": 200,
+                "wall_ms": 3267.74,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2910.48,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_64",
+              "sha256": "e41600bcf0f65ed4b5a746b1bfc9c405d1782cdf1106227ef3b0191dd58db502",
+              "before": {
+                "status": 200,
+                "wall_ms": 3793.99,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3606.07,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_53",
+              "sha256": "f7e022a2d38b081c15ee2ac7fac1c80285e295fec7f48f1f0665b4ca5dc7d526",
+              "before": {
+                "status": 200,
+                "wall_ms": 2948.65,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2951.82,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "4ba1907f8c4dc884eb43d37660755cc8abdbd249b221bd86f5c76b4711050e5c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2255.8,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2215.77,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "58abbc3094a5cfbb387f9c7537dc168e392fab4764000017089104958e25f1c5",
+              "before": {
+                "status": 200,
+                "wall_ms": 2239.91,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2232.01,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "partial",
+              "sha256": "66fd128e0e654fadf4b270e4e4f5ebf0f12b191262fab0107a4861f70695e904",
+              "before": {
+                "status": 200,
+                "wall_ms": 551.17,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 516.04,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "pdf",
+              "sha256": "ec3db8792d9d0c2241f3d9a4311aecb5741946007a14967549a0e1917dd2718b",
+              "before": {
+                "status": 200,
+                "wall_ms": 3139.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3003.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_64",
+              "sha256": "df6c853ee704226b980957668d4fefd7062a5686d85603dc439351dfbab3c581",
+              "before": {
+                "status": 200,
+                "wall_ms": 3284.05,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3272.14,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_53",
+              "sha256": "62703fb0e6b22eb4c43ca7fcc4fe368bf2b652a44c5a62a05bafc3b4dcb2ee7a",
+              "before": {
+                "status": 200,
+                "wall_ms": 2975.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2987.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "f0f5aabccb080cd9d2c99430deffbee82822c53696688bfc16a9d1eb0a0868a2",
+              "before": {
+                "status": 200,
+                "wall_ms": 2127.79,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2103.81,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "798b4bdc413259f8f82f851d032fb3e6d3fde04eac23902577455b36b21db24c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2059.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2103.89,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "partial",
+              "sha256": "ebd5db9663eaad444121229c267e44b335bad07d1a40b41ac88ab5c80064e974",
+              "before": {
+                "status": 200,
+                "wall_ms": 556.06,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 632.13,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "pdf",
+              "sha256": "308d7fe0076133ecbd8d43875b7e91f0505b83c2b59ad4e1bfa94233abf40597",
+              "before": {
+                "status": 200,
+                "wall_ms": 3143.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3103.78,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_64",
+              "sha256": "b4fd64add161228592acff9b802c072f3b2d63e0a4112b3de9beaf528c84c658",
+              "before": {
+                "status": 200,
+                "wall_ms": 3267.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3189.28,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_53",
+              "sha256": "eb4b9ee9ff21744b7de46522eeeb7286fe38c16760cc453fbea119d29a1ed025",
+              "before": {
+                "status": 200,
+                "wall_ms": 2739.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2689.89,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "2255750657cf05733b44a45eacac2410775fd57b6dbbfa5480dc7817f40323e5",
+              "before": {
+                "status": 200,
+                "wall_ms": 2228.08,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2231.06,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "c05d61c56e2fca96d2d547f6a97111778e34b86fc3275c3addba6487b0189e30",
+              "before": {
+                "status": 200,
+                "wall_ms": 3147.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2178.07,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "partial",
+              "sha256": "be79f3258c47b80ae22ad248b84873fa13a7ed01ae8d39253f86fea86329b71f",
+              "before": {
+                "status": 200,
+                "wall_ms": 339.89,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 339.49,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "pdf",
+              "sha256": "7ee4b4bcfa5df20220372dc2798f06904b34415e9ff7c37b298b975d62080679",
+              "before": {
+                "status": 200,
+                "wall_ms": 2788.04,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2787.97,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_64",
+              "sha256": "e07b648d2104bef4155ec0dc6c5136e7795a390293e0d98f91825ec32287cbcc",
+              "before": {
+                "status": 200,
+                "wall_ms": 2399.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2255.92,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_53",
+              "sha256": "74d95246f6d2a311a481b4743cf5b42b376d1d7778d5e5e6a2a0e6b16d5ca92a",
+              "before": {
+                "status": 200,
+                "wall_ms": 2147.81,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2123.9,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "492f6d5b94e76a09f03e2345a12b4431a43020eacb08ed34650283823017b21b",
+              "before": {
+                "status": 200,
+                "wall_ms": 6116.05,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 5731.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "6a33466316c020981bc3802896689fd3d8f47d7af7a01ef00a06537d8bfd369d",
+              "before": {
+                "status": 200,
+                "wall_ms": 3600.13,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4387.97,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "partial",
+              "sha256": "f6f3e202f38276f7e6954175a6be5973b300a9f50754534c49badbd735f9297a",
+              "before": {
+                "status": 200,
+                "wall_ms": 551.87,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 571.96,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "pdf",
+              "sha256": "275a754932ffd1cee97bc3a0a56ee1c034feeb63a0fbed67f440abf89da3a209",
+              "before": {
+                "status": 200,
+                "wall_ms": 4232.01,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3719.94,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_64",
+              "sha256": "7f5e1f198bc225c815cc061212dcf5e223d49f2b85da9fd48dceec7730a7325f",
+              "before": {
+                "status": 200,
+                "wall_ms": 3903.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4036.05,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_53",
+              "sha256": "ef28c7790254052021342508b07c4e15cb3e6a5133e80b90ac5a9838dc9e5bb5",
+              "before": {
+                "status": 200,
+                "wall_ms": 3547.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3527.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "7901512148ceb8805a7e6ab8dae6d0b59a02c091143f61da435769cd99903ece",
+              "before": {
+                "status": 200,
+                "wall_ms": 3879.97,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4031.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "041adf91805e09281605cebce7171c47a3e52c3eba47444ce79e740173250ae4",
+              "before": {
+                "status": 200,
+                "wall_ms": 2679.92,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2467.95,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "partial",
+              "sha256": "66dbb3c1d66590b117964a8c155423e7e2c649a811e2ed102401a140a2a514ca",
+              "before": {
+                "status": 200,
+                "wall_ms": 427.88,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 307.98,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "before": {
+              "requests": {
+                "200": 30
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2745.382,
+                  "p95": 4183.815,
+                  "p99": 6067.872
+                },
+                "ocr_ms": {
+                  "p50": 974.131,
+                  "p95": 1454.871,
+                  "p99": 1853.135
+                },
+                "inference_ms": {
+                  "p50": 1655.278,
+                  "p95": 2626.802,
+                  "p99": 5025.096
+                }
+              },
+              "field_counts": {
+                "abstentions": 183,
+                "covered": 27
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                15
+              ],
+              "peak_worker_rss_kib": 124244,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "after": {
+              "requests": {
+                "200": 30
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2646.253,
+                  "p95": 4341.606,
+                  "p99": 5685.314
+                },
+                "ocr_ms": {
+                  "p50": 959.903,
+                  "p95": 1290.994,
+                  "p99": 1407.413
+                },
+                "inference_ms": {
+                  "p50": 1443.741,
+                  "p95": 3317.274,
+                  "p99": 4713.355
+                }
+              },
+              "field_counts": {
+                "abstentions": 181,
+                "covered": 29
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                15
+              ],
+              "peak_worker_rss_kib": 123880,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 30,
+            "p95_ms": 4232.01,
+            "failed": 0,
+            "correct": 12,
+            "correct_blanks": 5,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 30,
+            "p95_ms": 4387.97,
+            "failed": 0,
+            "correct": 14,
+            "correct_blanks": 5,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        },
+        {
+          "rows": [
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "pdf",
+              "sha256": "7a338560e1c4b7863aa64b5ac2435718c0518271c9015ddb9f42bd878c82fa46",
+              "before": {
+                "status": 200,
+                "wall_ms": 2856.21,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2764.08,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_64",
+              "sha256": "e41600bcf0f65ed4b5a746b1bfc9c405d1782cdf1106227ef3b0191dd58db502",
+              "before": {
+                "status": 200,
+                "wall_ms": 3568.13,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3264.04,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_53",
+              "sha256": "f7e022a2d38b081c15ee2ac7fac1c80285e295fec7f48f1f0665b4ca5dc7d526",
+              "before": {
+                "status": 200,
+                "wall_ms": 3087.84,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2779.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "4ba1907f8c4dc884eb43d37660755cc8abdbd249b221bd86f5c76b4711050e5c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2411.5,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2179.53,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "58abbc3094a5cfbb387f9c7537dc168e392fab4764000017089104958e25f1c5",
+              "before": {
+                "status": 200,
+                "wall_ms": 2239.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2259.99,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "partial",
+              "sha256": "66fd128e0e654fadf4b270e4e4f5ebf0f12b191262fab0107a4861f70695e904",
+              "before": {
+                "status": 200,
+                "wall_ms": 560.01,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 559.89,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "pdf",
+              "sha256": "ec3db8792d9d0c2241f3d9a4311aecb5741946007a14967549a0e1917dd2718b",
+              "before": {
+                "status": 200,
+                "wall_ms": 2979.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3067.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_64",
+              "sha256": "df6c853ee704226b980957668d4fefd7062a5686d85603dc439351dfbab3c581",
+              "before": {
+                "status": 200,
+                "wall_ms": 3188.02,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3304.03,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_53",
+              "sha256": "62703fb0e6b22eb4c43ca7fcc4fe368bf2b652a44c5a62a05bafc3b4dcb2ee7a",
+              "before": {
+                "status": 200,
+                "wall_ms": 2924.05,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3023.93,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "f0f5aabccb080cd9d2c99430deffbee82822c53696688bfc16a9d1eb0a0868a2",
+              "before": {
+                "status": 200,
+                "wall_ms": 2288.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2200.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "798b4bdc413259f8f82f851d032fb3e6d3fde04eac23902577455b36b21db24c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2155.88,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2107.95,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "partial",
+              "sha256": "ebd5db9663eaad444121229c267e44b335bad07d1a40b41ac88ab5c80064e974",
+              "before": {
+                "status": 200,
+                "wall_ms": 591.76,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 519.73,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "pdf",
+              "sha256": "308d7fe0076133ecbd8d43875b7e91f0505b83c2b59ad4e1bfa94233abf40597",
+              "before": {
+                "status": 200,
+                "wall_ms": 3264.12,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3015.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_64",
+              "sha256": "b4fd64add161228592acff9b802c072f3b2d63e0a4112b3de9beaf528c84c658",
+              "before": {
+                "status": 200,
+                "wall_ms": 3455.99,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3044.27,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_53",
+              "sha256": "eb4b9ee9ff21744b7de46522eeeb7286fe38c16760cc453fbea119d29a1ed025",
+              "before": {
+                "status": 200,
+                "wall_ms": 2843.84,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2816.0,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "2255750657cf05733b44a45eacac2410775fd57b6dbbfa5480dc7817f40323e5",
+              "before": {
+                "status": 200,
+                "wall_ms": 2319.88,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2308.04,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "c05d61c56e2fca96d2d547f6a97111778e34b86fc3275c3addba6487b0189e30",
+              "before": {
+                "status": 200,
+                "wall_ms": 3188.03,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2207.85,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "partial",
+              "sha256": "be79f3258c47b80ae22ad248b84873fa13a7ed01ae8d39253f86fea86329b71f",
+              "before": {
+                "status": 200,
+                "wall_ms": 376.04,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 335.79,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "pdf",
+              "sha256": "7ee4b4bcfa5df20220372dc2798f06904b34415e9ff7c37b298b975d62080679",
+              "before": {
+                "status": 200,
+                "wall_ms": 3047.9,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2748.16,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_64",
+              "sha256": "e07b648d2104bef4155ec0dc6c5136e7795a390293e0d98f91825ec32287cbcc",
+              "before": {
+                "status": 200,
+                "wall_ms": 2527.86,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2312.03,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_53",
+              "sha256": "74d95246f6d2a311a481b4743cf5b42b376d1d7778d5e5e6a2a0e6b16d5ca92a",
+              "before": {
+                "status": 200,
+                "wall_ms": 2267.93,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2187.81,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "492f6d5b94e76a09f03e2345a12b4431a43020eacb08ed34650283823017b21b",
+              "before": {
+                "status": 200,
+                "wall_ms": 5876.09,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 5735.89,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "6a33466316c020981bc3802896689fd3d8f47d7af7a01ef00a06537d8bfd369d",
+              "before": {
+                "status": 200,
+                "wall_ms": 3548.04,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4499.97,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "partial",
+              "sha256": "f6f3e202f38276f7e6954175a6be5973b300a9f50754534c49badbd735f9297a",
+              "before": {
+                "status": 200,
+                "wall_ms": 563.9,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 580.86,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "pdf",
+              "sha256": "275a754932ffd1cee97bc3a0a56ee1c034feeb63a0fbed67f440abf89da3a209",
+              "before": {
+                "status": 200,
+                "wall_ms": 3848.08,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3708.45,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_64",
+              "sha256": "7f5e1f198bc225c815cc061212dcf5e223d49f2b85da9fd48dceec7730a7325f",
+              "before": {
+                "status": 200,
+                "wall_ms": 3919.93,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4004.6,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_53",
+              "sha256": "ef28c7790254052021342508b07c4e15cb3e6a5133e80b90ac5a9838dc9e5bb5",
+              "before": {
+                "status": 200,
+                "wall_ms": 3671.88,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3711.35,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "7901512148ceb8805a7e6ab8dae6d0b59a02c091143f61da435769cd99903ece",
+              "before": {
+                "status": 200,
+                "wall_ms": 3935.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4338.62,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "041adf91805e09281605cebce7171c47a3e52c3eba47444ce79e740173250ae4",
+              "before": {
+                "status": 200,
+                "wall_ms": 2643.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2884.07,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "partial",
+              "sha256": "66dbb3c1d66590b117964a8c155423e7e2c649a811e2ed102401a140a2a514ca",
+              "before": {
+                "status": 200,
+                "wall_ms": 315.97,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 427.76,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "after": {
+              "requests": {
+                "200": 30
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2720.503,
+                  "p95": 4457.093,
+                  "p99": 5691.217
+                },
+                "ocr_ms": {
+                  "p50": 961.428,
+                  "p95": 1375.698,
+                  "p99": 1390.68
+                },
+                "inference_ms": {
+                  "p50": 1448.044,
+                  "p95": 3381.342,
+                  "p99": 4617.572
+                }
+              },
+              "field_counts": {
+                "abstentions": 181,
+                "covered": 29
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                15
+              ],
+              "peak_worker_rss_kib": 124168,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "before": {
+              "requests": {
+                "200": 30
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2811.599,
+                  "p95": 3887.746,
+                  "p99": 5831.711
+                },
+                "ocr_ms": {
+                  "p50": 983.372,
+                  "p95": 1380.316,
+                  "p99": 1427.402
+                },
+                "inference_ms": {
+                  "p50": 1654.187,
+                  "p95": 2599.364,
+                  "p99": 4769.329
+                }
+              },
+              "field_counts": {
+                "abstentions": 183,
+                "covered": 27
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                15
+              ],
+              "peak_worker_rss_kib": 124344,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 30,
+            "p95_ms": 3935.95,
+            "failed": 0,
+            "correct": 12,
+            "correct_blanks": 5,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 30,
+            "p95_ms": 4499.97,
+            "failed": 0,
+            "correct": 14,
+            "correct_blanks": 5,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        }
+      ],
+      "before": {
+        "requests": 60,
+        "p95_ms": 3935.95,
+        "failed": 0,
+        "correct": 24,
+        "correct_blanks": 10,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 60,
+        "p95_ms": 4387.97,
+        "failed": 0,
+        "correct": 28,
+        "correct_blanks": 10,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "goods_tilt": {
+      "rounds": [
+        {
+          "rows": [
+            {
+              "id": "danfe_default",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "6c25e756bce81d0661b0d2d050118bf68f13f3ebfba0b612b93c93f90d17fc47",
+              "before": {
+                "status": 200,
+                "wall_ms": 3161.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3210.58,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_default",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "f39a4d0bd5acb657e53f169780bc7a42b418a654c09ed3a6d5a7a549b401cab4",
+              "before": {
+                "status": 200,
+                "wall_ms": 3072.49,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3090.37,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "4be037a211d93291433bfad3fe9ac7c5fcaf88763c625ea1f1dd72a1dd13c4e8",
+              "before": {
+                "status": 200,
+                "wall_ms": 2172.93,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2507.76,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "157122e30fb48f9df00b59428a699399d7e3f5f9f2bccd467b4e22f1a06166a8",
+              "before": {
+                "status": 200,
+                "wall_ms": 2120.04,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2459.89,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "c364334f015277437e78f0cf8bfbe17a9b473586b25270840295ceee4b56ae53",
+              "before": {
+                "status": 200,
+                "wall_ms": 3564.02,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3584.3,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "b494f5c8711302d3e35ef118ac6ab8d4b71a896d6bda2b536e48253bd547258f",
+              "before": {
+                "status": 200,
+                "wall_ms": 3415.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3459.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "9ed65d39603d05cc2a81c8145ddf9bc7a8619f881c6395779781da028e085165",
+              "before": {
+                "status": 200,
+                "wall_ms": 4091.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4000.04,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "82c0e339b2ced8fc3dea75ebfd6cfc68d0bb7e3823ea5d988c513a288ea495a7",
+              "before": {
+                "status": 200,
+                "wall_ms": 4080.07,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3819.54,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "before": {
+              "requests": {
+                "200": 8
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 3120.685,
+                  "p95": 4044.634,
+                  "p99": 4044.634
+                },
+                "ocr_ms": {
+                  "p50": 1136.204,
+                  "p95": 1504.04,
+                  "p99": 1504.04
+                },
+                "inference_ms": {
+                  "p50": 2138.38,
+                  "p95": 2566.638,
+                  "p99": 2566.638
+                }
+              },
+              "field_counts": {
+                "abstentions": 53,
+                "covered": 3
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "peak_worker_rss_kib": 117396,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "after": {
+              "requests": {
+                "200": 8
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 3168.151,
+                  "p95": 3953.066,
+                  "p99": 3953.066
+                },
+                "ocr_ms": {
+                  "p50": 1229.465,
+                  "p95": 1410.921,
+                  "p99": 1410.921
+                },
+                "inference_ms": {
+                  "p50": 2166.746,
+                  "p95": 2526.786,
+                  "p99": 2526.786
+                }
+              },
+              "field_counts": {
+                "abstentions": 53,
+                "covered": 3
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "peak_worker_rss_kib": 116644,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 8,
+            "p95_ms": 4091.95,
+            "failed": 0,
+            "correct": 0,
+            "correct_blanks": 0,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 8,
+            "p95_ms": 4000.04,
+            "failed": 0,
+            "correct": 0,
+            "correct_blanks": 0,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        }
+      ],
+      "before": {
+        "requests": 8,
+        "p95_ms": 4091.95,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 0,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 8,
+        "p95_ms": 4000.04,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 0,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "regression": {
+      "rounds": [
+        {
+          "rows": [
+            {
+              "id": "danfe_default",
+              "profile": "pdf",
+              "sha256": "3e6dd29059a2528320b77dbdbaf62c9e950d306de38cd61189f146bbb4db0ae0",
+              "before": {
+                "status": 200,
+                "wall_ms": 2977.54,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2755.71,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_default",
+              "profile": "jpeg_64",
+              "sha256": "ef4056c27d41de59f93d14ecd307c3e1a69fca228d5c066e5580e2c368135d38",
+              "before": {
+                "status": 200,
+                "wall_ms": 2343.41,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2173.01,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_default",
+              "profile": "jpeg_53",
+              "sha256": "8d005abc1c432147000b0a90fbf4ff9d9149a5a0ee2235c0475901de94582327",
+              "before": {
+                "status": 200,
+                "wall_ms": 1449.17,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1354.16,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_default",
+              "profile": "partial",
+              "sha256": "84f743f5e41da69f58041971ff8bd663bb5b2f3e8c42ab899336736270a5ec3b",
+              "before": {
+                "status": 200,
+                "wall_ms": 360.04,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 363.8,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "pdf",
+              "sha256": "2e44076eb517e4d81d1cdca2751fd7ec3b2e8ad9cdaa89d6b66391ebad6af01d",
+              "before": {
+                "status": 200,
+                "wall_ms": 3411.91,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3115.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "jpeg_64",
+              "sha256": "410c1d0ffa77475d960df719460baae75a23e0c7ee0a7e90f0169340473e1ddc",
+              "before": {
+                "status": 200,
+                "wall_ms": 2152.07,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2051.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "jpeg_53",
+              "sha256": "6a8064d33e1d2bf974d6c647f8507104d1c3801adedf10f563a70728d6a47176",
+              "before": {
+                "status": 200,
+                "wall_ms": 1859.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1775.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "partial",
+              "sha256": "2ed9f482c23d540c8049465b04952bf2766aa5110d39ec10d560bd56c6844554",
+              "before": {
+                "status": 200,
+                "wall_ms": 351.95,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 360.04,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "pdf",
+              "sha256": "fd46c097f5484c7760a520e68d6d405b6d4bf9528a2eb77954beaf398ae94e73",
+              "before": {
+                "status": 200,
+                "wall_ms": 3152.36,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2995.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "jpeg_64",
+              "sha256": "3d31da7bce49a923211d7bc6bc49c635f3132c6f4434d81d0540d1fc0424b8d8",
+              "before": {
+                "status": 200,
+                "wall_ms": 1227.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1115.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "jpeg_53",
+              "sha256": "de739ed6f1b7a9719594fd3702b11fcbc9dff971b1ebcc03497c716d33cbc611",
+              "before": {
+                "status": 200,
+                "wall_ms": 2695.89,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2575.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "partial",
+              "sha256": "d86c9cad8ba092cb321d79f19834d6aee2a66d5e0eb4c9a5c71123ba750db41a",
+              "before": {
+                "status": 200,
+                "wall_ms": 403.53,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 361.49,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "pdf",
+              "sha256": "03499988bcf55ebec71f9db8f6775263f92b9ee37ddf843faf0c5bf0ddc9567c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2836.12,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2799.4,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "jpeg_64",
+              "sha256": "b352ec25c178c99ca5b6e85d71104fe6849bf97273f9d03a613c448eaeb7a71b",
+              "before": {
+                "status": 200,
+                "wall_ms": 2032.05,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2031.9,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "jpeg_53",
+              "sha256": "92bfcf60ca5b4073e50e61350e2e2322c832130ebe3c80ebde160d4f79966928",
+              "before": {
+                "status": 200,
+                "wall_ms": 1627.85,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1598.92,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "partial",
+              "sha256": "16ae7aadcec1c4809034586a9c7b9806ce45c8d2a17aefda256bcbf74619c482",
+              "before": {
+                "status": 200,
+                "wall_ms": 347.93,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 323.94,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_hom",
+              "profile": "pdf",
+              "sha256": "17f82b6a6b432a765904fd5314034bbb8da8e05f641a9984eae9244bc453e343",
+              "before": {
+                "status": 200,
+                "wall_ms": 3203.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3252.01,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_hom",
+              "profile": "jpeg_64",
+              "sha256": "73933af5564b049a5da304ea463be8d167e9eed8eeffa639c8ef53b6e1d26575",
+              "before": {
+                "status": 200,
+                "wall_ms": 3315.9,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3335.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_hom",
+              "profile": "jpeg_53",
+              "sha256": "003180b187e4820889e85c6c34763bc9c3bbaab576c6af82fe8a4bdf261ec1ff",
+              "before": {
+                "status": 200,
+                "wall_ms": 3376.0,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3251.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_hom",
+              "profile": "partial",
+              "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+              "before": {
+                "status": 200,
+                "wall_ms": 703.9,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 579.14,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_minimal",
+              "profile": "pdf",
+              "sha256": "1ca577949fc64639a14012d69212907dc680b03e841c2b0ef6d35b08a6b4b936",
+              "before": {
+                "status": 200,
+                "wall_ms": 2626.57,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2392.8,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_minimal",
+              "profile": "jpeg_64",
+              "sha256": "b8e77024c80b2a00bbf3116879523cb0032cdeb8d2ff56c8145172029c3da633",
+              "before": {
+                "status": 200,
+                "wall_ms": 2131.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2123.97,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_minimal",
+              "profile": "jpeg_53",
+              "sha256": "5f48107641d7c71bf180d4ea4a89097c253d8e1adc4aa1c91ea119b1b6f24e8b",
+              "before": {
+                "status": 200,
+                "wall_ms": 2773.92,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2847.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_minimal",
+              "profile": "partial",
+              "sha256": "745b8762d20f22e9eb684006d35628199115c67d9ef505b3d9fc3bfc5364b496",
+              "before": {
+                "status": 200,
+                "wall_ms": 567.94,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 503.91,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc_valid",
+              "profile": "pdf",
+              "sha256": "1ade50491d8d96f55b43b24f8fd583c2cdb1fc35d6c3c28e6ed817dd97900d69",
+              "before": {
+                "status": 200,
+                "wall_ms": 3143.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3152.0,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc_valid",
+              "profile": "jpeg_64",
+              "sha256": "61b5351f8166cbed3383fd9768a95653cef81f9684a0103270ad4831e0a5c2a6",
+              "before": {
+                "status": 200,
+                "wall_ms": 2887.46,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2819.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc_valid",
+              "profile": "jpeg_53",
+              "sha256": "9acaf0c56b8db4119f790c6bf0ae5b48181ab71b553e3c7c7411a9f27fadccf1",
+              "before": {
+                "status": 200,
+                "wall_ms": 3735.99,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3759.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc_valid",
+              "profile": "partial",
+              "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+              "before": {
+                "status": 200,
+                "wall_ms": 571.83,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 568.06,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "abricio-manaus",
+              "profile": "pdf",
+              "sha256": "d581aa3afddd322e02bd2374eadfa5f28668d6b8356529e8b989193f9281a7d8",
+              "before": {
+                "status": 200,
+                "wall_ms": 3496.01,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3483.8,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "abricio-manaus",
+              "profile": "jpeg_64",
+              "sha256": "33fcd64dbe0d889903809189654ba6c72e0b8e03a571f02ab9b85ff4b64d4449",
+              "before": {
+                "status": 200,
+                "wall_ms": 2779.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2835.88,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "abricio-manaus",
+              "profile": "jpeg_53",
+              "sha256": "97792dd6a0283b68281babb6ba836403bffe2f64b659bd92c814b9903a421d56",
+              "before": {
+                "status": 200,
+                "wall_ms": 3552.0,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3768.04,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "abricio-manaus",
+              "profile": "partial",
+              "sha256": "018fcb489fb0b74e6f230d42a3c83d0a6145eceac04e047722d5b4c9389a716b",
+              "before": {
+                "status": 200,
+                "wall_ms": 663.88,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 568.02,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "before": {
+              "requests": {
+                "200": 32
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2335.992,
+                  "p95": 3507.535,
+                  "p99": 3691.242
+                },
+                "ocr_ms": {
+                  "p50": 932.773,
+                  "p95": 1532.914,
+                  "p99": 1645.378
+                },
+                "inference_ms": {
+                  "p50": 1340.277,
+                  "p95": 2190.214,
+                  "p99": 2251.485
+                }
+              },
+              "field_counts": {
+                "abstentions": 200,
+                "covered": 24
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              "peak_worker_rss_kib": 124036,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "after": {
+              "requests": {
+                "200": 32
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2169.129,
+                  "p95": 3714.516,
+                  "p99": 3723.383
+                },
+                "ocr_ms": {
+                  "p50": 893.43,
+                  "p95": 1562.907,
+                  "p99": 1624.405
+                },
+                "inference_ms": {
+                  "p50": 1303.048,
+                  "p95": 2205.828,
+                  "p99": 2269.448
+                }
+              },
+              "field_counts": {
+                "abstentions": 200,
+                "covered": 24
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              "peak_worker_rss_kib": 124260,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 32,
+            "p95_ms": 3552.0,
+            "failed": 0,
+            "correct": 15,
+            "correct_blanks": 8,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 32,
+            "p95_ms": 3759.96,
+            "failed": 0,
+            "correct": 15,
+            "correct_blanks": 8,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        }
+      ],
+      "before": {
+        "requests": 32,
+        "p95_ms": 3552.0,
+        "failed": 0,
+        "correct": 15,
+        "correct_blanks": 8,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 32,
+        "p95_ms": 3759.96,
+        "failed": 0,
+        "correct": 15,
+        "correct_blanks": 8,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "service_holdout": {
+      "rounds": [
+        {
+          "rows": [
+            {
+              "id": "danfse_default_prod",
+              "profile": "pdf",
+              "sha256": "034089fb0e5ee07a58c4d3c45c907cb5a4fafe2b55dad168f7b81858c7d250d6",
+              "before": {
+                "status": 200,
+                "wall_ms": 3011.86,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2991.56,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_prod",
+              "profile": "jpeg_64",
+              "sha256": "a00a95bebbf985b0c623495fa6ebbbf5346971b9a55292339b143d76978b785f",
+              "before": {
+                "status": 200,
+                "wall_ms": 3610.51,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3403.4,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_prod",
+              "profile": "jpeg_53",
+              "sha256": "95a48d7521465bc22941ca2ca736d9e354c915dc9656230b124c33d8b7ce4312",
+              "before": {
+                "status": 200,
+                "wall_ms": 3615.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3111.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_prod",
+              "profile": "partial",
+              "sha256": "69e35da005c9a3d83ccf07e2f8b3e8169d77e9b645a4578dbde7781fbfcfbabb",
+              "before": {
+                "status": 200,
+                "wall_ms": 707.79,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 635.77,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_intermediary",
+              "profile": "pdf",
+              "sha256": "5dc4356f578a57cb5d3d9aec24c0d465545f3ca00953c5fed3888f44521ae9da",
+              "before": {
+                "status": 200,
+                "wall_ms": 3551.78,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2971.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_intermediary",
+              "profile": "jpeg_64",
+              "sha256": "a16eff04101041f7b07974f17219ac2886f82ff20c5b3273a30265f8f9e319cf",
+              "before": {
+                "status": 200,
+                "wall_ms": 2507.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2364.08,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_intermediary",
+              "profile": "jpeg_53",
+              "sha256": "78a3dd62e914c70ce1dad7e1a7eed16304b9457f94544337205cb8a284c3ff2a",
+              "before": {
+                "status": 200,
+                "wall_ms": 3267.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3267.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_intermediary",
+              "profile": "partial",
+              "sha256": "d35db911ff94999470a730d41b9705fce98b264b7d2b0b6577c79b106f794a72",
+              "before": {
+                "status": 200,
+                "wall_ms": 500.0,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 491.81,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc",
+              "profile": "pdf",
+              "sha256": "c5cc0364b2db22ed2f95800db88e5d6695bcff3101a82a0ee8e7226f75a16ac4",
+              "before": {
+                "status": 200,
+                "wall_ms": 2995.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2996.13,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc",
+              "profile": "jpeg_64",
+              "sha256": "12ac41285c0d28b16b5d2c6e87ab37167f70931bcf5a1f56b76947a924687c64",
+              "before": {
+                "status": 200,
+                "wall_ms": 2707.95,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2719.92,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc",
+              "profile": "jpeg_53",
+              "sha256": "ace679a7a7c96875efd60404d11bed37e29e9584bbe13d4fe8b6441b68c9539b",
+              "before": {
+                "status": 200,
+                "wall_ms": 3531.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3487.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc",
+              "profile": "partial",
+              "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+              "before": {
+                "status": 200,
+                "wall_ms": 568.0,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 515.92,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_cnpj_alfanumerico",
+              "profile": "pdf",
+              "sha256": "8690bff871c8e76e3af40ffb95d93bac3b3f0d213a722179e26f52f00c7ff6ba",
+              "before": {
+                "status": 200,
+                "wall_ms": 3029.39,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2972.04,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_cnpj_alfanumerico",
+              "profile": "jpeg_64",
+              "sha256": "5ea7ba033921eaaf21b0e294c77a71dc3db29f841b2e4864c24175779c25ce33",
+              "before": {
+                "status": 200,
+                "wall_ms": 3228.01,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3164.09,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_cnpj_alfanumerico",
+              "profile": "jpeg_53",
+              "sha256": "5120d3ef003e441cecb30e0ae10fbbeb1375c1c19e71980a943614883a5c9e95",
+              "before": {
+                "status": 200,
+                "wall_ms": 3190.51,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3067.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_cnpj_alfanumerico",
+              "profile": "partial",
+              "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+              "before": {
+                "status": 200,
+                "wall_ms": 587.86,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 567.68,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "before": {
+              "requests": {
+                "200": 16
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2967.879,
+                  "p95": 3605.287,
+                  "p99": 3605.287
+                },
+                "ocr_ms": {
+                  "p50": 1170.495,
+                  "p95": 1638.397,
+                  "p99": 1638.397
+                },
+                "inference_ms": {
+                  "p50": 1617.159,
+                  "p95": 2446.38,
+                  "p99": 2446.38
+                }
+              },
+              "field_counts": {
+                "abstentions": 106,
+                "covered": 6
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "peak_worker_rss_kib": 125736,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "after": {
+              "requests": {
+                "200": 16
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2930.224,
+                  "p95": 3445.464,
+                  "p99": 3445.464
+                },
+                "ocr_ms": {
+                  "p50": 1101.554,
+                  "p95": 1487.067,
+                  "p99": 1487.067
+                },
+                "inference_ms": {
+                  "p50": 1553.687,
+                  "p95": 2313.539,
+                  "p99": 2313.539
+                }
+              },
+              "field_counts": {
+                "abstentions": 106,
+                "covered": 6
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "peak_worker_rss_kib": 125468,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 16,
+            "p95_ms": 3615.95,
+            "failed": 0,
+            "correct": 3,
+            "correct_blanks": 4,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 16,
+            "p95_ms": 3487.91,
+            "failed": 0,
+            "correct": 3,
+            "correct_blanks": 4,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        }
+      ],
+      "before": {
+        "requests": 16,
+        "p95_ms": 3615.95,
+        "failed": 0,
+        "correct": 3,
+        "correct_blanks": 4,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 16,
+        "p95_ms": 3487.91,
+        "failed": 0,
+        "correct": 3,
+        "correct_blanks": 4,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    }
+  }
+}
