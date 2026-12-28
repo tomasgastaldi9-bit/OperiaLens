@@ -80,7 +80,7 @@ def projected_truth(truth, size, *, matrix=None, bottom=None, absent=False):
                 other_number_boxes=[item for box in truth["other_number_boxes"] if (item := project(box))])
 
 
-def variants(pdf, raster, truth):
+def variants(pdf, raster, truth, *, include_opposite_perspective=False):
     raw = png(raster)
     absent = truth["number"] is None
     same = projected_truth(truth, raster.size, absent=absent)
@@ -111,8 +111,27 @@ def variants(pdf, raster, truth):
         cropped = raster.crop((0, 0, raster.width, cutoff))
         yield item(extra_jpeg(png(cropped), scale=.64, quality=50), "partial", partial)
 
+    if include_opposite_perspective:
+        flipped, matrix = degrade(np.fliplr(pixels), "perspective", 0)
+        mirror = np.array([[-1, 0, raster.width - 1], [0, 1, 0], [0, 0, 1]], dtype=float)
+        inverse_direction = mirror @ matrix @ mirror
+        opposite = Image.fromarray(np.fliplr(flipped))
+        reference = projected_truth(truth, raster.size, matrix=inverse_direction, absent=absent)
+        yield item(extra_jpeg(png(opposite), scale=.64, quality=50), "perspective_opposite", reference)
+        if not absent:
+            boxes = transform([{"box": truth["box"]}, *({"box": box} for box in truth["access"])],
+                              inverse_direction)
+            _, top, _, bottom = boxes[0]["box"]
+            cutoff = (top + bottom) // 2
+            key_bottom = min(entry["box"][3] for entry in boxes[1:])
+            partial = projected_truth(truth, raster.size, matrix=inverse_direction, bottom=cutoff, absent=True)
+            if not key_bottom < top < cutoff < bottom or partial["other_number_boxes"]:
+                raise ValueError("Perspective cut must retain the key and truncate the invoice number")
+            crop = opposite.crop((0, 0, raster.width, cutoff))
+            yield item(extra_jpeg(png(crop), scale=.64, quality=50), "partial_perspective", partial)
 
-def load(source, rendered, manifest):
+
+def load(source, rendered, manifest, *, include_opposite_perspective=False):
     revision = subprocess.check_output(["git", "-C", source, "rev-parse", "HEAD"], text=True).strip()
     if revision != RENDERER:
         raise ValueError("Unexpected upstream renderer revision")
@@ -129,7 +148,7 @@ def load(source, rendered, manifest):
                 raise ValueError("Duplicate source rendering")
             sources.add(fingerprint)
             truth = annotate(raster, tokens, xml, name)
-            tasks.extend(variants(pdf, raster, truth))
+            tasks.extend(variants(pdf, raster, truth, include_opposite_perspective=include_opposite_perspective))
     if len({sha(data) for data, _ in tasks}) != len(tasks):
         raise ValueError("Duplicate HTTP input")
     return tasks

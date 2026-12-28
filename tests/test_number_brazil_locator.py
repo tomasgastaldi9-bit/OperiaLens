@@ -197,6 +197,40 @@ def test_uncertain_service_hint_requires_nfse_and_neighbor_together_at_the_top()
     assert not probe([token("NFS-e", 40, 140, 35), token("Competência", 200, 140, 80)])
 
 
+def test_photo_band_requires_two_neighbors_with_the_same_local_slant():
+    slanted = number_brazil_locator.service_row_slanted
+    number = token("Número da NFS-e", 30, 48, 82)
+    assert slanted([number, token("Competência", 160, 46, 74), token("Data e Hora", 335, 45, 90)])
+    assert slanted([number, token("Competência", 160, 50, 74), token("Data e Hora", 335, 51, 90)])
+    assert not slanted([number, token("Competência", 160, 46, 74)])
+    assert not slanted([number, token("Competência", 160, 46, 74), token("Data e Hora", 335, 50, 90)])
+    assert not slanted([number, token("Competência", 160, 48, 74), token("Data e Hora", 335, 48, 90)])
+
+
+def test_photo_band_is_a_bounded_fallback_for_failed_word_isolation(monkeypatch):
+    raster = Image.new("L", (950, 1340), 255)
+    region = [12, 39, 98, 54]
+    calls = []
+    isolated = False
+
+    def reread(*args, service_band=False, jpeg_confirmation=False):
+        calls.append((service_band, jpeg_confirmation))
+        return None
+
+    monkeypatch.setattr(number_brazil_locator, "recognize", lambda *args, **kwargs: {"tokens": []})
+    monkeypatch.setattr(number_brazil_locator, "inspect_header", lambda _: (False, ("danfse", region)))
+    monkeypatch.setattr(number_brazil_locator, "service_row_slanted", lambda _: True)
+    monkeypatch.setattr(number_brazil_locator, "reread_region", reread)
+    monkeypatch.setattr(number_brazil_locator, "isolate_word", lambda *args: object() if isolated else None)
+
+    assert locate_and_read(raster, jpeg_confirmation=True, service_header=True) is None
+    assert calls == [(False, False), (False, True), (True, False)]
+    calls.clear()
+    isolated = True
+    assert locate_and_read(raster, jpeg_confirmation=True, service_header=True) is None
+    assert calls == [(False, False), (False, True)]
+
+
 def test_uncertain_service_probe_requires_two_service_titles_to_scan_wide(monkeypatch):
     raster = Image.new("L", (760, 1075), 255)
     calls = []

@@ -298,6 +298,20 @@ def header_formats(tokens):
             for match in TITLE.finditer(fold(text)) if evidence(spans, *match.span())[1] < .15 * SIZE[1]}
 
 
+def service_row_slanted(tokens):
+    for text, spans in located_rows(tokens):
+        line = fold(text)
+        for x, _, right, bottom in matches(line, spans, SERVICE_NUMBER):
+            slopes = [(neighbor[3] - bottom) / SIZE[1] / ((neighbor[0] - x) / SIZE[0])
+                      for neighbor in matches(line, spans, SERVICE_NEIGHBOR)
+                      if neighbor[0] > right and neighbor[0] - x >= .12 * SIZE[0]]
+            # Both neighboring headings must corroborate the direction of the local skew.
+            if len(slopes) >= 2 and (all(.003 <= s <= .04 for s in slopes)
+                                    or all(-.04 <= s <= -.003 for s in slopes)):
+                return True
+    return False
+
+
 def danfe_jpeg_hint(tokens):
     header = [token for token in tokens if token["image_box"][1] < .27 * SIZE[1]]
     text = " ".join(fold(row) for row, _ in located_rows(header))
@@ -425,7 +439,8 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False,
                 return {**candidate, "box": box}
     return locate_in_raster(raster, deadline, jpeg_confirmation=jpeg_confirmation, focused_only=focused_only,
                             marked_first=marked_first, page_location=page_location, service_header=service_header,
-                            small_service_header=small_service_header, service_page_location=service_page_location)
+                            small_service_header=small_service_header, service_page_location=service_page_location,
+                            service_photo=deskew_matrix is None and jpeg_confirmation and not small_service_header)
 
 
 def project_original_box(box, raster_size, inverse):
@@ -439,7 +454,7 @@ def project_original_box(box, raster_size, inverse):
 
 def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=False, marked_first=False,
                      page_location=None, service_header=False, verify_service_header=False, small_service_header=False,
-                     service_page_location=None):
+                     service_page_location=None, service_photo=False):
     if perf_counter() >= deadline:
         return None
     try:
@@ -483,12 +498,14 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
 
             # A recognized DANFSe title at the top identifies the compact national header.
             compact = service_header and 1.25 <= raster.height / raster.width <= 1.65
+            photo_band = service_photo and raster.width <= 1200 and 1.25 <= raster.height / raster.width <= 1.65
             scans = (.182, .285) if compact else (.285,)
             compact_detection = None
             for fraction in scans:
                 clipped = raster.crop((0, 0, raster.width, ceil(fraction * raster.height)))
                 enlarged = clipped.resize((clipped.width * 2, clipped.height * 2), Image.Resampling.LANCZOS)
                 detections = {}
+                photo_regions = []
                 service_reads = 0
                 cross_check = jpeg_confirmation and fraction == .285 and compact_detection is not None
                 modes = (6, 11) if cross_check and compact_detection[0] == 11 else (11, 6)
@@ -504,6 +521,8 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                         return None
                     if location is not None:
                         detections[psm] = location
+                        if photo_band and location[0] == "danfse" and service_row_slanted(tokens):
+                            photo_regions.append(location[1])
                     if (cross_check and psm == modes[0] and location and location[0] == "danfse"
                             and overlap(location[1], compact_detection[1])):
                         candidate = reread_region(raster, *location, read, jpeg_confirmation=True)
@@ -533,6 +552,13 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                         if all(item["value"] == first["value"] and overlap(item["box"], first["box"])
                                for item in alternatives[1:]):
                             return first
+                for region in photo_regions:
+                    if isolate_word(raster, region) is None:
+                        photo_band = False
+                        candidate = reread_region(raster, "danfse", region, read, service_band=True)
+                        if candidate is not None and perf_counter() < deadline:
+                            return candidate
+                        break
                 if fraction < .285:
                     # A verified compact cell that fails rereading is not a reason to retry a wider corrected scan.
                     if verify_service_header and (service_reads != 2 or ordered):
