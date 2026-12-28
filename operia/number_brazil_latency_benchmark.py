@@ -22,12 +22,15 @@ def load_group(root, name):
         "moc_first": (root, REPORTS / "invoice_number_danfe_moc_jpeg_manifest.json"),
         "moc_second": (root, REPORTS / "invoice_number_danfe_moc_jpeg_second_manifest.json"),
         "regression": (root / "brazil-external", MANIFEST),
+        "goods_tilt": (root / "brazil-external", MANIFEST),
         "service_regression": (root / "brazil-external", MANIFEST),
         "service_holdout": (root / "brazil-external", REPORTS / "invoice_number_danfse_latency_manifest.json"),
         "service_transfer": (root, REPORTS / "invoice_number_danfse_wide_transfer_manifest.json"),
         "erp": (root / "danfe-vertical", REPORTS / "invoice_number_danfe_header_manifest.json"),
     }[name]
-    tasks = load(source, manifest, angles=(-3, 3)) if name == "service_transfer" else load(source, manifest)
+    tasks = load(source, manifest, angles=(-3, 3)) if name in ("service_transfer", "goods_tilt") else load(source, manifest)
+    if name == "goods_tilt":
+        return [task for task in tasks if task[1]["kind"] == "danfe" and task[1]["profile"].startswith("jpeg_tilt")]
     return [task for task in tasks if task[1]["kind"] == "danfse"] if name == "service_regression" else tasks
 
 
@@ -131,7 +134,7 @@ if __name__ == "__main__":
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--rounds", type=int, choices=range(1, 6), default=2)
     parser.add_argument("--groups", nargs="+",
-                        choices=("moc_first", "moc_second", "regression", "erp",
+                        choices=("moc_first", "moc_second", "regression", "goods_tilt", "erp",
                                  "service_regression", "service_holdout", "service_transfer"),
                         default=("moc_first", "moc_second"))
     args = parser.parse_args()

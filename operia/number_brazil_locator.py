@@ -25,6 +25,7 @@ DANFE_GROUPED_NUMBER = re.compile(r"[0-9]{3}(?:\.[0-9]{3}){2}")
 SERVICE_NUMBER = re.compile(r"(?<!\w)(?:numero\s+(?:da\s+)?|n[.o]+\s+da\s+)nfs-?e(?!\w)")
 SERIES = re.compile(r"(?<!\w)serie(?!\w)")
 SERVICE_NEIGHBOR = re.compile(r"(?<!\w)(?:competencia|data\s+e\s+hora)(?!\w)")
+SERVICE_NFSE = re.compile(r"(?<!\w)nfs-?e\b")
 SERVICE_BELOW = re.compile(r"(?<!\w)(?:numero\s+d[ao]\s+dps|emitente\s+da\s+nfs-?e)(?!\w)")
 ACCESS_KEY = re.compile(r"(?<!\w)chave\s+de\s+acesso(?!\w)")
 HEADER_HINT = re.compile(r"(?<![a-z])(?:danfs?-?e\b|nfs-?e\b|numerl|chave\s+de\s+acesso(?![a-z]))")
@@ -269,6 +270,17 @@ def service_header_hint(tokens):
             and any(box[1] < .06 * SIZE[1] for _, box in titles))
 
 
+def service_header_probe_hint(tokens):
+    header = [token for token in tokens if token["image_box"][1] < .15 * SIZE[1]]
+    return any(SERVICE_NFSE.search(text) and SERVICE_NEIGHBOR.search(text)
+               for text in (fold(row) for row, _ in located_rows(header)))
+
+
+def header_formats(tokens):
+    return {match[0].replace("-", "") for text, spans in located_rows(tokens)
+            for match in TITLE.finditer(fold(text)) if evidence(spans, *match.span())[1] < .15 * SIZE[1]}
+
+
 def danfe_jpeg_hint(tokens):
     header = [token for token in tokens if token["image_box"][1] < .27 * SIZE[1]]
     text = " ".join(fold(row) for row, _ in located_rows(header))
@@ -361,15 +373,17 @@ def locate_marked_jpeg(raster, read):
 
 
 def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False,
-                    page_location=None, service_header=False, deskew_matrix=None):
+                    page_location=None, service_header=False, deskew_matrix=None, probe_service=False):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
         deadline = min(deadline, extraction_started + EXTRACTION_CUTOFF)
-    if deskew_matrix is not None and jpeg_confirmation and perf_counter() < deadline:
+    if (deskew_matrix is not None and jpeg_confirmation and perf_counter() < deadline
+            and (not probe_service or 1.25 <= raster.height / raster.width <= 1.65)):
         matrix = np.asarray(deskew_matrix, dtype=np.float64)
         corrected = Image.fromarray(cv2.warpPerspective(np.asarray(raster), matrix, raster.size, borderValue=255))
-        candidate = locate_in_raster(corrected, deadline, jpeg_confirmation=True, service_header=True)
+        candidate = locate_in_raster(corrected, deadline, jpeg_confirmation=True, service_header=True,
+                                     verify_service_header=probe_service)
         if candidate is not None:
             box = project_original_box(candidate["box"], raster.size, np.linalg.inv(matrix))
             if box is not None and perf_counter() < deadline:
@@ -388,7 +402,7 @@ def project_original_box(box, raster_size, inverse):
 
 
 def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=False, marked_first=False,
-                     page_location=None, service_header=False):
+                     page_location=None, service_header=False, verify_service_header=False):
     if perf_counter() >= deadline:
         return None
     try:
@@ -426,10 +440,16 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                 clipped = raster.crop((0, 0, raster.width, ceil(fraction * raster.height)))
                 enlarged = clipped.resize((clipped.width * 2, clipped.height * 2), Image.Resampling.LANCZOS)
                 detections = {}
+                service_reads = 0
                 cross_check = jpeg_confirmation and fraction == .285 and compact_detection is not None
                 modes = (6, 11) if cross_check and compact_detection[0] == 11 else (11, 6)
                 for psm in modes:
                     tokens = canonical(read(enlarged, psm), raster.width * 2, raster.height * 2)
+                    if verify_service_header:
+                        formats = header_formats(tokens)
+                        if "danfe" in formats:
+                            return None
+                        service_reads += formats == {"danfse"}
                     ambiguous, location = inspect_header(tokens)
                     if ambiguous:
                         return None
@@ -448,7 +468,7 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                 kinds = {kind for kind, _ in detections.values()}
                 if len(kinds) > 1:
                     return None
-                if fraction < .285 and kinds - {"danfse"}:
+                if (fraction < .285 or verify_service_header) and kinds - {"danfse"}:
                     continue
                 ordered = [detections[psm] for psm in (11, 6) if psm in detections]
                 regions = ordered if len(ordered) != 2 or ordered[0] != ordered[1] else ordered[:1]
@@ -465,6 +485,8 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                                for item in alternatives[1:]):
                             return first
                 if fraction < .285:
+                    if verify_service_header and service_reads != 2:
+                        return None
                     if len(ordered) == 2 and overlap(ordered[0][1], ordered[1][1]):
                         return None
                     if len(detections) == 1:

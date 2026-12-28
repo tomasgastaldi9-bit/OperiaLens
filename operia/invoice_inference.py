@@ -177,6 +177,7 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
     if number_brazil_review and doc["engine"] == "tesseract" and number_field["value"] is None:
         from operia.number_brazil_locator import (
             brazil_header_hint, danfe_jpeg_hint, danfe_portal_hint, locate_and_read, locate_number_region, service_header_hint,
+            service_header_probe_hint,
         )
 
         jpeg = number_brazil_jpeg_confirmation and content.startswith(b"\xff\xd8\xff")
@@ -185,16 +186,21 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
         if header_hint or portal_hint or (jpeg and danfe_jpeg_hint(tokens)):
             page_region = locate_number_region(tokens) if header_hint and portal_hint else None
             deskew_matrix = None
+            probe_service = False
             if jpeg and header_hint and abs(doc.get("ocr_angle", 0)) >= 2:
                 corrected_tokens = [{**token, "image_box": token["box"]} for token in tokens]
                 if service_header_hint(corrected_tokens):
                     deskew_matrix = doc.get("ocr_matrix")
+                elif service_header_probe_hint(corrected_tokens):
+                    deskew_matrix = doc.get("ocr_matrix")
+                    probe_service = True
             suggestion = locate_and_read(
                 doc["raster"], extraction_started=start,
                 jpeg_confirmation=jpeg, focused_only=not header_hint, marked_first=portal_hint,
                 page_location=page_region[1] if page_region and page_region[0] == "danfe" else None,
                 service_header=header_hint and service_header_hint(tokens),
                 deskew_matrix=deskew_matrix,
+                probe_service=probe_service,
             )
             if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],

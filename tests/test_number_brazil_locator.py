@@ -189,6 +189,47 @@ def test_service_deskew_projects_evidence_and_retries_with_the_same_deadline(mon
     assert calls[0][1] == calls[1][1]
 
 
+def test_uncertain_service_hint_requires_nfse_and_neighbor_together_at_the_top():
+    probe = number_brazil_locator.service_header_probe_hint
+    assert probe([token("NFS-e", 40, 32, 35), token("Competência", 200, 32, 80)])
+    assert not probe([token("NF-e", 40, 32, 35), token("Competência", 200, 32, 80)])
+    assert not probe([token("NFS-e", 40, 32, 35), token("Competência", 200, 54, 80)])
+    assert not probe([token("NFS-e", 40, 140, 35), token("Competência", 200, 140, 80)])
+
+
+def test_uncertain_service_probe_requires_two_service_titles_to_scan_wide(monkeypatch):
+    raster = Image.new("L", (760, 1075), 255)
+    calls = []
+
+    def read(path, *, psm, **kwargs):
+        with Image.open(path) as image:
+            calls.append((psm, image.height))
+        return {"tokens": []}
+
+    monkeypatch.setattr(number_brazil_locator, "recognize", read)
+    monkeypatch.setattr(number_brazil_locator, "inspect_header", lambda _: (False, None))
+
+    def probe():
+        return number_brazil_locator.locate_in_raster(
+            raster, perf_counter() + 5, jpeg_confirmation=True, service_header=True, verify_service_header=True,
+        )
+
+    formats = iter([{"danfse"}, set()])
+    monkeypatch.setattr(number_brazil_locator, "header_formats", lambda _: next(formats))
+    assert probe() is None
+    assert calls == [(11, 392), (6, 392)]
+
+    calls.clear()
+    formats = iter([{"danfse"}, {"danfe"}])
+    assert probe() is None
+    assert calls == [(11, 392), (6, 392)]
+
+    calls.clear()
+    formats = iter([{"danfse"}] * 4)
+    assert probe() is None
+    assert calls == [(11, 392), (6, 392), (11, 614), (6, 614)]
+
+
 def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert brazil_header_hint([token("_NUMERLi", 25, 35, 110)])
     assert brazil_header_hint([token("DANFSe", 25, 35, 100)])
