@@ -10,7 +10,7 @@ import cv2
 import numpy as np
 from PIL import Image, ImageOps
 
-from operia.dataset import SIZE
+from operia.dataset import SIZE, transform
 from operia.invoice_io import canonical, canonical_box
 from operia.number_edge_guard import RIGHT_MARGIN
 from operia.number_localized import fold
@@ -361,11 +361,34 @@ def locate_marked_jpeg(raster, read):
 
 
 def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False,
-                    page_location=None, service_header=False):
+                    page_location=None, service_header=False, deskew_matrix=None):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
         deadline = min(deadline, extraction_started + EXTRACTION_CUTOFF)
+    if deskew_matrix is not None and jpeg_confirmation and perf_counter() < deadline:
+        matrix = np.asarray(deskew_matrix, dtype=np.float64)
+        corrected = Image.fromarray(cv2.warpPerspective(np.asarray(raster), matrix, raster.size, borderValue=255))
+        candidate = locate_in_raster(corrected, deadline, jpeg_confirmation=True, service_header=True)
+        if candidate is not None:
+            box = project_original_box(candidate["box"], raster.size, np.linalg.inv(matrix))
+            if box is not None and perf_counter() < deadline:
+                return {**candidate, "box": box}
+    return locate_in_raster(raster, deadline, jpeg_confirmation=jpeg_confirmation, focused_only=focused_only,
+                            marked_first=marked_first, page_location=page_location, service_header=service_header)
+
+
+def project_original_box(box, raster_size, inverse):
+    pixels = [value * dim / axis for value, dim, axis in zip(box, raster_size * 2, SIZE * 2, strict=True)]
+    left, top, right, bottom = transform([{"box": pixels}], inverse)[0]["box"]
+    if not (0 <= left < right <= raster_size[0] and 0 <= top < bottom <= raster_size[1]):
+        return None
+    projected = canonical_box((left, top, right, bottom), *raster_size)
+    return projected if projected and SIZE[0] - projected[2] > RIGHT_MARGIN else None
+
+
+def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=False, marked_first=False,
+                     page_location=None, service_header=False):
     if perf_counter() >= deadline:
         return None
     try:

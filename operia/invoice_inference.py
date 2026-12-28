@@ -184,11 +184,17 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
         portal_hint = (jpeg or header_hint) and danfe_portal_hint(tokens)
         if header_hint or portal_hint or (jpeg and danfe_jpeg_hint(tokens)):
             page_region = locate_number_region(tokens) if header_hint and portal_hint else None
+            deskew_matrix = None
+            if jpeg and header_hint and abs(doc.get("ocr_angle", 0)) >= 2:
+                corrected_tokens = [{**token, "image_box": token["box"]} for token in tokens]
+                if service_header_hint(corrected_tokens):
+                    deskew_matrix = doc.get("ocr_matrix")
             suggestion = locate_and_read(
                 doc["raster"], extraction_started=start,
                 jpeg_confirmation=jpeg, focused_only=not header_hint, marked_first=portal_hint,
                 page_location=page_region[1] if page_region and page_region[0] == "danfe" else None,
                 service_header=header_hint and service_header_hint(tokens),
+                deskew_matrix=deskew_matrix,
             )
             if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],

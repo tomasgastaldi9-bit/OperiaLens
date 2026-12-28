@@ -166,6 +166,29 @@ def test_service_jpeg_skips_second_wide_scan_only_after_corroborating_the_compac
     assert calls == [("compact", 11), ("compact", 6), ("wide", 6), ("wide", 11)]
 
 
+def test_service_deskew_projects_evidence_and_retries_with_the_same_deadline(monkeypatch):
+    raster = Image.new("L", (760, 510), 255)
+    matrix = [[1, 0, 14], [0, 1, 9], [0, 0, 1]]
+    candidate = {"value": "123", "box": [20, 25, 42, 36]}
+    calls = []
+
+    def scan(image, deadline, **kwargs):
+        calls.append((image, deadline, kwargs))
+        return candidate if image is not raster else None
+
+    monkeypatch.setattr(number_brazil_locator, "locate_in_raster", scan)
+    assert locate_and_read(raster, jpeg_confirmation=True, deskew_matrix=matrix) == {
+        "value": "123", "box": [6, 16, 28, 27],
+    }
+    assert len(calls) == 1 and calls[0][2]["service_header"]
+
+    calls.clear()
+    candidate["box"] = [10, 25, 42, 36]
+    assert locate_and_read(raster, jpeg_confirmation=True, deskew_matrix=matrix) is None
+    assert len(calls) == 2 and calls[1][0] is raster
+    assert calls[0][1] == calls[1][1]
+
+
 def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert brazil_header_hint([token("_NUMERLi", 25, 35, 110)])
     assert brazil_header_hint([token("DANFSe", 25, 35, 100)])
