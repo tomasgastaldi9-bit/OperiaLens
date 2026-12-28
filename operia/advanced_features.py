@@ -3,6 +3,7 @@ import gzip
 import itertools
 import json
 import math
+from bisect import bisect_left, bisect_right
 from collections import defaultdict
 from decimal import Decimal
 from statistics import median
@@ -109,22 +110,39 @@ def derive(tokens, candidates):
         if field in MONEY:
             unique_money[tuple(box)] = Decimal(c["value"])
     pools = money_positions(candidates, local)
+    field_stats = {}
+    for field, indices in by_field.items():
+        costs = []
+        best_by_value = {}
+        for i in indices:
+            cost = local[i]["anchor_cost"]
+            if cost is not None:
+                costs.append(cost)
+                value = candidates[i]["value"]
+                best_by_value[value] = min(cost, best_by_value.get(value, math.inf))
+        # The two cheapest distinct values suffice to find the best competing value.
+        alternatives = sorted(best_by_value, key=best_by_value.get)[:2]
+        field_stats[field] = (
+            sorted(costs),
+            [(value, best_by_value[value]) for value in alternatives],
+            sorted(candidates[i]["confidence"] for i in indices),
+            sorted(center(candidates[i]["corrected_box"])[1] for i in indices),
+        )
     for i, c in enumerate(candidates):
         field, box = c["field"], c["corrected_box"]
         key = tuple(box)
         x, y = center(box)
-        neighbors = [j for j in by_field[field] if j != i]
-        alternatives = [local[j]["anchor_cost"] for j in neighbors if candidates[j]["value"] != c["value"]
-                        and local[j]["anchor_cost"] is not None]
-        costs = [local[j]["anchor_cost"] for j in by_field[field] if local[j]["anchor_cost"] is not None]
+        costs, alternatives, confidences, rows_y = field_stats[field]
+        other_cost = next((cost for value, cost in alternatives if value != c["value"]), None)
+        radius = 1.5 * height
         m = local[i]
         cost = m["anchor_cost"]
         m.update(
-            relative_rank=None if cost is None else sum(v < cost for v in costs)/max(1, len(costs)-1),
-            gap_to_best=None if cost is None else cost-min(costs),
-            gap_to_other_candidate=None if cost is None or not alternatives else cost-min(alternatives),
-            confidence_rank=sum(candidates[j]["confidence"] > c["confidence"] for j in neighbors)/max(1, len(neighbors)),
-            neighbor_count=sum(abs(center(candidates[j]["corrected_box"])[1]-y) < 1.5*height for j in neighbors),
+            relative_rank=None if cost is None else bisect_left(costs, cost)/max(1, len(costs)-1),
+            gap_to_best=None if cost is None else cost-costs[0],
+            gap_to_other_candidate=None if cost is None or other_cost is None else cost-other_cost,
+            confidence_rank=(len(confidences)-bisect_right(confidences, c["confidence"]))/max(1, len(confidences)-1),
+            neighbor_count=bisect_left(rows_y, y+radius)-bisect_right(rows_y, y-radius)-1,
         )
         if field in MONEY:
             value = Decimal(c["value"])

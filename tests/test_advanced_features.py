@@ -31,3 +31,17 @@ def test_missing_numeric_values_preserve_indicator():
     actual = transform_numeric(np.array([[np.nan], [4.]]), fitted)
     assert actual[0].tolist() == [0, 1]
     assert actual[1, 0] > 2
+
+
+def test_candidate_ranks_keep_ties_and_exclude_the_neighbor_boundary():
+    tokens = [dict(text="Subtotal:", box=[10, 20, 48, 32])]
+    first = dict(field="subtotal", value="10.00", corrected_box=[50, 20, 70, 32], confidence=90)
+    same = {**first}
+    boundary = dict(field="subtotal", value="11.00", corrected_box=[50, 38, 70, 50], confidence=95)
+
+    a, b, c = derive(tokens, [first, same, boundary])
+    assert a == b
+    assert a["relative_rank"] == 0 and c["relative_rank"] == 1
+    assert a["confidence_rank"] == .5 and c["confidence_rank"] == 0
+    assert a["neighbor_count"] == 1 and c["neighbor_count"] == 0
+    assert a["gap_to_other_candidate"] == a["anchor_cost"] - c["anchor_cost"]
