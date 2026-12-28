@@ -23,6 +23,7 @@ SOURCE="fb81718d2a892ae0f41986bc934781972b29a2ca"
 MODELS=Path(__file__).resolve().parents[1]/"reports/session11/frozen_models"
 REPO=Path(__file__).resolve().parents[1]
 MODELS_ALLOWED=("historic_hybrid","logistic","xgboost")
+BRAZIL_RECOVERY_CUTOFF = 4.6
 
 
 @lru_cache(maxsize=3)
@@ -83,6 +84,7 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
+    recovery_deadline = start + BRAZIL_RECOVERY_CUTOFF if number_brazil_review else None
     doc=route(content,mode,inspect_text=inspect_text)
     route_ms=(perf_counter()-start)*1000
     tokens=doc["tokens"]
@@ -168,6 +170,7 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
             from operia.number_header_review import header_review_suggestion
 
             suggestion = header_review_suggestion(doc["raster"], extraction_started=start,
+                                                  recovery_deadline=recovery_deadline,
                                                   number_role_guard=number_role_guard,
                                                   number_reference_guard=number_reference_guard,
                                                   number_locale_rules=number_locale_rules)
@@ -184,7 +187,9 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
         header_hint = brazil_header_hint(tokens)
         portal_hint = (jpeg or header_hint) and danfe_portal_hint(tokens)
         if header_hint or portal_hint or (jpeg and danfe_jpeg_hint(tokens)):
-            page_region = locate_number_region(tokens) if header_hint and portal_hint else None
+            service_header = header_hint and service_header_hint(tokens)
+            service_pdf = service_header and doc["kind"] == "pdf"
+            page_region = locate_number_region(tokens) if header_hint and (portal_hint or service_pdf) else None
             deskew_matrix = None
             probe_service = False
             small_service_header = False
@@ -203,7 +208,8 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
                 doc["raster"], extraction_started=start,
                 jpeg_confirmation=jpeg, focused_only=not header_hint, marked_first=portal_hint,
                 page_location=page_region[1] if page_region and page_region[0] == "danfe" else None,
-                service_header=header_hint and service_header_hint(tokens),
+                service_page_location=page_region[1] if service_pdf and page_region and page_region[0] == "danfse" else None,
+                service_header=service_header, recovery_deadline=recovery_deadline,
                 deskew_matrix=deskew_matrix,
                 probe_service=probe_service, small_service_header=small_service_header,
             )

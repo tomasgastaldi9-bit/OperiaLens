@@ -244,6 +244,32 @@ def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert not brazil_header_hint([token("Invoice number:", 25, 35, 100)])
     assert not brazil_header_hint([token("DANFE", 25, 200, 100)])
     assert locate_and_read(None, extraction_started=perf_counter()-23) is None
+    assert locate_and_read(None, recovery_deadline=perf_counter()-1) is None
+
+
+def test_service_page_location_rereads_before_trying_the_header(monkeypatch):
+    raster = Image.new("L", (760, 1075), 255)
+    box = [10, 30, 50, 42]
+    candidate = {"value": "100", "box": [12, 33, 29, 39]}
+    confirmed = True
+    calls = []
+
+    def reread(_raster, kind, region, _read):
+        calls.append((kind, region))
+        return candidate if confirmed else None
+
+    def recognize(*args, psm, **kwargs):
+        calls.append(psm)
+        return {"tokens": []}
+
+    monkeypatch.setattr(number_brazil_locator, "reread_region", reread)
+    monkeypatch.setattr(number_brazil_locator, "recognize", recognize)
+    assert locate_and_read(raster, service_header=True, service_page_location=box) == candidate
+    assert calls == [("danfse", box)]
+    calls.clear()
+    confirmed = False
+    assert locate_and_read(raster, service_header=True, service_page_location=box) is None
+    assert calls == [("danfse", box), 11, 6, 11, 6]
 
 
 def test_small_service_number_band_requires_a_visible_gap_and_margins():

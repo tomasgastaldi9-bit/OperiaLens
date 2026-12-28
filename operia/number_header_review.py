@@ -19,8 +19,10 @@ EXTRACTION_CUTOFF = 22
 
 
 def header_review_suggestion(raster, *, extraction_started, number_role_guard=True, number_reference_guard=True,
-                             number_locale_rules=True):
+                             number_locale_rules=True, recovery_deadline=None):
     deadline = min(perf_counter() + MAX_EXTRA_SECONDS, extraction_started + EXTRACTION_CUTOFF)
+    if recovery_deadline is not None:
+        deadline = min(deadline, recovery_deadline)
     if perf_counter() >= deadline:
         return None
     try:

@@ -12,6 +12,8 @@ def test_review_skips_ocr_when_budget_is_exhausted(monkeypatch):
 
     monkeypatch.setattr(review, "recognize", unexpected)
     assert review.header_review_suggestion(None, extraction_started=perf_counter()-23) is None
+    assert review.header_review_suggestion(None, extraction_started=perf_counter(),
+                                           recovery_deadline=perf_counter()-1) is None
 
 
 def test_review_abstains_after_ocr_timeout(monkeypatch):

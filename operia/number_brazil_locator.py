@@ -406,11 +406,13 @@ def reread_small_service_header(raster, read):
 
 def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False,
                     page_location=None, service_header=False, deskew_matrix=None, probe_service=False,
-                    small_service_header=False):
+                    small_service_header=False, recovery_deadline=None, service_page_location=None):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
         deadline = min(deadline, extraction_started + EXTRACTION_CUTOFF)
+    if recovery_deadline is not None:
+        deadline = min(deadline, recovery_deadline)
     if (deskew_matrix is not None and jpeg_confirmation and perf_counter() < deadline
             and (not probe_service or 1.25 <= raster.height / raster.width <= 1.65)):
         matrix = np.asarray(deskew_matrix, dtype=np.float64)
@@ -423,7 +425,7 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False,
                 return {**candidate, "box": box}
     return locate_in_raster(raster, deadline, jpeg_confirmation=jpeg_confirmation, focused_only=focused_only,
                             marked_first=marked_first, page_location=page_location, service_header=service_header,
-                            small_service_header=small_service_header)
+                            small_service_header=small_service_header, service_page_location=service_page_location)
 
 
 def project_original_box(box, raster_size, inverse):
@@ -436,7 +438,8 @@ def project_original_box(box, raster_size, inverse):
 
 
 def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=False, marked_first=False,
-                     page_location=None, service_header=False, verify_service_header=False, small_service_header=False):
+                     page_location=None, service_header=False, verify_service_header=False, small_service_header=False,
+                     service_page_location=None):
     if perf_counter() >= deadline:
         return None
     try:
@@ -456,6 +459,11 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                 if key is not None:
                     cached_reads[key] = tokens
                 return tokens
+
+            if service_page_location is not None:
+                candidate = reread_region(raster, "danfse", service_page_location, read)
+                if candidate is not None and perf_counter() < deadline:
+                    return candidate
 
             if small_service_header:
                 candidate = reread_small_service_header(raster, read)
