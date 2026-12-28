@@ -1,0 +1,27 @@
+[
+  {
+    "id": "mock_danfse",
+    "xml_sha256": "b2592e7684259e23bc9f2f3675dd8c2b2c78e0d9ba40b5d7fa4c14e39580cf56",
+    "raster_sha256": "31e13141b4e924877fdfa7caae03e03bc890807dab201ef15281ee98f18b97b9"
+  },
+  {
+    "id": "mock_danfse_minimo",
+    "xml_sha256": "10afab00beabf4c2e949a9aa9485f4251de5ed69bc5037d5cd15b491cf633c29",
+    "raster_sha256": "40e2b6d9cbe19f19d071c895338ae0be8bd7338a00a6e89856f26e3124d02ac0"
+  },
+  {
+    "id": "mock_danfse_textos_longos",
+    "xml_sha256": "810e6c12ea177a38f0c98e70aac0fb4a3d3d8d510e38e6c07e861d9c7d0147ff",
+    "raster_sha256": "3e4b979f73bf872907c368f0bca8f4faea651d80d7d41a6a94b2d754f134d036"
+  },
+  {
+    "id": "nfse_v102_especial",
+    "xml_sha256": "561a24cc21edc8a5fc4aa6af3e4b95c472ffe0afa4af08ce684439177d1a42cd",
+    "raster_sha256": "7e5ba24acff192d720bb0d582470097566a32da317c8e9d9d99a438d8e7750f3"
+  },
+  {
+    "id": "nfse_v102_padrao",
+    "xml_sha256": "0429b8c20e658241e254e8e014814a3d8ea5099ff8db9d2f282647252b224c8b",
+    "raster_sha256": "b5ff809b4661fc4456a56618b3a6a4150cbd2961fb6e41177dea3c1c163e46ab"
+  }
+]
