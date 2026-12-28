@@ -1,0 +1,5288 @@
+{
+  "protocol_commit": "22079c9aeb5b400db1543b282c364d199b31844c",
+  "comparison_commit": "67320d4",
+  "runtime": {
+    "python": "3.12.14",
+    "tesseract": "5.5.0",
+    "pillow": "13.0.0",
+    "workers": 2,
+    "erp_python": "3.10.22",
+    "erp_reportlab": "3.6.13",
+    "erp_pillow": "12.3.0",
+    "erp_libreoffice": "26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+    "uv_lock_sha256": "0da402c4df875feb53f52e772f762ceec9e29ee06de08ca916075ad0389ea212",
+    "opencv": "5.1.0",
+    "omp_thread_limit": 1,
+    "omp_num_threads": 1,
+    "openblas_num_threads": 1,
+    "mkl_num_threads": 1,
+    "poppler": "25.03.0",
+    "cpu_quota": 2
+  },
+  "exploratory": {
+    "baseline_heavy": {
+      "isolation": 2,
+      "missing_labels": 2,
+      "confirmation": 1
+    },
+    "second_source_same_binary_warning": "two OCR modes on the same binarized crop produced an incorrect number"
+  },
+  "verification": {
+    "lean_python_passed": 61,
+    "http_requests": 232,
+    "differences": {
+      "service_transfer": [
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "jpeg_53",
+          "sha256": "f7e022a2d38b081c15ee2ac7fac1c80285e295fec7f48f1f0665b4ca5dc7d526",
+          "before": {
+            "status": 200,
+            "wall_ms": 2747.92,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1487.94,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "jpeg_53",
+          "sha256": "62703fb0e6b22eb4c43ca7fcc4fe368bf2b652a44c5a62a05bafc3b4dcb2ee7a",
+          "before": {
+            "status": 200,
+            "wall_ms": 2804.0,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1491.97,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_53",
+          "sha256": "ef28c7790254052021342508b07c4e15cb3e6a5133e80b90ac5a9838dc9e5bb5",
+          "before": {
+            "status": 200,
+            "wall_ms": 3484.13,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1916.02,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "jpeg_53",
+          "sha256": "f7e022a2d38b081c15ee2ac7fac1c80285e295fec7f48f1f0665b4ca5dc7d526",
+          "before": {
+            "status": 200,
+            "wall_ms": 2620.03,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1459.98,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "jpeg_53",
+          "sha256": "62703fb0e6b22eb4c43ca7fcc4fe368bf2b652a44c5a62a05bafc3b4dcb2ee7a",
+          "before": {
+            "status": 200,
+            "wall_ms": 2707.9,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1508.07,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_53",
+          "sha256": "ef28c7790254052021342508b07c4e15cb3e6a5133e80b90ac5a9838dc9e5bb5",
+          "before": {
+            "status": 200,
+            "wall_ms": 3331.94,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1991.97,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        }
+      ],
+      "service_holdout": [
+        {
+          "id": "danfse_rtc",
+          "profile": "jpeg_53",
+          "sha256": "ace679a7a7c96875efd60404d11bed37e29e9584bbe13d4fe8b6441b68c9539b",
+          "before": {
+            "status": 200,
+            "wall_ms": 3547.84,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2708.02,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "danfse_cnpj_alfanumerico",
+          "profile": "jpeg_53",
+          "sha256": "5120d3ef003e441cecb30e0ae10fbbeb1375c1c19e71980a943614883a5c9e95",
+          "before": {
+            "status": 200,
+            "wall_ms": 3046.66,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2219.97,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        }
+      ],
+      "regression": [
+        {
+          "id": "danfse_default_hom",
+          "profile": "jpeg_53",
+          "sha256": "003180b187e4820889e85c6c34763bc9c3bbaab576c6af82fe8a4bdf261ec1ff",
+          "before": {
+            "status": 200,
+            "wall_ms": 3060.25,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2311.92,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "danfse_minimal",
+          "profile": "jpeg_53",
+          "sha256": "5f48107641d7c71bf180d4ea4a89097c253d8e1adc4aa1c91ea119b1b6f24e8b",
+          "before": {
+            "status": 200,
+            "wall_ms": 2623.93,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 1947.98,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        },
+        {
+          "id": "danfse_rtc_valid",
+          "profile": "jpeg_53",
+          "sha256": "9acaf0c56b8db4119f790c6bf0ae5b48181ab71b553e3c7c7411a9f27fadccf1",
+          "before": {
+            "status": 200,
+            "wall_ms": 3357.05,
+            "outcome": "abstained",
+            "access_key": false,
+            "number_copy": false
+          },
+          "after": {
+            "status": 200,
+            "wall_ms": 2707.97,
+            "outcome": "correct_number",
+            "access_key": false,
+            "number_copy": false
+          },
+          "same_number": false,
+          "same_box": false,
+          "same_other_fields": true
+        }
+      ],
+      "goods_tilt": []
+    },
+    "deviations": []
+  },
+  "heavy": {
+    "service_transfer": [
+      {
+        "samples": 5,
+        "before": 0,
+        "after": 3
+      },
+      {
+        "samples": 5,
+        "before": 0,
+        "after": 3
+      }
+    ],
+    "service_holdout": [
+      {
+        "samples": 4,
+        "before": 0,
+        "after": 2
+      }
+    ],
+    "regression": [
+      {
+        "samples": 8,
+        "before": 2,
+        "after": 5
+      }
+    ],
+    "goods_tilt": [
+      {
+        "samples": 0,
+        "before": 0,
+        "after": 0
+      }
+    ]
+  },
+  "http": {
+    "service_transfer": {
+      "rounds": [
+        {
+          "rows": [
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "pdf",
+              "sha256": "7a338560e1c4b7863aa64b5ac2435718c0518271c9015ddb9f42bd878c82fa46",
+              "before": {
+                "status": 200,
+                "wall_ms": 2940.89,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2647.84,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_64",
+              "sha256": "e41600bcf0f65ed4b5a746b1bfc9c405d1782cdf1106227ef3b0191dd58db502",
+              "before": {
+                "status": 200,
+                "wall_ms": 3393.43,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3147.66,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_53",
+              "sha256": "f7e022a2d38b081c15ee2ac7fac1c80285e295fec7f48f1f0665b4ca5dc7d526",
+              "before": {
+                "status": 200,
+                "wall_ms": 2747.92,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1487.94,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "4ba1907f8c4dc884eb43d37660755cc8abdbd249b221bd86f5c76b4711050e5c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2194.84,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2099.6,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "58abbc3094a5cfbb387f9c7537dc168e392fab4764000017089104958e25f1c5",
+              "before": {
+                "status": 200,
+                "wall_ms": 2103.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2139.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "partial",
+              "sha256": "66fd128e0e654fadf4b270e4e4f5ebf0f12b191262fab0107a4861f70695e904",
+              "before": {
+                "status": 200,
+                "wall_ms": 500.13,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 563.78,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "pdf",
+              "sha256": "ec3db8792d9d0c2241f3d9a4311aecb5741946007a14967549a0e1917dd2718b",
+              "before": {
+                "status": 200,
+                "wall_ms": 2843.68,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2859.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_64",
+              "sha256": "df6c853ee704226b980957668d4fefd7062a5686d85603dc439351dfbab3c581",
+              "before": {
+                "status": 200,
+                "wall_ms": 3055.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3071.93,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_53",
+              "sha256": "62703fb0e6b22eb4c43ca7fcc4fe368bf2b652a44c5a62a05bafc3b4dcb2ee7a",
+              "before": {
+                "status": 200,
+                "wall_ms": 2804.0,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1491.97,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "f0f5aabccb080cd9d2c99430deffbee82822c53696688bfc16a9d1eb0a0868a2",
+              "before": {
+                "status": 200,
+                "wall_ms": 2032.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1995.92,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "798b4bdc413259f8f82f851d032fb3e6d3fde04eac23902577455b36b21db24c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2016.24,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1931.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "partial",
+              "sha256": "ebd5db9663eaad444121229c267e44b335bad07d1a40b41ac88ab5c80064e974",
+              "before": {
+                "status": 200,
+                "wall_ms": 552.35,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 493.36,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "pdf",
+              "sha256": "308d7fe0076133ecbd8d43875b7e91f0505b83c2b59ad4e1bfa94233abf40597",
+              "before": {
+                "status": 200,
+                "wall_ms": 3015.69,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2906.51,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_64",
+              "sha256": "b4fd64add161228592acff9b802c072f3b2d63e0a4112b3de9beaf528c84c658",
+              "before": {
+                "status": 200,
+                "wall_ms": 3103.59,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3004.03,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_53",
+              "sha256": "eb4b9ee9ff21744b7de46522eeeb7286fe38c16760cc453fbea119d29a1ed025",
+              "before": {
+                "status": 200,
+                "wall_ms": 2659.74,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2648.01,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "2255750657cf05733b44a45eacac2410775fd57b6dbbfa5480dc7817f40323e5",
+              "before": {
+                "status": 200,
+                "wall_ms": 2079.86,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2079.94,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "c05d61c56e2fca96d2d547f6a97111778e34b86fc3275c3addba6487b0189e30",
+              "before": {
+                "status": 200,
+                "wall_ms": 2216.15,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2060.0,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "partial",
+              "sha256": "be79f3258c47b80ae22ad248b84873fa13a7ed01ae8d39253f86fea86329b71f",
+              "before": {
+                "status": 200,
+                "wall_ms": 353.06,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 311.86,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "pdf",
+              "sha256": "7ee4b4bcfa5df20220372dc2798f06904b34415e9ff7c37b298b975d62080679",
+              "before": {
+                "status": 200,
+                "wall_ms": 2711.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2636.23,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_64",
+              "sha256": "e07b648d2104bef4155ec0dc6c5136e7795a390293e0d98f91825ec32287cbcc",
+              "before": {
+                "status": 200,
+                "wall_ms": 2183.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2191.83,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_53",
+              "sha256": "74d95246f6d2a311a481b4743cf5b42b376d1d7778d5e5e6a2a0e6b16d5ca92a",
+              "before": {
+                "status": 200,
+                "wall_ms": 2076.0,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1959.65,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "492f6d5b94e76a09f03e2345a12b4431a43020eacb08ed34650283823017b21b",
+              "before": {
+                "status": 200,
+                "wall_ms": 5587.84,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 5396.11,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "6a33466316c020981bc3802896689fd3d8f47d7af7a01ef00a06537d8bfd369d",
+              "before": {
+                "status": 200,
+                "wall_ms": 4291.87,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4147.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "partial",
+              "sha256": "f6f3e202f38276f7e6954175a6be5973b300a9f50754534c49badbd735f9297a",
+              "before": {
+                "status": 200,
+                "wall_ms": 491.91,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 508.0,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "pdf",
+              "sha256": "275a754932ffd1cee97bc3a0a56ee1c034feeb63a0fbed67f440abf89da3a209",
+              "before": {
+                "status": 200,
+                "wall_ms": 3644.0,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3487.79,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_64",
+              "sha256": "7f5e1f198bc225c815cc061212dcf5e223d49f2b85da9fd48dceec7730a7325f",
+              "before": {
+                "status": 200,
+                "wall_ms": 3775.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3751.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_53",
+              "sha256": "ef28c7790254052021342508b07c4e15cb3e6a5133e80b90ac5a9838dc9e5bb5",
+              "before": {
+                "status": 200,
+                "wall_ms": 3484.13,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1916.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "7901512148ceb8805a7e6ab8dae6d0b59a02c091143f61da435769cd99903ece",
+              "before": {
+                "status": 200,
+                "wall_ms": 3995.89,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3803.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "041adf91805e09281605cebce7171c47a3e52c3eba47444ce79e740173250ae4",
+              "before": {
+                "status": 200,
+                "wall_ms": 2595.79,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2391.92,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "partial",
+              "sha256": "66dbb3c1d66590b117964a8c155423e7e2c649a811e2ed102401a140a2a514ca",
+              "before": {
+                "status": 200,
+                "wall_ms": 368.0,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 311.92,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "before": {
+              "requests": {
+                "200": 30
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2614.266,
+                  "p95": 4239.163,
+                  "p99": 5540.668
+                },
+                "ocr_ms": {
+                  "p50": 890.574,
+                  "p95": 1262.897,
+                  "p99": 1362.445
+                },
+                "inference_ms": {
+                  "p50": 1423.701,
+                  "p95": 3185.56,
+                  "p99": 4445.205
+                }
+              },
+              "field_counts": {
+                "abstentions": 181,
+                "covered": 29
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                15
+              ],
+              "peak_worker_rss_kib": 124240,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "after": {
+              "requests": {
+                "200": 30
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2096.903,
+                  "p95": 4103.015,
+                  "p99": 5352.876
+                },
+                "ocr_ms": {
+                  "p50": 916.804,
+                  "p95": 1172.666,
+                  "p99": 1343.872
+                },
+                "inference_ms": {
+                  "p50": 1208.483,
+                  "p95": 3111.207,
+                  "p99": 4404.902
+                }
+              },
+              "field_counts": {
+                "abstentions": 178,
+                "covered": 32
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                15
+              ],
+              "peak_worker_rss_kib": 124188,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 30,
+            "p95_ms": 4291.87,
+            "failed": 0,
+            "correct": 14,
+            "correct_blanks": 5,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 30,
+            "p95_ms": 4147.98,
+            "failed": 0,
+            "correct": 17,
+            "correct_blanks": 5,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        },
+        {
+          "rows": [
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "pdf",
+              "sha256": "7a338560e1c4b7863aa64b5ac2435718c0518271c9015ddb9f42bd878c82fa46",
+              "before": {
+                "status": 200,
+                "wall_ms": 2549.48,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2526.33,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_64",
+              "sha256": "e41600bcf0f65ed4b5a746b1bfc9c405d1782cdf1106227ef3b0191dd58db502",
+              "before": {
+                "status": 200,
+                "wall_ms": 3159.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3274.27,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_53",
+              "sha256": "f7e022a2d38b081c15ee2ac7fac1c80285e295fec7f48f1f0665b4ca5dc7d526",
+              "before": {
+                "status": 200,
+                "wall_ms": 2620.03,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1459.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "4ba1907f8c4dc884eb43d37660755cc8abdbd249b221bd86f5c76b4711050e5c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2060.12,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2071.58,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "58abbc3094a5cfbb387f9c7537dc168e392fab4764000017089104958e25f1c5",
+              "before": {
+                "status": 200,
+                "wall_ms": 2172.04,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1968.03,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_exemplo",
+              "profile": "partial",
+              "sha256": "66fd128e0e654fadf4b270e4e4f5ebf0f12b191262fab0107a4861f70695e904",
+              "before": {
+                "status": 200,
+                "wall_ms": 503.98,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 483.98,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "pdf",
+              "sha256": "ec3db8792d9d0c2241f3d9a4311aecb5741946007a14967549a0e1917dd2718b",
+              "before": {
+                "status": 200,
+                "wall_ms": 2980.06,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2863.92,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_64",
+              "sha256": "df6c853ee704226b980957668d4fefd7062a5686d85603dc439351dfbab3c581",
+              "before": {
+                "status": 200,
+                "wall_ms": 3047.82,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3035.82,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_53",
+              "sha256": "62703fb0e6b22eb4c43ca7fcc4fe368bf2b652a44c5a62a05bafc3b4dcb2ee7a",
+              "before": {
+                "status": 200,
+                "wall_ms": 2707.9,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1508.07,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "f0f5aabccb080cd9d2c99430deffbee82822c53696688bfc16a9d1eb0a0868a2",
+              "before": {
+                "status": 200,
+                "wall_ms": 1995.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1996.01,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "798b4bdc413259f8f82f851d032fb3e6d3fde04eac23902577455b36b21db24c",
+              "before": {
+                "status": 200,
+                "wall_ms": 1935.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2015.88,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_sem_tomador",
+              "profile": "partial",
+              "sha256": "ebd5db9663eaad444121229c267e44b335bad07d1a40b41ac88ab5c80064e974",
+              "before": {
+                "status": 200,
+                "wall_ms": 504.01,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 515.92,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "pdf",
+              "sha256": "308d7fe0076133ecbd8d43875b7e91f0505b83c2b59ad4e1bfa94233abf40597",
+              "before": {
+                "status": 200,
+                "wall_ms": 2963.85,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2907.99,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_64",
+              "sha256": "b4fd64add161228592acff9b802c072f3b2d63e0a4112b3de9beaf528c84c658",
+              "before": {
+                "status": 200,
+                "wall_ms": 3023.99,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2975.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_53",
+              "sha256": "eb4b9ee9ff21744b7de46522eeeb7286fe38c16760cc453fbea119d29a1ed025",
+              "before": {
+                "status": 200,
+                "wall_ms": 2659.97,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2543.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "2255750657cf05733b44a45eacac2410775fd57b6dbbfa5480dc7817f40323e5",
+              "before": {
+                "status": 200,
+                "wall_ms": 2119.9,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2031.92,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "c05d61c56e2fca96d2d547f6a97111778e34b86fc3275c3addba6487b0189e30",
+              "before": {
+                "status": 200,
+                "wall_ms": 2180.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1972.05,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_tomador_cpf",
+              "profile": "partial",
+              "sha256": "be79f3258c47b80ae22ad248b84873fa13a7ed01ae8d39253f86fea86329b71f",
+              "before": {
+                "status": 200,
+                "wall_ms": 332.0,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 303.93,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "pdf",
+              "sha256": "7ee4b4bcfa5df20220372dc2798f06904b34415e9ff7c37b298b975d62080679",
+              "before": {
+                "status": 200,
+                "wall_ms": 2684.07,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2587.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_64",
+              "sha256": "e07b648d2104bef4155ec0dc6c5136e7795a390293e0d98f91825ec32287cbcc",
+              "before": {
+                "status": 200,
+                "wall_ms": 2151.83,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2091.91,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_53",
+              "sha256": "74d95246f6d2a311a481b4743cf5b42b376d1d7778d5e5e6a2a0e6b16d5ca92a",
+              "before": {
+                "status": 200,
+                "wall_ms": 1903.92,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1951.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "492f6d5b94e76a09f03e2345a12b4431a43020eacb08ed34650283823017b21b",
+              "before": {
+                "status": 200,
+                "wall_ms": 5460.08,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 5363.92,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "6a33466316c020981bc3802896689fd3d8f47d7af7a01ef00a06537d8bfd369d",
+              "before": {
+                "status": 200,
+                "wall_ms": 4255.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4219.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_test_hom",
+              "profile": "partial",
+              "sha256": "f6f3e202f38276f7e6954175a6be5973b300a9f50754534c49badbd735f9297a",
+              "before": {
+                "status": 200,
+                "wall_ms": 480.52,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 516.0,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "pdf",
+              "sha256": "275a754932ffd1cee97bc3a0a56ee1c034feeb63a0fbed67f440abf89da3a209",
+              "before": {
+                "status": 200,
+                "wall_ms": 3579.38,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3547.95,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_64",
+              "sha256": "7f5e1f198bc225c815cc061212dcf5e223d49f2b85da9fd48dceec7730a7325f",
+              "before": {
+                "status": 200,
+                "wall_ms": 3807.93,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3671.92,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_53",
+              "sha256": "ef28c7790254052021342508b07c4e15cb3e6a5133e80b90ac5a9838dc9e5bb5",
+              "before": {
+                "status": 200,
+                "wall_ms": 3331.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1991.97,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "7901512148ceb8805a7e6ab8dae6d0b59a02c091143f61da435769cd99903ece",
+              "before": {
+                "status": 200,
+                "wall_ms": 3807.9,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3711.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "041adf91805e09281605cebce7171c47a3e52c3eba47444ce79e740173250ae4",
+              "before": {
+                "status": 200,
+                "wall_ms": 2484.19,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2363.9,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "helvio-nfse_rtc_valid",
+              "profile": "partial",
+              "sha256": "66dbb3c1d66590b117964a8c155423e7e2c649a811e2ed102401a140a2a514ca",
+              "before": {
+                "status": 200,
+                "wall_ms": 295.93,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 295.93,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "after": {
+              "requests": {
+                "200": 30
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2026.637,
+                  "p95": 4175.871,
+                  "p99": 5319.309
+                },
+                "ocr_ms": {
+                  "p50": 877.353,
+                  "p95": 1196.881,
+                  "p99": 1343.659
+                },
+                "inference_ms": {
+                  "p50": 1184.948,
+                  "p95": 3196.025,
+                  "p99": 4400.267
+                }
+              },
+              "field_counts": {
+                "abstentions": 178,
+                "covered": 32
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                15
+              ],
+              "peak_worker_rss_kib": 124124,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "before": {
+              "requests": {
+                "200": 30
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2501.944,
+                  "p95": 4209.597,
+                  "p99": 5414.573
+                },
+                "ocr_ms": {
+                  "p50": 910.795,
+                  "p95": 1187.164,
+                  "p99": 1338.399
+                },
+                "inference_ms": {
+                  "p50": 1380.04,
+                  "p95": 3201.707,
+                  "p99": 4458.442
+                }
+              },
+              "field_counts": {
+                "abstentions": 181,
+                "covered": 29
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                15
+              ],
+              "peak_worker_rss_kib": 123180,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 30,
+            "p95_ms": 4255.96,
+            "failed": 0,
+            "correct": 14,
+            "correct_blanks": 5,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 30,
+            "p95_ms": 4219.96,
+            "failed": 0,
+            "correct": 17,
+            "correct_blanks": 5,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        }
+      ],
+      "before": {
+        "requests": 60,
+        "p95_ms": 4255.96,
+        "failed": 0,
+        "correct": 28,
+        "correct_blanks": 10,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 60,
+        "p95_ms": 4147.98,
+        "failed": 0,
+        "correct": 34,
+        "correct_blanks": 10,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "service_holdout": {
+      "rounds": [
+        {
+          "rows": [
+            {
+              "id": "danfse_default_prod",
+              "profile": "pdf",
+              "sha256": "034089fb0e5ee07a58c4d3c45c907cb5a4fafe2b55dad168f7b81858c7d250d6",
+              "before": {
+                "status": 200,
+                "wall_ms": 3015.09,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3178.85,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_prod",
+              "profile": "jpeg_64",
+              "sha256": "a00a95bebbf985b0c623495fa6ebbbf5346971b9a55292339b143d76978b785f",
+              "before": {
+                "status": 200,
+                "wall_ms": 3417.78,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3390.65,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_prod",
+              "profile": "jpeg_53",
+              "sha256": "95a48d7521465bc22941ca2ca736d9e354c915dc9656230b124c33d8b7ce4312",
+              "before": {
+                "status": 200,
+                "wall_ms": 3171.99,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3719.49,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_prod",
+              "profile": "partial",
+              "sha256": "69e35da005c9a3d83ccf07e2f8b3e8169d77e9b645a4578dbde7781fbfcfbabb",
+              "before": {
+                "status": 200,
+                "wall_ms": 528.17,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 495.23,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_intermediary",
+              "profile": "pdf",
+              "sha256": "5dc4356f578a57cb5d3d9aec24c0d465545f3ca00953c5fed3888f44521ae9da",
+              "before": {
+                "status": 200,
+                "wall_ms": 3183.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3091.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_intermediary",
+              "profile": "jpeg_64",
+              "sha256": "a16eff04101041f7b07974f17219ac2886f82ff20c5b3273a30265f8f9e319cf",
+              "before": {
+                "status": 200,
+                "wall_ms": 2467.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2375.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_intermediary",
+              "profile": "jpeg_53",
+              "sha256": "78a3dd62e914c70ce1dad7e1a7eed16304b9457f94544337205cb8a284c3ff2a",
+              "before": {
+                "status": 200,
+                "wall_ms": 3339.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3855.99,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_intermediary",
+              "profile": "partial",
+              "sha256": "d35db911ff94999470a730d41b9705fce98b264b7d2b0b6577c79b106f794a72",
+              "before": {
+                "status": 200,
+                "wall_ms": 515.89,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 511.92,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc",
+              "profile": "pdf",
+              "sha256": "c5cc0364b2db22ed2f95800db88e5d6695bcff3101a82a0ee8e7226f75a16ac4",
+              "before": {
+                "status": 200,
+                "wall_ms": 2976.13,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3095.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc",
+              "profile": "jpeg_64",
+              "sha256": "12ac41285c0d28b16b5d2c6e87ab37167f70931bcf5a1f56b76947a924687c64",
+              "before": {
+                "status": 200,
+                "wall_ms": 2796.0,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2743.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc",
+              "profile": "jpeg_53",
+              "sha256": "ace679a7a7c96875efd60404d11bed37e29e9584bbe13d4fe8b6441b68c9539b",
+              "before": {
+                "status": 200,
+                "wall_ms": 3547.84,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2708.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc",
+              "profile": "partial",
+              "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+              "before": {
+                "status": 200,
+                "wall_ms": 515.96,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 487.92,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_cnpj_alfanumerico",
+              "profile": "pdf",
+              "sha256": "8690bff871c8e76e3af40ffb95d93bac3b3f0d213a722179e26f52f00c7ff6ba",
+              "before": {
+                "status": 200,
+                "wall_ms": 3145.32,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2972.05,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_cnpj_alfanumerico",
+              "profile": "jpeg_64",
+              "sha256": "5ea7ba033921eaaf21b0e294c77a71dc3db29f841b2e4864c24175779c25ce33",
+              "before": {
+                "status": 200,
+                "wall_ms": 3183.95,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3055.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_cnpj_alfanumerico",
+              "profile": "jpeg_53",
+              "sha256": "5120d3ef003e441cecb30e0ae10fbbeb1375c1c19e71980a943614883a5c9e95",
+              "before": {
+                "status": 200,
+                "wall_ms": 3046.66,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2219.97,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_cnpj_alfanumerico",
+              "profile": "partial",
+              "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+              "before": {
+                "status": 200,
+                "wall_ms": 555.94,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 532.01,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "before": {
+              "requests": {
+                "200": 16
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2971.975,
+                  "p95": 3502.106,
+                  "p99": 3502.106
+                },
+                "ocr_ms": {
+                  "p50": 1153.046,
+                  "p95": 1478.014,
+                  "p99": 1478.014
+                },
+                "inference_ms": {
+                  "p50": 1594.393,
+                  "p95": 2317.597,
+                  "p99": 2317.597
+                }
+              },
+              "field_counts": {
+                "abstentions": 106,
+                "covered": 6
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "peak_worker_rss_kib": 125760,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "after": {
+              "requests": {
+                "200": 16
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2699.458,
+                  "p95": 3811.29,
+                  "p99": 3811.29
+                },
+                "ocr_ms": {
+                  "p50": 1105.256,
+                  "p95": 1462.293,
+                  "p99": 1462.293
+                },
+                "inference_ms": {
+                  "p50": 1391.172,
+                  "p95": 2620.395,
+                  "p99": 2620.395
+                }
+              },
+              "field_counts": {
+                "abstentions": 104,
+                "covered": 8
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "peak_worker_rss_kib": 125364,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 16,
+            "p95_ms": 3547.84,
+            "failed": 0,
+            "correct": 3,
+            "correct_blanks": 4,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 16,
+            "p95_ms": 3855.99,
+            "failed": 0,
+            "correct": 5,
+            "correct_blanks": 4,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        }
+      ],
+      "before": {
+        "requests": 16,
+        "p95_ms": 3547.84,
+        "failed": 0,
+        "correct": 3,
+        "correct_blanks": 4,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 16,
+        "p95_ms": 3855.99,
+        "failed": 0,
+        "correct": 5,
+        "correct_blanks": 4,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "regression": {
+      "rounds": [
+        {
+          "rows": [
+            {
+              "id": "danfe_default",
+              "profile": "pdf",
+              "sha256": "3e6dd29059a2528320b77dbdbaf62c9e950d306de38cd61189f146bbb4db0ae0",
+              "before": {
+                "status": 200,
+                "wall_ms": 2602.79,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2597.25,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_default",
+              "profile": "jpeg_64",
+              "sha256": "ef4056c27d41de59f93d14ecd307c3e1a69fca228d5c066e5580e2c368135d38",
+              "before": {
+                "status": 200,
+                "wall_ms": 2109.28,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2067.64,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_default",
+              "profile": "jpeg_53",
+              "sha256": "8d005abc1c432147000b0a90fbf4ff9d9149a5a0ee2235c0475901de94582327",
+              "before": {
+                "status": 200,
+                "wall_ms": 1300.86,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1264.47,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_default",
+              "profile": "partial",
+              "sha256": "84f743f5e41da69f58041971ff8bd663bb5b2f3e8c42ab899336736270a5ec3b",
+              "before": {
+                "status": 200,
+                "wall_ms": 335.79,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 303.99,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "pdf",
+              "sha256": "2e44076eb517e4d81d1cdca2751fd7ec3b2e8ad9cdaa89d6b66391ebad6af01d",
+              "before": {
+                "status": 200,
+                "wall_ms": 2936.04,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2863.95,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "jpeg_64",
+              "sha256": "410c1d0ffa77475d960df719460baae75a23e0c7ee0a7e90f0169340473e1ddc",
+              "before": {
+                "status": 200,
+                "wall_ms": 1835.98,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1839.99,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "jpeg_53",
+              "sha256": "6a8064d33e1d2bf974d6c647f8507104d1c3801adedf10f563a70728d6a47176",
+              "before": {
+                "status": 200,
+                "wall_ms": 1719.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1619.84,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "partial",
+              "sha256": "2ed9f482c23d540c8049465b04952bf2766aa5110d39ec10d560bd56c6844554",
+              "before": {
+                "status": 200,
+                "wall_ms": 355.85,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 324.05,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "pdf",
+              "sha256": "fd46c097f5484c7760a520e68d6d405b6d4bf9528a2eb77954beaf398ae94e73",
+              "before": {
+                "status": 200,
+                "wall_ms": 2988.21,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2835.94,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "jpeg_64",
+              "sha256": "3d31da7bce49a923211d7bc6bc49c635f3132c6f4434d81d0540d1fc0424b8d8",
+              "before": {
+                "status": 200,
+                "wall_ms": 1116.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1032.11,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "jpeg_53",
+              "sha256": "de739ed6f1b7a9719594fd3702b11fcbc9dff971b1ebcc03497c716d33cbc611",
+              "before": {
+                "status": 200,
+                "wall_ms": 2632.23,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2549.56,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "partial",
+              "sha256": "d86c9cad8ba092cb321d79f19834d6aee2a66d5e0eb4c9a5c71123ba750db41a",
+              "before": {
+                "status": 200,
+                "wall_ms": 463.83,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 363.97,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "pdf",
+              "sha256": "03499988bcf55ebec71f9db8f6775263f92b9ee37ddf843faf0c5bf0ddc9567c",
+              "before": {
+                "status": 200,
+                "wall_ms": 2591.91,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2691.89,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "jpeg_64",
+              "sha256": "b352ec25c178c99ca5b6e85d71104fe6849bf97273f9d03a613c448eaeb7a71b",
+              "before": {
+                "status": 200,
+                "wall_ms": 1831.68,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1866.31,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "jpeg_53",
+              "sha256": "92bfcf60ca5b4073e50e61350e2e2322c832130ebe3c80ebde160d4f79966928",
+              "before": {
+                "status": 200,
+                "wall_ms": 1514.15,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1495.92,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "partial",
+              "sha256": "16ae7aadcec1c4809034586a9c7b9806ce45c8d2a17aefda256bcbf74619c482",
+              "before": {
+                "status": 200,
+                "wall_ms": 323.89,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 343.9,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_hom",
+              "profile": "pdf",
+              "sha256": "17f82b6a6b432a765904fd5314034bbb8da8e05f641a9984eae9244bc453e343",
+              "before": {
+                "status": 200,
+                "wall_ms": 3008.01,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2968.03,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_hom",
+              "profile": "jpeg_64",
+              "sha256": "73933af5564b049a5da304ea463be8d167e9eed8eeffa639c8ef53b6e1d26575",
+              "before": {
+                "status": 200,
+                "wall_ms": 3081.7,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3092.02,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_hom",
+              "profile": "jpeg_53",
+              "sha256": "003180b187e4820889e85c6c34763bc9c3bbaab576c6af82fe8a4bdf261ec1ff",
+              "before": {
+                "status": 200,
+                "wall_ms": 3060.25,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2311.92,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_default_hom",
+              "profile": "partial",
+              "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+              "before": {
+                "status": 200,
+                "wall_ms": 547.94,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 527.93,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_minimal",
+              "profile": "pdf",
+              "sha256": "1ca577949fc64639a14012d69212907dc680b03e841c2b0ef6d35b08a6b4b936",
+              "before": {
+                "status": 200,
+                "wall_ms": 2363.93,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2340.01,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_minimal",
+              "profile": "jpeg_64",
+              "sha256": "b8e77024c80b2a00bbf3116879523cb0032cdeb8d2ff56c8145172029c3da633",
+              "before": {
+                "status": 200,
+                "wall_ms": 1975.79,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1939.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_minimal",
+              "profile": "jpeg_53",
+              "sha256": "5f48107641d7c71bf180d4ea4a89097c253d8e1adc4aa1c91ea119b1b6f24e8b",
+              "before": {
+                "status": 200,
+                "wall_ms": 2623.93,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 1947.98,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_minimal",
+              "profile": "partial",
+              "sha256": "745b8762d20f22e9eb684006d35628199115c67d9ef505b3d9fc3bfc5364b496",
+              "before": {
+                "status": 200,
+                "wall_ms": 529.96,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 503.93,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc_valid",
+              "profile": "pdf",
+              "sha256": "1ade50491d8d96f55b43b24f8fd583c2cdb1fc35d6c3c28e6ed817dd97900d69",
+              "before": {
+                "status": 200,
+                "wall_ms": 2973.86,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3035.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc_valid",
+              "profile": "jpeg_64",
+              "sha256": "61b5351f8166cbed3383fd9768a95653cef81f9684a0103270ad4831e0a5c2a6",
+              "before": {
+                "status": 200,
+                "wall_ms": 2695.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2667.94,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc_valid",
+              "profile": "jpeg_53",
+              "sha256": "9acaf0c56b8db4119f790c6bf0ae5b48181ab71b553e3c7c7411a9f27fadccf1",
+              "before": {
+                "status": 200,
+                "wall_ms": 3357.05,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2707.97,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": false,
+              "same_box": false,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfse_rtc_valid",
+              "profile": "partial",
+              "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+              "before": {
+                "status": 200,
+                "wall_ms": 511.92,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 547.87,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "abricio-manaus",
+              "profile": "pdf",
+              "sha256": "d581aa3afddd322e02bd2374eadfa5f28668d6b8356529e8b989193f9281a7d8",
+              "before": {
+                "status": 200,
+                "wall_ms": 3160.03,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3236.0,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "abricio-manaus",
+              "profile": "jpeg_64",
+              "sha256": "33fcd64dbe0d889903809189654ba6c72e0b8e03a571f02ab9b85ff4b64d4449",
+              "before": {
+                "status": 200,
+                "wall_ms": 2654.96,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2559.94,
+                "outcome": "correct_number",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "abricio-manaus",
+              "profile": "jpeg_53",
+              "sha256": "97792dd6a0283b68281babb6ba836403bffe2f64b659bd92c814b9903a421d56",
+              "before": {
+                "status": 200,
+                "wall_ms": 3339.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4240.01,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "abricio-manaus",
+              "profile": "partial",
+              "sha256": "018fcb489fb0b74e6f230d42a3c83d0a6145eceac04e047722d5b4c9389a716b",
+              "before": {
+                "status": 200,
+                "wall_ms": 535.97,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 648.15,
+                "outcome": "correct_blank",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "before": {
+              "requests": {
+                "200": 32
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 2105.924,
+                  "p95": 3295.412,
+                  "p99": 3311.425
+                },
+                "ocr_ms": {
+                  "p50": 869.01,
+                  "p95": 1430.562,
+                  "p99": 1446.57
+                },
+                "inference_ms": {
+                  "p50": 1199.26,
+                  "p95": 2021.95,
+                  "p99": 2078.529
+                }
+              },
+              "field_counts": {
+                "abstentions": 200,
+                "covered": 24
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              "peak_worker_rss_kib": 124004,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "after": {
+              "requests": {
+                "200": 32
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 1906.293,
+                  "p95": 3188.12,
+                  "p99": 4190.949
+                },
+                "ocr_ms": {
+                  "p50": 832.212,
+                  "p95": 1492.994,
+                  "p99": 1511.116
+                },
+                "inference_ms": {
+                  "p50": 1084.765,
+                  "p95": 1985.143,
+                  "p99": 2964.192
+                }
+              },
+              "field_counts": {
+                "abstentions": 197,
+                "covered": 27
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                9
+              ],
+              "peak_worker_rss_kib": 123976,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 32,
+            "p95_ms": 3339.96,
+            "failed": 0,
+            "correct": 15,
+            "correct_blanks": 8,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 32,
+            "p95_ms": 3236.0,
+            "failed": 0,
+            "correct": 18,
+            "correct_blanks": 8,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        }
+      ],
+      "before": {
+        "requests": 32,
+        "p95_ms": 3339.96,
+        "failed": 0,
+        "correct": 15,
+        "correct_blanks": 8,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 32,
+        "p95_ms": 3236.0,
+        "failed": 0,
+        "correct": 18,
+        "correct_blanks": 8,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    },
+    "goods_tilt": {
+      "rounds": [
+        {
+          "rows": [
+            {
+              "id": "danfe_default",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "6c25e756bce81d0661b0d2d050118bf68f13f3ebfba0b612b93c93f90d17fc47",
+              "before": {
+                "status": 200,
+                "wall_ms": 3310.12,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3367.54,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_default",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "f39a4d0bd5acb657e53f169780bc7a42b418a654c09ed3a6d5a7a549b401cab4",
+              "before": {
+                "status": 200,
+                "wall_ms": 3384.91,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3235.8,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "4be037a211d93291433bfad3fe9ac7c5fcaf88763c625ea1f1dd72a1dd13c4e8",
+              "before": {
+                "status": 200,
+                "wall_ms": 2291.87,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2313.66,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_mei",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "157122e30fb48f9df00b59428a699399d7e3f5f9f2bccd467b4e22f1a06166a8",
+              "before": {
+                "status": 200,
+                "wall_ms": 2244.55,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 2227.95,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "c364334f015277437e78f0cf8bfbe17a9b473586b25270840295ceee4b56ae53",
+              "before": {
+                "status": 200,
+                "wall_ms": 3467.94,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3577.51,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_reforma_tributaria",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "b494f5c8711302d3e35ef118ac6ab8d4b71a896d6bda2b536e48253bd547258f",
+              "before": {
+                "status": 200,
+                "wall_ms": 3324.02,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3519.86,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "jpeg_tilt_-3",
+              "sha256": "9ed65d39603d05cc2a81c8145ddf9bc7a8619f881c6395779781da028e085165",
+              "before": {
+                "status": 200,
+                "wall_ms": 3972.08,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 4068.03,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            },
+            {
+              "id": "danfe_rtc",
+              "profile": "jpeg_tilt_+3",
+              "sha256": "82c0e339b2ced8fc3dea75ebfd6cfc68d0bb7e3823ea5d988c513a288ea495a7",
+              "before": {
+                "status": 200,
+                "wall_ms": 3936.04,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "after": {
+                "status": 200,
+                "wall_ms": 3895.96,
+                "outcome": "abstained",
+                "access_key": false,
+                "number_copy": false
+              },
+              "same_number": true,
+              "same_box": true,
+              "same_other_fields": true
+            }
+          ],
+          "metrics": {
+            "before": {
+              "requests": {
+                "200": 8
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 3281.852,
+                  "p95": 3927.423,
+                  "p99": 3927.423
+                },
+                "ocr_ms": {
+                  "p50": 1172.396,
+                  "p95": 1453.86,
+                  "p99": 1453.86
+                },
+                "inference_ms": {
+                  "p50": 2232.851,
+                  "p95": 2459.133,
+                  "p99": 2459.133
+                }
+              },
+              "field_counts": {
+                "abstentions": 53,
+                "covered": 3
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "peak_worker_rss_kib": 117392,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            },
+            "after": {
+              "requests": {
+                "200": 8
+              },
+              "latency": {
+                "request_ms": {
+                  "p50": 3325.283,
+                  "p95": 4020.222,
+                  "p99": 4020.222
+                },
+                "ocr_ms": {
+                  "p50": 1189.365,
+                  "p95": 1417.836,
+                  "p99": 1417.836
+                },
+                "inference_ms": {
+                  "p50": 2201.778,
+                  "p95": 2589.918,
+                  "p99": 2589.918
+                }
+              },
+              "field_counts": {
+                "abstentions": 53,
+                "covered": 3
+              },
+              "score_bins": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                3
+              ],
+              "peak_worker_rss_kib": 117156,
+              "active": 0,
+              "peak_active": 2,
+              "shadow": {}
+            }
+          },
+          "before": {
+            "requests": 8,
+            "p95_ms": 3972.08,
+            "failed": 0,
+            "correct": 0,
+            "correct_blanks": 0,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          },
+          "after": {
+            "requests": 8,
+            "p95_ms": 4068.03,
+            "failed": 0,
+            "correct": 0,
+            "correct_blanks": 0,
+            "incorrect": 0,
+            "access_keys": 0,
+            "number_copies": 0
+          }
+        }
+      ],
+      "before": {
+        "requests": 8,
+        "p95_ms": 3972.08,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 0,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      },
+      "after": {
+        "requests": 8,
+        "p95_ms": 4068.03,
+        "failed": 0,
+        "correct": 0,
+        "correct_blanks": 0,
+        "incorrect": 0,
+        "access_keys": 0,
+        "number_copies": 0
+      }
+    }
+  },
+  "stage_trace": {
+    "service_transfer": {
+      "rows": [
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "jpeg_53",
+          "sha256": "f7e022a2d38b081c15ee2ac7fac1c80285e295fec7f48f1f0665b4ca5dc7d526",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_exemplo",
+          "profile": "partial",
+          "sha256": "66fd128e0e654fadf4b270e4e4f5ebf0f12b191262fab0107a4861f70695e904",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "jpeg_53",
+          "sha256": "62703fb0e6b22eb4c43ca7fcc4fe368bf2b652a44c5a62a05bafc3b4dcb2ee7a",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_sem_tomador",
+          "profile": "partial",
+          "sha256": "ebd5db9663eaad444121229c267e44b335bad07d1a40b41ac88ab5c80064e974",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "jpeg_53",
+          "sha256": "eb4b9ee9ff21744b7de46522eeeb7286fe38c16760cc453fbea119d29a1ed025",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "missing_labels",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_tomador_cpf",
+          "profile": "partial",
+          "sha256": "be79f3258c47b80ae22ad248b84873fa13a7ed01ae8d39253f86fea86329b71f",
+          "page_hint": false,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_test_hom",
+          "profile": "jpeg_53",
+          "sha256": "74d95246f6d2a311a481b4743cf5b42b376d1d7778d5e5e6a2a0e6b16d5ca92a",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "confirmation",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 7,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "helvio-nfse_test_hom",
+          "profile": "partial",
+          "sha256": "f6f3e202f38276f7e6954175a6be5973b300a9f50754534c49badbd735f9297a",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "jpeg_53",
+          "sha256": "ef28c7790254052021342508b07c4e15cb3e6a5133e80b90ac5a9838dc9e5bb5",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "helvio-nfse_rtc_valid",
+          "profile": "partial",
+          "sha256": "66dbb3c1d66590b117964a8c155423e7e2c649a811e2ed102401a140a2a514ca",
+          "page_hint": false,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [],
+          "reference_probe": null
+        }
+      ],
+      "summary": {
+        "jpeg_53": {
+          "correct_number": 3,
+          "missing_labels": 1,
+          "confirmation": 1
+        },
+        "partial": {
+          "correct_blank": 5
+        }
+      }
+    },
+    "service_holdout": {
+      "rows": [
+        {
+          "id": "danfse_default_prod",
+          "profile": "jpeg_53",
+          "sha256": "95a48d7521465bc22941ca2ca736d9e354c915dc9656230b124c33d8b7ce4312",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "confirmation",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 7,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "danfse_default_prod",
+          "profile": "partial",
+          "sha256": "69e35da005c9a3d83ccf07e2f8b3e8169d77e9b645a4578dbde7781fbfcfbabb",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_intermediary",
+          "profile": "jpeg_53",
+          "sha256": "78a3dd62e914c70ce1dad7e1a7eed16304b9457f94544337205cb8a284c3ff2a",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "confirmation",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 7,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": false,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "danfse_intermediary",
+          "profile": "partial",
+          "sha256": "d35db911ff94999470a730d41b9705fce98b264b7d2b0b6577c79b106f794a72",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_rtc",
+          "profile": "jpeg_53",
+          "sha256": "ace679a7a7c96875efd60404d11bed37e29e9584bbe13d4fe8b6441b68c9539b",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_rtc",
+          "profile": "partial",
+          "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_cnpj_alfanumerico",
+          "profile": "jpeg_53",
+          "sha256": "5120d3ef003e441cecb30e0ae10fbbeb1375c1c19e71980a943614883a5c9e95",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_cnpj_alfanumerico",
+          "profile": "partial",
+          "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        }
+      ],
+      "summary": {
+        "jpeg_53": {
+          "confirmation": 2,
+          "correct_number": 2
+        },
+        "partial": {
+          "correct_blank": 4
+        }
+      }
+    },
+    "service_regression": {
+      "rows": [
+        {
+          "id": "danfse_default_hom",
+          "profile": "jpeg_53",
+          "sha256": "003180b187e4820889e85c6c34763bc9c3bbaab576c6af82fe8a4bdf261ec1ff",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_default_hom",
+          "profile": "partial",
+          "sha256": "867783d23e2d5799c30d469864bf7dc0e0f3a59fb51792a373513e2586c2476b",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_minimal",
+          "profile": "jpeg_53",
+          "sha256": "5f48107641d7c71bf180d4ea4a89097c253d8e1adc4aa1c91ea119b1b6f24e8b",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_minimal",
+          "profile": "partial",
+          "sha256": "745b8762d20f22e9eb684006d35628199115c67d9ef505b3d9fc3bfc5364b496",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_rtc_valid",
+          "profile": "jpeg_53",
+          "sha256": "9acaf0c56b8db4119f790c6bf0ae5b48181ab71b553e3c7c7411a9f27fadccf1",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_number",
+          "first_loss": "correct_number",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 10,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    }
+                  ],
+                  "confirmed": true
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": true
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "danfse_rtc_valid",
+          "profile": "partial",
+          "sha256": "977611bd030fafbcdefb56bfed0c0e6ef9d22ab2c005df4fc17b0a7143d69856",
+          "page_hint": true,
+          "page_labels": {
+            "title": false,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        },
+        {
+          "id": "abricio-manaus",
+          "profile": "jpeg_53",
+          "sha256": "97792dd6a0283b68281babb6ba836403bffe2f64b659bd92c814b9903a421d56",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "abstained",
+          "first_loss": "confirmation",
+          "runs": [
+            {
+              "service_header": true,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": true,
+                  "title": true,
+                  "number": true,
+                  "access_above": true,
+                  "neighbor": true,
+                  "lower_label": true,
+                  "complete_signature": true
+                }
+              ],
+              "attempts": [
+                {
+                  "kind": "danfse",
+                  "covers_reference": false,
+                  "isolated": false,
+                  "reads": [],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                },
+                {
+                  "kind": "danfse",
+                  "covers_reference": true,
+                  "isolated": true,
+                  "reads": [
+                    {
+                      "psm": 7,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": true
+                    },
+                    {
+                      "psm": 8,
+                      "tokens": 1,
+                      "eligible": true,
+                      "exact": false
+                    }
+                  ],
+                  "confirmed": false
+                }
+              ],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": "abstained"
+        },
+        {
+          "id": "abricio-manaus",
+          "profile": "partial",
+          "sha256": "018fcb489fb0b74e6f230d42a3c83d0a6145eceac04e047722d5b4c9389a716b",
+          "page_hint": true,
+          "page_labels": {
+            "title": true,
+            "number": false,
+            "access_above": false,
+            "neighbor": false,
+            "lower_label": false,
+            "complete_signature": false
+          },
+          "outcome": "correct_blank",
+          "first_loss": "correct_blank",
+          "runs": [
+            {
+              "service_header": false,
+              "scans": [
+                {
+                  "psm": 11,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": true,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                },
+                {
+                  "psm": 6,
+                  "ambiguous": false,
+                  "region": false,
+                  "title": false,
+                  "number": false,
+                  "access_above": false,
+                  "neighbor": false,
+                  "lower_label": false,
+                  "complete_signature": false
+                }
+              ],
+              "attempts": [],
+              "ocr_failed": false,
+              "returned_candidate": false
+            }
+          ],
+          "reference_probe": null
+        }
+      ],
+      "summary": {
+        "jpeg_53": {
+          "correct_number": 3,
+          "confirmation": 1
+        },
+        "partial": {
+          "correct_blank": 4
+        }
+      }
+    }
+  }
+}
