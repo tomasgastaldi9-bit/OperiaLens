@@ -229,6 +229,13 @@ def test_uncertain_service_probe_requires_two_service_titles_to_scan_wide(monkey
     assert probe() is None
     assert calls == [(11, 392), (6, 392), (11, 614), (6, 614)]
 
+    calls.clear()
+    formats = iter([{"danfse"}, {"danfse"}])
+    monkeypatch.setattr(number_brazil_locator, "inspect_header", lambda _: (False, ("danfse", [20, 30, 42, 50])))
+    monkeypatch.setattr(number_brazil_locator, "reread_region", lambda *args, **kwargs: None)
+    assert probe() is None
+    assert calls == [(11, 392), (6, 392)]
+
 
 def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert brazil_header_hint([token("_NUMERLi", 25, 35, 110)])

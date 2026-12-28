@@ -485,7 +485,8 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                                for item in alternatives[1:]):
                             return first
                 if fraction < .285:
-                    if verify_service_header and service_reads != 2:
+                    # A verified compact cell that fails rereading is not a reason to retry a wider corrected scan.
+                    if verify_service_header and (service_reads != 2 or ordered):
                         return None
                     if len(ordered) == 2 and overlap(ordered[0][1], ordered[1][1]):
                         return None
