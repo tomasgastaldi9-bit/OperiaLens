@@ -154,8 +154,8 @@ def trace(content, truth):
         finally:
             current_attempt = None
 
-    def capture_isolate(*args):
-        result = isolate(*args)
+    def capture_isolate(*args, **kwargs):
+        result = isolate(*args, **kwargs)
         current_attempt["isolated"] = result is not None
         return result
 
@@ -175,11 +175,12 @@ def trace(content, truth):
                 outcome=final, first_loss=first_loss(truth, final, runs), runs=runs, reference_probe=reference)
 
 
-def run(root, groups):
+def run(root, groups, profiles=None):
     invoice_inference.artifacts("logistic")
     report = {}
     for group in groups:
-        rows = [trace(content, truth) for content, truth in load_group(root, group)]
+        rows = [trace(content, truth) for content, truth in load_group(root, group)
+                if profiles is None or truth["profile"] in profiles]
         report[group] = dict(rows=rows, summary={
             name: dict(Counter(row["first_loss"] for row in rows if row["profile"] == name))
             for name in sorted({row["profile"] for row in rows})
@@ -229,8 +230,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
-    parser.add_argument("--groups", nargs="+", choices=GROUPS, default=GROUPS)
+    parser.add_argument("--groups", nargs="+", choices=(*GROUPS, "service_holdout"), default=GROUPS)
+    parser.add_argument("--profiles", nargs="+", help="Only trace these capture profiles")
     parser.add_argument("--orientation-probe", action="store_true")
     args = parser.parse_args()
-    report = orientation_probe(args.root) if args.orientation_probe else run(args.root, args.groups)
+    report = orientation_probe(args.root) if args.orientation_probe else run(args.root, args.groups, args.profiles)
     args.output.write_text(json.dumps(report, indent=2) + "\n")

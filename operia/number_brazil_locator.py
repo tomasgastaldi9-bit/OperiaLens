@@ -8,7 +8,7 @@ from time import perf_counter
 
 import cv2
 import numpy as np
-from PIL import Image, ImageOps
+from PIL import Image, ImageFilter, ImageOps
 
 from operia.dataset import SIZE, transform
 from operia.invoice_io import canonical, canonical_box
@@ -168,7 +168,7 @@ def locate_number_region(tokens):
     return inspect_header(tokens)[1]
 
 
-def isolate_word(raster, region):
+def isolate_word(raster, region, *, service_band=False):
     left, top, right, bottom = [
         round(coordinate * pixels / canonical_size)
         for coordinate, pixels, canonical_size in zip(region, raster.size * 2, SIZE * 2, strict=True)
@@ -181,7 +181,19 @@ def isolate_word(raster, region):
     vertical = cv2.morphologyEx(ink, cv2.MORPH_OPEN, np.ones((max(3, ceil(.91 * roi.shape[0])), 1), np.uint8))
     horizontal = cv2.morphologyEx(ink, cv2.MORPH_OPEN, np.ones((1, max(3, ceil(.86 * roi.shape[1]))), np.uint8))
     roi[(vertical | horizontal) != 0] = 255
-    ys, xs = np.nonzero(roi < 160)
+    ink = roi < 160
+    if service_band:
+        # Keep the line immediately below the label when a blank gap separates later text.
+        occupied = ink.any(axis=1)
+        start = next((i for i in range(1, min(4, len(occupied))) if occupied[i]), None)
+        if occupied[0] or start is None:
+            return None
+        stop = next((i for i in range(start + 4, min(start + 13, len(occupied) - 1))
+                     if not occupied[i:i + 2].any()), None)
+        if stop is None:
+            return None
+        roi, ink = roi[:stop + 1], ink[:stop + 1]
+    ys, xs = np.nonzero(ink)
     if not len(xs):
         return None
     x0, x1, y0, y1 = int(xs.min()), int(xs.max()) + 1, int(ys.min()), int(ys.max()) + 1
@@ -225,8 +237,8 @@ def confirm_focused_digits(word, read, first, second, binary_read):
     return (number, binary, thin) if digit_word(thin, "danfe", 55) == number else None
 
 
-def reread_region(raster, kind, region, read, *, jpeg_confirmation=False, focused_danfe=False):
-    isolated = isolate_word(raster, region)
+def reread_region(raster, kind, region, read, *, jpeg_confirmation=False, focused_danfe=False, service_band=False):
+    isolated = isolate_word(raster, region, service_band=True) if service_band else isolate_word(raster, region)
     if isolated is None:
         return None
     word, origin = isolated
@@ -234,8 +246,13 @@ def reread_region(raster, kind, region, read, *, jpeg_confirmation=False, focuse
     number = digit_word(first, kind, 55)
     if number is None and not focused_danfe:
         return None
-    second = read(word, 8)
-    confirmed = digit_word(second, kind, 25, confirming=True)
+    if service_band:
+        # The synthetic white border must not dominate the threshold histogram.
+        glyph = word.crop((BORDER, BORDER, word.width - BORDER, word.height - BORDER))
+        second = read(ImageOps.expand(binarize_word(glyph), border=BORDER, fill=255), 10)
+    else:
+        second = read(word, 8)
+    confirmed = digit_word(second, kind, 55 if service_band else 25, confirming=True)
     binary = None
     corroboration = second
     if number and confirmed is None and jpeg_confirmation and first[0]["confidence"] >= 70:
@@ -372,8 +389,24 @@ def locate_marked_jpeg(raster, read):
     return focused_danfe_region(tokens, marked=True)
 
 
+def reread_small_service_header(raster, read):
+    crop = raster.crop((0, 0, raster.width, ceil(.182 * raster.height)))
+    for scale in (2, 3):
+        image = crop.resize((crop.width * scale, crop.height * scale), Image.Resampling.LANCZOS)
+        if scale == 3:
+            image = image.filter(ImageFilter.UnsharpMask(radius=1.5, percent=180, threshold=2))
+        tokens = canonical(read(image, 11), raster.width * scale, raster.height * scale)
+        ambiguous, location = inspect_header(tokens)
+        if ambiguous or (location and location[0] != "danfse"):
+            return None
+        if location:
+            return reread_region(raster, *location, read, service_band=True)
+    return None
+
+
 def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False, focused_only=False, marked_first=False,
-                    page_location=None, service_header=False, deskew_matrix=None, probe_service=False):
+                    page_location=None, service_header=False, deskew_matrix=None, probe_service=False,
+                    small_service_header=False):
     """Use header labels, not page-OCR number tokens, to choose a reread region."""
     deadline = perf_counter() + BUDGET_SECONDS
     if extraction_started is not None:
@@ -389,7 +422,8 @@ def locate_and_read(raster, *, extraction_started=None, jpeg_confirmation=False,
             if box is not None and perf_counter() < deadline:
                 return {**candidate, "box": box}
     return locate_in_raster(raster, deadline, jpeg_confirmation=jpeg_confirmation, focused_only=focused_only,
-                            marked_first=marked_first, page_location=page_location, service_header=service_header)
+                            marked_first=marked_first, page_location=page_location, service_header=service_header,
+                            small_service_header=small_service_header)
 
 
 def project_original_box(box, raster_size, inverse):
@@ -402,24 +436,31 @@ def project_original_box(box, raster_size, inverse):
 
 
 def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=False, marked_first=False,
-                     page_location=None, service_header=False, verify_service_header=False):
+                     page_location=None, service_header=False, verify_service_header=False, small_service_header=False):
     if perf_counter() >= deadline:
         return None
     try:
         with TemporaryDirectory() as folder:
             path = Path(folder) / "region.png"
-            word_reads = {}
+            cached_reads = {}
+            compact_size = (raster.width * 2, ceil(.182 * raster.height) * 2) if small_service_header else None
 
             def read(image, psm):
-                # The ordinary and JPEG confirmation paths can request the same isolated word.
-                key = (psm, image.mode, image.size, image.tobytes()) if psm in (7, 8, 10) else None
-                if key in word_reads:
-                    return word_reads[key]
+                # The fallback can reuse the first compact scan as well as isolated word reads.
+                cacheable = psm in (7, 8, 10) or (psm == 11 and image.size == compact_size)
+                key = (psm, image.mode, image.size, image.tobytes()) if cacheable else None
+                if key in cached_reads:
+                    return cached_reads[key]
                 image.save(path)
                 tokens = recognize(path, psm=psm, dpi=300, timeout=max(0, deadline - perf_counter()))["tokens"]
                 if key is not None:
-                    word_reads[key] = tokens
+                    cached_reads[key] = tokens
                 return tokens
+
+            if small_service_header:
+                candidate = reread_small_service_header(raster, read)
+                if candidate is not None and perf_counter() < deadline:
+                    return candidate
 
             if focused_only:
                 candidate = reread_focused_danfe(raster, read, marked_first=marked_first)

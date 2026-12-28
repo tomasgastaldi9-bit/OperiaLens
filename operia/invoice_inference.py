@@ -177,7 +177,7 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
     if number_brazil_review and doc["engine"] == "tesseract" and number_field["value"] is None:
         from operia.number_brazil_locator import (
             brazil_header_hint, danfe_jpeg_hint, danfe_portal_hint, locate_and_read, locate_number_region, service_header_hint,
-            service_header_probe_hint,
+            header_formats, service_header_probe_hint,
         )
 
         jpeg = number_brazil_jpeg_confirmation and content.startswith(b"\xff\xd8\xff")
@@ -187,6 +187,11 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
             page_region = locate_number_region(tokens) if header_hint and portal_hint else None
             deskew_matrix = None
             probe_service = False
+            small_service_header = False
+            if jpeg and header_hint and abs(doc.get("ocr_angle", 0)) < 2:
+                width, height = doc["raster"].size
+                small_service_header = (width <= 850 and 1.25 <= height / width <= 1.65
+                                        and (header_formats(tokens) == {"danfse"} or service_header_probe_hint(tokens)))
             if jpeg and header_hint and abs(doc.get("ocr_angle", 0)) >= 2:
                 corrected_tokens = [{**token, "image_box": token["box"]} for token in tokens]
                 if service_header_hint(corrected_tokens):
@@ -200,7 +205,7 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
                 page_location=page_region[1] if page_region and page_region[0] == "danfe" else None,
                 service_header=header_hint and service_header_hint(tokens),
                 deskew_matrix=deskew_matrix,
-                probe_service=probe_service,
+                probe_service=probe_service, small_service_header=small_service_header,
             )
             if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
                 number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],

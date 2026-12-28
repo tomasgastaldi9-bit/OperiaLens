@@ -2,7 +2,7 @@ from time import perf_counter
 
 import pytest
 from fastapi.testclient import TestClient
-from PIL import Image
+from PIL import Image, ImageDraw
 
 from operia import number_brazil_locator
 from operia.number_brazil_benchmark import fixture
@@ -244,6 +244,45 @@ def test_brazil_hint_and_elapsed_budget_gate_reread():
     assert not brazil_header_hint([token("Invoice number:", 25, 35, 100)])
     assert not brazil_header_hint([token("DANFE", 25, 200, 100)])
     assert locate_and_read(None, extraction_started=perf_counter()-23) is None
+
+
+def test_small_service_number_band_requires_a_visible_gap_and_margins():
+    raster = Image.new("L", number_brazil_locator.SIZE, 255)
+    draw = ImageDraw.Draw(raster)
+    region = (20, 20, 60, 44)
+    draw.rectangle((23, 22, 32, 28), fill=0)
+    draw.rectangle((23, 33, 35, 43), fill=0)
+    assert number_brazil_locator.isolate_word(raster, region) is None
+    word, origin = number_brazil_locator.isolate_word(raster, region, service_band=True)
+    assert origin == (23, 22) and word.height == 7 * 3 + 2 * number_brazil_locator.BORDER
+
+    clipped = raster.copy()
+    ImageDraw.Draw(clipped).rectangle((20, 22, 23, 28), fill=0)
+    assert number_brazil_locator.isolate_word(clipped, region, service_band=True) is None
+
+    continuous = Image.new("L", number_brazil_locator.SIZE, 255)
+    continuous_ink = ImageDraw.Draw(continuous)
+    for y in range(22, 40):
+        x = 23 + (y % 4) * 3
+        continuous_ink.line((x, y, x + 6, y), fill=0)
+    assert number_brazil_locator.isolate_word(continuous, region, service_band=True) is None
+
+
+def test_small_service_reread_requires_agreement_across_preprocessing(monkeypatch):
+    raster = Image.new("L", number_brazil_locator.SIZE, 255)
+    word = Image.new("L", (64, 56), 224)
+    ImageDraw.Draw(word).rectangle((17, 19, 40, 38), fill=0)
+    monkeypatch.setattr(number_brazil_locator, "isolate_word", lambda *args, **kwargs: (word, (23, 22)))
+    attempts = []
+
+    def read(image, psm):
+        attempts.append((image, psm))
+        return [token("123" if psm == 7 else "128", 17, 19, 24)]
+
+    assert number_brazil_locator.reread_region(raster, "danfse", (20, 20, 60, 44), read, service_band=True) is None
+    assert [psm for _, psm in attempts] == [7, 10]
+    assert attempts[0][0] is word
+    assert attempts[1][0].getextrema() == (0, 255)
 
 
 def test_jpeg_confirmation_requires_agreement_and_keeps_the_original_box(monkeypatch):
