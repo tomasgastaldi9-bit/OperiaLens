@@ -501,6 +501,7 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
             photo_band = service_photo and raster.width <= 1200 and 1.25 <= raster.height / raster.width <= 1.65
             scans = (.182, .285) if compact else (.285,)
             compact_detection = None
+            compact_without_region = False
             for fraction in scans:
                 clipped = raster.crop((0, 0, raster.width, ceil(fraction * raster.height)))
                 enlarged = clipped.resize((clipped.width * 2, clipped.height * 2), Image.Resampling.LANCZOS)
@@ -508,7 +509,8 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                 photo_regions = []
                 service_reads = 0
                 cross_check = jpeg_confirmation and fraction == .285 and compact_detection is not None
-                modes = (6, 11) if cross_check and compact_detection[0] == 11 else (11, 6)
+                photo_wide_first = photo_band and fraction == .285 and compact_without_region
+                modes = (6, 11) if photo_wide_first or (cross_check and compact_detection[0] == 11) else (11, 6)
                 for psm in modes:
                     tokens = canonical(read(enlarged, psm), raster.width * 2, raster.height * 2)
                     if verify_service_header:
@@ -523,6 +525,17 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                         detections[psm] = location
                         if photo_band and location[0] == "danfse" and service_row_slanted(tokens):
                             photo_regions.append(location[1])
+                    if photo_wide_first and psm == 6 and location and location[0] == "danfse":
+                        # After two compact misses, the wide block read can confirm the cell on its own.
+                        candidate = reread_region(raster, *location, read, jpeg_confirmation=True)
+                        if candidate is not None and perf_counter() < deadline:
+                            return candidate
+                        if photo_regions and isolate_word(raster, location[1]) is None:
+                            photo_band = False
+                            photo_regions.clear()
+                            candidate = reread_region(raster, *location, read, service_band=True)
+                            if candidate is not None and perf_counter() < deadline:
+                                return candidate
                     if (cross_check and psm == modes[0] and location and location[0] == "danfse"
                             and overlap(location[1], compact_detection[1])):
                         candidate = reread_region(raster, *location, read, jpeg_confirmation=True)
@@ -568,6 +581,7 @@ def locate_in_raster(raster, deadline, *, jpeg_confirmation=False, focused_only=
                     if len(detections) == 1:
                         psm, (_, region) = next(iter(detections.items()))
                         compact_detection = psm, region
+                    compact_without_region = not detections
             if jpeg_confirmation and not service_header:
                 candidate = reread_focused_danfe(raster, read, marked_tried=marked_tried)
                 if candidate is not None and perf_counter() < deadline:

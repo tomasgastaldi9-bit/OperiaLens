@@ -231,6 +231,32 @@ def test_photo_band_is_a_bounded_fallback_for_failed_word_isolation(monkeypatch)
     assert calls == [(False, False), (False, True)]
 
 
+def test_photo_wide_scan_prioritizes_block_mode_after_two_compact_misses(monkeypatch):
+    raster = Image.new("L", (950, 1340), 255)
+    region = [12, 39, 98, 54]
+    candidate = {"value": "123", "box": [14, 44, 33, 49]}
+    scans = []
+    confirmed = True
+
+    def recognize(path, *, psm, **kwargs):
+        with Image.open(path) as scan:
+            scans.append((scan.height > 500, psm))
+        return {"tokens": []}
+
+    def inspect(_):
+        return False, ("danfse", region) if scans[-1] == (True, 6) else None
+
+    monkeypatch.setattr(number_brazil_locator, "recognize", recognize)
+    monkeypatch.setattr(number_brazil_locator, "inspect_header", inspect)
+    monkeypatch.setattr(number_brazil_locator, "reread_region", lambda *args, **kwargs: candidate if confirmed else None)
+    assert locate_and_read(raster, jpeg_confirmation=True, service_header=True) == candidate
+    assert scans == [(False, 11), (False, 6), (True, 6)]
+    scans.clear()
+    confirmed = False
+    assert locate_and_read(raster, jpeg_confirmation=True, service_header=True) is None
+    assert scans == [(False, 11), (False, 6), (True, 6), (True, 11)]
+
+
 def test_uncertain_service_probe_requires_two_service_titles_to_scan_wide(monkeypatch):
     raster = Image.new("L", (760, 1075), 255)
     calls = []
