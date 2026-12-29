@@ -23,6 +23,7 @@ SOURCE="fb81718d2a892ae0f41986bc934781972b29a2ca"
 MODELS=Path(__file__).resolve().parents[1]/"reports/session11/frozen_models"
 REPO=Path(__file__).resolve().parents[1]
 MODELS_ALLOWED=("historic_hybrid","logistic","xgboost")
+BRAZIL_RECOVERY_CUTOFF = 4.6
 
 
 @lru_cache(maxsize=3)
@@ -76,10 +77,12 @@ def shadow(raster):
         return paddle_candidates(p),p["text"]
 
 
-def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True):
+def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=True,
+              number_brazil_review=False,number_brazil_jpeg_confirmation=True):
     if model not in MODELS_ALLOWED:
         raise ValueError("Unknown frozen model")
     start=perf_counter()
+    recovery_deadline = start + BRAZIL_RECOVERY_CUTOFF if number_brazil_review else None
     doc=route(content,mode,inspect_text=inspect_text)
     route_ms=(perf_counter()-start)*1000
     tokens=doc["tokens"]
@@ -110,8 +113,63 @@ def inference(content,*,model="logistic",mode="auto",paddle=False,inspect_text=T
             confidence_kind="uncalibrated_model_score" if selected and not rule else None,
             decision_source="rule" if rule else "model" if selected else None,
             state="review_required" if selected else "abstained",abstention_reason=reason)
-    main_ms=(perf_counter()-start)*1000
     pool=[proposal(p,doc["engine"]) for p in proposed]
+    if number_brazil_review and doc["engine"] == "tesseract":
+        from operia.number_localized import localized_number_evidence
+        from operia.number_role_evidence import competing_number_evidence, number_role_conflict
+
+        number_field = fields["invoice_number"]
+        competing = competing_number_evidence(tokens)
+        localized, local_competitors = localized_number_evidence(tokens)
+        competing.extend(local_competitors)
+        conflict = number_role_conflict(number_field["value"], number_field["evidence_box"], competing)
+        if conflict:
+            number_field.update(value=None, evidence_box=None, confidence=None, confidence_kind=None,
+                                decision_source=None, state="abstained", abstention_reason=conflict)
+        if (localized and number_field["value"] is None
+                and not number_role_conflict(localized["value"], localized["box"], competing)):
+            number_field.update(value=localized["value"], evidence_box=localized["box"],
+                                decision_source="rule", state="review_required", abstention_reason=None)
+        if number_field["value"] is None:
+            from operia.number_brazil_locator import (
+                brazil_header_hint, danfe_jpeg_hint, danfe_portal_hint, locate_and_read, locate_number_region, service_header_hint,
+                header_formats, service_header_probe_hint,
+            )
+
+            jpeg = number_brazil_jpeg_confirmation and content.startswith(b"\xff\xd8\xff")
+            header_hint = brazil_header_hint(tokens)
+            portal_hint = (jpeg or header_hint) and danfe_portal_hint(tokens)
+            if header_hint or portal_hint or (jpeg and danfe_jpeg_hint(tokens)):
+                service_header = header_hint and service_header_hint(tokens)
+                service_pdf = service_header and doc["kind"] == "pdf"
+                page_region = locate_number_region(tokens) if header_hint and (portal_hint or service_pdf) else None
+                deskew_matrix = None
+                probe_service = False
+                small_service_header = False
+                if jpeg and header_hint and abs(doc.get("ocr_angle", 0)) < 2:
+                    width, height = doc["raster"].size
+                    small_service_header = (width <= 850 and 1.25 <= height / width <= 1.65
+                                            and (header_formats(tokens) == {"danfse"} or service_header_probe_hint(tokens)))
+                if jpeg and header_hint and abs(doc.get("ocr_angle", 0)) >= 2:
+                    corrected_tokens = [{**token, "image_box": token["box"]} for token in tokens]
+                    if service_header_hint(corrected_tokens):
+                        deskew_matrix = doc.get("ocr_matrix")
+                    elif service_header_probe_hint(corrected_tokens):
+                        deskew_matrix = doc.get("ocr_matrix")
+                        probe_service = True
+                suggestion = locate_and_read(
+                    doc["raster"], extraction_started=start,
+                    jpeg_confirmation=jpeg, focused_only=not header_hint, marked_first=portal_hint,
+                    page_location=page_region[1] if page_region and page_region[0] == "danfe" else None,
+                    service_page_location=page_region[1] if service_pdf and page_region and page_region[0] == "danfse" else None,
+                    service_header=service_header, recovery_deadline=recovery_deadline,
+                    deskew_matrix=deskew_matrix,
+                    probe_service=probe_service, small_service_header=small_service_header,
+                )
+                if suggestion and not number_role_conflict(suggestion["value"], suggestion["box"], competing):
+                    number_field.update(value=suggestion["value"], evidence_box=suggestion["box"],
+                                        decision_source="rule", state="review_required", abstention_reason=None)
+    main_ms=(perf_counter()-start)*1000
     shadow_result=None
     if paddle:
         from operia.recovery_experiment import deduplicate
