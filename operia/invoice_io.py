@@ -208,7 +208,8 @@ def route(content,mode="auto",ocr=raster_ocr,*,inspect_text=True):
     began=perf_counter()
     result=ocr(raster)
     return dict(kind="image",engine="tesseract",reason=None,raster=raster,
-                tokens=canonical(result["tokens"],*raster.size),text=result["text"],ocr_ms=(perf_counter()-began)*1000)
+                tokens=canonical(result["tokens"],*raster.size),text=result["text"],ocr_ms=(perf_counter()-began)*1000,
+                ocr_angle=result.get("angle",0),ocr_matrix=result.get("matrix"))
 
 
 if __name__=="__main__" and sys.argv[1:2]==["--ocr-worker"]:

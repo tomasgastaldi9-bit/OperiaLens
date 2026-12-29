@@ -20,6 +20,20 @@ docker compose up --build --wait
 
 Open `http://127.0.0.1:3001/review` and sign in as `reviewer` with the web password. Choose **Digital PDF**, then **Extract fields**. Select **Total** to inspect its evidence, verify all seven fields including the blank supplier, confirm the review, and export JSON or CSV. FastAPI listens separately on port 3000. For a host-only setup or to reproduce browser validation, follow the [session 14 runbook](reports/session14/README.md).
 
+## Trial Brazilian invoice recovery locally
+
+The Python API can suggest a DANFE or DANFSe invoice number with evidence for review.
+Start the demo with `OPERIA_REVIEW_NUMBER_BRAZIL=1 docker compose up --build --wait`.
+The API reports the flag as `number_brazil_recovery` at `/ready`. It defaults
+to disabled. Vercel's embedded OCR does not call the Python API.
+
+To run the browser smoke test after building the web app, run the following
+from `web`, with the serving Python environment and Playwright Chromium installed.
+
+```sh
+OPERIA_REVIEW_NUMBER_BRAZIL=1 npm run test:e2e -- tests/brazil-recovery.spec.ts
+```
+
 ## Architecture
 
 ```mermaid
