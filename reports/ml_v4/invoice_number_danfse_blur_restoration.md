@@ -1,6 +1,6 @@
 # Realce del encabezado DANFSe ante perspectiva y desenfoque
 
-Los JPEG Go con perspectiva y desenfoque pasaron de **0/4 a 0/4** en la primera ronda. El p95 del lote Go pasó de **4,66 s a 4,66 s**.
+El candidato recuperó **1 de 4** números Go con perspectiva y desenfoque en la segunda ronda. En la primera ronda, las cuatro capturas quedaron vacías. El p95 del lote Go se mantuvo en **4,66 s**.
 
 ## Diagnóstico y cambio
 

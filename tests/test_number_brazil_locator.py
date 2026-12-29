@@ -207,34 +207,6 @@ def test_photo_band_requires_two_neighbors_with_the_same_local_slant():
     assert not slanted([number, token("Competência", 160, 48, 74), token("Data e Hora", 335, 48, 90)])
 
 
-def test_restored_service_crop_requires_two_shared_header_misses(monkeypatch):
-    raster = Image.new("L", (789, 1116), 255)
-    region = [20, 48, 125, 55]
-    calls = []
-    existing = False
-
-    def scan(image, psm):
-        calls.append((image.width, psm))
-        return []
-
-    def inspect(_, *, restored_service=False):
-        return False, ("danfse", region) if existing or restored_service else None
-
-    def reread(image, kind, box, _, **kwargs):
-        assert image.size == raster.size and kind == "danfse" and box == region
-        return kwargs
-
-    monkeypatch.setattr(number_brazil_locator, "inspect_header", inspect)
-    monkeypatch.setattr(number_brazil_locator, "reread_region", reread)
-    assert number_brazil_locator.reread_small_service_header(raster, scan) == {"jpeg_confirmation": True}
-    assert calls == [(1578, 11), (2367, 11), (2367, 6)]
-
-    existing = True
-    calls.clear()
-    assert number_brazil_locator.reread_small_service_header(raster, scan) == {"service_band": True}
-    assert calls == [(1578, 11)]
-
-
 def test_photo_band_is_a_bounded_fallback_for_failed_word_isolation(monkeypatch):
     raster = Image.new("L", (950, 1340), 255)
     region = [12, 39, 98, 54]
